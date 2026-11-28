@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:47:33.512913+00:00",
+  "generated_at": "2026-11-28T16:47:26.543807+00:00",
   "weather": {
     "County Down": {
       "status": "unavailable",
@@ -18,42 +18,54 @@
     "stories": {
       "UK": [
         {
+          "title": "Set time aside for children to read for pleasure, schools to be told",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-28T16:47:28+00:00"
+        },
+        {
+          "title": "RAF apologises after jets flown low over Lockerbie near bombing anniversary",
+          "url": "https://www.bbc.co.uk/news/articles/cq0l3k1xl47go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-28T16:40:46+00:00"
+        },
+        {
+          "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+          "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-11-28T16:18:15+00:00"
+        },
+        {
           "title": "Woman, 21, dies in crash following police pursuit",
           "url": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-28T14:43:29+00:00"
+          "published_at": "2026-11-28T15:46:34+00:00"
         },
         {
-          "title": "Channel 4 executive defends Huw Edwards documentary",
-          "url": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-28T14:42:33+00:00"
-        },
-        {
-          "title": "Man arrested on suspicion of murder of girl, 16",
+          "title": "Man arrested on suspicion of murdering girl, 16",
           "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-28T14:40:49+00:00"
-        },
-        {
-          "title": "Is DWP outage linked to cyber hack?",
-          "url": "https://www.bbc.co.uk/news/videos/cm9q8n011j48o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-28T13:48:31+00:00"
-        },
-        {
-          "title": "Pensions and benefits services still down after 'cyber incident'",
-          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-28T13:02:10+00:00"
+          "published_at": "2026-11-28T14:47:51+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Pensions and benefits services still down after 'cyber incident'",
+          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-11-28T16:01:09+00:00"
+        },
         {
           "title": "Man 'armed with weapons' arrested after assaulting police",
           "url": "https://www.bbc.co.uk/news/articles/cx7v2178r7j2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-28T13:55:48+00:00"
+        },
+        {
+          "title": "Ulster resurgence aids Ireland's perfect November",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckj0579e3vejo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-11-28T13:40:26+00:00"
         },
         {
           "title": "Actor and comedian PJ Gallagher dies aged 51",
@@ -62,25 +74,31 @@
           "published_at": "2026-11-28T13:34:39+00:00"
         },
         {
-          "title": "Pensions and benefits services still down after 'cyber incident'",
-          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-28T13:02:10+00:00"
-        },
-        {
           "title": "Jamie-Lee O'Donnell: I'd love to know what the Derry Girls characters are up to now",
           "url": "https://www.bbc.co.uk/news/articles/ck62pnd17415o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-28T07:08:56+00:00"
-        },
-        {
-          "title": "Celtic cool: The centuries-old sounds taking over the dancefloor",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvd46yg85po?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-28T07:02:13+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "UK pensions confirms it was targeted in cyber-attack",
+          "url": "https://www.rte.ie/news/uk/2026/1128/1601012-uk-cyber-incident/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-28T16:32:58+00:00"
+        },
+        {
+          "title": "Violent clashes in Albania during anti-govt protests",
+          "url": "https://www.rte.ie/news/europe/2026/1128/1601009-albania-europe-protests/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-28T16:08:38+00:00"
+        },
+        {
+          "title": "Minister accused of 'stitch-up' over O'Connor dismissal - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFS09xS0lhRU13WEo0a1ZHMnZCeGVlV184VzhDRC0tVml1bUI4ZGNWakE2WWZEazNqd01lUzcxdVkxVVZKODlBYXhOQ1RDdGpkRTN4bFpIdk1td3BhWnNESkhVWG8xcnNLbFgzYmNhN09TRUlocXc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-28T14:12:26+00:00"
+        },
         {
           "title": "'No closure' after Bouchaker sentence, says mother",
           "url": "https://www.rte.ie/news/2026/1128/1601004-parnell-square-dublin-child/",
@@ -92,24 +110,6 @@
           "url": "https://www.rte.ie/news/world/2026/1128/1601003-spain-election/",
           "source": "RTÉ News",
           "published_at": "2026-11-28T13:10:50+00:00"
-        },
-        {
-          "title": "Minister accused of 'stitch-up' over O'Connor dismissal",
-          "url": "https://www.rte.ie/news/ireland/2026/1128/1600999-anne-oconnor-hse/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-28T11:15:16+00:00"
-        },
-        {
-          "title": "Russia, Ukraine step up strikes on bridges - monitor",
-          "url": "https://www.rte.ie/news/ukraine/2026/1128/1600998-ukraine-russia/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-28T10:56:23+00:00"
-        },
-        {
-          "title": "'Defence wins games' - Ireland get reward for hard work",
-          "url": "https://www.rte.ie/sport/rugby/2026/1128/1600977-defence-wins-games-ireland-get-reward-for-hard-work/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-28T07:30:46+00:00"
         }
       ]
     },
@@ -120,12 +120,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cm9q8n011j48o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-11-28T13:48:31+00:00"
-        },
-        {
-          "title": "Pensions and benefits services still down after 'cyber incident'",
-          "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-28T13:02:10+00:00"
         },
         {
           "title": "What we know about Department for Work and Pensions 'cyber incident'",
@@ -145,10 +139,22 @@
           "title": "Pensions and benefits services still down after 'cyber incident'",
           "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-11-28T13:02:10+00:00"
+          "published_at": "2026-11-28T16:01:09+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "UK pensions confirms it was targeted in cyber-attack",
+          "url": "https://www.rte.ie/news/uk/2026/1128/1601012-uk-cyber-incident/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-28T16:32:58+00:00"
+        },
+        {
+          "title": "Leo Varadkar plays British prime minister in ‘fun and interesting’ cyberattack simulation - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXNhZ215MlFqY1A4empSTzhiR0ZlQVQxQURXSEYyR0E4SmNrOHdUeTNCaDg3clZ2OG5ZdmpmdDJzNEZ5eXF4UC03cHgwNHZSbl9mTEdEbENBcGQ5cjV1SnRJbzdJM0p6N1hDQVpXaFlVS3BJTEtuVEE2UW5rSXZhYjNlOENmelNudGxmal9rUkZJYllQQUMtdVh6U1l5RElLZ3NYZlBnV1h3VmdFelZiYTBIUm1zaTlqNUdrd0hmUmFXSVhVSXNYNXJMLTltcWRf?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-27T16:44:07+00:00"
+        },
         {
           "title": "Thanksgiving Day storm disrupts flights on US East Coast",
           "url": "https://www.rte.ie/news/2026/1127/1600848-us-storms/",
@@ -162,12 +168,12 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 29
+          "count": 30
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 45
+          "count": 43
         }
       ],
       "Northern Ireland": [
@@ -190,8 +196,8 @@
         },
         {
           "source": "Google News / Ireland",
-          "status": "unavailable",
-          "reason": "HTTP Error 503: Service Unavailable"
+          "status": "ok",
+          "count": 100
         }
       ]
     },
@@ -1386,12 +1392,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:6f0cabb83c9f4d68d485bb53",
-          "title": "B0003, COOLMILLISH ROAD, MARKETHILL - Lane closure, B0003, COOLMILLISH ROAD, MARKETHILL",
-          "summary": "B0003 COOLMILLISH RD Roadworks will operate from 09:30 on Sat 28th Nov 2026 to 16:30 on Sat 28th Nov 2026. Reason: PERMKIT EXTENSION NEEDED FOR AN EXTRA DAY TO COMPLETE WORKS THIS ONE IS TO RUN WITH ALREADY APPROVED PERMIT 19768 Markethill V6405 WORKS ARE TO CLEAR",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:faa97c0e1601c800cbcfdc44",
           "title": "B0018, SPRINGHILL ROAD, MONEYMORE - Lane closure, B0018, SPRINGHILL ROAD, MONEYMORE",
           "summary": "Work location Roadworks will operate from 09:30 on Fri 4th Dec 2026 to 16:30 on Fri 4th Dec 2026. Reason: Footway clearance",
@@ -1797,12 +1797,6 @@
           "id": "roadworks:1bf99de0cc08775c2b88cb2b",
           "title": "B0002, HILLSBOROUGH ROAD, DROMORE CO DOWN - Lane closure, B0002, HILLSBOROUGH ROAD, DROMORE CO DOWN",
           "summary": "location of works Roadworks will operate from Thu 21st Jan 2027 to Wed 27th Jan 2027. Continuously from first day / last day on following times:- 09:30 21-01-2027 - 16:30 27-01-2027 Reason: NIE works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:dab9e9fcdd63ee94cf265e70",
-          "title": "B0003, TASSAGH ROAD, KEADY - Lane closure, B0003, TASSAGH ROAD, KEADY",
-          "summary": "Roadworks will operate from 09:30 on Thu 26th Nov 2026 to 16:30 on Sat 28th Nov 2026. Reason: Drainage works",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -4401,12 +4395,6 @@
           "id": "roadworks:e6664bbf5b1f323dbc02b587",
           "title": "B0172, MOSS ROAD, MILLISLE - Lane closure, B0172, MOSS ROAD, MILLISLE",
           "summary": "Location of works Roadworks will operate from 09:30 on Mon 30th Nov 2026 to 16:30 on Mon 30th Nov 2026. Reason: Cut and Prove Comm. Pipe",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:44ad4e01085df8fd536bb355",
-          "title": "A0002, BALLYWALTER ROAD, MILLISLE - Lane closure, A0002, BALLYWALTER ROAD, MILLISLE",
-          "summary": "A0002, WHITECHURCH ROAD, MILLISLE Roadworks will operate from 09:30 on Thu 26th Nov 2026 to 16:30 on Sat 28th Nov 2026. Reason: Testing, Rodding and Roping with possible minor excavation on the Fibrus Network",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7806,12 +7794,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:01bec32207ba53afd950af00",
-          "title": "U7754, BRYANDRUM ROAD, MARKETHILL - Road closure, U7754, BRYANDRUM ROAD, MARKETHILL",
-          "summary": "road closure Roadworks will operate from 09:30 on Mon 23rd Nov 2026 to 16:30 on Sat 28th Nov 2026. Reason: oh & ug cabling works Diversion in place. Alternative Route Via: Diversion 1: B0003 TANDRAGEE ROAD, A0028 GOSFORD ROAD, B0078 MULLAGHBRACK ROAD, B0111 MULLAGHBRACK ROAD, U7751 TANNAGHMORE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:ab6963012c7279cf27590586",
           "title": "A0020, PORTAFERRY ROAD, NEWTOWNARDS - Lane closure, A0020, PORTAFERRY ROAD, NEWTOWNARDS",
           "summary": "lane closure Roadworks will operate from 08:00 on Mon 11th Jan 2027 to 18:00 on Fri 22nd Jan 2027. Reason: OH & UG CABLING WORKS",
@@ -8187,12 +8169,6 @@
           "id": "roadworks:ab91d705a9c45aa79dcde4f8",
           "title": "C0153, CASTOR BAY ROAD, LURGAN - Lane closure, C0153, CASTOR BAY ROAD, LURGAN",
           "summary": "Location of works Roadworks will operate as follows:- Sunday 07:00 - 12:00 Reason: Replace or Relevel SV AV FH Box",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:4bd5843ab707bdf823a4b335",
-          "title": "U0520, CADIAN ROAD, EGLISH - Road closure, U0520, CADIAN ROAD, EGLISH",
-          "summary": "CADIAN ROAD, EGLISH Roadworks will operate from 09:30 on Wed 28th Oct 2026 to 16:30 on Sat 28th Nov 2026. Reason: installation of BT duct Diversion in place. Alternative Route Via: Diversion 1: U0524 TERRYGLASSOG ROAD, B0045 EGLISH ROAD, C0646 KILLYLISS ROAD, C0646 KILNACART ROAD, U0519 DERRYLATTINEE ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8891,13 +8867,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-28T14:47:33.512913+00:00",
+      "checked_at": "2026-11-28T16:47:26.543807+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-28T14:47:33.512913+00:00",
+      "checked_at": "2026-11-28T16:47:26.543807+00:00",
       "items": [
         {
           "title": "Appeal for information following Co Down burglary series",
