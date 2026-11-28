@@ -1,22 +1,296 @@
 {
-  "generated_at": "2026-11-28T16:47:26.543807+00:00",
+  "generated_at": "2026-11-28T18:46:30.966622+00:00",
   "weather": {
     "County Down": {
-      "status": "unavailable",
-      "days": [],
-      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-      "source_url": "https://weather.metoffice.gov.uk/"
+      "status": "ok",
+      "days": [
+        {
+          "date": "2026-11-28",
+          "max_c": 10.0,
+          "min_c": 2.1,
+          "rain_pct": 88,
+          "wind_kmh": 24.1,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-11-29",
+          "max_c": 9.7,
+          "min_c": 4.9,
+          "rain_pct": 96,
+          "wind_kmh": 20.5,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-11-30",
+          "max_c": 12.6,
+          "min_c": 9.7,
+          "rain_pct": 100,
+          "wind_kmh": 32.0,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-01",
+          "max_c": 13.4,
+          "min_c": 5.2,
+          "rain_pct": 78,
+          "wind_kmh": 35.6,
+          "weather_code": 55
+        },
+        {
+          "date": "2026-12-02",
+          "max_c": 8.1,
+          "min_c": 4.6,
+          "rain_pct": 37,
+          "wind_kmh": 22.7,
+          "weather_code": 2
+        },
+        {
+          "date": "2026-12-03",
+          "max_c": 8.5,
+          "min_c": 4.6,
+          "rain_pct": 5,
+          "wind_kmh": 15.1,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-04",
+          "max_c": 10.1,
+          "min_c": 4.8,
+          "rain_pct": 8,
+          "wind_kmh": 16.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-05",
+          "max_c": 10.0,
+          "min_c": 7.9,
+          "rain_pct": 37,
+          "wind_kmh": 20.1,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-06",
+          "max_c": 8.7,
+          "min_c": 6.0,
+          "rain_pct": 28,
+          "wind_kmh": 14.0,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-07",
+          "max_c": 7.3,
+          "min_c": 3.4,
+          "rain_pct": 27,
+          "wind_kmh": 21.4,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-08",
+          "max_c": 8.8,
+          "min_c": 4.9,
+          "rain_pct": 18,
+          "wind_kmh": 22.9,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-09",
+          "max_c": 10.1,
+          "min_c": 6.8,
+          "rain_pct": 18,
+          "wind_kmh": 23.3,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-10",
+          "max_c": 9.6,
+          "min_c": 7.8,
+          "rain_pct": 16,
+          "wind_kmh": 15.8,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-11",
+          "max_c": 10.4,
+          "min_c": 5.2,
+          "rain_pct": 18,
+          "wind_kmh": 28.5,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-12",
+          "max_c": 6.8,
+          "min_c": 2.2,
+          "rain_pct": 20,
+          "wind_kmh": 24.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-13",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
+        }
+      ],
+      "checked_at": "2026-11-28T18:46:30.966622+00:00",
+      "source": "Open-Meteo composite forecast",
+      "source_url": "https://open-meteo.com/",
+      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
     },
     "London": {
-      "status": "unavailable",
-      "days": [],
-      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-      "source_url": "https://weather.metoffice.gov.uk/"
+      "status": "ok",
+      "days": [
+        {
+          "date": "2026-11-28",
+          "max_c": 10.6,
+          "min_c": 5.1,
+          "rain_pct": 100,
+          "wind_kmh": 17.6,
+          "weather_code": 63
+        },
+        {
+          "date": "2026-11-29",
+          "max_c": 10.6,
+          "min_c": 7.1,
+          "rain_pct": 43,
+          "wind_kmh": 9.7,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-11-30",
+          "max_c": 12.6,
+          "min_c": 7.2,
+          "rain_pct": 55,
+          "wind_kmh": 19.1,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-01",
+          "max_c": 13.0,
+          "min_c": 10.1,
+          "rain_pct": 63,
+          "wind_kmh": 22.7,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-02",
+          "max_c": 13.5,
+          "min_c": 5.9,
+          "rain_pct": 78,
+          "wind_kmh": 21.2,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-03",
+          "max_c": 7.1,
+          "min_c": 2.1,
+          "rain_pct": 4,
+          "wind_kmh": 10.4,
+          "weather_code": 2
+        },
+        {
+          "date": "2026-12-04",
+          "max_c": 2.1,
+          "min_c": -0.0,
+          "rain_pct": 2,
+          "wind_kmh": 3.2,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-05",
+          "max_c": 5.3,
+          "min_c": 1.5,
+          "rain_pct": 4,
+          "wind_kmh": 4.9,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-06",
+          "max_c": 6.1,
+          "min_c": 1.2,
+          "rain_pct": 14,
+          "wind_kmh": 5.8,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-07",
+          "max_c": 6.1,
+          "min_c": 1.7,
+          "rain_pct": 20,
+          "wind_kmh": 6.8,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-08",
+          "max_c": 7.8,
+          "min_c": 3.6,
+          "rain_pct": 12,
+          "wind_kmh": 13.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-09",
+          "max_c": 8.7,
+          "min_c": 4.2,
+          "rain_pct": 18,
+          "wind_kmh": 11.6,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-10",
+          "max_c": 7.2,
+          "min_c": 4.9,
+          "rain_pct": 13,
+          "wind_kmh": 8.3,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-11",
+          "max_c": 9.9,
+          "min_c": 6.4,
+          "rain_pct": 23,
+          "wind_kmh": 16.9,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-12",
+          "max_c": 8.8,
+          "min_c": 4.3,
+          "rain_pct": 22,
+          "wind_kmh": 16.1,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-13",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
+        }
+      ],
+      "checked_at": "2026-11-28T18:46:30.966622+00:00",
+      "source": "Open-Meteo composite forecast",
+      "source_url": "https://open-meteo.com/",
+      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
     }
   },
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-28T18:02:35+00:00"
+        },
+        {
+          "title": "Man arrested on suspicion of murdering girl, 16",
+          "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-28T16:58:09+00:00"
+        },
         {
           "title": "Set time aside for children to read for pleasure, schools to be told",
           "url": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
@@ -34,38 +308,20 @@
           "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "published_at": "2026-11-28T16:18:15+00:00"
-        },
-        {
-          "title": "Woman, 21, dies in crash following police pursuit",
-          "url": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-28T15:46:34+00:00"
-        },
-        {
-          "title": "Man arrested on suspicion of murdering girl, 16",
-          "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-28T14:47:51+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Man charged with assaulting police",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2178r7j2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-11-28T16:51:43+00:00"
+        },
         {
           "title": "Pensions and benefits services still down after 'cyber incident'",
           "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-28T16:01:09+00:00"
-        },
-        {
-          "title": "Man 'armed with weapons' arrested after assaulting police",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2178r7j2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-28T13:55:48+00:00"
-        },
-        {
-          "title": "Ulster resurgence aids Ireland's perfect November",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckj0579e3vejo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-28T13:40:26+00:00"
         },
         {
           "title": "Actor and comedian PJ Gallagher dies aged 51",
@@ -78,9 +334,21 @@
           "url": "https://www.bbc.co.uk/news/articles/ck62pnd17415o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-28T07:08:56+00:00"
+        },
+        {
+          "title": "Are police dogs a dying breed? Numbers drop by a third in three years",
+          "url": "https://www.bbc.co.uk/news/articles/cq20xdml47dxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-11-28T00:07:34+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Netanyahu offers Eisenkot rotating prime minister deal",
+          "url": "https://www.rte.ie/news/2026/1128/1601014-israeli-election/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-28T17:19:34+00:00"
+        },
         {
           "title": "UK pensions confirms it was targeted in cyber-attack",
           "url": "https://www.rte.ie/news/uk/2026/1128/1601012-uk-cyber-incident/",
@@ -104,23 +372,11 @@
           "url": "https://www.rte.ie/news/2026/1128/1601004-parnell-square-dublin-child/",
           "source": "RTÉ News",
           "published_at": "2026-11-28T14:12:22+00:00"
-        },
-        {
-          "title": "Spain awaits key vote on Sanchez as right eyes power",
-          "url": "https://www.rte.ie/news/world/2026/1128/1601003-spain-election/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-28T13:10:50+00:00"
         }
       ]
     },
     "priority": {
       "UK": [
-        {
-          "title": "Is DWP outage linked to cyber hack?",
-          "url": "https://www.bbc.co.uk/news/videos/cm9q8n011j48o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-28T13:48:31+00:00"
-        },
         {
           "title": "What we know about Department for Work and Pensions 'cyber incident'",
           "url": "https://www.bbc.co.uk/news/articles/ck1l0e946dqmo?at_medium=RSS&at_campaign=rss",
@@ -154,12 +410,6 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXNhZ215MlFqY1A4empSTzhiR0ZlQVQxQURXSEYyR0E4SmNrOHdUeTNCaDg3clZ2OG5ZdmpmdDJzNEZ5eXF4UC03cHgwNHZSbl9mTEdEbENBcGQ5cjV1SnRJbzdJM0p6N1hDQVpXaFlVS3BJTEtuVEE2UW5rSXZhYjNlOENmelNudGxmal9rUkZJYllQQUMtdVh6U1l5RElLZ3NYZlBnV1h3VmdFelZiYTBIUm1zaTlqNUdrd0hmUmFXSVhVSXNYNXJMLTltcWRf?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-11-27T16:44:07+00:00"
-        },
-        {
-          "title": "Thanksgiving Day storm disrupts flights on US East Coast",
-          "url": "https://www.rte.ie/news/2026/1127/1600848-us-storms/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-27T04:35:37+00:00"
         }
       ]
     },
@@ -180,7 +430,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 26
+          "count": 23
         },
         {
           "source": "BBC NI Politics",
@@ -2904,12 +3154,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:2b5533c86f2e2995080c7e51",
-          "title": "U9109, DE WIND DRIVE, COMBER - Lane closure, U9109, DE WIND DRIVE, COMBER",
-          "summary": "Roadworks will operate from 08:00 on Sat 28th Nov 2026 to 18:00 on Sat 28th Nov 2026. Reason: urgent gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:3dfe6012804b53a4010520f2",
           "title": "C0272, CARRICKMANNON ROAD, BALLYGOWAN - Lane closure, C0272, CARRICKMANNON ROAD, BALLYGOWAN",
           "summary": "Roadworks will operate from 09:30 on Thu 17th Dec 2026 to 16:30 on Thu 17th Dec 2026. Reason: NIE Overhead Line Works",
@@ -3831,12 +4075,6 @@
           "id": "roadworks:6fb881d2bf47139bc523a22e",
           "title": "U0839, ARDENLEE AVENUE, BELFAST - Lane closure, U0839, ARDENLEE AVENUE, BELFAST",
           "summary": "33 Ardenlee Avenue Roadworks will operate from 08:00 on Fri 4th Dec 2026 to 18:00 on Fri 4th Dec 2026. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:b7e58f9ab420f9b0c2255fe6",
-          "title": "U2268, BALLYLEAGRY ROAD, DRUMSURN - Lane closure, U2268, DRUMSURN ROAD, DRUMSURN",
-          "summary": "Lislane Bridge Roadworks will operate from 08:00 on Mon 23rd Nov 2026 to 18:00 on Sat 28th Nov 2026. Reason: Repairs to damaged masonry parapet",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -5019,12 +5257,6 @@
           "id": "roadworks:f8c7cc198ef846fe0f7fbd5c",
           "title": "U0608, BENVIEW DRIVE, BELFAST - Road closure, U0608, BENVIEW DRIVE, BELFAST",
           "summary": "Roadworks will operate from 09:00 on Mon 7th Dec 2026 to 17:00 on Fri 18th Dec 2026. Reason: NIW Lead Pipe Replacement Diversion in place. Alternative Route Via: Diversion 1: U0608 BENVIEW PARK, A0055 BALLYSILLAN ROAD, U0200 BALLYSILLAN PARK Diversion 2: U0608 BENVIEW PARK, U0200 BALLYSILLAN PARK",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:2a86e4221aefc5588fcc0a29",
-          "title": "C0251, CRAWFORDSBURN ROAD, NEWTOWNARDS - Lane closure, C0251, CRAWFORDSBURN ROAD, NEWTOWNARDS",
-          "summary": "Crawfordsburn Rd Roadworks will operate from 08:00 on Sat 28th Nov 2026 to 18:00 on Sat 28th Nov 2026. Reason: NIW - combined Storm overflow repairs",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7518,12 +7750,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:b469cbce1e09cdf61338f21f",
-          "title": "U0418, CARNMONEY ROAD, NEWTOWNABBEY - Lane closure, U0418, CARNMONEY ROAD, NEWTOWNABBEY",
-          "summary": "226 Carnmoney Road Roadworks will operate from 08:00 on Sat 28th Nov 2026 to 18:00 on Sat 28th Nov 2026. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:9ef0e96cd9af6d0ba1df0c19",
           "title": "B0003, GROVEHILL ROAD, LOUGHBRICKLAND - Lane closure, B0003, GROVEHILL ROAD, LOUGHBRICKLAND",
           "summary": "Works Location Roadworks will operate from 09:30 on Tue 1st Dec 2026 to 16:30 on Tue 1st Dec 2026. Reason: Fibre install to customers house, 105 Grovehill Road",
@@ -8867,13 +9093,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-28T16:47:26.543807+00:00",
+      "checked_at": "2026-11-28T18:46:30.966622+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-28T16:47:26.543807+00:00",
+      "checked_at": "2026-11-28T18:46:30.966622+00:00",
       "items": [
         {
           "title": "Appeal for information following Co Down burglary series",
