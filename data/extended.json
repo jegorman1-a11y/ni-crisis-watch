@@ -1,284 +1,28 @@
 {
-  "generated_at": "2026-11-29T16:46:05.617899+00:00",
+  "generated_at": "2026-11-29T18:49:06.126145+00:00",
   "weather": {
     "County Down": {
-      "status": "ok",
-      "days": [
-        {
-          "date": "2026-11-29",
-          "max_c": 10.1,
-          "min_c": 6.1,
-          "rain_pct": 76,
-          "wind_kmh": 23.4,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-11-30",
-          "max_c": 12.5,
-          "min_c": 10.1,
-          "rain_pct": 100,
-          "wind_kmh": 32.8,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-01",
-          "max_c": 12.5,
-          "min_c": 7.0,
-          "rain_pct": 100,
-          "wind_kmh": 29.2,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-02",
-          "max_c": 7.2,
-          "min_c": 2.5,
-          "rain_pct": 25,
-          "wind_kmh": 14.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-03",
-          "max_c": 7.3,
-          "min_c": -0.5,
-          "rain_pct": 2,
-          "wind_kmh": 8.6,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-04",
-          "max_c": 9.5,
-          "min_c": 0.8,
-          "rain_pct": 24,
-          "wind_kmh": 15.1,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-05",
-          "max_c": 10.3,
-          "min_c": 4.5,
-          "rain_pct": 35,
-          "wind_kmh": 16.6,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-06",
-          "max_c": 8.1,
-          "min_c": 2.5,
-          "rain_pct": 29,
-          "wind_kmh": 6.7,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-07",
-          "max_c": 8.5,
-          "min_c": 5.2,
-          "rain_pct": 27,
-          "wind_kmh": 8.4,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-08",
-          "max_c": 6.6,
-          "min_c": 5.1,
-          "rain_pct": 20,
-          "wind_kmh": 19.2,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-09",
-          "max_c": 6.5,
-          "min_c": 2.7,
-          "rain_pct": 22,
-          "wind_kmh": 23.5,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-10",
-          "max_c": 5.1,
-          "min_c": 0.5,
-          "rain_pct": 20,
-          "wind_kmh": 22.4,
-          "weather_code": 0
-        },
-        {
-          "date": "2026-12-11",
-          "max_c": 6.3,
-          "min_c": 0.5,
-          "rain_pct": 22,
-          "wind_kmh": 23.7,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-12",
-          "max_c": 6.3,
-          "min_c": 2.5,
-          "rain_pct": 22,
-          "wind_kmh": 24.3,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-13",
-          "max_c": 4.0,
-          "min_c": 0.8,
-          "rain_pct": 24,
-          "wind_kmh": 27.8,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-14",
-          "max_c": null,
-          "min_c": null,
-          "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
-        }
-      ],
-      "checked_at": "2026-11-29T16:46:05.617899+00:00",
-      "source": "Open-Meteo composite forecast",
-      "source_url": "https://open-meteo.com/",
-      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
+      "status": "unavailable",
+      "days": [],
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source_url": "https://weather.metoffice.gov.uk/"
     },
     "London": {
-      "status": "ok",
-      "days": [
-        {
-          "date": "2026-11-29",
-          "max_c": 11.1,
-          "min_c": 8.4,
-          "rain_pct": 80,
-          "wind_kmh": 11.9,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-11-30",
-          "max_c": 12.7,
-          "min_c": 8.2,
-          "rain_pct": 83,
-          "wind_kmh": 19.4,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-01",
-          "max_c": 12.9,
-          "min_c": 10.5,
-          "rain_pct": 78,
-          "wind_kmh": 22.2,
-          "weather_code": 55
-        },
-        {
-          "date": "2026-12-02",
-          "max_c": 13.3,
-          "min_c": 7.8,
-          "rain_pct": 76,
-          "wind_kmh": 22.0,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-03",
-          "max_c": 9.2,
-          "min_c": 5.3,
-          "rain_pct": 10,
-          "wind_kmh": 14.0,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-04",
-          "max_c": 8.6,
-          "min_c": 6.7,
-          "rain_pct": 0,
-          "wind_kmh": 10.8,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-05",
-          "max_c": 7.0,
-          "min_c": 4.5,
-          "rain_pct": 2,
-          "wind_kmh": 6.8,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-06",
-          "max_c": 6.4,
-          "min_c": 3.6,
-          "rain_pct": 4,
-          "wind_kmh": 6.9,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "max_c": 5.6,
-          "min_c": 1.7,
-          "rain_pct": 15,
-          "wind_kmh": 7.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-08",
-          "max_c": 5.3,
-          "min_c": 2.7,
-          "rain_pct": 16,
-          "wind_kmh": 8.2,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-09",
-          "max_c": 4.7,
-          "min_c": 1.1,
-          "rain_pct": 18,
-          "wind_kmh": 12.4,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-10",
-          "max_c": 4.5,
-          "min_c": 0.7,
-          "rain_pct": 24,
-          "wind_kmh": 18.1,
-          "weather_code": 1
-        },
-        {
-          "date": "2026-12-11",
-          "max_c": 3.8,
-          "min_c": -0.6,
-          "rain_pct": 22,
-          "wind_kmh": 15.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-12",
-          "max_c": 6.5,
-          "min_c": 0.8,
-          "rain_pct": 19,
-          "wind_kmh": 13.6,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-13",
-          "max_c": 3.9,
-          "min_c": 0.7,
-          "rain_pct": 21,
-          "wind_kmh": 12.2,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-14",
-          "max_c": null,
-          "min_c": null,
-          "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
-        }
-      ],
-      "checked_at": "2026-11-29T16:46:05.617899+00:00",
-      "source": "Open-Meteo composite forecast",
-      "source_url": "https://open-meteo.com/",
-      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
+      "status": "unavailable",
+      "days": [],
+      "reason": "HTTP Error 429: Too Many Requests",
+      "source_url": "https://weather.metoffice.gov.uk/"
     }
   },
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Runners pay tribute to Olympian Ciara Mageean with coastal run",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl9yp23jlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-29T17:15:55+00:00"
+        },
         {
           "title": "Man charged with 16-year-old girl's murder",
           "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
@@ -302,20 +46,26 @@
           "url": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-11-29T15:08:54+00:00"
-        },
-        {
-          "title": "Police at Man Utd training ground over fan protest",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-29T14:59:24+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Dunne wins in Qatar to take Formula 2 points lead",
-          "url": "https://www.bbc.co.uk/sport/motorsport/articles/cq36gj6y2375o?at_medium=RSS&at_campaign=rss",
+          "title": "Dunloy through to All-Ireland camogie final",
+          "url": "https://www.bbc.co.uk/sport/articles/cq99e30k9zzvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-11-29T15:48:47+00:00"
+          "published_at": "2026-11-29T18:11:19+00:00"
+        },
+        {
+          "title": "Seized weapons intended to be used in 'potential pre-arranged fight'",
+          "url": "https://www.bbc.co.uk/news/articles/c9rkglmjz34ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-11-29T18:04:05+00:00"
+        },
+        {
+          "title": "Runners pay tribute to Olympian Ciara Mageean with coastal run",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl9yp23jlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-11-29T17:15:55+00:00"
         },
         {
           "title": "Man in his 40s dies following four-vehicle collision",
@@ -328,50 +78,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cwe85340x166o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-29T06:47:13+00:00"
-        },
-        {
-          "title": "The teenage 'rock star' making waves on the stone skimming stage",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9geyv095mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-29T06:40:50+00:00"
-        },
-        {
-          "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-29T00:01:11+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Israel seek death penalty for Palestinian in amended law",
+          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601075-israel-palestine-court/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-29T18:37:29+00:00"
+        },
+        {
+          "title": "Russian attacks kill at least four in Ukraine - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNlNLWDY2WlRldTN1WkhZQUQ1SlZMOUkwY01sQzdmRUhmbi01VXN6RWpET0VXWGd2cW9wTFB5TFVCLW5YM0xCVnRKOGdxcnVwUmRXcHB5WWgzMTAwRU9LUEtsSWpfQXozUVdUckZWNW9nRk1oeGdjUkNaclJfaDhoRS1ubmE1NS1RaFlSdDNkVlpTQ2NzWDFVa3lmckdRdw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-29T18:31:23+00:00"
+        },
+        {
+          "title": "Ministers back Jennifer Carroll MacNeill and turn focus to HSE board - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1lOV3VPOVk1LXQ0bTlJblJSSFBraG8xUXlXRW9xY0dfQVk4WmwwVU5xUFJMYTJJbS1wT3FIMTEwYmJWMzdfLWtONEZVWHBTSHZvTDhvQTZvT3FwNXlWUGYwcTdKY0dibkxlR2drUV9qemhzMXpwaFlpZzBqREJ1TXA4NWM1TU1PenB5STM3ZkpmUWJJVzVsTnJ1MXJGNzZtWDFfYjBWbGQweWRIdXZyQjVTckdDU0pLRklQT2FHR1Q3ZXFVTkt2VGtuWTN1dVlq?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-29T18:07:25+00:00"
+        },
+        {
+          "title": "Eisenkot signals no Israeli unity government after Netanyahu meeting - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0ttY2s3Rmg5eUZCb1Z4eGMtSlJZcU9hZU1sQUVzeFl0bkFXdGJqak8yZDhoQ3VTb0RJejMyVFY0MEp6WnNUZGVMTmIzQTJKWXlQSGF2MnBVRVlPSjlvV0lNQk9ZOGg0ZjB4d18zeXlTcTU1QUNESnZjVkpQV3ZsWnpqWkhrbUZkX1RyY3QzaHBYRC1iU0lLaU1Ibm5icUZ6WXlzOGxDWXhRaF9RY3NZd1JaWnR2YnFaNUVtOWUtZzJBNjg?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-29T17:20:02+00:00"
+        },
         {
           "title": "Govt hiding behind mediation process, says Labour - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0lZTndrbjJqbnRsRlZFTmxHbUlBTm53WmZ2Q3hrSTBzdDViQ1haR3hxSE1pLThFMDlpYzc3OExFR2FSczhjaXlobmliWGtZemh5eUVqbzJxeDg1RVdaclFKWkxmNXJGRDB3alFlN1pIbHkwamRCc1l4S2RMeGQ1YWZ2V28?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-11-29T15:19:28+00:00"
-        },
-        {
-          "title": "Femicide figures at 'epidemic level' - Safe Ireland CEO",
-          "url": "https://www.rte.ie/news/ireland/2026/1129/1601062-domestic-violence-ireland/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-29T15:19:27+00:00"
-        },
-        {
-          "title": "Strong turnout as Spain votes in early election - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11RGZPNm4teVdWSlF6VnlZd3dUNDFxLVRySHRpMVVXT2k0TFFtbXBNTTZoSXVJbFRwQTduemcxY2NiZ2o3MzhGdTlLcUVZR3lfVzB5dkQtQ2hTSHRsQ3huUjRwUFNyYU0x?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-29T14:43:48+00:00"
-        },
-        {
-          "title": "Dunne wins in Qatar to take championship lead",
-          "url": "https://www.rte.ie/sport/motorsport/2026/1129/1601059-dunne-wins-in-qatar-to-take-championship-lead/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-29T14:31:20+00:00"
-        },
-        {
-          "title": "Ireland’s Alex Dunne takes the lead in Formula 2 title race after superb victory in Qatar GP - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdThnbUs5Sng0U0hWN2U1OVpLN2ppdnVnOUZkVHFSRXd2cmdnWGZUMlFEX3dwV3lpdnFtQUtGY0NPQlp2QndETHJtY2RVTlhoVU5jNW16R0dnYnlqaTNsbW9seEplTlR6ZW9uMjRlTDBMM3NObU45QXRjc3c0cUdPMUQ2QVZPNVZMNmM5ZlBFNm9va2tBMmd5Ynl3RkNuaUZQXy1WcG4xdXVUa05tYnVIRlRXaFhQbXJBVVpySjB4b3IyQS1LaV93Y1VOb3ZhS2M5U2V5d0gzeWVGRXBkckVLbA?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-29T14:23:06+00:00"
         }
       ]
     },
@@ -430,7 +168,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 25
+          "count": 26
         },
         {
           "source": "BBC Politics",
@@ -442,7 +180,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 28
+          "count": 29
         },
         {
           "source": "BBC NI Politics",
@@ -1579,12 +1317,6 @@
           "id": "roadworks:0356d6aa5f65258d5579b4ef",
           "title": "B0165, LISKEY ROAD, VICTORIA BRIDGE - Lane closure, B0165, LISKEY ROAD, VICTORIA BRIDGE",
           "summary": "Roadworks will operate from 09:00 on Tue 15th Dec 2026 to 17:00 on Tue 15th Dec 2026. Reason: Install new valve on behalf of Northern Ireland Water",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:ff1b93ead36709af4708abba",
-          "title": "A0515, SKEOGE LINK ROAD, LONDONDERRY - Lane closure, A0515, SKEOGE LINK ROAD, LONDONDERRY",
-          "summary": "Roadworks will operate from 08:00 on Sun 29th Nov 2026 to 18:00 on Sun 29th Nov 2026. Reason: The closure is to assist with the installation of new NIE underground mains cables.",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -6202,21 +5934,9 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:21fe5c6adc064a73c02f9558",
-          "title": "C0278, LOUGHINISLAND ROAD, LOUGHINISLAND - Lane closure, C0278, LOUGHINISLAND ROAD, LOUGHINISLAND",
-          "summary": "Roadworks will operate from 08:00 on Sun 29th Nov 2026 to 18:00 on Sun 29th Nov 2026. Reason: NIE Generator Parking",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:4ce59aa9b35dc85fee41f730",
           "title": "U1368, BROOK CLOSE, PORTADOWN - Lane closure, U1368, BROOK CLOSE, PORTADOWN",
           "summary": "Roadworks will operate from Thu 3rd Dec 2026 to Thu 10th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 16 brook close as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:f3704e49b00caa946f44d680",
-          "title": "C0278, NEWCASTLE ROAD, LOUGHINISLAND - Road closure, C0278, NEWCASTLE ROAD, LOUGHINISLAND",
-          "summary": "Roadworks will operate from 08:00 on Sun 29th Nov 2026 to 18:00 on Sun 29th Nov 2026. Reason: NIE Plant Maintenance Diversion in place. Alternative Route Via: Diversion 1: A0024 NEWCASTLE ROAD, U0116 OLD PARK ROAD, C0278 NEWCASTLE ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -6793,12 +6513,6 @@
           "id": "roadworks:b907fdc902512f4d38327799",
           "title": "U0412, SWANSTON PARK, NEWTOWNABBEY - Lane closure, U0412, SWANSTON PARK, NEWTOWNABBEY",
           "summary": "8 Swanston Park Roadworks will operate from 08:00 on Tue 1st Dec 2026 to 18:00 on Tue 1st Dec 2026. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:5f4343b542f2fcebf4609911",
-          "title": "A0001, A1 HILLSBOROUGH BY-PASS DUAL CARRIAGEWAY (NORTH BOUND), LISBURN - Hard Shoulder closure, A0001, A1 HILLSBOROUGH BY-PASS DUAL CARRIAGEWAY (NORTH BO, LISBURN",
-          "summary": "A1 NB McKees dam HS & layby Roadworks will operate from 09:00 on Wed 25th Nov 2026 to 17:00 on Sun 29th Nov 2026. Reason: Drainage repairs and resurfacing works at A1 NB McKee's Dam",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8914,12 +8628,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:a6f04f08bdb3384a073fd15b",
-          "title": "B0520, Main Street, Dungannon, - Road Closure, B0520, Main Street, Dungannon",
-          "summary": "Road closure required to facilitate work by Mid Ulster District Council Closure to operate: This will be operational Continuous other from Sun 29 Nov 2026 to: Sun 29 Nov 2026. Diversion to operate, delays expected. Alternative Route Via : Diversion 1: B0520 THE SQUARE, B0520 LINESIDE, B0520 STEWARTSTOWN ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:25bbbba6b1b9f3ec756c9cdd",
           "title": "U4085, Riverdale, Larne, - Road Closure, U4085, Riverdale, Larne",
           "summary": "Road closure required for demolition of a tower block. Closure to operate: Continuously Diversion to operate, delays expected. Alternative Route Via : U4085 RIVERDALE, U4085 HIGH STREET, U4105 POUND STREET.",
@@ -8979,13 +8687,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-29T16:46:05.617899+00:00",
+      "checked_at": "2026-11-29T18:49:06.126145+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-29T16:46:05.617899+00:00",
+      "checked_at": "2026-11-29T18:49:06.126145+00:00",
       "items": []
     }
   }
