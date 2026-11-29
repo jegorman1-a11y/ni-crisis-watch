@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:52:34.610614+00:00",
+  "generated_at": "2026-11-29T12:56:41.496930+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-11-29T10:52:34.610614+00:00",
+      "checked_at": "2026-11-29T12:56:41.496930+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-11-29T10:52:34.610614+00:00",
+      "checked_at": "2026-11-29T12:56:41.496930+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
-          "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+          "title": "Downing Street shelves plans to strip Lord Mandelson of his peerage",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-29T09:34:00+00:00"
+          "published_at": "2026-11-29T12:47:46+00:00"
         },
         {
-          "title": "Glampsite owner who tried to block neighbours from using driveway loses appeal",
-          "url": "https://www.bbc.co.uk/news/articles/cmd61nzx88zeo?at_medium=RSS&at_campaign=rss",
+          "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+          "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-29T07:12:38+00:00"
+          "published_at": "2026-11-29T12:45:33+00:00"
         },
         {
-          "title": "'Harry meets King' and 'Plea to vax kids'",
-          "url": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o?at_medium=RSS&at_campaign=rss",
+          "title": "Murder suspect was on bail before death of 16-year-old girl in London",
+          "url": "https://www.bbc.co.uk/news/articles/cmze7wzl9z8xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-29T05:23:26+00:00"
+          "published_at": "2026-11-29T12:12:10+00:00"
         },
         {
-          "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
-          "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+          "title": "Education secretary says curriculum changes will widen routes to success",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-29T02:37:22+00:00"
+          "published_at": "2026-11-29T12:02:14+00:00"
         },
         {
           "title": "November to end with heavy rain but drought continues into winter for many",
           "url": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-29T00:54:39+00:00"
+          "published_at": "2026-11-29T11:14:57+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Man in critical condition after being struck by a car",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vgzq93vy5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-11-29T12:13:42+00:00"
+        },
         {
           "title": "How an Ulsterman is wrapped up in the origin story of The Star Spangled Banner",
           "url": "https://www.bbc.co.uk/news/articles/cwe85340x166o?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-28T23:41:19+00:00"
-        },
-        {
-          "title": "Slaughtneil retain Ulster title in extra-time thriller",
-          "url": "https://www.bbc.co.uk/sport/articles/cm4gnwzp4d8po?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-28T19:45:41+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "Ebola deaths in DR Congo exceed 6,000, govt data shows",
+          "url": "https://www.rte.ie/news/world/2026/1129/1601054-dr-congo-ebola/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-29T12:34:01+00:00"
+        },
+        {
           "title": "Government reiterates confidence in minister amid HSE boss sacking fallout - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0lZTndrbjJqbnRsRlZFTmxHbUlBTm53WmZ2Q3hrSTBzdDViQ1haR3hxSE1pLThFMDlpYzc3OExFR2FSczhjaXlobmliWGtZemh5eUVqbzJxeDg1RVdaclFKWkxmNXJGRDB3alFlN1pIbHkwamRCc1l4S2RMeGQ1YWZ2V28?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-29T09:28:48+00:00"
+          "published_at": "2026-11-29T12:22:30+00:00"
         },
         {
-          "title": "RTÉ Archives | Business | Shoplink Service - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ubjRTRi1MbDFrcUtOcXpBVzBvQ3FsTUFKOUR3aTRONTBIaV9zSjBVcVo3aUtzSG5rNEI5SHJVZ1ZPbTdraWI0UFRPYVQtbi0ycU4ybGkzRjViZmdZaFhjN0czdi1mbjRVaU50MVUyT1g?oc=5",
+          "title": "James McNabney emerges as Ireland’s latest find after impressive Australia display - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZi1ScDVkZDdCRmlDbzJLQldDRWt1LU5HRDlpSHo5V2tiQV9teFpld25keUg3WjRYd1Ria0FNN25TWC1weHJfRzVFSmJHX29oTVlkbk4yUlRNcEVYSEVUZ2RfdDJVbHR0dmF1NldsRGJaTUFLWmw4Rnh0ZjRDM0V2Z21Ua2NYYkRrOUdiQ1Z2M0FKaWdkZkFTaWFBVlBudDF6cEhGcWFSNzVzbG9zdU50Y25iQTF1NWV3U0tkRkNiWmJya2lqbUtwLTk0XzM?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-29T08:02:48+00:00"
+          "published_at": "2026-11-29T12:12:36+00:00"
         },
         {
-          "title": "Spaniards vote in national election dominated by housing",
-          "url": "https://www.rte.ie/news/2026/1129/1601031-spain-election/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-29T08:01:43+00:00"
-        },
-        {
-          "title": "Israel leadership rivals to meet for coalition talks - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RU09OVEZ4T25pNGVzTDlpY3lHMHN3WFdTSzBqVzZUeHppTHpMRU1xYzNLckdTX2lHcFNxdUdBZjQxVk8xSHJlT1RXU3lwbkpWdV9FYUNzaDNzS056ZlVkcU45dzBKNjdkLTFhT1I2VE5oRTQ?oc=5",
+          "title": "Taoiseach accused of ‘grovelling’ to Donald Trump in messages sent by public after visit - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT21tejZzYkxvcjlTRjYzblNKMENHVGhuTTF1ZnhvX2FRdXhDVVM2WENfMk5RY3lEYVVNNG4tczNIdVhwVXd4TWJIZ1FjUVlJN2h2NGVxMk1qLU9UdUw3TFg2cXVOdTRnNElfUEV3cHJrZ09pOWNXUi1UcVZwZXRoQkhQUjF5WFFsQ29ZUXRVeGlNZUFxTEFtUmM4UEpuZEYxYmdIOFpJR0NPam9rX3ZaemlvN0NJSnlTdmpTWDJZVVZGb1VtbGZkcFlWNjctWW8?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-29T07:57:26+00:00"
+          "published_at": "2026-11-29T12:05:00+00:00"
         },
         {
-          "title": "Israel leadership rivals meet for coalition talks",
-          "url": "https://www.rte.ie/news/2026/1129/1601030-israel-coalition-talks/",
+          "title": "Houthis threaten Saudi ports as coalition mounts response",
+          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/",
           "source": "RTÉ News",
-          "published_at": "2026-11-29T07:52:19+00:00"
+          "published_at": "2026-11-29T11:06:33+00:00"
         }
       ]
     },
@@ -430,7 +430,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 21
+          "count": 22
         },
         {
           "source": "BBC Politics",
@@ -9027,13 +9027,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-29T10:52:34.610614+00:00",
+      "checked_at": "2026-11-29T12:56:41.496930+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-29T10:52:34.610614+00:00",
+      "checked_at": "2026-11-29T12:56:41.496930+00:00",
       "items": [
         {
           "title": "Appeal for information following Co Down burglary series",
