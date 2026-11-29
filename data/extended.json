@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:52:55.796222+00:00",
+  "generated_at": "2026-11-29T05:03:52.662154+00:00",
   "weather": {
     "County Down": {
       "status": "unavailable",
@@ -82,6 +82,18 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Neutral Switzerland votes on easing arms export rules",
+          "url": "https://www.rte.ie/news/2026/1129/1601027-switzerland-votes/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-29T04:23:00+00:00"
+        },
+        {
+          "title": "RTÉ Archives | Business | Belfast Market Returns - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMDNVVE9FQXZrRU9hbnpjbE81em5ybnN3Y0RhSnVISVpsWGh3cDZLTXFSQTMxRDZGWDV5SkMtb3hGM0ZUUEJ0dGh2OWFGamJ2OFRIU2ZSLVEzNXBxSVA3cDJIeHkwZXJSV1NPTjhKaWdBTjNDcVd2cQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-29T03:56:54+00:00"
+        },
+        {
           "title": "Iran used Elon Musk's Starlink in attacks on US - reports",
           "url": "https://www.rte.ie/news/2026/1129/1601026-iran-starlink/",
           "source": "RTÉ News",
@@ -98,18 +110,6 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZMVo5b01kWENFSHZucEdyeFh6S2VfLUwtZTBxbC1zVGZTM0x2aHpSQkE1V3FkZFFmMXItOEppRWJtTXJ3ekcwelFiaURldE93ZkpsbmJSVXdVTmxpTEI1NWlqWkdXWTVkQXpZTi1ZeDlTeEFCaER0NA?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-11-29T00:05:12+00:00"
-        },
-        {
-          "title": "Government reiterates confidence in Carroll MacNeill",
-          "url": "https://www.rte.ie/news/2026/1129/1601024-taoiseach-carroll-macneill/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-29T00:04:00+00:00"
-        },
-        {
-          "title": "A Model Life - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rT0IxQlg4UjRvcjJHbEUyc0QxT1IzRzI5MG9NMno3RmNIcC0xc1Z2bzBGd21FbG5ETFI0RmQzblIwazhOb0xYbzhSRTNNNUdPTU1mTjRYbVNDZzBZR0d0OWpRN1A3WHRELVN3?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-28T22:10:45+00:00"
         }
       ]
     },
@@ -8753,13 +8753,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-29T02:52:55.796222+00:00",
+      "checked_at": "2026-11-29T05:03:52.662154+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-29T02:52:55.796222+00:00",
+      "checked_at": "2026-11-29T05:03:52.662154+00:00",
       "items": [
         {
           "title": "Appeal for information following Co Down burglary series",
