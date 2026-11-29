@@ -1,17 +1,279 @@
 {
-  "generated_at": "2026-11-29T18:49:06.126145+00:00",
+  "generated_at": "2026-11-29T20:47:59.779108+00:00",
   "weather": {
     "County Down": {
-      "status": "unavailable",
-      "days": [],
-      "reason": "HTTP Error 429: Too Many Requests",
-      "source_url": "https://weather.metoffice.gov.uk/"
+      "status": "ok",
+      "days": [
+        {
+          "date": "2026-11-29",
+          "max_c": 10.1,
+          "min_c": 6.1,
+          "rain_pct": 76,
+          "wind_kmh": 25.9,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-11-30",
+          "max_c": 12.5,
+          "min_c": 10.1,
+          "rain_pct": 100,
+          "wind_kmh": 32.8,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-01",
+          "max_c": 12.5,
+          "min_c": 7.0,
+          "rain_pct": 100,
+          "wind_kmh": 29.2,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-02",
+          "max_c": 7.2,
+          "min_c": 2.5,
+          "rain_pct": 25,
+          "wind_kmh": 14.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-03",
+          "max_c": 7.3,
+          "min_c": -0.5,
+          "rain_pct": 2,
+          "wind_kmh": 8.6,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-04",
+          "max_c": 9.5,
+          "min_c": 0.8,
+          "rain_pct": 24,
+          "wind_kmh": 15.1,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-05",
+          "max_c": 10.3,
+          "min_c": 4.5,
+          "rain_pct": 35,
+          "wind_kmh": 16.6,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-06",
+          "max_c": 8.1,
+          "min_c": 2.5,
+          "rain_pct": 29,
+          "wind_kmh": 6.7,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-07",
+          "max_c": 8.5,
+          "min_c": 5.2,
+          "rain_pct": 27,
+          "wind_kmh": 8.4,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-08",
+          "max_c": 6.6,
+          "min_c": 5.1,
+          "rain_pct": 20,
+          "wind_kmh": 19.2,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-09",
+          "max_c": 6.5,
+          "min_c": 2.7,
+          "rain_pct": 22,
+          "wind_kmh": 23.5,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-10",
+          "max_c": 5.1,
+          "min_c": 0.5,
+          "rain_pct": 20,
+          "wind_kmh": 22.4,
+          "weather_code": 0
+        },
+        {
+          "date": "2026-12-11",
+          "max_c": 6.3,
+          "min_c": 0.5,
+          "rain_pct": 22,
+          "wind_kmh": 23.7,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-12",
+          "max_c": 6.3,
+          "min_c": 2.5,
+          "rain_pct": 22,
+          "wind_kmh": 24.3,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-13",
+          "max_c": 4.4,
+          "min_c": 0.8,
+          "rain_pct": 24,
+          "wind_kmh": 27.8,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-14",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
+        }
+      ],
+      "checked_at": "2026-11-29T20:47:59.779108+00:00",
+      "source": "Open-Meteo composite forecast",
+      "source_url": "https://open-meteo.com/",
+      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
     },
     "London": {
-      "status": "unavailable",
-      "days": [],
-      "reason": "HTTP Error 429: Too Many Requests",
-      "source_url": "https://weather.metoffice.gov.uk/"
+      "status": "ok",
+      "days": [
+        {
+          "date": "2026-11-29",
+          "max_c": 11.6,
+          "min_c": 8.4,
+          "rain_pct": 80,
+          "wind_kmh": 11.9,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-11-30",
+          "max_c": 12.7,
+          "min_c": 8.2,
+          "rain_pct": 83,
+          "wind_kmh": 19.4,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-01",
+          "max_c": 12.9,
+          "min_c": 10.5,
+          "rain_pct": 78,
+          "wind_kmh": 22.2,
+          "weather_code": 55
+        },
+        {
+          "date": "2026-12-02",
+          "max_c": 13.3,
+          "min_c": 7.8,
+          "rain_pct": 76,
+          "wind_kmh": 22.0,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-03",
+          "max_c": 9.2,
+          "min_c": 5.3,
+          "rain_pct": 10,
+          "wind_kmh": 14.0,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-04",
+          "max_c": 8.6,
+          "min_c": 6.7,
+          "rain_pct": 0,
+          "wind_kmh": 10.8,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-05",
+          "max_c": 7.0,
+          "min_c": 4.5,
+          "rain_pct": 2,
+          "wind_kmh": 6.8,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-06",
+          "max_c": 6.4,
+          "min_c": 3.6,
+          "rain_pct": 4,
+          "wind_kmh": 6.9,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-07",
+          "max_c": 5.6,
+          "min_c": 1.7,
+          "rain_pct": 15,
+          "wind_kmh": 7.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-08",
+          "max_c": 5.3,
+          "min_c": 2.7,
+          "rain_pct": 16,
+          "wind_kmh": 8.2,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-09",
+          "max_c": 4.7,
+          "min_c": 1.1,
+          "rain_pct": 18,
+          "wind_kmh": 12.4,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-10",
+          "max_c": 4.5,
+          "min_c": 0.7,
+          "rain_pct": 24,
+          "wind_kmh": 18.1,
+          "weather_code": 1
+        },
+        {
+          "date": "2026-12-11",
+          "max_c": 3.8,
+          "min_c": -0.6,
+          "rain_pct": 22,
+          "wind_kmh": 15.1,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-12",
+          "max_c": 6.5,
+          "min_c": 0.8,
+          "rain_pct": 19,
+          "wind_kmh": 13.6,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-13",
+          "max_c": 3.9,
+          "min_c": 0.7,
+          "rain_pct": 21,
+          "wind_kmh": 12.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-14",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
+        }
+      ],
+      "checked_at": "2026-11-29T20:47:59.779108+00:00",
+      "source": "Open-Meteo composite forecast",
+      "source_url": "https://open-meteo.com/",
+      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
     }
   },
   "news": {
@@ -82,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Israel seek death penalty for Palestinian in amended law",
-          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601075-israel-palestine-court/",
+          "title": "Israel approves deployment of stabilisation force in Gaza",
+          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601077-israel-gaza-force/",
           "source": "RTÉ News",
-          "published_at": "2026-11-29T18:37:29+00:00"
+          "published_at": "2026-11-29T20:43:33+00:00"
         },
         {
-          "title": "Russian attacks kill at least four in Ukraine - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNlNLWDY2WlRldTN1WkhZQUQ1SlZMOUkwY01sQzdmRUhmbi01VXN6RWpET0VXWGd2cW9wTFB5TFVCLW5YM0xCVnRKOGdxcnVwUmRXcHB5WWgzMTAwRU9LUEtsSWpfQXozUVdUckZWNW9nRk1oeGdjUkNaclJfaDhoRS1ubmE1NS1RaFlSdDNkVlpTQ2NzWDFVa3lmckdRdw?oc=5",
+          "title": "The Irish Times view on the EU budget talks: gradually coming to the crunch - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV0QwNUNKbWhoaUhydFRrS1hIMnJ4U3l4R2FreE96VkcyOGFkM2pLZlFYajM5UUduVUZUdHpXX2ktRUZSS0ppNzNEWnM5N2xrLXVjTDhKU1VGeF9LenR2SGhQRFI2ZVFnVFFUUEpSaFdVS05uNjRrVWV1NzExZWE5OEZhVThjVl9Sdk5IVEIzeGJhbTJRd2ZRNm9TUlVleVc3LXc4X0RMQWhuNi1NaFFnMWUtMU1lTVFSRHBsY0RGVWFpWnZMQ0s2aEh5ZFQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-29T18:31:23+00:00"
+          "published_at": "2026-11-29T20:35:06+00:00"
         },
         {
-          "title": "Ministers back Jennifer Carroll MacNeill and turn focus to HSE board - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS1lOV3VPOVk1LXQ0bTlJblJSSFBraG8xUXlXRW9xY0dfQVk4WmwwVU5xUFJMYTJJbS1wT3FIMTEwYmJWMzdfLWtONEZVWHBTSHZvTDhvQTZvT3FwNXlWUGYwcTdKY0dibkxlR2drUV9qemhzMXpwaFlpZzBqREJ1TXA4NWM1TU1PenB5STM3ZkpmUWJJVzVsTnJ1MXJGNzZtWDFfYjBWbGQweWRIdXZyQjVTckdDU0pLRklQT2FHR1Q3ZXFVTkt2VGtuWTN1dVlq?oc=5",
+          "title": "Swimmer Mark English crowned Male Athlete of the Year at Olympic Sport Awards - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHpsNFRmN1d6OEtXS2NSNDJZeE9oajNUSFhPbTNsUlB0RXByV3hPN2hOOHk1a0xTNFZ3SHpwYkM2dzRpeGV0RUE3YjQ5UE1xQnRWRDBDS0NmX2Y3bjdwZVRDS2NqY0dsZ2l1ZE5uT1ZkbGtfOGwyaWt3dzc5YW42ZnVEYnoxYURKaW1GampxNUpiQ2ZfTi1PWVhuZDliTlA4eHF1NnJNZmMtZ1JONEhQS2MtOUNwVjl3UjlSVE9OaVhLcHJ6SWZ3ZXI5Y2g?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-29T18:07:25+00:00"
+          "published_at": "2026-11-29T20:22:41+00:00"
         },
         {
-          "title": "Eisenkot signals no Israeli unity government after Netanyahu meeting - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0ttY2s3Rmg5eUZCb1Z4eGMtSlJZcU9hZU1sQUVzeFl0bkFXdGJqak8yZDhoQ3VTb0RJejMyVFY0MEp6WnNUZGVMTmIzQTJKWXlQSGF2MnBVRVlPSjlvV0lNQk9ZOGg0ZjB4d18zeXlTcTU1QUNESnZjVkpQV3ZsWnpqWkhrbUZkX1RyY3QzaHBYRC1iU0lLaU1Ibm5icUZ6WXlzOGxDWXhRaF9RY3NZd1JaWnR2YnFaNUVtOWUtZzJBNjg?oc=5",
+          "title": "Arsenal maintain lead after Timber rescues dramatic draw against Manchester City - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUjA2V09nR0RXQUpBeWpLT2FsaUhjX2QxN3ZNcHNDN2dsTGRYMVQ5NndOeWhZcXZwR1RuRjFDMGxIN0x3TFZ0bWhRUWZIdGY0a25UR1NJdUlna2ZYNmRLODhHRlNsYWVwaEQyMFJvMndHVWtiNUtMM0dQeHR4akJ4WURNQU55am5MdUI0RUZ3MjhjcW5OdGxNcHhXVjh1em1BcnpZSWNIcTF0ZzlZTEZvRjBSWEg0Z29LWEd0SXVKRlhXaHBaMWk2SlRxcmk?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-29T17:20:02+00:00"
+          "published_at": "2026-11-29T20:21:30+00:00"
         },
         {
-          "title": "Govt hiding behind mediation process, says Labour - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0lZTndrbjJqbnRsRlZFTmxHbUlBTm53WmZ2Q3hrSTBzdDViQ1haR3hxSE1pLThFMDlpYzc3OExFR2FSczhjaXlobmliWGtZemh5eUVqbzJxeDg1RVdaclFKWkxmNXJGRDB3alFlN1pIbHkwamRCc1l4S2RMeGQ1YWZ2V28?oc=5",
+          "title": "France see off Springboks with the last play in stunning Nations Championship decider - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaUR6LXV4YjYySEw4NFVDVTdoVkJuUkFjeE13dmM5Rzh6RXRFYV8wVE1Tb2k0Sk4tdVRtYTdyX21rR0Nwc2lZT05ScG9QaEdYWk5UWUxmSUVoQ0gzaTJhNnA2b01NaFFDMEhjWHVzYWpEZm1GZWRHRkhJdzBkaFNzQUNBbExBd3NPMkxId3dWYW9MVERQMG1jWVUxbDI1YTRCV0c2S0pMdzAwQlJFOUN0RXBuZmJnVERfQTE5TnpWVGtZVFRsWDZuamtJc1JkMUxVOVE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-29T15:19:28+00:00"
+          "published_at": "2026-11-29T20:21:30+00:00"
         }
       ]
     },
@@ -8687,13 +8949,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-29T18:49:06.126145+00:00",
+      "checked_at": "2026-11-29T20:47:59.779108+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-29T18:49:06.126145+00:00",
+      "checked_at": "2026-11-29T20:47:59.779108+00:00",
       "items": []
     }
   }
