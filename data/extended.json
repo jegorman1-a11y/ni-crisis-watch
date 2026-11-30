@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T20:47:16.375305+00:00",
+  "generated_at": "2026-11-30T23:08:38.395238+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-11-30",
-          "max_c": 12.6,
+          "max_c": 12.5,
           "min_c": 10.9,
           "rain_pct": 100,
           "wind_kmh": 32.0,
@@ -14,59 +14,59 @@
         },
         {
           "date": "2026-12-01",
-          "max_c": 14.2,
-          "min_c": 6.3,
+          "max_c": 14.0,
+          "min_c": 6.7,
           "rain_pct": 100,
-          "wind_kmh": 26.3,
-          "weather_code": 55
+          "wind_kmh": 24.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-02",
-          "max_c": 8.0,
-          "min_c": 2.1,
-          "rain_pct": 14,
-          "wind_kmh": 16.6,
+          "max_c": 7.7,
+          "min_c": 2.8,
+          "rain_pct": 8,
+          "wind_kmh": 13.7,
           "weather_code": 3
         },
         {
           "date": "2026-12-03",
-          "max_c": 6.0,
-          "min_c": -1.0,
-          "rain_pct": 3,
-          "wind_kmh": 11.5,
-          "weather_code": 3
+          "max_c": 7.0,
+          "min_c": 0.1,
+          "rain_pct": 13,
+          "wind_kmh": 16.6,
+          "weather_code": 0
         },
         {
           "date": "2026-12-04",
-          "max_c": 9.9,
-          "min_c": 4.8,
-          "rain_pct": 31,
-          "wind_kmh": 16.2,
+          "max_c": 9.6,
+          "min_c": 6.5,
+          "rain_pct": 39,
+          "wind_kmh": 16.9,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
-          "max_c": 11.0,
-          "min_c": 9.2,
-          "rain_pct": 49,
-          "wind_kmh": 21.6,
+          "max_c": 10.8,
+          "min_c": 8.6,
+          "rain_pct": 58,
+          "wind_kmh": 24.8,
           "weather_code": 53
         },
         {
           "date": "2026-12-06",
-          "max_c": 9.6,
-          "min_c": 9.0,
-          "rain_pct": 38,
-          "wind_kmh": 18.0,
-          "weather_code": 53
+          "max_c": 9.1,
+          "min_c": 6.3,
+          "rain_pct": 50,
+          "wind_kmh": 17.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-07",
           "max_c": 11.7,
-          "min_c": 8.9,
-          "rain_pct": 39,
-          "wind_kmh": 30.9,
-          "weather_code": 53
+          "min_c": 6.6,
+          "rain_pct": 54,
+          "wind_kmh": 27.7,
+          "weather_code": 51
         },
         {
           "date": "2026-12-08",
@@ -80,7 +80,7 @@
           "date": "2026-12-09",
           "max_c": 9.2,
           "min_c": 5.1,
-          "rain_pct": 18,
+          "rain_pct": 22,
           "wind_kmh": 22.5,
           "weather_code": 51
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-11",
           "max_c": 8.6,
           "min_c": 4.6,
-          "rain_pct": 18,
+          "rain_pct": 16,
           "wind_kmh": 17.5,
           "weather_code": 3
         },
@@ -104,7 +104,7 @@
           "date": "2026-12-12",
           "max_c": 10.0,
           "min_c": 6.1,
-          "rain_pct": 24,
+          "rain_pct": 23,
           "wind_kmh": 29.3,
           "weather_code": 3
         },
@@ -112,7 +112,7 @@
           "date": "2026-12-13",
           "max_c": 10.3,
           "min_c": 4.1,
-          "rain_pct": 22,
+          "rain_pct": 29,
           "wind_kmh": 45.9,
           "weather_code": 53
         },
@@ -120,7 +120,7 @@
           "date": "2026-12-14",
           "max_c": 5.2,
           "min_c": 3.4,
-          "rain_pct": 24,
+          "rain_pct": 29,
           "wind_kmh": 32.2,
           "weather_code": 85
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-11-30T20:47:16.375305+00:00",
+      "checked_at": "2026-11-30T23:08:38.395238+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -146,62 +146,62 @@
           "max_c": 13.1,
           "min_c": 8.0,
           "rain_pct": 100,
-          "wind_kmh": 23.0,
-          "weather_code": 61
+          "wind_kmh": 22.0,
+          "weather_code": 53
         },
         {
           "date": "2026-12-01",
-          "max_c": 13.0,
-          "min_c": 11.0,
-          "rain_pct": 96,
-          "wind_kmh": 22.7,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-02",
-          "max_c": 13.3,
-          "min_c": 8.5,
-          "rain_pct": 90,
-          "wind_kmh": 24.5,
+          "max_c": 13.5,
+          "min_c": 10.7,
+          "rain_pct": 100,
+          "wind_kmh": 20.9,
           "weather_code": 61
         },
         {
+          "date": "2026-12-02",
+          "max_c": 13.5,
+          "min_c": 8.4,
+          "rain_pct": 93,
+          "wind_kmh": 26.3,
+          "weather_code": 63
+        },
+        {
           "date": "2026-12-03",
-          "max_c": 9.6,
-          "min_c": 8.5,
-          "rain_pct": 33,
-          "wind_kmh": 20.2,
-          "weather_code": 53
+          "max_c": 10.1,
+          "min_c": 8.1,
+          "rain_pct": 25,
+          "wind_kmh": 18.7,
+          "weather_code": 61
         },
         {
           "date": "2026-12-04",
-          "max_c": 9.1,
-          "min_c": 7.0,
-          "rain_pct": 2,
-          "wind_kmh": 10.1,
+          "max_c": 9.5,
+          "min_c": 7.8,
+          "rain_pct": 4,
+          "wind_kmh": 9.7,
           "weather_code": 3
         },
         {
           "date": "2026-12-05",
-          "max_c": 7.7,
-          "min_c": 6.3,
-          "rain_pct": 14,
-          "wind_kmh": 5.0,
+          "max_c": 7.8,
+          "min_c": 6.2,
+          "rain_pct": 15,
+          "wind_kmh": 8.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-06",
-          "max_c": 8.0,
-          "min_c": 4.6,
-          "rain_pct": 23,
-          "wind_kmh": 5.0,
-          "weather_code": 3
+          "max_c": 6.2,
+          "min_c": 4.4,
+          "rain_pct": 20,
+          "wind_kmh": 4.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-07",
           "max_c": 8.8,
-          "min_c": 6.5,
-          "rain_pct": 21,
+          "min_c": 5.1,
+          "rain_pct": 23,
           "wind_kmh": 10.9,
           "weather_code": 51
         },
@@ -209,7 +209,7 @@
           "date": "2026-12-08",
           "max_c": 10.2,
           "min_c": 7.7,
-          "rain_pct": 20,
+          "rain_pct": 24,
           "wind_kmh": 12.6,
           "weather_code": 51
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-09",
           "max_c": 9.0,
           "min_c": 6.6,
-          "rain_pct": 8,
+          "rain_pct": 16,
           "wind_kmh": 7.9,
           "weather_code": 51
         },
@@ -225,7 +225,7 @@
           "date": "2026-12-10",
           "max_c": 10.0,
           "min_c": 6.2,
-          "rain_pct": 14,
+          "rain_pct": 12,
           "wind_kmh": 9.1,
           "weather_code": 51
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-11",
           "max_c": 7.3,
           "min_c": 4.3,
-          "rain_pct": 14,
+          "rain_pct": 10,
           "wind_kmh": 5.9,
           "weather_code": 51
         },
@@ -241,7 +241,7 @@
           "date": "2026-12-12",
           "max_c": 6.6,
           "min_c": 3.5,
-          "rain_pct": 12,
+          "rain_pct": 14,
           "wind_kmh": 7.8,
           "weather_code": 45
         },
@@ -249,7 +249,7 @@
           "date": "2026-12-13",
           "max_c": 10.3,
           "min_c": 5.1,
-          "rain_pct": 10,
+          "rain_pct": 12,
           "wind_kmh": 19.9,
           "weather_code": 51
         },
@@ -257,7 +257,7 @@
           "date": "2026-12-14",
           "max_c": 8.3,
           "min_c": 4.3,
-          "rain_pct": 12,
+          "rain_pct": 18,
           "wind_kmh": 18.5,
           "weather_code": 2
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-11-30T20:47:16.375305+00:00",
+      "checked_at": "2026-11-30T23:08:38.395238+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+          "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-30T20:50:53+00:00"
+        },
         {
           "title": "Two men plead guilty to burglary at home of William and Catherine",
           "url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss",
@@ -302,26 +308,20 @@
           "url": "https://www.bbc.co.uk/news/articles/cq772zzgyr46o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-11-30T18:35:14+00:00"
-        },
-        {
-          "title": "East Midlands Railway to enter public ownership in May",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-30T18:28:22+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Death of former manager Paul McGuinness an 'incalculable loss' - U2",
+          "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-11-30T22:33:20+00:00"
+        },
         {
           "title": "Andy Burnham says 'more talks' this week to break Stormont budget deadlock",
           "url": "https://www.bbc.co.uk/news/articles/ck7v28jye2jvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-30T19:55:51+00:00"
-        },
-        {
-          "title": "Death of former manager Paul McGuinness an 'incalculable loss' - U2",
-          "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-30T19:41:00+00:00"
         },
         {
           "title": "School's closure over safety issues a 'major incident', says education minister",
@@ -344,39 +344,45 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "‘I believe in miracles’: New Irish citizens celebrate at Killarney ceremony - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN1h5dlJHbEU5SVc0T29ReUVUdGF5Ylg0MWhQUUVydTlDM2ZjWTZ1d2dDdmFFWmNyU2ExX0lEN1lKbnVoOTNFZmRxc1cwWUE0dEtmTlhfTDlCOHZJTmZwN19MdGNxV3QyeFE3QnlNTGs4TldlN3MweEJsQlBpNm9MenBFbkJ6RTBSWk5haFFvajROYUlxZ2s0WXFrc3BYWVFhLXktNXlFdWpxYWQyZEtQeENNTGU3WnhqczVFa0tRT0UzUmlScllUVGd3bTlzWjA?oc=5",
+          "title": "Opposition claim Government rushing to remove Triple Lock - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yalVicjc4XzlEaXdxS1FpcU0xaFZTeHpyTzFrZDViVTY5MWQyaDdfM2pycXQzd21GdWk1T09JU29kXzFTZzRIZ2xRLWNMWURtRkxDVU5XQU5ISmtSR2pFT0hoOUJraVktX0pHRFFjQVg?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-30T20:27:00+00:00"
+          "published_at": "2026-11-30T23:01:11+00:00"
         },
         {
-          "title": "Son of Gerry Hutch and Garda duo appear in court on separate charges - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRFZDM1VXT2dlUmlLdG9ZZlByTU5wRlpwTE1zWUk4cVlDN0lyekt0OE1UYjlyajl6LVJKYkdIZk9yc1ZqV0l4MGJoUUF5Ulh6cmg2cHdSZ0JKc3FNUjM4S0xVaExuNXFMZlVxWE56QllxQTBMMnB2aWYweE83UWxTQm1ydWx5Q2NMSWllU0xPRldTUTNhWXFtTUpibHJmQnJ1X3hGWnlXSXVfRTdfbUREaFVWek5sNkJ6b0l0Z3RuUzBLQQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-30T19:55:38+00:00"
-        },
-        {
-          "title": "Lord Protector: Denis McClean on Geneva’s tribute to Oliver Cromwell - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR1FwVl96Mk14VWxPRDA4alR4d0ZpVUZxLTN3eEVuSDVMNU5uRHBlVS1zRHI3Q2xqek0tU2Q0bGpmdFluc3VRNVBNQWJHNnBoaDF4Z3VfWmZCeFo2SmUxdU1vbnFwbjNKbUxlRFhFWkZhb1ZrWGFtb1JuNm53NVV3N3BYU2tLNXFQd1F1czVPS2ZTeGRhNUNsM1NRVXNud1VDNnFHX2J2cVJwRm5ZWWVrczk3R0djbU1STDZnZ3hsdUNRQUl3cWVr?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-30T19:29:47+00:00"
-        },
-        {
-          "title": "The Irish Times view on the Spanish election: a decisive shift to the right - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1BxT3pEMTk1VXc5LW56Ul9xdUVTR3p0b19BRlllTjc2ZGtseDVXNkdoUDIxTVdvRlNNYUNuMDhWaW81RlZTd0lNdGE0Ujc2djBNbnduQjJiRzlDOWtrVHVIMG9XU2h4WkZVaGRqeWZLUFdRbmtCZ2o2b1VRbmlWQThoUk91d0hfb19EWkNGYkxDYm5Ia21uSUJWRGJQenFIRFg0eFVYazlwWnRSSlNYbXZncWFMNG9pWkwxTElHWVVqSDRLVWZNczZqSGY?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-30T19:25:58+00:00"
-        },
-        {
-          "title": "Court hears evidence of plot to import cocaine worth €31m",
-          "url": "https://www.rte.ie/news/courts/2026/1130/1601213-drug-seizure-cork-court/",
+          "title": "Opposition claim Government rushing to remove Triple Lock",
+          "url": "https://www.rte.ie/news/politics/2026/1130/1601227-triple-lock/",
           "source": "RTÉ News",
-          "published_at": "2026-11-30T19:23:36+00:00"
+          "published_at": "2026-11-30T22:59:35+00:00"
+        },
+        {
+          "title": "‘Goodnight, My Brother’: Stefanie Preissner pays tribute to PJ Gallagher - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWS1JSmg4OFVrU2ZiM19POFJLR3JQMmZvbjY4dE13WVRESE9WNlA0Wm1TRUJFVWJxbWJFeHRBWWg1WVQ1R3NWTVFNV0d2cjN6dTRwcWlKWGJOZXlpeTU1LTd6SjZyb3cyQ2FULW1sUnJyYjdlUXgyOWRsVHZJX2dVcXBQTGlacHJUZ2VzTHlESm5pQWd1TkFNSkEyQUMzd216YzFQNFZfTzc1OGp4M1p4R29QLTJrUDhadEs4UlBUNXl1Zw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-30T21:56:15+00:00"
+        },
+        {
+          "title": "Behind The Story: Can grid cope with our data centres?",
+          "url": "https://www.rte.ie/news/2026/1130/1601193-behind-the-story/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-30T21:33:37+00:00"
+        },
+        {
+          "title": "Vaccine trial against deadly Ebola strain begins in DRC",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-30T21:30:01+00:00"
         }
       ]
     },
     "priority": {
       "UK": [
+        {
+          "title": "DWP cyber attack likely carried out using AI, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-30T18:23:03+00:00"
+        },
         {
           "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
           "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
@@ -411,7 +417,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 26
+          "count": 27
         },
         {
           "source": "BBC Politics",
@@ -423,7 +429,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 36
+          "count": 35
         },
         {
           "source": "BBC NI Politics",
@@ -8882,13 +8888,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-30T20:47:16.375305+00:00",
+      "checked_at": "2026-11-30T23:08:38.395238+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-30T20:47:16.375305+00:00",
+      "checked_at": "2026-11-30T23:08:38.395238+00:00",
       "items": []
     }
   }
