@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:58:02.257340+00:00",
+  "generated_at": "2026-11-30T05:16:27.505232+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,32 +7,32 @@
         {
           "date": "2026-11-30",
           "max_c": 12.5,
-          "min_c": 10.5,
+          "min_c": 10.7,
           "rain_pct": 100,
-          "wind_kmh": 34.6,
+          "wind_kmh": 32.8,
           "weather_code": 61
         },
         {
           "date": "2026-12-01",
-          "max_c": 13.5,
+          "max_c": 13.4,
           "min_c": 6.2,
           "rain_pct": 100,
-          "wind_kmh": 29.9,
+          "wind_kmh": 29.2,
           "weather_code": 61
         },
         {
           "date": "2026-12-02",
           "max_c": 7.8,
           "min_c": 3.4,
-          "rain_pct": 16,
-          "wind_kmh": 14.4,
+          "rain_pct": 12,
+          "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-03",
           "max_c": 8.9,
           "min_c": 3.5,
-          "rain_pct": 1,
+          "rain_pct": 4,
           "wind_kmh": 12.6,
           "weather_code": 3
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-04",
           "max_c": 10.6,
           "min_c": 7.8,
-          "rain_pct": 29,
+          "rain_pct": 14,
           "wind_kmh": 22.7,
           "weather_code": 3
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-05",
           "max_c": 11.4,
           "min_c": 7.4,
-          "rain_pct": 47,
+          "rain_pct": 39,
           "wind_kmh": 22.3,
           "weather_code": 51
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-11-30T02:58:02.257340+00:00",
+      "checked_at": "2026-11-30T05:16:27.505232+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,33 +143,33 @@
       "days": [
         {
           "date": "2026-11-30",
-          "max_c": 12.7,
-          "min_c": 8.6,
-          "rain_pct": 100,
+          "max_c": 12.4,
+          "min_c": 8.4,
+          "rain_pct": 94,
           "wind_kmh": 20.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-01",
           "max_c": 13.0,
-          "min_c": 10.7,
-          "rain_pct": 94,
+          "min_c": 10.8,
+          "rain_pct": 77,
           "wind_kmh": 20.2,
           "weather_code": 53
         },
         {
           "date": "2026-12-02",
-          "max_c": 13.2,
+          "max_c": 13.3,
           "min_c": 5.1,
-          "rain_pct": 86,
-          "wind_kmh": 24.5,
+          "rain_pct": 84,
+          "wind_kmh": 22.7,
           "weather_code": 61
         },
         {
           "date": "2026-12-03",
           "max_c": 5.1,
           "min_c": 1.1,
-          "rain_pct": 4,
+          "rain_pct": 29,
           "wind_kmh": 6.1,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-04",
           "max_c": 3.9,
           "min_c": 1.0,
-          "rain_pct": 0,
+          "rain_pct": 3,
           "wind_kmh": 5.8,
           "weather_code": 45
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-11-30T02:58:02.257340+00:00",
+      "checked_at": "2026-11-30T05:16:27.505232+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+          "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-30T04:18:33+00:00"
+        },
+        {
+          "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-11-30T04:09:56+00:00"
+        },
         {
           "title": "The Papers: 'Disgraced and Deluded' and 'Five-year-olds will learn to spot AI bias'",
           "url": "https://www.bbc.co.uk/news/articles/ck0531z2e781o?at_medium=RSS&at_campaign=rss",
@@ -296,18 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm93rdv2237vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-11-30T00:10:58+00:00"
-        },
-        {
-          "title": "Cancer-finding blood tests for patients with baffling disease",
-          "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-30T00:10:40+00:00"
-        },
-        {
-          "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
-          "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-30T00:09:35+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,24 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "The best Christmas stays in Ireland for 2026 - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ18xY2lDU1RHU0FzQ2Jjekh6eFFQbURJSnZTTkU1aFplenFVajNfSWlfeWlDX3lTVjBGdWhNSmVENVVONjBFdWNVcFpwT3RENU9PMUJWaTJQRkRuRUFWdjJSZ0NSZ3pXY0dIS2p5WlkwalExZTRGdExDSERHLVdsdFFIVFRibG4ybUE3T0dPNzBVcVVMLTRHVVpONjF5V2UxZWFB?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-30T05:02:06+00:00"
+        },
+        {
+          "title": "North Korea's Kim to visit China as ties deepen",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601090-north-korea-china-visit/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-30T04:49:46+00:00"
+        },
+        {
+          "title": "Spain's Sanchez finally runs out of political lives - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iOU5aVmx3X3hwRS1veHBRcUZVX2N4VnZTcjVkYVp3Q0xNeFdVT1QtOEhVVzczWEdvSGVoUmVfQjd5bnhCUDlNVnFXWU91M3lTUXoyODFhbklzaXRJd3hURmJVdmd3SXg2VEE4eWNtdFk?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-30T02:42:39+00:00"
+        },
+        {
           "title": "Spain's Sanchez finally runs out of political lives",
           "url": "https://www.rte.ie/news/world/2026/1130/1601089-spain-election/",
           "source": "RTÉ News",
@@ -354,24 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Oa0lYNzAyRjhuQlViYkFhNERLWGMwS0M5VTZGNEtXMXJrZ2VwRVV4U1pLTHctVnFtcWhxNTV4X1JzYjJCM0ZwaU1XZ3VBMnZxYVFMSHh5QXdkWWE4M3ZCVUJoSGZFVWZ5SHBHdlJnMTllRXVFa0hoSE1pTU4?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-11-30T01:51:13+00:00"
-        },
-        {
-          "title": "Mediation process between HSE, O'Connor 'likely' to begin",
-          "url": "https://www.rte.ie/news/ireland/2026/1130/1601088-mediation-hse-oconnor/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-30T01:50:59+00:00"
-        },
-        {
-          "title": "One in four consumers worried about paying for Christmas",
-          "url": "https://www.rte.ie/news/business/2026/1130/1601087-christmas-consumers/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-30T01:12:08+00:00"
-        },
-        {
-          "title": "Spain's People's Party secure victory in general election",
-          "url": "https://www.rte.ie/news/world/2026/1130/1601086-spain-election/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-30T00:53:17+00:00"
         }
       ]
     },
@@ -8660,13 +8660,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-30T02:58:02.257340+00:00",
+      "checked_at": "2026-11-30T05:16:27.505232+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-30T02:58:02.257340+00:00",
+      "checked_at": "2026-11-30T05:16:27.505232+00:00",
       "items": []
     }
   }
