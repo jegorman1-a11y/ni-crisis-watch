@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:09:35.504319+00:00",
+  "generated_at": "2026-11-30T02:58:02.257340+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,15 +9,15 @@
           "max_c": 12.5,
           "min_c": 10.5,
           "rain_pct": 100,
-          "wind_kmh": 33.8,
-          "weather_code": 55
+          "wind_kmh": 34.6,
+          "weather_code": 61
         },
         {
           "date": "2026-12-01",
-          "max_c": 12.9,
-          "min_c": 5.7,
+          "max_c": 13.5,
+          "min_c": 6.2,
           "rain_pct": 100,
-          "wind_kmh": 28.1,
+          "wind_kmh": 29.9,
           "weather_code": 61
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-11-30T01:09:35.504319+00:00",
+      "checked_at": "2026-11-30T02:58:02.257340+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,18 +143,18 @@
       "days": [
         {
           "date": "2026-11-30",
-          "max_c": 12.9,
-          "min_c": 8.8,
+          "max_c": 12.7,
+          "min_c": 8.6,
           "rain_pct": 100,
-          "wind_kmh": 19.8,
+          "wind_kmh": 20.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-01",
-          "max_c": 13.1,
-          "min_c": 10.5,
+          "max_c": 13.0,
+          "min_c": 10.7,
           "rain_pct": 94,
-          "wind_kmh": 20.9,
+          "wind_kmh": 20.2,
           "weather_code": 53
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-11-30T01:09:35.504319+00:00",
+      "checked_at": "2026-11-30T02:58:02.257340+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "The Papers: 'Disgraced and Deluded' and 'Five-year-olds will learn to spot AI bias'",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531z2e781o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-11-30T01:55:18+00:00"
+        },
         {
           "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
           "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-11-30T00:09:35+00:00"
-        },
-        {
-          "title": "DWP deploys extra staff with services still offline after cyber attack",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-29T22:13:56+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Spain's Sanchez finally runs out of political lives",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601089-spain-election/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-30T02:41:59+00:00"
+        },
+        {
+          "title": "Mediation process between HSE, O'Connor 'likely' to begin - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Oa0lYNzAyRjhuQlViYkFhNERLWGMwS0M5VTZGNEtXMXJrZ2VwRVV4U1pLTHctVnFtcWhxNTV4X1JzYjJCM0ZwaU1XZ3VBMnZxYVFMSHh5QXdkWWE4M3ZCVUJoSGZFVWZ5SHBHdlJnMTllRXVFa0hoSE1pTU4?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-11-30T01:51:13+00:00"
+        },
+        {
+          "title": "Mediation process between HSE, O'Connor 'likely' to begin",
+          "url": "https://www.rte.ie/news/ireland/2026/1130/1601088-mediation-hse-oconnor/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-30T01:50:59+00:00"
+        },
+        {
+          "title": "One in four consumers worried about paying for Christmas",
+          "url": "https://www.rte.ie/news/business/2026/1130/1601087-christmas-consumers/",
+          "source": "RTÉ News",
+          "published_at": "2026-11-30T01:12:08+00:00"
+        },
+        {
           "title": "Spain's People's Party secure victory in general election",
           "url": "https://www.rte.ie/news/world/2026/1130/1601086-spain-election/",
           "source": "RTÉ News",
           "published_at": "2026-11-30T00:53:17+00:00"
-        },
-        {
-          "title": "Soaring energy costs hit factories - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLU9Ed21rV3JBMXdLd0h6ak9zdHRkTE5fU0RSTmhwQTl5RWl0MXg1dzJ1aW0zOXdRaUNBY3Y4QmE5UkpfOUh4aUlybEprc3JTcGFkUmVZYmk5UE0tX1VZWjdPaWpkVlBZUHNOX3RWQjdyUDAtbjRCT3JzNzBDdEdfNDYyaXRiZEg2QVE?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-30T00:08:18+00:00"
-        },
-        {
-          "title": "Spain's PM Sánchez concedes defeat in snap election - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11RGZPNm4teVdWSlF6VnlZd3dUNDFxLVRySHRpMVVXT2k0TFFtbXBNTTZoSXVJbFRwQTduemcxY2NiZ2o3MzhGdTlLcUVZR3lfVzB5dkQtQ2hTSHRsQ3huUjRwUFNyYU0x?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-29T22:56:17+00:00"
-        },
-        {
-          "title": "Dunloy see off Dicksboro to reach first All-Ireland club camogie final - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTlaak96QVBIeXBqeWNDVFNKNjBWcW9HekQyeDhRWEZiN0ZmcHFnN3FCV3lRZ1lBaTRsam5yTmF5S08tb3JFV05McGc3OUhUVnhDN0ZrVzRxekhwMUlCMFBxNXBUSDNOd1U0Nk5ESDVETy1OYnhpeldKakg4MjdldGpQSzE0SnVadlpHUkQ0OE9NTmlGNGhtUkRRQlhyMFV1TGg0RmRIN1EyODh0eTB1NTdydkRBSklPTFBaZW1WU2Rmdl9kclRV?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-29T22:53:13+00:00"
-        },
-        {
-          "title": "Sharon Shannon receives lifetime achievement award",
-          "url": "https://www.rte.ie/entertainment/2026/1129/1601066-sharon-shannon-receives-lifetime-achievement-award/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-29T22:44:02+00:00"
         }
       ]
     },
@@ -8660,13 +8660,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-30T01:09:35.504319+00:00",
+      "checked_at": "2026-11-30T02:58:02.257340+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-30T01:09:35.504319+00:00",
+      "checked_at": "2026-11-30T02:58:02.257340+00:00",
       "items": []
     }
   }
