@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:56:56.453903+00:00",
+  "generated_at": "2026-12-01T06:13:22.547502+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,17 +7,17 @@
         {
           "date": "2026-12-01",
           "max_c": 13.6,
-          "min_c": 7.0,
+          "min_c": 6.7,
           "rain_pct": 100,
-          "wind_kmh": 28.8,
+          "wind_kmh": 28.4,
           "weather_code": 53
         },
         {
           "date": "2026-12-02",
-          "max_c": 7.8,
-          "min_c": 2.9,
+          "max_c": 7.9,
+          "min_c": 3.2,
           "rain_pct": 16,
-          "wind_kmh": 14.4,
+          "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-01T03:56:56.453903+00:00",
+      "checked_at": "2026-12-01T06:13:22.547502+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,18 +143,18 @@
       "days": [
         {
           "date": "2026-12-01",
-          "max_c": 13.7,
-          "min_c": 10.6,
+          "max_c": 13.8,
+          "min_c": 10.7,
           "rain_pct": 100,
-          "wind_kmh": 22.3,
+          "wind_kmh": 21.2,
           "weather_code": 55
         },
         {
           "date": "2026-12-02",
-          "max_c": 13.7,
+          "max_c": 13.8,
           "min_c": 8.8,
           "rain_pct": 88,
-          "wind_kmh": 20.2,
+          "wind_kmh": 20.5,
           "weather_code": 63
         },
         {
@@ -162,7 +162,7 @@
           "max_c": 10.1,
           "min_c": 8.1,
           "rain_pct": 37,
-          "wind_kmh": 17.6,
+          "wind_kmh": 18.4,
           "weather_code": 53
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-01T03:56:56.453903+00:00",
+      "checked_at": "2026-12-01T06:13:22.547502+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+          "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-01T04:37:10+00:00"
+        },
         {
           "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
           "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
@@ -298,19 +304,25 @@
           "published_at": "2026-12-01T00:04:19+00:00"
         },
         {
-          "title": "Two men plead guilty to burglary at home of William and Catherine",
-          "url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss",
+          "title": "Fashion Awards 2026: Stars on the red carpet in pictures",
+          "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-30T19:46:57+00:00"
-        },
-        {
-          "title": "Abuse survivor's family 'violated' after medical records reportedly accessed",
-          "url": "https://www.bbc.co.uk/news/articles/cq8r70mldgymo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-30T19:00:37+00:00"
+          "published_at": "2026-11-30T21:47:33+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Man who lost two family members to diabetes reverses his own diagnosis",
+          "url": "https://www.bbc.co.uk/news/articles/cwlym948yjyyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-01T06:05:09+00:00"
+        },
+        {
+          "title": "Lack of money affecting how children are taught, principals warn",
+          "url": "https://www.bbc.co.uk/news/articles/ckregxxzq9y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-01T06:02:26+00:00"
+        },
         {
           "title": "Semtex find 'not from Provisional IRA stockpile', sources tell BBC",
           "url": "https://www.bbc.co.uk/news/articles/c6rmgvdjg7z2o?at_medium=RSS&at_campaign=rss",
@@ -328,61 +340,43 @@
           "url": "https://www.bbc.co.uk/news/articles/ck7v28jye2jvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-30T19:55:51+00:00"
-        },
-        {
-          "title": "School's closure over safety issues a 'major incident', says education minister",
-          "url": "https://www.bbc.co.uk/news/articles/ckedq610gwv0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-30T19:02:14+00:00"
-        },
-        {
-          "title": "Flight from Belfast 'had technical issue' before landing at Edinburgh",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-30T18:40:42+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Los Angeles faces 'life-threatening' flooding",
-          "url": "https://www.rte.ie/news/2026/1201/1601236-storm-warning-la/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-01T03:22:50+00:00"
-        },
-        {
-          "title": "Taoiseach to face questions over HSE CEO dismissal - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwdklFUTIxbFpsellqSUJDajZ3SFpPQy1tT25rUW1mdS0xNEtPTjZwZ2Jmc0g5VXdvanVfRUVfdjVaQ3N1a0dneTltMHRsekxzX0NhV3NqNXBTUkYwYWtJalY1cWVjWnNJWjNVcjVMblQ4NU9Z?oc=5",
+          "title": "Terenure Victorian with stylish modern interior - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVkYxOHczU2lPXzhVNnN4dUpEUGZnX19FX21xQ0VXUl93MXA2anpLRFFpVlUteTliSlhvWlhtdEJheUpWOEZLWmJHdTV5ZFBGZjU4c3ZYS1Mtd2lQb3duM21kREdSZ2xka3hmd216akpHWjRNUWItR2kydWotT0t4dklxWG1fZHVSNTBkUUNmZHc3WXpaeEVvN29wUU5KbmNzZEFVai1NT0MyWUU?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-01T00:51:21+00:00"
+          "published_at": "2026-12-01T06:04:42+00:00"
         },
         {
-          "title": "Taoiseach to face questions over HSE CEO dismissal",
-          "url": "https://www.rte.ie/news/2026/1201/1601233-taoiseach-hse-questions/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-01T00:47:18+00:00"
-        },
-        {
-          "title": "Govt must remove 'unfair' 180-day rule on redress - IHREC - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkJmcGRvRE10R2ZTQ0hiaDJlUXZ0aVQxdl90emlyZFMzT2FESmtnbG1JdDJWd1pZTFZjcW5VcTlTdDMyU09Pem5WSzdydW1CNXRBNzZLbXZJYmplSUkzYy1RUnZhTVV2QXpDQlJxa3VmV1V0QUstVTRYV1JSbFlnMHUzTVdfN2JwNTBMdmNR?oc=5",
+          "title": "Eamon Ryan: The €1 billion battle to restore Ireland’s nature - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXRsM3FXTERSc3doX0ZhT3FoT05neDdEVWg2bnowRmh3bEdKM0Z1THl0ZmxXWTJvOUhMeEw1MXd6c1ZvZ3d2MmZWWHlsUDJWZ3FBM3RPUk5vV3Vab1ZwRnQ3X2Jxd3AydXh3Vml4Z1h2RDgtNEJmTTRZSnlWRnlvZEplM0VYUjJ4bVhmMGwyRVRfd2UxUXJLWTFmTjU1bExxUXEwNjJvbVA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-01T00:03:32+00:00"
+          "published_at": "2026-12-01T06:03:36+00:00"
         },
         {
-          "title": "AIB worker who checked accounts for Black Axe gang jailed for two years - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS0FhY0l3dnVrRkl3Z1RNeGViNkpEUlFXSHZxZ25xZTVqMkpBeUU0SjZ6QlNiQ3M4WnBQQWg5RHRwMzBLZVdfeEZxbnVvRHdJRDlycUNNWHdYZWoydjJ3YzhDZW9HbXFBcnVOcW5iU3ljOFRENzlXN3pSVUJXSEREZHVxc1BSUGNsdGJkUlItV3RfS3VJblJybFRzZkx6V0NLZTNfUGI5aHpqYjQydk8wNXdObjVSel9Md2xsVk5RckZySjFrZlE?oc=5",
+          "title": "Health Service Executive interim chief to appear before Committee of Public Accounts - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd0pzSFYzUVhPaUZmTVpibklQY3JFdDZiQ1ZUZThTZzFzS1hvR09iRHE5TEdYb2pyMDZtN3VoVTZaMFhRcVk2RWx4VmtRTTlwaVc1WEFkNWEyN1FOTWx0cHlwa20zSUEtUWd0T2MwRTNTMmh6T3kzUy1lOHJGZ2puRVQ3XzFUQ3FhZngyblJ3aVZYR2NxZDEyR3lFQ05hQzc0eE5NNllwRF9TWGUzVUpINC1HOU1zbWc4MkJQSmM3TkJuaWVoaFZoTktWenU?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-01T00:02:18+00:00"
+          "published_at": "2026-12-01T06:03:04+00:00"
+        },
+        {
+          "title": "‘My son asks if he is already more Irish than Ukrainian’ - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUJpQXdoYXVmSGoyNm5XQWFpOW1YM0dxZ1pyeGRBeEYxRVdmWEtUMURtQVlfdi0xYW11dFFqeVJ3bnZDNWxoT09jSGYyZXpBVkJlSy0yUlVTbTBWUVB4MjBrci1SSER6VlYzandNT2JaUjlmZ0VzYnp4QlRpclRWOWk0SU5IOG1pUzR6eFRhMElLYkViZFdxcVcyN3RWak4wc3dRS0JNdXU5MWRKbTQ0UA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-01T06:02:28+00:00"
+        },
+        {
+          "title": "Owen Doyle: France v South Africa showed why a captain’s challenge should be considered - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZDBYZTljX01yd1RPeUF6Q1k5SWRFWTViYlo5SWRLSENDVmRrTkFvZWhHcmtMQWlxcWQxUlZWUHVYdHY4NmxjMWxMLUduSE41a3BfV1VhMWFZX0pFN19wRGFsb2h5ODZiMXB1LVNnZHRUYlhMTW5JMm96NlNhRzI3M1BGVjA4SlRYUExWX25EbnZnS3VJdkZuMW5NcEVnajIweEhBYUJVcVdsc3dCVXBWdWRHWVhtY1pqcmFtYzFlWE1SMU0?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-01T06:02:10+00:00"
         }
       ]
     },
     "priority": {
       "UK": [
-        {
-          "title": "DWP cyber attack likely carried out using AI, says Burnham",
-          "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-30T18:23:03+00:00"
-        },
         {
           "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
           "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
@@ -403,12 +397,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmZRbGd4NDhOQkFBaDMwV3FlUVZDRzVqcXJqVi1aSXZOeHBPSzlFVHpiWDM5MzV6Z1BDYS14d0hidFRiMGhyMWtFUjBJZlNheGp6dXhhV1gwRnFWSFQybjFqTmFuSy1kQUFHR2FMVjYwTEkxdm9zOGZvSXJTTllwbmZjbElYQ2tBc05HZDRRNXdkbmNIYjFHalM5NHRpVnRKVEVYd1FycGFLUlprRXF3cF9XcWprYTF3TS04?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-11-30T20:21:45+00:00"
-        },
-        {
-          "title": "UK pensions confirms it was targeted in cyber-attack - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OTI4NlQtQ3hwb0hLRlNXQ3FIdEtiWl9wQWFWdk5zRU5xbWNhVm9RbmJLcUVjMUFwZktXM1N2bHM5VWwyNWVFblFGMEc2NEY5ekV2ZlVSSzk3aldZTWhZaXZ0UklGQ3lSN1c4d2tUZmQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-28T22:32:26+00:00"
         }
       ]
     },
@@ -429,7 +417,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 36
+          "count": 34
         },
         {
           "source": "BBC NI Politics",
@@ -1197,12 +1185,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:76b8bbbffe3cfb5f62bb0c9d",
-          "title": "M0002, M2 MOTORWAY (NORTH BOUND), NEWTOWNABBEY - Lane closure, M0002, M2 MOTORWAY (NORTH BOUND), NEWTOWNABBEY",
-          "summary": "M2 NB J4 - MSA Lane 2 Roadworks will operate from 23:00 on Mon 30th Nov 2026 to 06:00 on Tue 1st Dec 2026. Reason: DBFO1 Routine Maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:ecdd296e0b7058f5b0f2ac7e",
           "title": "C0298, TULLYARD ROAD, LISBURN - Lane closure, C0298, TULLYARD ROAD, LISBURN",
           "summary": "Location of works Roadworks will operate from 09:30 on Mon 21st Dec 2026 to 16:30 on Mon 21st Dec 2026. Reason: NIW - Rebuild SV AV FH Chamber",
@@ -1677,12 +1659,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:d540f8d5ad03e30099a03ca6",
-          "title": "U1556, MARKET STREET, LONDONDERRY - Road closure, U1556, MARKET STREET, LONDONDERRY",
-          "summary": "Road closure Roadworks will operate from 23:00 on Mon 30th Nov 2026 to 06:00 on Tue 1st Dec 2026. Reason: Shot blasting Diversion in place. Alternative Route Via: Diversion 1: C0578 FERRYQUAY STREET, C0578 THE DIAMOND, C0578 SHIPQUAY STREET, C0578 WHITTAKER STREET, U0528 SHIPQUAY PLACE, U0528 SHIPQUAY STREET, U0528 WHITTAKER STREET, A1002 FOYLE EMBANKMENT, C0578 WATER STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:536b7e75ac31d3f7b62b52c7",
           "title": "U0132, FARMHILL ROAD, HOLYWOOD CULTRA - Road closure, U0132, CLANBRASSIL ROAD, HOLYWOOD CULTRA",
           "summary": "FARMHILL ROAD, HOLYWOOD CULTRA Roadworks will operate from 09:30 on Fri 18th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: installation of BT duct Diversion in place. Alternative Route Via: Diversion 1: U0132 OLD CULTRA ROAD, U0132 CULTRA AVENUE",
@@ -1800,18 +1776,6 @@
           "id": "roadworks:9bf9e855f6ac32f4e6db70bd",
           "title": "C0050, CADDY ROAD, RANDALSTOWN - Road closure, C0050, CADDY ROAD, RANDALSTOWN",
           "summary": "Roadworks will operate from 09:00 on Tue 1st Dec 2026 to 17:00 on Tue 1st Dec 2026. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: C0050 CADDY ROAD, B0018 WHITESIDES ROAD, B0093 AHOGHILL ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:0bc7a6e475cffb1e252927a5",
-          "title": "U1556, NEWMARKET STREET, LONDONDERRY - Road closure, U1556, NEWMARKET STREET, LONDONDERRY",
-          "summary": "Road Closure Roadworks will operate from 23:00 on Mon 30th Nov 2026 to 06:00 on Tue 1st Dec 2026. Reason: Shot blasting Diversion in place. Alternative Route Via: Diversion 1: C0578 ORCHARD STREET, U1556 FOYLE STREET, U0528 SHIPQUAY PLACE, U0528 SHIPQUAY STREET, C0578 WHITTAKER STREET, C0578 SHIPQUAY STREET, C0578 THE DIAMOND, C0578 FERRYQUAY STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:43337e6e9f5da15fbc3d364a",
-          "title": "C0578, ORCHARD STREET, LONDONDERRY - Road closure, C0578, ORCHARD STREET, LONDONDERRY",
-          "summary": "One Way Closure Roadworks will operate from 23:00 on Mon 30th Nov 2026 to 06:00 on Tue 1st Dec 2026. Reason: Shot blasting Diversion in place. Alternative Route Via: Diversion 1: U1556 FOYLE STREET, U0528 SHIPQUAY PLACE, U0528 SHIPQUAY STREET, C0578 WHITTAKER STREET, C0578 SHIPQUAY STREET, C0578 THE DIAMOND, C0578 FERRYQUAY STREET",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -4758,12 +4722,6 @@
           "id": "roadworks:ca7e019bafb8960dcd7969db",
           "title": "M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK - Lane closure, M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK",
           "summary": "M2 NB J4-J5 L2 Roadworks will operate from 23:00 on Tue 1st Dec 2026 to 06:00 on Wed 2nd Dec 2026. Reason: DBFO1 Routine Maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:8601e38fa6fe091bebb7eae5",
-          "title": "M0002, M2 MOTORWAY (SOUTH BOUND), MALLUSK - Lane closure, M0002, M2 MOTORWAY (SOUTH BOUND), MALLUSK",
-          "summary": "M2 SB J5-J4 Lane 2 Roadworks will operate from 23:00 on Mon 30th Nov 2026 to 06:00 on Tue 1st Dec 2026. Reason: DBFO1 Routine Maintenance",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8858,13 +8816,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-01T03:56:56.453903+00:00",
+      "checked_at": "2026-12-01T06:13:22.547502+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-01T03:56:56.453903+00:00",
+      "checked_at": "2026-12-01T06:13:22.547502+00:00",
       "items": []
     }
   }
