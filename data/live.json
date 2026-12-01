@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-01T10:38:46.797731Z",
+  "generated_at": "2026-12-01T14:03:35.492253Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-01T10:38:46.797731Z",
+      "checked_at": "2026-12-01T14:03:35.492253Z",
       "status": "ok",
-      "last_success": "2026-12-01T10:38:46.797731Z",
+      "last_success": "2026-12-01T14:03:35.492253Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-01T10:38:46.797731Z",
+      "checked_at": "2026-12-01T14:03:35.492253Z",
       "status": "ok",
-      "last_success": "2026-12-01T10:38:46.797731Z",
+      "last_success": "2026-12-01T14:03:35.492253Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-01T10:38:46.797731Z",
+      "checked_at": "2026-12-01T14:03:35.492253Z",
       "status": "ok",
-      "last_success": "2026-12-01T10:38:46.797731Z",
+      "last_success": "2026-12-01T14:03:35.492253Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,22 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-01T10:38:46.797731Z",
+      "checked_at": "2026-12-01T14:03:35.492253Z",
       "status": "ok",
-      "last_success": "2026-12-01T10:38:46.797731Z",
+      "last_success": "2026-12-01T14:03:35.492253Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Research: National reference laboratory for food microbiology: annual report",
+      "summary": "Reports summarising the activities of the UK's national reference laboratory (NRL) for food microbiology.",
+      "published": "2026-12-01T10:42:54Z",
+      "url": "https://www.gov.uk/government/publications/national-reference-laboratory-for-food-microbiology-annual-report",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Guidance: Chikungunya: the green book chapter",
       "summary": "Chikungunya immunisation information for public health professionals.",
@@ -217,12 +226,21 @@
       "category": "news"
     },
     {
-      "title": "Official Statistics: National norovirus and rotavirus report, week 52 report: data to week 51 (data up to 20 December 2026)",
-      "summary": "Summary of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in England during the 2026 to 2027 season.",
-      "published": "2026-11-26T14:25:57Z",
-      "url": "https://www.gov.uk/government/statistics/announcements/national-norovirus-and-rotavirus-report-week-52-report-data-to-week-51-data-up-to-20-december-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
+      "title": "Health Minister highlights importance of vaccination as flu and COVID cases rise",
+      "summary": "Health Minister Robbie Butler has urged everyone eligible for a flu and COVID vaccination to protect themselves as hospital admissions continue to rise across Northern Ireland.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/health-minister-highlights-importance-vaccination-flu-and-covid-cases-rise",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
+      "category": "news"
+    },
+    {
+      "title": "Life Expectancy in Northern Ireland 2023-25",
+      "summary": "The Official Life Expectancy Figures for Northern Ireland.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/life-expectancy-northern-ireland-2023-25",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
       "category": "news"
     },
     {
@@ -338,24 +356,6 @@
       "summary": "Health Minister Robbie Butler today launched ‘The Health Deal’ – a new partnership between the public and the Health and Social Care (HSC) system, setting out how we can all work together towards a healthier future.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/working-together-better-health-butler-launches-health-deal",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Butler: New GP contract will deliver better access for patients",
-      "summary": "A newly agreed contract with GPs, bolstered by an additional investment of £40m over two years, will ultimately make it easier for patients to get appointments, Health Minister Robbie Butler has said.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/butler-new-gp-contract-will-deliver-better-access-patients",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "£1.95m Investment in Endometriosis Services",
-      "summary": "Health Minister Robbie Butler has announced a £1.95 million investment in endometriosis services across Northern Ireland, aimed at improving access to care, reducing waiting times and ensuring women receive the right treatment at the right ",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/ps195m-investment-endometriosis-services",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"
