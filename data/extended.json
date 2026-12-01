@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-01T19:56:31.795060+00:00",
+  "generated_at": "2026-12-01T21:54:22.469942+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-01",
-          "max_c": 14.1,
-          "min_c": 7.1,
+          "max_c": 13.7,
+          "min_c": 8.2,
           "rain_pct": 100,
           "wind_kmh": 30.6,
-          "weather_code": 53
+          "weather_code": 61
         },
         {
           "date": "2026-12-02",
-          "max_c": 8.0,
-          "min_c": 1.4,
+          "max_c": 8.2,
+          "min_c": 1.6,
           "rain_pct": 2,
-          "wind_kmh": 15.1,
+          "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-03",
-          "max_c": 9.0,
+          "max_c": 9.1,
           "min_c": 0.2,
           "rain_pct": 13,
-          "wind_kmh": 18.0,
+          "wind_kmh": 15.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-04",
-          "max_c": 10.6,
-          "min_c": 9.0,
+          "max_c": 11.5,
+          "min_c": 8.8,
           "rain_pct": 39,
           "wind_kmh": 19.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
-          "max_c": 10.5,
-          "min_c": 7.9,
+          "max_c": 9.7,
+          "min_c": 4.5,
           "rain_pct": 50,
-          "wind_kmh": 21.2,
-          "weather_code": 53
+          "wind_kmh": 17.3,
+          "weather_code": 55
         },
         {
           "date": "2026-12-06",
-          "max_c": 9.1,
-          "min_c": 8.3,
+          "max_c": 9.3,
+          "min_c": 4.2,
           "rain_pct": 27,
-          "wind_kmh": 24.5,
-          "weather_code": 53
+          "wind_kmh": 19.1,
+          "weather_code": 3
         },
         {
           "date": "2026-12-07",
-          "max_c": 9.5,
-          "min_c": 7.4,
+          "max_c": 10.7,
+          "min_c": 9.3,
           "rain_pct": 42,
-          "wind_kmh": 22.3,
-          "weather_code": 51
+          "wind_kmh": 22.0,
+          "weather_code": 53
         },
         {
           "date": "2026-12-08",
-          "max_c": 10.6,
+          "max_c": 10.7,
           "min_c": 5.5,
           "rain_pct": 37,
-          "wind_kmh": 26.7,
+          "wind_kmh": 23.0,
           "weather_code": 53
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-01T19:56:31.795060+00:00",
+      "checked_at": "2026-12-01T21:54:22.469942+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-01",
-          "max_c": 13.8,
+          "max_c": 13.4,
           "min_c": 10.7,
           "rain_pct": 100,
           "wind_kmh": 21.2,
@@ -151,7 +151,7 @@
         },
         {
           "date": "2026-12-02",
-          "max_c": 13.8,
+          "max_c": 13.6,
           "min_c": 9.2,
           "rain_pct": 88,
           "wind_kmh": 20.2,
@@ -159,48 +159,48 @@
         },
         {
           "date": "2026-12-03",
-          "max_c": 11.1,
-          "min_c": 8.6,
+          "max_c": 11.5,
+          "min_c": 8.9,
           "rain_pct": 57,
-          "wind_kmh": 13.0,
+          "wind_kmh": 16.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-04",
-          "max_c": 9.1,
-          "min_c": 7.3,
+          "max_c": 10.1,
+          "min_c": 7.7,
           "rain_pct": 2,
-          "wind_kmh": 9.0,
+          "wind_kmh": 8.3,
           "weather_code": 3
         },
         {
           "date": "2026-12-05",
-          "max_c": 7.9,
-          "min_c": 6.4,
+          "max_c": 9.2,
+          "min_c": 6.2,
           "rain_pct": 8,
-          "wind_kmh": 4.0,
+          "wind_kmh": 5.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
-          "max_c": 7.4,
-          "min_c": 6.4,
+          "max_c": 9.9,
+          "min_c": 8.5,
           "rain_pct": 15,
-          "wind_kmh": 7.2,
+          "wind_kmh": 6.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-07",
-          "max_c": 6.7,
-          "min_c": 3.3,
+          "max_c": 8.5,
+          "min_c": 4.6,
           "rain_pct": 6,
-          "wind_kmh": 10.4,
+          "wind_kmh": 7.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
           "max_c": 8.0,
-          "min_c": 2.2,
+          "min_c": 2.5,
           "rain_pct": 33,
           "wind_kmh": 13.0,
           "weather_code": 51
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-01T19:56:31.795060+00:00",
+      "checked_at": "2026-12-01T21:54:22.469942+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,7 +283,19 @@
           "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
           "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-01T19:32:14+00:00"
+          "published_at": "2026-12-01T21:35:22+00:00"
+        },
+        {
+          "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+          "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-01T21:07:00+00:00"
+        },
+        {
+          "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-01T19:34:05+00:00"
         },
         {
           "title": "Ministers consider tougher rules to remove eating disorder posts",
@@ -296,18 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "published_at": "2026-12-01T18:48:26+00:00"
-        },
-        {
-          "title": "Wales braces for weather warning as heavy rain and flooding hits",
-          "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-01T18:38:02+00:00"
-        },
-        {
-          "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-          "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-01T18:32:36+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,45 +344,39 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Opposition stage Dáil walkout over Triple Lock debate - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UejA3QjFILWdRckpGbnhvNmlDMUVyREo4ZDNlQnJScDVWX2w4OHBUQ2tfVnRMbUxHV3NXZk8tOWN0MDRPVWQweTJjVmVEdFFCOXFtUUU2dlRJTDd4T1g0ODVlb0d0VlZ6Um9Dek5mTQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-01T21:18:25+00:00"
+        },
+        {
+          "title": "Chair of HSE Board resigns after O'Connor mediation ends | Drivetime - RTÉ Radio 1 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWkVjMnB4Y3d1bkxLa0RhTkdkR0ZZYXVRWkhxQWFZdzM5ZzdTbUxEVHpkTnRreGE4bGRKbUFQMG9YQWpNNVRSYm1UTllBLV83b0ZYXzJCWkVGSjVkRS12TFhFMG4zNUJQYUlNYUx4a0JzOTFfc1FpdEh6Tlc5dVJkWA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-01T20:19:28+00:00"
+        },
+        {
+          "title": "Man, 40s, arrested in connection with 2007 murder in Cork",
+          "url": "https://www.rte.ie/news/munster/2026/1201/1601373-david-brett-arrest/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-01T19:57:11+00:00"
+        },
+        {
+          "title": "Opposition walks out of Dáil claiming Government has shut down triple lock debate - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUV9oWXdMUGc0VUZaeU9qX19uYzhZZmxTc0VLd2hzMWxRX2hjcExnUmRGcWdaSmpqdzU2WWFMVTJsOGNoRk9JLTY2WC1nck1USjJXaHBVRmpWNkxFRTZiY3AzR0l0dHNGdjNfNjdpWVAyZkxXcDNaaUpMWmVzZzN6bjBlaUNXTVVFTFdUVmNETUZ6TGRsT213d3V5ZzJ0LS1CaVVxTTBMRm9HWldmZ1NnZ1dRc0pOdmlOSzhkNG1FM3oyREI0OWh5cQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-01T19:53:52+00:00"
+        },
+        {
           "title": "Decision to sack O'Connor 'board's alone', cttee to hear - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UR0JYd0pJU2xFeF9ZZW92QzE5WE5LSjRxN3BVNHhzaDZBQkNvYTR0M3FEaE9lWk4wUTVONlo4WUh1QV9iM3N0N2I4Z0ZVc2Y1RmRPTkthbVFKcmxiYXVUbGpsTktia3hjejNyR296VDNRcGVSYWc?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-01T19:41:15+00:00"
-        },
-        {
-          "title": "Katie McCabe penalty gives Ireland advantage in World Cup playoff - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSWM4UVAwdnZBZFprLUlQakFaN1p1LVpSUmdoQXdlNUVmbzVOUzFFV3k4MjN1LWZTZWQweFlSQ0VUZWZYcjRkbC0wbU9xeDJ0RmR6dS1WdFhvWEx2MW5md2VDaF9LVHd1dTdSRGdrZXlqcEZ6XzlkR1VEc3FsY2dkSTFuUE9nUkVXLUZjNkxoaGZaNHZnekk0aW5selRKZl8ydjJYZjRYTk9KWlJkNHlkRm9HNWZ6YXRS?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-01T19:32:38+00:00"
-        },
-        {
-          "title": "Ireland player ratings v Poland: Megan Connolly and Denise O’Sullivan excellent in victory - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNajUwUkhLZmxRcVBiYzQyckMxXzd2blJHdW9Yd0FKY3k4dmFmYVk5UlA2cmt6X1Zvd2tKczlyVmtBYlBtbk9ET0NqenZtQ2FxbzljLXRRblFvYmZGZmdOUW9KXzFNRy03eFFITk9CSnJnODV1VS15VDVJemdySTV3OW5zbkk4VFZlc2ZIbi1pTDRaZ1dKMFRwNWhqVGVFNGNYUUNzREt4TmlGUDM1blRCTklxcWlmRFVrWnlGNC13UnhWMHBCbk9yYnFSY0ZZQ3FISnlIN1k4OA?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-01T19:18:57+00:00"
-        },
-        {
-          "title": "Israel committed war crimes in Lebanon, UN investigation says - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOGFtRGpPOU1CV2dEb252ZWdwb1FZeVFXeXlKNEtlYTJzRVRzSnlLdk5qNC1FcE9BMnBsRXhWNTJjWW5VZl9Ka2FIbWhKVWZqOFB5MDIzdFNhU0wwV25jcHIydjNBV01WTnVtSTB0bVdYbHZWbVBaYWtYZTNQQTJuYmxIWWVORDFLdl9fbDJyR3h6bmpRWV9nUEdvMndBYWl0MnRRamNfMU9Ib2N0VUR5UWNNb21UQ2dHeUhEakc1S0k4UUFXdGNOVVEwNFZGb0s0OU1wLTdnVkJIVTIwVnp2TU9nSQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-01T19:13:40+00:00"
-        },
-        {
-          "title": "Minister had ‘tantrum’ and ‘engineered process’ against HSE chief, Mary Lou McDonald says - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTklnNVBtZFBORzRqdVpZeUotUFlhckFOUk4tZlhQX0tLcXJDUExQN2NTbXhCQlNjSURwdGFxZVBESVlJLXdlZ0JXczJXQkhGM1A3NkU4QnpYNWFZU0JQR2VFMnpOakdxeXFpRVNZVDk0eFZQT3V1NkcteDJJSEhZVENsdnBmLTFhOWNRWXlRVkNrY212Z043alhKb195MUpxTkV2dXlVT3RiOWpPaHo3MnhrV0hySGljV2JmVFg0cE54SlNWMW5aaENQSjg?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-01T19:12:17+00:00"
+          "published_at": "2026-12-01T19:42:22+00:00"
         }
       ]
     },
     "priority": {
       "UK": [
-        {
-          "title": "Wales braces for weather warning as heavy rain and flooding hits",
-          "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-01T18:38:02+00:00"
-        },
         {
           "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
           "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
@@ -418,7 +412,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 30
+          "count": 32
         },
         {
           "source": "BBC Politics",
@@ -8985,13 +8979,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-01T19:56:31.795060+00:00",
+      "checked_at": "2026-12-01T21:54:22.469942+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-01T19:56:31.795060+00:00",
+      "checked_at": "2026-12-01T21:54:22.469942+00:00",
       "items": []
     }
   }
