@@ -1,23 +1,15 @@
 {
-  "generated_at": "2026-11-30T23:08:38.395238+00:00",
+  "generated_at": "2026-12-01T01:35:59.314136+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-11-30",
-          "max_c": 12.5,
-          "min_c": 10.9,
-          "rain_pct": 100,
-          "wind_kmh": 32.0,
-          "weather_code": 63
-        },
-        {
           "date": "2026-12-01",
           "max_c": 14.0,
           "min_c": 6.7,
           "rain_pct": 100,
-          "wind_kmh": 24.8,
+          "wind_kmh": 28.1,
           "weather_code": 53
         },
         {
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-16",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-11-30T23:08:38.395238+00:00",
+      "checked_at": "2026-12-01T01:35:59.314136+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,20 +142,12 @@
       "status": "ok",
       "days": [
         {
-          "date": "2026-11-30",
-          "max_c": 13.1,
-          "min_c": 8.0,
-          "rain_pct": 100,
-          "wind_kmh": 22.0,
-          "weather_code": 53
-        },
-        {
           "date": "2026-12-01",
           "max_c": 13.5,
-          "min_c": 10.7,
+          "min_c": 10.8,
           "rain_pct": 100,
-          "wind_kmh": 20.9,
-          "weather_code": 61
+          "wind_kmh": 20.2,
+          "weather_code": 55
         },
         {
           "date": "2026-12-02",
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-16",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-11-30T23:08:38.395238+00:00",
+      "checked_at": "2026-12-01T01:35:59.314136+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,7 +283,19 @@
           "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
           "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-11-30T20:50:53+00:00"
+          "published_at": "2026-12-01T01:21:27+00:00"
+        },
+        {
+          "title": "The Papers: 'Spelling tests axed in schools' and 'World at tipping point on AI'",
+          "url": "https://www.bbc.co.uk/news/articles/cw80839p1135o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-01T00:45:50+00:00"
+        },
+        {
+          "title": "Vital pancreatic cancer drug supplies improve after shortage",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-01T00:04:19+00:00"
         },
         {
           "title": "Two men plead guilty to burglary at home of William and Catherine",
@@ -296,21 +308,15 @@
           "url": "https://www.bbc.co.uk/news/articles/cq8r70mldgymo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-11-30T19:00:37+00:00"
-        },
-        {
-          "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-30T18:40:42+00:00"
-        },
-        {
-          "title": "Drug rape husband tells jury he thought co-accused would 'all go guilty'",
-          "url": "https://www.bbc.co.uk/news/articles/cq772zzgyr46o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-11-30T18:35:14+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Semtex find 'not from Provisional IRA stockpile', sources tell BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgvdjg7z2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-01T00:01:37+00:00"
+        },
         {
           "title": "Death of former manager Paul McGuinness an 'incalculable loss' - U2",
           "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-11-30T18:40:42+00:00"
-        },
-        {
-          "title": "Politicians clash over Strabane's withdrawal from UK Town of Culture",
-          "url": "https://www.bbc.co.uk/news/articles/cmde1g6gedllo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-11-30T17:11:24+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Opposition claim Government rushing to remove Triple Lock - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yalVicjc4XzlEaXdxS1FpcU0xaFZTeHpyTzFrZDViVTY5MWQyaDdfM2pycXQzd21GdWk1T09JU29kXzFTZzRIZ2xRLWNMWURtRkxDVU5XQU5ISmtSR2pFT0hoOUJraVktX0pHRFFjQVg?oc=5",
+          "title": "Taoiseach to face questions over HSE CEO dismissal - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwdklFUTIxbFpsellqSUJDajZ3SFpPQy1tT25rUW1mdS0xNEtPTjZwZ2Jmc0g5VXdvanVfRUVfdjVaQ3N1a0dneTltMHRsekxzX0NhV3NqNXBTUkYwYWtJalY1cWVjWnNJWjNVcjVMblQ4NU9Z?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-30T23:01:11+00:00"
+          "published_at": "2026-12-01T00:51:21+00:00"
         },
         {
-          "title": "Opposition claim Government rushing to remove Triple Lock",
-          "url": "https://www.rte.ie/news/politics/2026/1130/1601227-triple-lock/",
+          "title": "Taoiseach to face questions over HSE CEO dismissal",
+          "url": "https://www.rte.ie/news/2026/1201/1601233-taoiseach-hse-questions/",
           "source": "RTÉ News",
-          "published_at": "2026-11-30T22:59:35+00:00"
+          "published_at": "2026-12-01T00:47:18+00:00"
         },
         {
-          "title": "‘Goodnight, My Brother’: Stefanie Preissner pays tribute to PJ Gallagher - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWS1JSmg4OFVrU2ZiM19POFJLR3JQMmZvbjY4dE13WVRESE9WNlA0Wm1TRUJFVWJxbWJFeHRBWWg1WVQ1R3NWTVFNV0d2cjN6dTRwcWlKWGJOZXlpeTU1LTd6SjZyb3cyQ2FULW1sUnJyYjdlUXgyOWRsVHZJX2dVcXBQTGlacHJUZ2VzTHlESm5pQWd1TkFNSkEyQUMzd216YzFQNFZfTzc1OGp4M1p4R29QLTJrUDhadEs4UlBUNXl1Zw?oc=5",
+          "title": "Govt must remove 'unfair' 180-day rule on redress - IHREC - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkJmcGRvRE10R2ZTQ0hiaDJlUXZ0aVQxdl90emlyZFMzT2FESmtnbG1JdDJWd1pZTFZjcW5VcTlTdDMyU09Pem5WSzdydW1CNXRBNzZLbXZJYmplSUkzYy1RUnZhTVV2QXpDQlJxa3VmV1V0QUstVTRYV1JSbFlnMHUzTVdfN2JwNTBMdmNR?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-30T21:56:15+00:00"
+          "published_at": "2026-12-01T00:03:32+00:00"
         },
         {
-          "title": "Behind The Story: Can grid cope with our data centres?",
-          "url": "https://www.rte.ie/news/2026/1130/1601193-behind-the-story/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-30T21:33:37+00:00"
+          "title": "Cabinet to discuss release of €20m in funding to RTÉ - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QWmZEYTJSSFBWQjNYalU4OUZPOVRmX0lNT3V0dFdsYzBoNFJseVBsTnhvdkp1bTF3NTJWZWlFUS1mbGVuVlNHZWJVTmhGZnZ2Rl82RjBZNEJaLW8zTVlDZ2hsaFN6OWlBb1cwYVVjZmRqXzJRbExKS2wxaU8?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-01T00:01:24+00:00"
         },
         {
-          "title": "Vaccine trial against deadly Ebola strain begins in DRC",
-          "url": "https://www.rte.ie/news/world/2026/1130/1601223-ebola-vaccine-trial/",
+          "title": "Cabinet to discuss release of €20m in funding to RTÉ",
+          "url": "https://www.rte.ie/news/politics/2026/1201/1601219-govt-cabinet-meeting/",
           "source": "RTÉ News",
-          "published_at": "2026-11-30T21:30:01+00:00"
+          "published_at": "2026-12-01T00:01:01+00:00"
         }
       ]
     },
@@ -396,19 +396,13 @@
           "title": "Political storm over sacking of HSE chief Anne O’Connor has yet to abate - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmZRbGd4NDhOQkFBaDMwV3FlUVZDRzVqcXJqVi1aSXZOeHBPSzlFVHpiWDM5MzV6Z1BDYS14d0hidFRiMGhyMWtFUjBJZlNheGp6dXhhV1gwRnFWSFQybjFqTmFuSy1kQUFHR2FMVjYwTEkxdm9zOGZvSXJTTllwbmZjbElYQ2tBc05HZDRRNXdkbmNIYjFHalM5NHRpVnRKVEVYd1FycGFLUlprRXF3cF9XcWprYTF3TS04?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-30T12:35:09+00:00"
+          "published_at": "2026-11-30T20:21:45+00:00"
         },
         {
-          "title": "Patrick Kielty is all calm before the Toy Show storm",
-          "url": "https://www.rte.ie/entertainment/2026/1129/1600974-late-late-toy-show/",
-          "source": "RTÉ News",
-          "published_at": "2026-11-29T06:00:00+00:00"
-        },
-        {
-          "title": "Leo Varadkar plays British prime minister in ‘fun and interesting’ cyberattack simulation - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSXNhZ215MlFqY1A4empSTzhiR0ZlQVQxQURXSEYyR0E4SmNrOHdUeTNCaDg3clZ2OG5ZdmpmdDJzNEZ5eXF4UC03cHgwNHZSbl9mTEdEbENBcGQ5cjV1SnRJbzdJM0p6N1hDQVpXaFlVS3BJTEtuVEE2UW5rSXZhYjNlOENmelNudGxmal9rUkZJYllQQUMtdVh6U1l5RElLZ3NYZlBnV1h3VmdFelZiYTBIUm1zaTlqNUdrd0hmUmFXSVhVSXNYNXJMLTltcWRf?oc=5",
+          "title": "UK pensions confirms it was targeted in cyber-attack - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OTI4NlQtQ3hwb0hLRlNXQ3FIdEtiWl9wQWFWdk5zRU5xbWNhVm9RbmJLcUVjMUFwZktXM1N2bHM5VWwyNWVFblFGMEc2NEY5ekV2ZlVSSzk3aldZTWhZaXZ0UklGQ3lSN1c4d2tUZmQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-11-28T00:08:17+00:00"
+          "published_at": "2026-11-28T22:32:26+00:00"
         }
       ]
     },
@@ -417,7 +411,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 27
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -429,7 +423,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 35
+          "count": 36
         },
         {
           "source": "BBC NI Politics",
@@ -7491,12 +7485,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:4914d0651ef001b46e23fb55",
-          "title": "U7660, MILLVIEW PARK, RICHHILL - Lane closure, U7660, MILLVIEW PARK, RICHHILL",
-          "summary": "Roadworks will operate from Mon 23rd Nov 2026 to Mon 30th Nov 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 18 millview park as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:86ad2af41bb97506d0aaaac7",
           "title": "U9600, OAKDALE COURT, BALLYGOWAN - Lane closure, U9600, OAKDALE COURT, BALLYGOWAN",
           "summary": "12 Oakdale Court Roadworks will operate from 08:00 on Wed 2nd Dec 2026 to 18:00 on Wed 2nd Dec 2026. Reason: new gas connection",
@@ -7953,12 +7941,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:7cc0cfca720c39d901b460dc",
-          "title": "A0002, WARREN ROAD, DONAGHADEE - Lane closure, A0002, WARREN ROAD, DONAGHADEE",
-          "summary": "Roadworks will operate from Mon 9th Nov 2026 to Mon 30th Nov 2026. Continuously from first day / last day on following times:- Continuously from 08:00 on 09.11.26 to 16:00 on 30.11.26 Reason: NI Water sewer installation",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:ec3f3f867d122a53e2d6411d",
           "title": "A0021, NEWTOWNARDS ROAD, BANGOR - Lane closure, A0021, NEWTOWNARDS ROAD, BANGOR",
           "summary": "Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Telecoms Works",
@@ -8319,12 +8301,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:34e2f3a1267a335237f07031",
-          "title": "B0507, ABERCORN ROAD, LONDONDERRY - Lane closure, B0507, ABERCORN ROAD, LONDONDERRY",
-          "summary": "Roadworks will operate from Mon 9th Nov 2026 to Mon 30th Nov 2026. Continuously from first day / last day on following times:- 6am - 6pm for the day of works Reason: concrete pump and concrete pour",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:f7ee0bbd65fb53dc4544672f",
           "title": "B0113, DRUMINTEE ROAD, MEIGH - Road closure, B0113, DRUMINTEE ROAD, MEIGH",
           "summary": "Roadworks will operate as follows:- 08:00 - 17:30 Reason: Surfacing Works Diversion in place. Alternative Route Via: Diversion 1: B0113 DRUMINTEE ROAD, B0113 NEWRY ROAD, B0134 LONGFIELD ROAD, B0030 CROSSMAGLEN ROAD, B0030 HALL ROAD, B0030 STURGAN BRAE, B0030 NEWTOWN ROAD, A0025 NEWTOWN ROAD, A0025 MAIN STREET, A0025 NEWRY ROAD, A0025 CAMLOUGH ROAD, B0079 PATRICK STREET, A0025 MONAGHAN STREET, B007",
@@ -8436,12 +8412,6 @@
           "id": "roadworks:b9fcce8218c231e1d9c78bd1",
           "title": "U0514, DRUMADOON DRIVE, BELFAST - Lane closure, U0514, DRUMADOON DRIVE, BELFAST",
           "summary": "Roadworks will operate from 09:30 on Mon 30th Nov 2026 to 16:30 on Fri 4th Dec 2026. Reason: Telecoms Works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:c94c5d9e641a2a92f7858290",
-          "title": "B0002, CHARLESTOWN ROAD, PORTADOWN - Lane closure, B0002, CARN ROAD, PORTADOWN",
-          "summary": "Lane Closure Roadworks will operate from Sat 28th Nov 2026 to Mon 30th Nov 2026. Continuously from first day / last day on following times:- Saturday 8am - Monday 8am Reason: Carriageway Resurfacing",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8769,12 +8739,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:de5fadb6fd9ad1136619e579",
-          "title": "U1386, LEGAHORY CENTRE, CRAIGAVON - Lane closure, U1386, LEGAHORY CENTRE, CRAIGAVON",
-          "summary": "Footpath Closure Roadworks will operate from Thu 2nd Apr 2026 to Mon 30th Nov 2026. Continuously from first day / last day on following times:- Footpath closure only. Pedestrian diversion as per plan. Approved JL 02-04-2026 [TTM] must be maintained when children are entering and leaving the school. Reason: Footpath closure only to facilitate construction of a new two storey extension at Brownlow H",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:e223a10c1ada6b1850300c0c",
           "title": "B0507, ABERCORN ROAD, LONDONDERRY - 15 min Obstruction, B0507, ABERCORN ROAD, LONDONDERRY",
           "summary": "New Access area Roadworks will operate as follows:- 09.30 - 14.30 ad hoc when rush hour is over To gain access to top of site for lorries 1 worker each side of traffic carrying out lollipop style traffic controls. Reason: Site Access for material off loading.",
@@ -8888,13 +8852,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-11-30T23:08:38.395238+00:00",
+      "checked_at": "2026-12-01T01:35:59.314136+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-11-30T23:08:38.395238+00:00",
+      "checked_at": "2026-12-01T01:35:59.314136+00:00",
       "items": []
     }
   }
