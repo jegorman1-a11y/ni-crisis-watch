@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T21:56:18.337167Z",
+  "generated_at": "2026-12-02T23:52:40.736863Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-02T21:56:18.337167Z",
+      "checked_at": "2026-12-02T23:52:40.736863Z",
       "status": "ok",
-      "last_success": "2026-12-02T21:56:18.337167Z",
+      "last_success": "2026-12-02T23:52:40.736863Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-02T21:56:18.337167Z",
+      "checked_at": "2026-12-02T23:52:40.736863Z",
       "status": "ok",
-      "last_success": "2026-12-02T21:56:18.337167Z",
+      "last_success": "2026-12-02T23:52:40.736863Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-02T21:56:18.337167Z",
+      "checked_at": "2026-12-02T23:52:40.736863Z",
       "status": "ok",
-      "last_success": "2026-12-02T21:56:18.337167Z",
+      "last_success": "2026-12-02T23:52:40.736863Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,22 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-02T21:56:18.337167Z",
+      "checked_at": "2026-12-02T23:52:40.736863Z",
       "status": "ok",
-      "last_success": "2026-12-02T21:56:18.337167Z",
+      "last_success": "2026-12-02T23:52:40.736863Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Flu hospitalisations almost double",
+      "summary": "Flu hospital admissions up nearly 80% in a week as NHS prepares for winter pressures",
+      "published": "2026-12-02T22:30:02Z",
+      "url": "https://www.gov.uk/government/news/flu-hospitalisations-almost-double",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Official Statistics: National flu and COVID-19 surveillance report, week 49 report: data to week 48 (data up to 29 November 2026)",
       "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
@@ -212,15 +221,6 @@
       "summary": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
       "published": "2026-11-26T15:30:04Z",
       "url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Outbreaks under monitoring in 2026",
-      "summary": "Latest information on global disease events under monitoring.",
-      "published": "2026-11-26T15:30:04Z",
-      "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"

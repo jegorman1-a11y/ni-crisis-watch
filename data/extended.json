@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:56:19.390608+00:00",
+  "generated_at": "2026-12-02T23:52:42.734101+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,40 +7,40 @@
         {
           "date": "2026-12-02",
           "max_c": 8.7,
-          "min_c": 2.1,
+          "min_c": 2.3,
           "rain_pct": 0,
           "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-03",
-          "max_c": 7.2,
-          "min_c": 0.2,
-          "rain_pct": 8,
-          "wind_kmh": 11.2,
+          "max_c": 8.0,
+          "min_c": 0.0,
+          "rain_pct": 0,
+          "wind_kmh": 10.4,
           "weather_code": 3
         },
         {
           "date": "2026-12-04",
-          "max_c": 11.2,
-          "min_c": 4.8,
-          "rain_pct": 27,
-          "wind_kmh": 20.2,
+          "max_c": 11.4,
+          "min_c": 5.0,
+          "rain_pct": 49,
+          "wind_kmh": 26.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
           "max_c": 11.1,
           "min_c": 6.2,
-          "rain_pct": 58,
-          "wind_kmh": 20.2,
+          "rain_pct": 67,
+          "wind_kmh": 20.4,
           "weather_code": 53
         },
         {
           "date": "2026-12-06",
           "max_c": 10.4,
           "min_c": 5.6,
-          "rain_pct": 27,
+          "rain_pct": 35,
           "wind_kmh": 22.3,
           "weather_code": 51
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-07",
           "max_c": 11.0,
           "min_c": 10.0,
-          "rain_pct": 30,
+          "rain_pct": 52,
           "wind_kmh": 25.2,
           "weather_code": 51
         },
@@ -56,7 +56,7 @@
           "date": "2026-12-08",
           "max_c": 10.6,
           "min_c": 5.9,
-          "rain_pct": 38,
+          "rain_pct": 53,
           "wind_kmh": 23.0,
           "weather_code": 51
         },
@@ -72,7 +72,7 @@
           "date": "2026-12-10",
           "max_c": 8.5,
           "min_c": 5.5,
-          "rain_pct": 20,
+          "rain_pct": 17,
           "wind_kmh": 10.6,
           "weather_code": 3
         },
@@ -80,7 +80,7 @@
           "date": "2026-12-11",
           "max_c": 9.0,
           "min_c": 5.0,
-          "rain_pct": 10,
+          "rain_pct": 14,
           "wind_kmh": 12.0,
           "weather_code": 3
         },
@@ -88,7 +88,7 @@
           "date": "2026-12-12",
           "max_c": 8.9,
           "min_c": 6.7,
-          "rain_pct": 17,
+          "rain_pct": 6,
           "wind_kmh": 20.4,
           "weather_code": 51
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-13",
           "max_c": 8.8,
           "min_c": 6.2,
-          "rain_pct": 24,
+          "rain_pct": 23,
           "wind_kmh": 32.0,
           "weather_code": 3
         },
@@ -104,7 +104,7 @@
           "date": "2026-12-14",
           "max_c": 8.4,
           "min_c": 5.2,
-          "rain_pct": 20,
+          "rain_pct": 24,
           "wind_kmh": 30.6,
           "weather_code": 51
         },
@@ -112,7 +112,7 @@
           "date": "2026-12-15",
           "max_c": 8.7,
           "min_c": 3.8,
-          "rain_pct": 22,
+          "rain_pct": 33,
           "wind_kmh": 30.4,
           "weather_code": 53
         },
@@ -120,7 +120,7 @@
           "date": "2026-12-16",
           "max_c": 10.2,
           "min_c": 3.1,
-          "rain_pct": 35,
+          "rain_pct": 24,
           "wind_kmh": 30.2,
           "weather_code": 51
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-02T21:56:19.390608+00:00",
+      "checked_at": "2026-12-02T23:52:42.734101+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,40 +144,40 @@
         {
           "date": "2026-12-02",
           "max_c": 13.6,
-          "min_c": 8.9,
+          "min_c": 8.8,
           "rain_pct": 100,
           "wind_kmh": 18.4,
           "weather_code": 63
         },
         {
           "date": "2026-12-03",
-          "max_c": 10.8,
-          "min_c": 8.9,
-          "rain_pct": 96,
-          "wind_kmh": 17.6,
-          "weather_code": 53
+          "max_c": 11.1,
+          "min_c": 8.7,
+          "rain_pct": 90,
+          "wind_kmh": 18.0,
+          "weather_code": 55
         },
         {
           "date": "2026-12-04",
-          "max_c": 11.7,
+          "max_c": 11.9,
           "min_c": 9.6,
           "rain_pct": 2,
-          "wind_kmh": 8.3,
+          "wind_kmh": 7.4,
           "weather_code": 3
         },
         {
           "date": "2026-12-05",
           "max_c": 10.7,
           "min_c": 9.3,
-          "rain_pct": 6,
-          "wind_kmh": 7.9,
+          "rain_pct": 2,
+          "wind_kmh": 7.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-06",
           "max_c": 10.3,
           "min_c": 7.6,
-          "rain_pct": 4,
+          "rain_pct": 10,
           "wind_kmh": 11.2,
           "weather_code": 51
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-07",
           "max_c": 7.6,
           "min_c": 4.7,
-          "rain_pct": 4,
+          "rain_pct": 2,
           "wind_kmh": 7.6,
           "weather_code": 3
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-08",
           "max_c": 10.0,
           "min_c": 5.3,
-          "rain_pct": 11,
+          "rain_pct": 23,
           "wind_kmh": 14.0,
           "weather_code": 51
         },
@@ -201,7 +201,7 @@
           "date": "2026-12-09",
           "max_c": 10.0,
           "min_c": 4.6,
-          "rain_pct": 20,
+          "rain_pct": 25,
           "wind_kmh": 13.0,
           "weather_code": 51
         },
@@ -209,7 +209,7 @@
           "date": "2026-12-10",
           "max_c": 5.9,
           "min_c": 2.1,
-          "rain_pct": 20,
+          "rain_pct": 14,
           "wind_kmh": 4.7,
           "weather_code": 3
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-11",
           "max_c": 6.0,
           "min_c": 2.1,
-          "rain_pct": 12,
+          "rain_pct": 6,
           "wind_kmh": 5.7,
           "weather_code": 3
         },
@@ -225,7 +225,7 @@
           "date": "2026-12-12",
           "max_c": 6.6,
           "min_c": 1.8,
-          "rain_pct": 8,
+          "rain_pct": 6,
           "wind_kmh": 6.1,
           "weather_code": 3
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-13",
           "max_c": 7.1,
           "min_c": 1.2,
-          "rain_pct": 12,
+          "rain_pct": 16,
           "wind_kmh": 10.2,
           "weather_code": 45
         },
@@ -241,7 +241,7 @@
           "date": "2026-12-14",
           "max_c": 6.3,
           "min_c": -0.1,
-          "rain_pct": 12,
+          "rain_pct": 18,
           "wind_kmh": 11.4,
           "weather_code": 3
         },
@@ -249,7 +249,7 @@
           "date": "2026-12-15",
           "max_c": 9.2,
           "min_c": 4.8,
-          "rain_pct": 25,
+          "rain_pct": 20,
           "wind_kmh": 18.8,
           "weather_code": 53
         },
@@ -257,7 +257,7 @@
           "date": "2026-12-16",
           "max_c": 8.2,
           "min_c": 4.2,
-          "rain_pct": 18,
+          "rain_pct": 12,
           "wind_kmh": 16.1,
           "weather_code": 51
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-02T21:56:19.390608+00:00",
+      "checked_at": "2026-12-02T23:52:42.734101+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,48 +280,48 @@
     "stories": {
       "UK": [
         {
-          "title": "Hugh Jackman 'on verge of Norwich City investment'",
-          "url": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
+          "title": "Decision on Rosebank oil field likely to be pushed into next year",
+          "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-02T21:12:25+00:00"
-        },
-        {
-          "title": "Smart glasses to be banned in Parliament over security concerns",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-02T19:29:27+00:00"
+          "published_at": "2026-12-02T22:37:03+00:00"
         },
         {
           "title": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
           "url": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-02T19:21:41+00:00"
+          "published_at": "2026-12-02T22:16:41+00:00"
         },
         {
-          "title": "Girl allegedly killed by stepfather, court told",
-          "url": "https://www.bbc.co.uk/news/articles/ck4gn68l4n61o?at_medium=RSS&at_campaign=rss",
+          "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-02T19:12:41+00:00"
+          "published_at": "2026-12-02T22:00:36+00:00"
         },
         {
-          "title": "Potential delays to space radar project worry UK minister",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y12enr2v6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-02T19:04:04+00:00"
+          "title": "Duke and Duchess of Sussex denied extra police protection",
+          "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T21:58:58+00:00"
+        },
+        {
+          "title": "British runner 'critical' after Colombia crash",
+          "url": "https://www.bbc.co.uk/news/articles/crp3e903v723o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T21:57:32+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
+          "url": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-02T22:16:41+00:00"
+        },
         {
           "title": "PM 'to meet Stormont ministers over budget'",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-02T21:06:55+00:00"
-        },
-        {
-          "title": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
-          "url": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-02T19:21:41+00:00"
         },
         {
           "title": "Paint attack on Apprentice Boys' Memorial Hall treated as sectarian hate crime",
@@ -371,7 +371,7 @@
           "title": "Politicians run a mile, but the HSE saga runs and runs - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFNBSEJFZXpwNVlPd1ZWeG1rWlNZdkw3dFdtYzFSSWJZU0czNDBZOUxCeGswMk5ocGg5V1hYeXIxdEs4eVZicHVtMVF0Z3BiSmFxbWY5Ny02aGtXbG95VUJCZXVfcjJuNldaRzZlZGdnTU5CV3ljeklmdm9lNnVoX0Z3OFljSWROMWNfeUpJLTlpOWRVaHo4LXF0UndlTWUwT2Jj?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-02T21:01:02+00:00"
+          "published_at": "2026-12-02T21:02:13+00:00"
         }
       ]
     },
@@ -418,7 +418,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 28
+          "count": 31
         },
         {
           "source": "BBC Politics",
@@ -9123,13 +9123,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-02T21:56:19.390608+00:00",
+      "checked_at": "2026-12-02T23:52:42.734101+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-02T21:56:19.390608+00:00",
+      "checked_at": "2026-12-02T23:52:42.734101+00:00",
       "items": []
     }
   }
