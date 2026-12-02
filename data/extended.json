@@ -1,37 +1,29 @@
 {
-  "generated_at": "2026-12-01T23:42:53.812023+00:00",
+  "generated_at": "2026-12-02T01:56:42.799477+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-01",
-          "max_c": 13.7,
-          "min_c": 7.7,
-          "rain_pct": 100,
-          "wind_kmh": 30.6,
-          "weather_code": 61
-        },
-        {
           "date": "2026-12-02",
-          "max_c": 7.9,
-          "min_c": 1.6,
+          "max_c": 7.8,
+          "min_c": 2.2,
           "rain_pct": 0,
-          "wind_kmh": 15.1,
+          "wind_kmh": 14.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-03",
-          "max_c": 9.3,
-          "min_c": 0.4,
+          "max_c": 8.6,
+          "min_c": 0.9,
           "rain_pct": 5,
-          "wind_kmh": 15.8,
-          "weather_code": 3
+          "wind_kmh": 14.8,
+          "weather_code": 2
         },
         {
           "date": "2026-12-04",
           "max_c": 11.5,
-          "min_c": 8.8,
+          "min_c": 7.3,
           "rain_pct": 51,
           "wind_kmh": 19.8,
           "weather_code": 51
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-17",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-01T23:42:53.812023+00:00",
+      "checked_at": "2026-12-02T01:56:42.799477+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,36 +142,28 @@
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-01",
-          "max_c": 13.4,
-          "min_c": 10.7,
-          "rain_pct": 100,
-          "wind_kmh": 21.2,
-          "weather_code": 53
-        },
-        {
           "date": "2026-12-02",
-          "max_c": 13.5,
-          "min_c": 9.3,
+          "max_c": 13.4,
+          "min_c": 9.1,
           "rain_pct": 100,
-          "wind_kmh": 19.8,
+          "wind_kmh": 19.4,
           "weather_code": 63
         },
         {
           "date": "2026-12-03",
-          "max_c": 11.5,
-          "min_c": 9.1,
+          "max_c": 10.1,
+          "min_c": 8.9,
           "rain_pct": 69,
-          "wind_kmh": 16.2,
-          "weather_code": 61
+          "wind_kmh": 15.5,
+          "weather_code": 53
         },
         {
           "date": "2026-12-04",
-          "max_c": 10.1,
-          "min_c": 7.7,
+          "max_c": 10.2,
+          "min_c": 7.5,
           "rain_pct": 0,
           "wind_kmh": 8.3,
-          "weather_code": 3
+          "weather_code": 51
         },
         {
           "date": "2026-12-05",
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-17",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-01T23:42:53.812023+00:00",
+      "checked_at": "2026-12-02T01:56:42.799477+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,22 @@
     "stories": {
       "UK": [
         {
+          "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
+          "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T01:34:22+00:00"
+        },
+        {
+          "title": "The Papers: 'The Cockney who conquered Hollywood' and 'Edwards film axed'",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jx8324jro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T00:45:16+00:00"
+        },
+        {
           "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
           "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-01T22:35:27+00:00"
-        },
-        {
-          "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-          "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-01T22:31:28+00:00"
         },
         {
           "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
@@ -302,15 +308,15 @@
           "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-01T19:34:05+00:00"
-        },
-        {
-          "title": "Ministers consider tougher rules to remove eating disorder posts",
-          "url": "https://www.bbc.co.uk/news/articles/ckg5rmydde2zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-01T19:05:53+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Doctors can't explain how I survived a 60ft fall while working on power lines",
+          "url": "https://www.bbc.co.uk/news/articles/cwg5r1143z4eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-02T00:01:16+00:00"
+        },
         {
           "title": "Opposition TDs walk out of Dáil over 'triple lock' debate",
           "url": "https://www.bbc.co.uk/news/articles/c65y1jglyd2zo?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cre3dk3qlqv8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-01T18:26:01+00:00"
-        },
-        {
-          "title": "New children's hospital now £130m over budget, says whistleblower",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pl773346o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-01T18:02:08+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Warren Buffett, investing legend, dies at 96",
-          "url": "https://www.rte.ie/news/2026/1201/1601383-buffett-investor-death/",
+          "title": "Farm, forestry contracting sector 'worth €2.7bn a year'",
+          "url": "https://www.rte.ie/news/2026/1202/1601388-farm-forestry-contracting-sector-worth-2-7bn-a-year/",
           "source": "RTÉ News",
-          "published_at": "2026-12-01T23:28:40+00:00"
+          "published_at": "2026-12-02T01:14:58+00:00"
         },
         {
-          "title": "Who is Ciarán Devane, the chairman of the HSE board who has resigned? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVFmbGxKR2owaWdvN1JKd29obF85eUxYNVpmMUxMWURzMHk4cGpXaHJlQ1V3b3FnZVRWbzl5Um5rdkh1R3AzeFgxcTJNNlJCbmotczVoWFNMR2hxc2k2ZzZRQUcxQVl5NjlfbDFvSkFNN2dBUzdZWThQWGRFWFlJT2dRdjVqRVNXdGZIVU1LSmZFT2pPUFFzbE1JRkc4aThVdUYzSHgtZXRVaGZDWHJCejlsUXk?oc=5",
+          "title": "Devane to appear before cttee over dismissal of HSE chief - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzb3pJamx6VnYwd1EwZE81VXdEOFhmM05yYTlCOHZkY2lkakZTRTVSTWRjdVhxRzBUZ2xXZllmcUw2VldVc3RBemNkSXhVNDY3M08yaHVvZl9wNllmTWJmN1YtNWN3RTFpUWpEZkVwTVE2UQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-01T23:18:48+00:00"
+          "published_at": "2026-12-02T00:48:47+00:00"
         },
         {
-          "title": "Opposition stage Dáil walkout over Triple Lock debate - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UejA3QjFILWdRckpGbnhvNmlDMUVyREo4ZDNlQnJScDVWX2w4OHBUQ2tfVnRMbUxHV3NXZk8tOWN0MDRPVWQweTJjVmVEdFFCOXFtUUU2dlRJTDd4T1g0ODVlb0d0VlZ6Um9Dek5mTQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-01T21:18:25+00:00"
-        },
-        {
-          "title": "Chair of HSE Board resigns after O'Connor mediation ends | Drivetime - RTÉ Radio 1 - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWkVjMnB4Y3d1bkxLa0RhTkdkR0ZZYXVRWkhxQWFZdzM5ZzdTbUxEVHpkTnRreGE4bGRKbUFQMG9YQWpNNVRSYm1UTllBLV83b0ZYXzJCWkVGSjVkRS12TFhFMG4zNUJQYUlNYUx4a0JzOTFfc1FpdEh6Tlc5dVJkWA?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-01T20:19:28+00:00"
-        },
-        {
-          "title": "Man, 40s, arrested in connection with 2007 murder in Cork",
-          "url": "https://www.rte.ie/news/munster/2026/1201/1601373-david-brett-arrest/",
+          "title": "Devane to appear before cttee over dismissal of HSE chief",
+          "url": "https://www.rte.ie/news/2026/1202/1601386-hse-dismissal-defence/",
           "source": "RTÉ News",
-          "published_at": "2026-12-01T19:57:11+00:00"
+          "published_at": "2026-12-02T00:45:50+00:00"
+        },
+        {
+          "title": "Met Éireann launches new flood forecast service",
+          "url": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-02T00:12:22+00:00"
+        },
+        {
+          "title": "State set to borrow €33bn for payments to savings funds",
+          "url": "https://www.rte.ie/news/business/2026/1202/1601370-borrowing-fiscal-ireland/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-02T00:01:01+00:00"
         }
       ]
     },
@@ -393,6 +393,12 @@
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Met Éireann launches new flood forecast service",
+          "url": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-02T00:12:22+00:00"
+        },
         {
           "title": "California braces for widespread flooding from storm",
           "url": "https://www.rte.ie/news/2026/1201/1601236-storm-warning-la/",
@@ -417,14 +423,14 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 42
+          "count": 40
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 32
+          "count": 33
         },
         {
           "source": "BBC NI Politics",
@@ -5230,12 +5236,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:be914d64976ddc2f4a5e918f",
-          "title": "U4148, TAMLAGHT ROAD, RASHARKIN - Road closure, U4148, TAMLAGHT ROAD, RASHARKIN",
-          "summary": "Roadworks will operate from Sun 22nd Nov 2026 to Tue 1st Dec 2026. Continuously from first day / last day on following times:- 8am Monday 22nd November to 5pm Tuesday 1st December Reason: Carriageway Excavation and Reconstruction Diversion in place. Alternative Route Via: Diversion 1: B0096 TOWNHILL ROAD, U4146 PORTNA ROAD, U4148 TAMLAGHT ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:6901d1fab7d901e22b1bc2fb",
           "title": "U0161, MOUNTAIN ROAD, NEWTOWNARDS - Lane closure, U0161, MOUNTAIN ROAD, NEWTOWNARDS",
           "summary": "Lane Closure Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: Defective apparatus",
@@ -6301,12 +6301,6 @@
           "id": "roadworks:2d0a4d462db5c4697a83cc89",
           "title": "U0812, CAMDEN STREET, BELFAST - Lane closure, U0812, CLAREMONT STREET, BELFAST",
           "summary": "Footpath adjacent iREACH Roadworks will operate from Fri 13th Nov 2026 to Fri 26th Feb 2027. Continuously from first day / last day on following times:- Footpath closure only, with temporary pedestrian management - no delay to traffic expected Reason: Footpath replacement and improvement Works as part of IREACH",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:db2a7a6243c12ad37e5323b6",
-          "title": "A0505, DRUM ROAD, COOKSTOWN - Lane closure, A0505, DRUM ROAD, COOKSTOWN",
-          "summary": "Traffic Lights Roadworks will operate as follows:- Works will take place between 9:30am and 4pm. Digging will take 1 day to complete and reinstatement will take a couple of hours to complete the following day. Reason: Full-Service Water Connection (Road Crossing)",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7414,12 +7408,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:d4ca33888d172f76831f9b70",
-          "title": "U0198, SEAHILL ROAD, HOLYWOOD CRAIGAVAD - Lane closure, U0198, SEAHILL ROAD, HOLYWOOD CRAIGAVAD",
-          "summary": "61 Seahill Road Roadworks will operate as follows:- 0930-1500 Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:61c2585daf34c4f989945e07",
           "title": "U1962, CARNARGAN ROAD, NEWTOWNSTEWART - Road closure, U1962, CARNARGAN ROAD, NEWTOWNSTEWART",
           "summary": "road closure Roadworks will operate from 08:00 on Wed 2nd Dec 2026 to 18:00 on Wed 2nd Dec 2026. Reason: bt poling works Diversion in place. Alternative Route Via: Diversion 1: U1962 TULLYNADALL ROAD, B0047 PLUMBRIDGE ROAD",
@@ -8062,18 +8050,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:1f4a1a16dbebab0d64ed03ad",
-          "title": "U1365, DIVINY DRIVE, PORTADOWN - Lane closure, U1365, DIVINY DRIVE, PORTADOWN",
-          "summary": "Roadworks will operate from Tue 24th Nov 2026 to Tue 1st Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 1abcd Diviny Drive as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:f1939be7bb2076ae2c16363d",
-          "title": "A0008, BALLYNURE ROAD, NEWTOWNABBEY - Lane closure, A0008, BALLYNURE ROAD, NEWTOWNABBEY",
-          "summary": "Work location Roadworks will operate from Mon 30th Nov 2026 to Tue 1st Dec 2026. Continuously from first day / last day on following times:- Installed 30.11.26 @09:30 to be removed 01.12.2026 @17:00 Reason: Drainage works along road side",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:d720b23c08b894c074c562cc",
           "title": "B0010, MONTEITH ROAD, ANNACLONE - Lane closure, B0010, MONTEITH ROAD, ANNACLONE",
           "summary": "B0010, MONTEITH ROAD, ANNACLONE Roadworks will operate from 09:30 on Thu 3rd Dec 2026 to 16:30 on Thu 3rd Dec 2026. Reason: Repairing damaged cable on the Fibrus Network",
@@ -8281,12 +8257,6 @@
           "id": "roadworks:86a4de4fa6a73983e76a13b0",
           "title": "U0844, GREAT NORTHERN STREET, BELFAST - Road closure, U0844, GREAT NORTHERN STREET, BELFAST",
           "summary": "Roadworks will operate from 09:30 on Mon 30th Nov 2026 to 16:30 on Fri 4th Dec 2026. Reason: NI Water - CSO Duct & Kiosk Installation Diversion in place. Alternative Route Via: Diversion 1: U0844 LISBURN AVENUE, A0001 LISBURN ROAD, U0844 RATHCOOL STREET, U0844 GREAT NORTHERN STREET Diversion 2: U0844 BROOKLAND STREET, A0001 LISBURN ROAD, U0844 ETHEL STREET, U0844 GREAT NORTHERN STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:72d46ff83aeb37b64e52c7b5",
-          "title": "U0840, VICTORIA ROAD, BELFAST - Road closure, U0840, VICTORIA ROAD, BELFAST",
-          "summary": "Location of works Roadworks will operate from Tue 24th Nov 2026 to Tue 1st Dec 2026. Continuously from first day / last day on following times:- 08:00 24-11-2026 - 18:00 01-12-2026 Reason: NIE works Diversion in place. Alternative Route Via: Diversion 1: U0840 VICTORIA ROAD, U0840 INVERARY DRIVE, U0840 STATION ROAD, U0840 PALMERSTON ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8770,12 +8740,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:536246dd40a882c1bac94762",
-          "title": "A1002, CLOONEY ROAD, LONDONDERRY - Road closure, A1002, CLOONEY ROAD, LONDONDERRY",
-          "summary": "Roadworks will operate as follows:- 19:00 - 06:00 Each Night Reason: Caw Roundabout civils & resurfacing works Diversion in place. Alternative Route Via: Diversion 1: A1002 CULMORE ROAD, A1002 STRAND ROAD, A1002 QUEENS QUAY, A1002 FOYLE EMBANKMENT, A0040 FOYLE ROAD, A1002 FOYLE ROAD, A1002 CRAIGAVON BRIDGE LOWER, A1002 CRAIGAVON BRIDGE UPPER, U1500 SPENCER ROAD, A0005 VICTORIA ROAD, A1002 DUKE STR",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:d872742341c38ba9a31ac3d5",
           "title": "U4016, MULLAGHSANDALL ROAD, CARNALBANAGH - Lane closure, U4016, MULLAGHSANDALL ROAD, CARNALBANAGH",
           "summary": "Lane Closure Roadworks will operate from Sun 27th Sep 2026 to Fri 26th Mar 2027. Continuously from first day / last day on following times:- Sun 27 Sep 08:00 2026 Date End Fri 26 Mar 2027 17:00 : Continuous. Do restrictions permit access to emergency vehicles? : Yes Additional details : Access to be maintained for residents and emergency services. Additional TTR Information : Continuous restrictio",
@@ -8979,13 +8943,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-01T23:42:53.812023+00:00",
+      "checked_at": "2026-12-02T01:56:42.799477+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-01T23:42:53.812023+00:00",
+      "checked_at": "2026-12-02T01:56:42.799477+00:00",
       "items": []
     }
   }
