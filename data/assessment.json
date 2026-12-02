@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-02T12:11:03Z",
-  "source_generated_at": "2026-12-02T12:10:51.930948Z",
+  "generated_at": "2026-12-02T16:17:03Z",
+  "source_generated_at": "2026-12-02T16:16:53.979638Z",
   "mode": "automated conservative headline triage, not a verified intelligence judgement",
   "coverage": "Connected public announcement feeds only; NOT comprehensive WHO, legislation, procurement, NCSC or utilities monitoring.",
   "methodology": "Rule-based narrow headline predicates; corroboration from independent official feeds required for limited numerical changes. No automated LLM inference. Numbers are illustrative and uncalibrated.",
