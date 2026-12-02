@@ -1,265 +1,134 @@
 {
-  "generated_at": "2026-12-02T04:16:12.796644+00:00",
+  "generated_at": "2026-12-02T08:22:01.427041+00:00",
   "weather": {
     "County Down": {
-      "status": "ok",
-      "days": [
-        {
-          "date": "2026-12-02",
-          "max_c": 7.8,
-          "min_c": 2.2,
-          "rain_pct": 0,
-          "wind_kmh": 14.8,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-03",
-          "max_c": 8.6,
-          "min_c": 0.9,
-          "rain_pct": 10,
-          "wind_kmh": 14.8,
-          "weather_code": 2
-        },
-        {
-          "date": "2026-12-04",
-          "max_c": 11.5,
-          "min_c": 7.3,
-          "rain_pct": 31,
-          "wind_kmh": 19.8,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-05",
-          "max_c": 9.7,
-          "min_c": 4.5,
-          "rain_pct": 65,
-          "wind_kmh": 17.3,
-          "weather_code": 55
-        },
-        {
-          "date": "2026-12-06",
-          "max_c": 9.3,
-          "min_c": 4.2,
-          "rain_pct": 36,
-          "wind_kmh": 19.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "max_c": 10.7,
-          "min_c": 9.3,
-          "rain_pct": 31,
-          "wind_kmh": 22.0,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-08",
-          "max_c": 10.7,
-          "min_c": 5.5,
-          "rain_pct": 35,
-          "wind_kmh": 23.0,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-09",
-          "max_c": 8.5,
-          "min_c": 4.7,
-          "rain_pct": 31,
-          "wind_kmh": 16.7,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-10",
-          "max_c": 8.7,
-          "min_c": 4.7,
-          "rain_pct": 14,
-          "wind_kmh": 10.7,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-11",
-          "max_c": 9.2,
-          "min_c": 3.9,
-          "rain_pct": 16,
-          "wind_kmh": 17.6,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-12",
-          "max_c": 11.2,
-          "min_c": 8.4,
-          "rain_pct": 14,
-          "wind_kmh": 21.3,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-13",
-          "max_c": 9.7,
-          "min_c": 7.2,
-          "rain_pct": 18,
-          "wind_kmh": 28.3,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-14",
-          "max_c": 10.6,
-          "min_c": 7.9,
-          "rain_pct": 28,
-          "wind_kmh": 29.7,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-15",
-          "max_c": 8.8,
-          "min_c": 2.1,
-          "rain_pct": 27,
-          "wind_kmh": 34.9,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-16",
-          "max_c": null,
-          "min_c": null,
-          "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
-        },
-        {
-          "date": "2026-12-17",
-          "max_c": null,
-          "min_c": null,
-          "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
-        }
-      ],
-      "checked_at": "2026-12-02T04:16:12.796644+00:00",
-      "source": "Open-Meteo composite forecast",
-      "source_url": "https://open-meteo.com/",
-      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
+      "status": "unavailable",
+      "days": [],
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "source_url": "https://weather.metoffice.gov.uk/"
     },
     "London": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-02",
-          "max_c": 13.3,
-          "min_c": 9.1,
+          "max_c": 13.4,
+          "min_c": 8.8,
           "rain_pct": 99,
           "wind_kmh": 19.1,
-          "weather_code": 63
+          "weather_code": 61
         },
         {
           "date": "2026-12-03",
-          "max_c": 10.1,
-          "min_c": 8.9,
+          "max_c": 10.8,
+          "min_c": 8.8,
           "rain_pct": 61,
           "wind_kmh": 15.5,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-04",
-          "max_c": 10.2,
-          "min_c": 7.5,
-          "rain_pct": 0,
-          "wind_kmh": 8.3,
           "weather_code": 51
         },
         {
-          "date": "2026-12-05",
-          "max_c": 9.2,
-          "min_c": 6.2,
-          "rain_pct": 2,
-          "wind_kmh": 5.0,
+          "date": "2026-12-04",
+          "max_c": 11.0,
+          "min_c": 9.0,
+          "rain_pct": 0,
+          "wind_kmh": 8.3,
           "weather_code": 3
         },
         {
-          "date": "2026-12-06",
+          "date": "2026-12-05",
           "max_c": 9.9,
-          "min_c": 8.5,
+          "min_c": 7.6,
+          "rain_pct": 2,
+          "wind_kmh": 5.8,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-06",
+          "max_c": 10.0,
+          "min_c": 8.0,
           "rain_pct": 6,
-          "wind_kmh": 6.5,
+          "wind_kmh": 11.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-07",
-          "max_c": 8.5,
-          "min_c": 4.6,
+          "max_c": 8.0,
+          "min_c": 4.2,
           "rain_pct": 4,
-          "wind_kmh": 7.2,
+          "wind_kmh": 9.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 8.0,
-          "min_c": 2.5,
+          "max_c": 9.2,
+          "min_c": 3.9,
           "rain_pct": 21,
-          "wind_kmh": 13.0,
-          "weather_code": 51
+          "wind_kmh": 10.0,
+          "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "max_c": 8.2,
-          "min_c": 3.8,
+          "max_c": 11.2,
+          "min_c": 7.9,
           "rain_pct": 22,
-          "wind_kmh": 12.9,
-          "weather_code": 55
+          "wind_kmh": 14.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 5.8,
-          "min_c": 1.8,
+          "max_c": 8.4,
+          "min_c": 5.9,
           "rain_pct": 14,
-          "wind_kmh": 8.1,
+          "wind_kmh": 17.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "max_c": 8.1,
-          "min_c": 3.2,
+          "max_c": 7.7,
+          "min_c": 3.6,
           "rain_pct": 10,
-          "wind_kmh": 7.9,
+          "wind_kmh": 8.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "max_c": 9.1,
-          "min_c": 5.2,
+          "max_c": 11.2,
+          "min_c": 5.1,
           "rain_pct": 14,
-          "wind_kmh": 6.6,
+          "wind_kmh": 11.3,
           "weather_code": 3
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.5,
-          "min_c": 6.0,
+          "max_c": 12.4,
+          "min_c": 8.5,
           "rain_pct": 10,
-          "wind_kmh": 9.9,
+          "wind_kmh": 11.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-14",
-          "max_c": 9.0,
-          "min_c": 4.8,
+          "max_c": 11.2,
+          "min_c": 5.6,
           "rain_pct": 9,
-          "wind_kmh": 11.6,
-          "weather_code": 1
+          "wind_kmh": 11.0,
+          "weather_code": 3
         },
         {
           "date": "2026-12-15",
-          "max_c": 9.9,
-          "min_c": 4.3,
+          "max_c": 6.6,
+          "min_c": 3.3,
           "rain_pct": 14,
-          "wind_kmh": 18.6,
-          "weather_code": 51
+          "wind_kmh": 6.7,
+          "weather_code": 3
         },
         {
           "date": "2026-12-16",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 7.7,
+          "min_c": 4.7,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 11.2,
+          "weather_code": 53
         },
         {
           "date": "2026-12-17",
@@ -270,7 +139,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-02T04:16:12.796644+00:00",
+      "checked_at": "2026-12-02T08:22:01.427041+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +149,43 @@
     "stories": {
       "UK": [
         {
-          "title": "Tributes paid to 'titan of British cinema' Sir Michael Caine",
-          "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-02T01:34:22+00:00"
-        },
-        {
-          "title": "The Papers: 'The Cockney who conquered Hollywood' and 'Edwards film axed'",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jx8324jro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-02T00:45:16+00:00"
-        },
-        {
           "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
           "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-01T22:35:27+00:00"
+          "published_at": "2026-12-02T08:15:05+00:00"
         },
         {
-          "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-          "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+          "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-01T22:23:25+00:00"
+          "published_at": "2026-12-02T08:13:24+00:00"
         },
         {
-          "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+          "title": "Judges to be legally required to dispel rape myths under government plans",
+          "url": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-01T19:34:05+00:00"
+          "published_at": "2026-12-02T07:13:00+00:00"
+        },
+        {
+          "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+          "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T06:25:36+00:00"
+        },
+        {
+          "title": "Family criticise NHS Grampian boss over role in maternity scandal 'cover-up'",
+          "url": "https://www.bbc.co.uk/news/articles/c8vg24nyylk2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T06:22:27+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Public advised to get vaccinated after flu and Covid surge",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-02T07:15:40+00:00"
+        },
         {
           "title": "Doctors can't explain how I survived a 60ft fall while working on power lines",
           "url": "https://www.bbc.co.uk/news/articles/cwg5r1143z4eo?at_medium=RSS&at_campaign=rss",
@@ -334,44 +209,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cw3dg0v82dz3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-01T18:59:49+00:00"
-        },
-        {
-          "title": "Community 'absolutely devastated' following deaths of two teenage boys in crash",
-          "url": "https://www.bbc.co.uk/news/articles/cre3dk3qlqv8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-01T18:26:01+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Powerful storm hits southern California",
-          "url": "https://www.rte.ie/news/2026/1202/1601389-storm-california-climate/",
+          "title": "HSE Chair to say decision to sack CEO was 'independent'",
+          "url": "https://www.rte.ie/news/politics/2026/1202/1601396-politics-health/",
           "source": "RTÉ News",
-          "published_at": "2026-12-02T02:22:40+00:00"
+          "published_at": "2026-12-02T07:05:59+00:00"
         },
         {
-          "title": "Farm, forestry contracting sector 'worth €2.7bn a year'",
-          "url": "https://www.rte.ie/news/2026/1202/1601388-farm-forestry-contracting-sector-worth-2-7bn-a-year/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-02T01:14:58+00:00"
-        },
-        {
-          "title": "Devane to appear before cttee over dismissal of HSE chief - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzb3pJamx6VnYwd1EwZE81VXdEOFhmM05yYTlCOHZkY2lkakZTRTVSTWRjdVhxRzBUZ2xXZllmcUw2VldVc3RBemNkSXhVNDY3M08yaHVvZl9wNllmTWJmN1YtNWN3RTFpUWpEZkVwTVE2UQ?oc=5",
+          "title": "Supporting Ireland during Brexit 'right thing' - Pelosi - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PbE9JZHZub0oxV3BHc3JOWjlzY3R1b1RIbmdBVnVRYjYzNGY2OFpXTTJ3Xzc3RDZXWkxJOXFqRHBNbWQ4dmJORWlBOTdpSm9vZmV6dUcxal9rbU1YLURxNFZsWEpHQ1lPQ3c?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-02T00:48:47+00:00"
+          "published_at": "2026-12-02T06:56:11+00:00"
         },
         {
-          "title": "Devane to appear before cttee over dismissal of HSE chief",
-          "url": "https://www.rte.ie/news/2026/1202/1601386-hse-dismissal-defence/",
+          "title": "Supporting Ireland during Brexit 'right thing' - Pelosi",
+          "url": "https://www.rte.ie/news/us/2026/1202/1601393-nancy-pelosi/",
           "source": "RTÉ News",
-          "published_at": "2026-12-02T00:45:50+00:00"
+          "published_at": "2026-12-02T06:54:58+00:00"
         },
         {
-          "title": "RTÉ Archives | Business | Belfast Market Returns - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMDNVVE9FQXZrRU9hbnpjbE81em5ybnN3Y0RhSnVISVpsWGh3cDZLTXFSQTMxRDZGWDV5SkMtb3hGM0ZUUEJ0dGh2OWFGamJ2OFRIU2ZSLVEzNXBxSVA3cDJIeHkwZXJSV1NPTjhKaWdBTjNDcVd2cQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-02T00:43:20+00:00"
+          "title": "Three killed in strike on Bryansk - Russian officials",
+          "url": "https://www.rte.ie/news/world/2026/1202/1601394-three-killed-in-strike-on-bryansk-russia-officials/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-02T06:50:14+00:00"
+        },
+        {
+          "title": "'Important' agreements reached during Kim visit to China",
+          "url": "https://www.rte.ie/news/world/2026/1202/1601392-china-northkorea-meeting/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-02T06:27:34+00:00"
         }
       ]
     },
@@ -424,7 +293,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 32
+          "count": 37
         },
         {
           "source": "BBC Politics",
@@ -436,7 +305,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 33
+          "count": 34
         },
         {
           "source": "BBC NI Politics",
@@ -501,6 +370,18 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:cf75375eedcc24db71c1fb06",
+          "title": "U3105, HIGH STREET, CARRICKFERGUS - Lane closure, U3105, HIGH STREET, CARRICKFERGUS",
+          "summary": "location of works Roadworks will operate as follows:- 07:00 - 12;00 Closure Type : Lane closure Road Number : U3105 Road Name : HIGH STREET Town : CARRICKFERGUS Location From : North Street Location To : Antrim Street Date Start : Sun 24 Jan 2027 Date End : Sun 24 Jan 2027 Do restrictions permit access to emergency vehicles? : Yes Are existing traffic signals affected? : No Period Restriction will",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:b0236aef41e48df4373cd433",
+          "title": "U4086, COASTGUARD ROAD, LARNE - Lane closure, U4086, COASTGUARD ROAD, LARNE",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Mon 7th Dec 2026 to 16:30 on Tue 8th Dec 2026. Reason: Defective apparatus- valve maintenance",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:bf6415733bbff7520add7ea7",
           "title": "A0042, GALGORM ROAD, BALLYMENA - Lane closure, A0042, GALGORM ROAD, BALLYMENA",
@@ -847,24 +728,6 @@
           "id": "roadworks:cfd7765beefd62b15db0dc3e",
           "title": "U6177, COMMONS ROAD, BELLEEK - Lane closure, U6177, COMMONS ROAD, BELLEEK",
           "summary": "Area of works Roadworks will operate from 09:30 on Mon 30th Nov 2026 to 16:30 on Wed 23rd Dec 2026. Reason: Excavate trench from Rockfield gardens to new breeches joint position beside GAA grounds.",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:374707eb6eecc83b672dc027",
-          "title": "U1556, NEWMARKET STREET, LONDONDERRY - Road closure, U1556, NEWMARKET STREET, LONDONDERRY",
-          "summary": "Road Closure Roadworks will operate from 23:00 on Tue 1st Dec 2026 to 06:00 on Wed 2nd Dec 2026. Reason: Shot blasting Diversion in place. Alternative Route Via: Diversion 1: C0578 ORCHARD STREET, U1556 FOYLE STREET, U0528 SHIPQUAY PLACE, U0528 SHIPQUAY STREET, C0578 WHITTAKER STREET, C0578 SHIPQUAY STREET, C0578 THE DIAMOND, C0578 FERRYQUAY STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:8bb5825a10055a5ecaf32655",
-          "title": "C0578, ORCHARD STREET, LONDONDERRY - One Way closure, C0578, ORCHARD STREET, LONDONDERRY",
-          "summary": "One way closure Roadworks will operate from 23:00 on Tue 1st Dec 2026 to 06:00 on Wed 2nd Dec 2026. Reason: Shot blasting Diversion in place. Alternative Route Via: Diversion 1: U1556 FOYLE STREET, U0528 SHIPQUAY PLACE, U0528 SHIPQUAY STREET, C0578 WHITTAKER STREET, C0578 SHIPQUAY STREET, C0578 THE DIAMOND, C0578 FERRYQUAY STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:fe0076bb246d00ac9ccf1c7e",
-          "title": "U1556, MARKET STREET, LONDONDERRY - Road closure, U1556, MARKET STREET, LONDONDERRY",
-          "summary": "road closure Roadworks will operate from 23:00 on Tue 1st Dec 2026 to 06:00 on Wed 2nd Dec 2026. Reason: Shot blasting Diversion in place. Alternative Route Via: Diversion 1: C0578 FERRYQUAY STREET, C0578 THE DIAMOND, C0578 SHIPQUAY STREET, C0578 WHITTAKER STREET, U0528 SHIPQUAY STREET, U0528 SHIPQUAY PLACE, U0528 WHITTAKER STREET, A1002 FOYLE EMBANKMENT, C0578 WATER STREET",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -2287,12 +2150,6 @@
           "id": "roadworks:e0721eb0f013c326d4bf307b",
           "title": "U0131, BALLYMACONAGHY ROAD, BELFAST - Road closure, U0131, BALLYMACONAGHY ROAD, BELFAST",
           "summary": "Roadworks will operate as follows:- Complete Closure of Four Winds Roundabout Sun 6th Dec 19:00 - 06:00 Mon 7th & Tues 8th Dec 22:00 - 06:00 Reason: Roundabout Closure for Surfacing Diversion in place. Alternative Route Via: Diversion 1: C0270 KNOCKBRACKEN ROAD, A0024 SAINTFIELD ROAD, A0055 UPPER KNOCKBREDA ROAD, A0023 BALLYGOWAN ROAD, A0055 KNOCK ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:43bd70e8767fb852034f2922",
-          "title": "M0001, M1 MOTORWAY (WEST BOUND), BELFAST - Lane closure, M0001, A12 WESTLINK DUAL CARRIAGEWAY (WEST BOUND), BELFAST",
-          "summary": "A12 WB Lane 1 Roadworks will operate from 23:00 on Tue 1st Dec 2026 to 06:00 on Wed 2nd Dec 2026. Reason: DBFO1 Routine Maintenance",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -5287,12 +5144,6 @@
           "id": "roadworks:e32abcd17cf709e4ebed8597",
           "title": "M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK - Lane closure, M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK",
           "summary": "M2 NB J5-J6 Lane 2 Roadworks will operate from 23:00 on Wed 2nd Dec 2026 to 06:00 on Thu 3rd Dec 2026. Reason: DBFO1 Routine Maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:ca7e019bafb8960dcd7969db",
-          "title": "M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK - Lane closure, M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK",
-          "summary": "M2 NB J4-J5 L2 Roadworks will operate from 23:00 on Tue 1st Dec 2026 to 06:00 on Wed 2nd Dec 2026. Reason: DBFO1 Routine Maintenance",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8949,13 +8800,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-02T04:16:12.796644+00:00",
+      "checked_at": "2026-12-02T08:22:01.427041+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-02T04:16:12.796644+00:00",
+      "checked_at": "2026-12-02T08:22:01.427041+00:00",
       "items": []
     }
   }
