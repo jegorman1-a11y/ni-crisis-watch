@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:56:42.799477+00:00",
+  "generated_at": "2026-12-02T04:16:12.796644+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -16,7 +16,7 @@
           "date": "2026-12-03",
           "max_c": 8.6,
           "min_c": 0.9,
-          "rain_pct": 5,
+          "rain_pct": 10,
           "wind_kmh": 14.8,
           "weather_code": 2
         },
@@ -24,7 +24,7 @@
           "date": "2026-12-04",
           "max_c": 11.5,
           "min_c": 7.3,
-          "rain_pct": 51,
+          "rain_pct": 31,
           "wind_kmh": 19.8,
           "weather_code": 51
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-05",
           "max_c": 9.7,
           "min_c": 4.5,
-          "rain_pct": 69,
+          "rain_pct": 65,
           "wind_kmh": 17.3,
           "weather_code": 55
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-06",
           "max_c": 9.3,
           "min_c": 4.2,
-          "rain_pct": 39,
+          "rain_pct": 36,
           "wind_kmh": 19.1,
           "weather_code": 3
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-07",
           "max_c": 10.7,
           "min_c": 9.3,
-          "rain_pct": 24,
+          "rain_pct": 31,
           "wind_kmh": 22.0,
           "weather_code": 53
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-02T01:56:42.799477+00:00",
+      "checked_at": "2026-12-02T04:16:12.796644+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,17 +143,17 @@
       "days": [
         {
           "date": "2026-12-02",
-          "max_c": 13.4,
+          "max_c": 13.3,
           "min_c": 9.1,
-          "rain_pct": 100,
-          "wind_kmh": 19.4,
+          "rain_pct": 99,
+          "wind_kmh": 19.1,
           "weather_code": 63
         },
         {
           "date": "2026-12-03",
           "max_c": 10.1,
           "min_c": 8.9,
-          "rain_pct": 69,
+          "rain_pct": 61,
           "wind_kmh": 15.5,
           "weather_code": 53
         },
@@ -169,7 +169,7 @@
           "date": "2026-12-05",
           "max_c": 9.2,
           "min_c": 6.2,
-          "rain_pct": 3,
+          "rain_pct": 2,
           "wind_kmh": 5.0,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-06",
           "max_c": 9.9,
           "min_c": 8.5,
-          "rain_pct": 4,
+          "rain_pct": 6,
           "wind_kmh": 6.5,
           "weather_code": 51
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-02T01:56:42.799477+00:00",
+      "checked_at": "2026-12-02T04:16:12.796644+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,6 +344,12 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Powerful storm hits southern California",
+          "url": "https://www.rte.ie/news/2026/1202/1601389-storm-california-climate/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-02T02:22:40+00:00"
+        },
+        {
           "title": "Farm, forestry contracting sector 'worth €2.7bn a year'",
           "url": "https://www.rte.ie/news/2026/1202/1601388-farm-forestry-contracting-sector-worth-2-7bn-a-year/",
           "source": "RTÉ News",
@@ -362,16 +368,10 @@
           "published_at": "2026-12-02T00:45:50+00:00"
         },
         {
-          "title": "Met Éireann launches new flood forecast service",
-          "url": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-02T00:12:22+00:00"
-        },
-        {
-          "title": "State set to borrow €33bn for payments to savings funds",
-          "url": "https://www.rte.ie/news/business/2026/1202/1601370-borrowing-fiscal-ireland/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-02T00:01:01+00:00"
+          "title": "RTÉ Archives | Business | Belfast Market Returns - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzMDNVVE9FQXZrRU9hbnpjbE81em5ybnN3Y0RhSnVISVpsWGh3cDZLTXFSQTMxRDZGWDV5SkMtb3hGM0ZUUEJ0dGh2OWFGamJ2OFRIU2ZSLVEzNXBxSVA3cDJIeHkwZXJSV1NPTjhKaWdBTjNDcVd2cQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-02T00:43:20+00:00"
         }
       ]
     },
@@ -393,6 +393,12 @@
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Powerful storm hits southern California",
+          "url": "https://www.rte.ie/news/2026/1202/1601389-storm-california-climate/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-02T02:22:40+00:00"
+        },
         {
           "title": "Met Éireann launches new flood forecast service",
           "url": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
@@ -8943,13 +8949,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-02T01:56:42.799477+00:00",
+      "checked_at": "2026-12-02T04:16:12.796644+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-02T01:56:42.799477+00:00",
+      "checked_at": "2026-12-02T04:16:12.796644+00:00",
       "items": []
     }
   }
