@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T08:21:56.042586Z",
+  "generated_at": "2026-12-02T12:10:51.930948Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-02T08:21:56.042586Z",
+      "checked_at": "2026-12-02T12:10:51.930948Z",
       "status": "ok",
-      "last_success": "2026-12-02T08:21:56.042586Z",
+      "last_success": "2026-12-02T12:10:51.930948Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-02T08:21:56.042586Z",
+      "checked_at": "2026-12-02T12:10:51.930948Z",
       "status": "ok",
-      "last_success": "2026-12-02T08:21:56.042586Z",
+      "last_success": "2026-12-02T12:10:51.930948Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-02T08:21:56.042586Z",
+      "checked_at": "2026-12-02T12:10:51.930948Z",
       "status": "ok",
-      "last_success": "2026-12-02T08:21:56.042586Z",
+      "last_success": "2026-12-02T12:10:51.930948Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,22 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-02T08:21:56.042586Z",
+      "checked_at": "2026-12-02T12:10:51.930948Z",
       "status": "ok",
-      "last_success": "2026-12-02T08:21:56.042586Z",
+      "last_success": "2026-12-02T12:10:51.930948Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Accredited official statistics: Gram-negative, MRSA and MSSA bacteraemia and C. difficile infections: monthly data, 2025 to 2026",
+      "summary": "Gram-negative, MRSA and MSSA bacteraemia and C. difficile infections by prior trust exposure and NHS organisation.",
+      "published": "2026-12-02T09:30:03Z",
+      "url": "https://www.gov.uk/government/statistics/mrsa-mssa-gram-negative-bacteraemia-and-cdi-monthly-data-2025-to-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Research: Notifiable diseases: causative agents reports for 2026",
       "summary": "Weekly data from UK laboratories on the number of cases of notifiable bacteria and viruses (see important note in Details section, below).",
@@ -217,12 +226,12 @@
       "category": "news"
     },
     {
-      "title": "Official Statistics: Seasonal flu vaccine uptake in children of school age: 1 September 2026 to 30 November 2026",
-      "summary": "Cumulative vaccine uptake data for the childhood seasonal influenza programme in England.",
-      "published": "2026-11-26T14:26:22Z",
-      "url": "https://www.gov.uk/government/statistics/announcements/seasonal-flu-vaccine-uptake-in-children-of-school-age-1-september-2026-to-30-november-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
+      "title": "Northern Ireland Abortion Statistics Publication 2025/26",
+      "summary": "The Department of Health today published statistics relating to abortions in Northern Ireland 2025/26.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/northern-ireland-abortion-statistics-publication-202526",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
       "category": "news"
     },
     {
@@ -347,15 +356,6 @@
       "summary": "More than 1,350 routine vasectomy procedures were carried out in GP practices across Northern Ireland last year, helping patients access treatment closer to home and reducing pressure on hospital services.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/over-1350-vasectomy-procedures-delivered-locally-gps",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Reappointment of a Non-Executive Member to the Northern Ireland Fire & Rescue Service",
-      "summary": "The Health Minister, Robbie Butler, has announced the reappointment of a Non-Executive (Lay) Member to the Northern Ireland Fire & Rescue Service (NIFRS).",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/reappointment-non-executive-member-northern-ireland-fire-rescue-service",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"

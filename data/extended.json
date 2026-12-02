@@ -1,38 +1,169 @@
 {
-  "generated_at": "2026-12-02T08:22:01.427041+00:00",
+  "generated_at": "2026-12-02T12:10:57.804909+00:00",
   "weather": {
     "County Down": {
-      "status": "unavailable",
-      "days": [],
-      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-      "source_url": "https://weather.metoffice.gov.uk/"
+      "status": "ok",
+      "days": [
+        {
+          "date": "2026-12-02",
+          "max_c": 7.7,
+          "min_c": 2.2,
+          "rain_pct": 0,
+          "wind_kmh": 14.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-03",
+          "max_c": 7.8,
+          "min_c": 0.3,
+          "rain_pct": 0,
+          "wind_kmh": 13.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-04",
+          "max_c": 11.2,
+          "min_c": 6.6,
+          "rain_pct": 33,
+          "wind_kmh": 22.7,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-05",
+          "max_c": 10.6,
+          "min_c": 5.4,
+          "rain_pct": 84,
+          "wind_kmh": 17.6,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-06",
+          "max_c": 9.7,
+          "min_c": 5.0,
+          "rain_pct": 28,
+          "wind_kmh": 20.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-07",
+          "max_c": 10.7,
+          "min_c": 9.7,
+          "rain_pct": 41,
+          "wind_kmh": 25.2,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-08",
+          "max_c": 11.7,
+          "min_c": 5.3,
+          "rain_pct": 44,
+          "wind_kmh": 21.2,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-09",
+          "max_c": 11.1,
+          "min_c": 7.2,
+          "rain_pct": 27,
+          "wind_kmh": 28.5,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-10",
+          "max_c": 8.1,
+          "min_c": 5.3,
+          "rain_pct": 20,
+          "wind_kmh": 23.6,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-11",
+          "max_c": 11.2,
+          "min_c": 7.0,
+          "rain_pct": 10,
+          "wind_kmh": 16.9,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-12",
+          "max_c": 11.3,
+          "min_c": 6.1,
+          "rain_pct": 17,
+          "wind_kmh": 22.7,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-13",
+          "max_c": 13.5,
+          "min_c": 7.8,
+          "rain_pct": 24,
+          "wind_kmh": 27.6,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-14",
+          "max_c": 7.7,
+          "min_c": 4.7,
+          "rain_pct": 20,
+          "wind_kmh": 17.3,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-15",
+          "max_c": 9.4,
+          "min_c": 3.3,
+          "rain_pct": 22,
+          "wind_kmh": 22.2,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-16",
+          "max_c": 9.5,
+          "min_c": 8.2,
+          "rain_pct": 35,
+          "wind_kmh": 24.1,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-17",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
+        }
+      ],
+      "checked_at": "2026-12-02T12:10:57.804909+00:00",
+      "source": "Open-Meteo composite forecast",
+      "source_url": "https://open-meteo.com/",
+      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
     },
     "London": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-02",
-          "max_c": 13.4,
+          "max_c": 13.2,
           "min_c": 8.8,
-          "rain_pct": 99,
-          "wind_kmh": 19.1,
-          "weather_code": 61
+          "rain_pct": 100,
+          "wind_kmh": 18.4,
+          "weather_code": 63
         },
         {
           "date": "2026-12-03",
-          "max_c": 10.8,
+          "max_c": 11.2,
           "min_c": 8.8,
-          "rain_pct": 61,
-          "wind_kmh": 15.5,
+          "rain_pct": 86,
+          "wind_kmh": 15.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-04",
           "max_c": 11.0,
           "min_c": 9.0,
-          "rain_pct": 0,
-          "wind_kmh": 8.3,
-          "weather_code": 3
+          "rain_pct": 4,
+          "wind_kmh": 9.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-05",
@@ -54,7 +185,7 @@
           "date": "2026-12-07",
           "max_c": 8.0,
           "min_c": 4.2,
-          "rain_pct": 4,
+          "rain_pct": 2,
           "wind_kmh": 9.0,
           "weather_code": 3
         },
@@ -62,7 +193,7 @@
           "date": "2026-12-08",
           "max_c": 9.2,
           "min_c": 3.9,
-          "rain_pct": 21,
+          "rain_pct": 11,
           "wind_kmh": 10.0,
           "weather_code": 3
         },
@@ -70,7 +201,7 @@
           "date": "2026-12-09",
           "max_c": 11.2,
           "min_c": 7.9,
-          "rain_pct": 22,
+          "rain_pct": 20,
           "wind_kmh": 14.4,
           "weather_code": 51
         },
@@ -78,7 +209,7 @@
           "date": "2026-12-10",
           "max_c": 8.4,
           "min_c": 5.9,
-          "rain_pct": 14,
+          "rain_pct": 20,
           "wind_kmh": 17.0,
           "weather_code": 3
         },
@@ -86,7 +217,7 @@
           "date": "2026-12-11",
           "max_c": 7.7,
           "min_c": 3.6,
-          "rain_pct": 10,
+          "rain_pct": 12,
           "wind_kmh": 8.9,
           "weather_code": 3
         },
@@ -94,7 +225,7 @@
           "date": "2026-12-12",
           "max_c": 11.2,
           "min_c": 5.1,
-          "rain_pct": 14,
+          "rain_pct": 8,
           "wind_kmh": 11.3,
           "weather_code": 3
         },
@@ -102,7 +233,7 @@
           "date": "2026-12-13",
           "max_c": 12.4,
           "min_c": 8.5,
-          "rain_pct": 10,
+          "rain_pct": 12,
           "wind_kmh": 11.6,
           "weather_code": 3
         },
@@ -110,7 +241,7 @@
           "date": "2026-12-14",
           "max_c": 11.2,
           "min_c": 5.6,
-          "rain_pct": 9,
+          "rain_pct": 12,
           "wind_kmh": 11.0,
           "weather_code": 3
         },
@@ -118,7 +249,7 @@
           "date": "2026-12-15",
           "max_c": 6.6,
           "min_c": 3.3,
-          "rain_pct": 14,
+          "rain_pct": 25,
           "wind_kmh": 6.7,
           "weather_code": 3
         },
@@ -126,8 +257,8 @@
           "date": "2026-12-16",
           "max_c": 7.7,
           "min_c": 4.7,
-          "rain_pct": null,
-          "wind_kmh": 11.2,
+          "rain_pct": 18,
+          "wind_kmh": 11.5,
           "weather_code": 53
         },
         {
@@ -139,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-02T08:22:01.427041+00:00",
+      "checked_at": "2026-12-02T12:10:57.804909+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -149,37 +280,55 @@
     "stories": {
       "UK": [
         {
-          "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
-          "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-02T08:15:05+00:00"
-        },
-        {
-          "title": "Victims' groups welcome Channel 4 dropping Huw Edwards documentary after backlash",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-02T08:13:24+00:00"
-        },
-        {
-          "title": "Judges to be legally required to dispel rape myths under government plans",
-          "url": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-02T07:13:00+00:00"
-        },
-        {
           "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
           "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-02T06:25:36+00:00"
+          "published_at": "2026-12-02T11:46:08+00:00"
         },
         {
-          "title": "Family criticise NHS Grampian boss over role in maternity scandal 'cover-up'",
-          "url": "https://www.bbc.co.uk/news/articles/c8vg24nyylk2o?at_medium=RSS&at_campaign=rss",
+          "title": "Failure to investigate Digwa gunshots referred to police watchdog",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gj38vq1po?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-02T06:22:27+00:00"
+          "published_at": "2026-12-02T10:58:40+00:00"
+        },
+        {
+          "title": "Open second bank account in case of cyber shutdown, Britons told",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-02T10:56:34+00:00"
+        },
+        {
+          "title": "Former church worker to face murder retrial over death of university lecturer",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg328zy25o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T10:50:46+00:00"
+        },
+        {
+          "title": "Homes flooded and trains cancelled as amber weather warning hits",
+          "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T10:18:33+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Retired pastor loses appeal in abortion buffer zone case",
+          "url": "https://www.bbc.co.uk/news/articles/cm930wjke2l5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-02T11:59:12+00:00"
+        },
+        {
+          "title": "Doctors can't explain how I survived a 60ft fall while working on power lines",
+          "url": "https://www.bbc.co.uk/news/articles/cwg5r1143z4eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-02T10:48:27+00:00"
+        },
+        {
+          "title": "Council votes to apologise over role in setting up Ulster Resistance",
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwxxv6jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-02T10:46:18+00:00"
+        },
         {
           "title": "Public advised to get vaccinated after flu and Covid surge",
           "url": "https://www.bbc.co.uk/news/articles/ckg5rm2rqy63o?at_medium=RSS&at_campaign=rss",
@@ -187,65 +336,53 @@
           "published_at": "2026-12-02T07:15:40+00:00"
         },
         {
-          "title": "Doctors can't explain how I survived a 60ft fall while working on power lines",
-          "url": "https://www.bbc.co.uk/news/articles/cwg5r1143z4eo?at_medium=RSS&at_campaign=rss",
+          "title": "'A long way to go in my recovery' - Allen wins on return",
+          "url": "https://www.bbc.co.uk/sport/snooker/articles/cwj3k808jmldo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-02T00:01:16+00:00"
-        },
-        {
-          "title": "Opposition TDs walk out of Dáil over 'triple lock' debate",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1jglyd2zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-01T23:18:38+00:00"
-        },
-        {
-          "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-          "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-01T22:23:25+00:00"
-        },
-        {
-          "title": "University investigating impact of cyber attack on assignment software",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dg0v82dz3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-01T18:59:49+00:00"
+          "published_at": "2026-12-01T23:48:24+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "HSE Chair to say decision to sack CEO was 'independent'",
-          "url": "https://www.rte.ie/news/politics/2026/1202/1601396-politics-health/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-02T07:05:59+00:00"
-        },
-        {
-          "title": "Supporting Ireland during Brexit 'right thing' - Pelosi - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PbE9JZHZub0oxV3BHc3JOWjlzY3R1b1RIbmdBVnVRYjYzNGY2OFpXTTJ3Xzc3RDZXWkxJOXFqRHBNbWQ4dmJORWlBOTdpSm9vZmV6dUcxal9rbU1YLURxNFZsWEpHQ1lPQ3c?oc=5",
+          "title": "Live: Devane: O'Connor performance concerns grew over summer - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wMngteEgxMlNBdUlVZXhlaFNLSWVwSUk3c1JyMHU3c2NGS292RHlxNEc0NHY1Mm0wLXhISFdNbDVkNG1OYkIxblpMOEtGWmFWaFF4dkRkZXJCVUl2YS1iSWxjYXd2U3BoaU1qdHdXZnhRZTYwR3c?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-02T06:56:11+00:00"
+          "published_at": "2026-12-02T12:04:59+00:00"
         },
         {
-          "title": "Supporting Ireland during Brexit 'right thing' - Pelosi",
-          "url": "https://www.rte.ie/news/us/2026/1202/1601393-nancy-pelosi/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-02T06:54:58+00:00"
+          "title": "HSE Board members before committee over CEO sacking - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzb3pJamx6VnYwd1EwZE81VXdEOFhmM05yYTlCOHZkY2lkakZTRTVSTWRjdVhxRzBUZ2xXZllmcUw2VldVc3RBemNkSXhVNDY3M08yaHVvZl9wNllmTWJmN1YtNWN3RTFpUWpEZkVwTVE2UQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-02T11:13:19+00:00"
         },
         {
-          "title": "Three killed in strike on Bryansk - Russian officials",
-          "url": "https://www.rte.ie/news/world/2026/1202/1601394-three-killed-in-strike-on-bryansk-russia-officials/",
+          "title": "Opposition leader on verge of forming new govt in Israel",
+          "url": "https://www.rte.ie/news/world/2026/1202/1601429-israel-election/",
           "source": "RTÉ News",
-          "published_at": "2026-12-02T06:50:14+00:00"
+          "published_at": "2026-12-02T11:06:56+00:00"
         },
         {
-          "title": "'Important' agreements reached during Kim visit to China",
-          "url": "https://www.rte.ie/news/world/2026/1202/1601392-china-northkorea-meeting/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-02T06:27:34+00:00"
+          "title": "Why was the Huw Edwards documentary pulled by Channel 4? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzg5UWMxbExVc0pkUlFIc1FkM3RQcl9xSXE3eTRnMzhBMENnbGpZSVZwUUw2WWRqYjZoaS0wQXpxRExuYUdXY190WFdIa05vNEFNdGc4eHBHUzlheTRJNUQ0SkZWaERwa3FBaGRmZ2MtX3V0MzVYSEo5eTQ4Q2hXU3cxeGVZR2RUTlJ6QnhQRnJJeGFmYTJLRUdTSjJVTjNNdFN2dW83UQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-02T11:00:31+00:00"
+        },
+        {
+          "title": "Anne O’Connor told HSE board in October time and resources needed to fix ‘longstanding problems’ - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmtlUzhuN09KSVdXOWNidHVKdVV6MjJhaGpTV055R3pnb0VyY09tQU5kdWx5UVU3a3NIbVExT1NELTIxUU10RnBENC11bldDQmlDVXNaWDhjbmRmVjhtQ25kOC1BSDlVMHBCSWZTSEJsUzhwSHBUWFBqRWt1UWtDcUs0bzVqN3lHeUZlMVpMQVQyeUpTbGprVGZQNzlaRmh1aEI0NnV6WGc3UVZpT1NwS0YxcUUxNlJNTjhmSHpEOGw0UDZMZV9YX2pHZ0Z4V0FsVldyZkhQa2Y?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-02T10:50:06+00:00"
         }
       ]
     },
     "priority": {
       "UK": [
+        {
+          "title": "Homes flooded and trains cancelled as amber weather warning hits",
+          "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-02T10:18:33+00:00"
+        },
         {
           "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
           "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
@@ -263,7 +400,7 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Powerful storm hits southern California",
+          "title": "Drivers stranded as powerful storm hits California",
           "url": "https://www.rte.ie/news/2026/1202/1601389-storm-california-climate/",
           "source": "RTÉ News",
           "published_at": "2026-12-02T02:22:40+00:00"
@@ -293,19 +430,19 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 37
+          "count": 28
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 40
+          "count": 39
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 34
+          "count": 36
         },
         {
           "source": "BBC NI Politics",
@@ -370,6 +507,300 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:77000c855e8d4bbaad704cd0",
+          "title": "B0010, BANBRIDGE ROAD, RATHFRILAND - Lane closure, B0010, BANBRIDGE ROAD, RATHFRILAND",
+          "summary": "Location of works Roadworks will operate from 09:30 on Thu 10th Dec 2026 to 16:30 on Thu 10th Dec 2026. Reason: Replace or Inst Boundary Box or S Cock",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1a776c348d9354d649e21391",
+          "title": "U4469, WYNCROFT WAY, BANBRIDGE - Lane closure, U4469, WYNCROFT WAY, BANBRIDGE",
+          "summary": "Roadworks will operate from Tue 12th Jan 2027 to Tue 19th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 11 wyncroft way as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3e2a09da844a7e02f43f25d6",
+          "title": "U1368, MAHON COURT, PORTADOWN - Lane closure, U1368, MAHON COURT, PORTADOWN",
+          "summary": "Roadworks will operate from Thu 7th Jan 2027 to Thu 14th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 37 mahon court as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4e51bd3eb0b28ca27333d288",
+          "title": "U1369, BEECH PARK, PORTADOWN - Lane closure, U1369, BEECH PARK, PORTADOWN",
+          "summary": "Roadworks will operate from Fri 8th Jan 2027 to Fri 15th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 6 beech park as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:5b214e5559b0d732c7c94132",
+          "title": "U7008, MULLACREEVIE PARK, ARMAGH - Lane closure, U7008, MULLACREEVIE PARK, ARMAGH",
+          "summary": "Roadworks will operate from Tue 15th Dec 2026 to Tue 22nd Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 32 mullacreevie park as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:29d053405c637b707646cbac",
+          "title": "B0028, SUMMERISLAND ROAD, ARDRESS - Lane closure, B0028, SUMMERISLAND ROAD, ARDRESS",
+          "summary": "Works Area Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: Accessing a carriageway chamber",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1c259bb4ea49a29271b554fb",
+          "title": "C0199, CLAY ROAD, KEADY - Road closure, C0199, CLAY ROAD, KEADY",
+          "summary": "road closure Roadworks will operate from 08:00 on Fri 1st Jan 2027 to 18:00 on Fri 1st Jan 2027. Reason: BLOCKAGE - FRAME & COVER DAMAGE Diversion in place. Alternative Route Via: Diversion 1: A0029 VICTORIA STREET, A0029 BRIDGE STREET, B0003 DAVIS STREET, B0003 LAKE ROAD, B0003 CASTLEBLAYNEY ROAD, B0032 CASTLEBLAYNEY ROAD, U8582 null, U8583 null",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:21a4c31f1be32623afcd4735",
+          "title": "B0002, HILLSBOROUGH ROAD, DROMORE CO DOWN - Lane closure, B0002, HILLSBOROUGH ROAD, DROMORE CO DOWN",
+          "summary": "location of works Roadworks will operate from 09:30 on Tue 8th Dec 2026 to 16:30 on Tue 8th Dec 2026. Reason: NIW - Replace Lead Pipe",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:0634d8d7e0ad5a68f6bf1821",
+          "title": "C0529, DRUMSURN ROAD, LIMAVADY - Lane closure, C0529, DRUMSURN ROAD, LIMAVADY",
+          "summary": "Drumsurn Road, Limavady Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Mon 4th Jan 2027. Reason: Tree cutting for new fibre installation",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e2ef8f9c9992a5b5f7d89e06",
+          "title": "B0068, BALLYQUIN ROAD, DUNGIVEN - Lane closure, B0068, BALLYQUIN ROAD, DUNGIVEN",
+          "summary": "Work location Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Mon 4th Jan 2027. Reason: Tree cutting works for new fibre installations",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:763f520fdb334619acdf9594",
+          "title": "U3303, LOGUESTOWN ROAD, COLERAINE - Road closure, U3303, LOGUESTOWN ROAD, COLERAINE",
+          "summary": "Roadworks will operate from 09:00 on Thu 3rd Dec 2026 to 17:00 on Thu 3rd Dec 2026. Reason: NIE Tree Cutting Diversion in place. Alternative Route Via: Diversion 1: U3303 LOGUESTOWN ROAD, A0029 ATLANTIC ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:a1930ba56f77f0e8b53249dd",
+          "title": "U1358, CLONAVON AVENUE, PORTADOWN - Lane closure, U1358, CLONAVON AVENUE, PORTADOWN",
+          "summary": "Roadworks will operate from Thu 7th Jan 2027 to Thu 14th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 8 clonavon avenue as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:fcf34a797d46591bd4f3f649",
+          "title": "U1409, DONNELLY GARDENS, LURGAN - Lane closure, U1409, DONNELLY GARDENS, LURGAN",
+          "summary": "Roadworks will operate from Fri 8th Jan 2027 to Fri 15th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 17 donnelly gardens as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:6cd7766ebe50f5aa26f6f8a8",
+          "title": "U1222, OAKTREE MANOR, WARINGSTOWN - Lane closure, U1222, OAKTREE MANOR, WARINGSTOWN",
+          "summary": "Roadworks will operate from Thu 7th Jan 2027 to Thu 14th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 20 cambrai heights as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:011e72e300724d0915359e53",
+          "title": "U1391, DEANS GRANGE, CRAIGAVON - Lane closure, U1391, DEANS GRANGE, CRAIGAVON",
+          "summary": "Roadworks will operate from Wed 6th Jan 2027 to Wed 13th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 26 deans grange as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:2bfee21750dbd498df401bce",
+          "title": "U1403, COLLINGWOOD AVENUE, LURGAN - Lane closure, U1403, TANDRAGEE ROAD, LURGAN",
+          "summary": "Roadworks will operate from 09:30 on Mon 7th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: DFI Roads - Urgent Drainage Repairs",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:f51d3cb942fc522621f6eb84",
+          "title": "B0106, BUSH ROAD, COALISLAND - Lane closure, B0106, BUSH ROAD, COALISLAND",
+          "summary": "Roadworks will operate from Thu 3rd Dec 2026 to Fri 4th Dec 2026. Continuously from first day / last day on following times:- TRAFFIC TO BE MANUALLY CONTROLLED AT BUSY TIMES TO PREVENT A BACK UP OF TRAFFIC ONTO A45 COALISLAND ROAD Reason: Installation of new gas mains",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:5e036902f0ad7359d7051599",
+          "title": "U1370, BALLYHANNON ROAD, PORTADOWN - Road closure, U1370, BALLYHANNON ROAD, PORTADOWN",
+          "summary": "Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: NIE Overhead Line Work & Tree Cutting Diversion in place. Alternative Route Via: Diversion 1: U1370 BALLYHANNON GROVE, U1370 BALLYHANNON LANE, B0002 DRUMNACANVY ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:07af0df6021cbdd3d095c65c",
+          "title": "U0815, DERAMORE AVENUE, BELFAST - Road closure, U0815, DERAMORE AVENUE, BELFAST",
+          "summary": "Location of works Roadworks will operate from 08:00 on Tue 22nd Dec 2026 to 18:00 on Tue 22nd Dec 2026. Reason: NIW - Replace Lead Pipe Diversion in place. Alternative Route Via: Diversion 1: U0815 DERAMORE AVENUE, A0024 ORMEAU ROAD, U0815 HAYWOOD AVENUE",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ac08b1549b9c5728746b65e1",
+          "title": "U0815, DERAMORE AVENUE, BELFAST - Lane closure, U0815, DERAMORE AVENUE, BELFAST",
+          "summary": "91 Deramore Avenue Roadworks will operate from 08:00 on Fri 8th Jan 2027 to 18:00 on Fri 8th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:992b1821ee2c0ef5f01dd34c",
+          "title": "B0106, TREWMOUNT ROAD, KILLYMAN - Road closure, B0106, TREWMOUNT ROAD, KILLYMAN",
+          "summary": "Roadworks will operate from 09:30 on Thu 3rd Dec 2026 to 16:30 on Fri 11th Dec 2026. Reason: Required to carry out carriageway resurfacing works Diversion in place. Alternative Route Via: Diversion 1: A0029 THE SQUARE, A0029 DUNGANNON STREET, B0106 TREWMOUNT ROAD, B0106 KILLYMAN STREET, U7752 THE SQUARE, A0029 DUNGANNON ROAD, B0034 KILLYMAN ROAD, B0517 FAR CIRCULAR ROAD, A0029 MOY ROAD, A0029 DRUM",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:99e471b84ba9b99324f4327a",
+          "title": "U0814, MCCLURE STREET, BELFAST - Lane closure, U0814, MCCLURE STREET, BELFAST",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Mon 7th Dec 2026 to 16:30 on Mon 7th Dec 2026. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:bcc74f95595edcc41260474b",
+          "title": "A0020, NEWTOWNARDS ROAD, BELFAST - Lane closure, A0020, NEWTOWNARDS ROAD, BELFAST",
+          "summary": "149 Newtownards road Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Thu 7th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ca5ac6b1052194cfae0f332e",
+          "title": "A0023, BALLYGOWAN ROAD, BELFAST - Lane closure, A0023, BALLYGOWAN ROAD, BELFAST",
+          "summary": "45 Ballygowan Road Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Thu 7th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:f48483e4f01f506293015870",
+          "title": "U4341, MILLVALE ROAD, ANNACLONE - Road closure, U4341, MILLVALE ROAD, ANNACLONE",
+          "summary": "Location of works Roadworks will operate from 09:30 on Thu 10th Dec 2026 to 16:30 on Thu 10th Dec 2026. Reason: NIW - Full Service Water Connx Diversion in place. Alternative Route Via: Diversion 1: B0010 MONTEITH ROAD, C0375 MILLVALE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d4786c245585fc392b3042cc",
+          "title": "A0001, LISBURN ROAD, BELFAST - Lane closure, A0001, LISBURN ROAD, BELFAST",
+          "summary": "Location of works Roadworks will operate as follows:- Sunday 07:00 - 12:00 Reason: Replace Manhole Cover and Frame",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:45b3e404e56f4baf6a2a27ff",
+          "title": "A2002, BALLYKELLY ROAD, LIMAVADY - Lane closure, A2002, BALLYKELLY ROAD, LIMAVADY",
+          "summary": "Roadworks will operate from 09:30 on Mon 7th Dec 2026 to 16:30 on Fri 11th Dec 2026. Reason: BT Openreach Cabling Works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:43ef40bcedd95d1b3cc86536",
+          "title": "B0192, DRUMRANE ROAD, LARGY - Lane closure, B0192, DRUMRANE ROAD, LARGY",
+          "summary": "B0192, DRUMRANE ROAD, LIMAVADY Roadworks will operate from 09:30 on Tue 8th Dec 2026 to 16:30 on Wed 9th Dec 2026. Reason: Splicing & Testing at 2 joints on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:04b8c8530ee1c959015c50db",
+          "title": "U2062, DAMHEAD ROAD, MOIRA - Road closure, U2062, DAMHEAD ROAD, MOIRA",
+          "summary": "DAMHEAD ROAD, MOIRA Roadworks will operate from 08:00 on Fri 18th Dec 2026 to 18:00 on Fri 18th Dec 2026. Reason: renewal of NIE cable and NIE poles Diversion in place. Alternative Route Via: Diversion 1: A0003 LISBURN ROAD, C0008 MEADOW ROAD, U0060 HALFPENNY GATE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:35a3b05fce9929a1eb8a5929",
+          "title": "U1016, PORTMORE ROAD, BALLINDERRY - Road closure, U1016, PORTMORE ROAD, BALLINDERRY",
+          "summary": "PORTMORE ROAD, BALLINDERRY Roadworks will operate from 08:00 on Fri 18th Dec 2026 to 18:00 on Fri 18th Dec 2026. Reason: renewal of NIE cable and NIE poles Diversion in place. Alternative Route Via: Diversion 1: U2016 DORNANS ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:0a7436ba82d54d1c0926b8e0",
+          "title": "U0400, BOG ROAD, LISBURN - Road closure, U0400, BOG ROAD, LISBURN",
+          "summary": "Road Closure Roadworks will operate from 08:00 on Tue 22nd Dec 2026 to 18:00 on Tue 22nd Dec 2026. Reason: Leak on comm at box Diversion in place. Alternative Route Via: Diversion 1: U0400 BOG ROAD, U0071 GRAVELHILL ROAD, U0059 LURGANURE ROAD, A0003 MOIRA ROAD, C0006 HALFTOWN ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:44f6b7ddb927379209b8bccd",
+          "title": "U0516, LAURELGROVE PARK, BELFAST - Lane closure, U0516, LAURELGROVE PARK, BELFAST",
+          "summary": "5 Laurelgrove Park Roadworks will operate from 08:00 on Fri 8th Jan 2027 to 18:00 on Fri 8th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ef736ca2c4b9216edf177baa",
+          "title": "U0527, ROYAL LODGE AVENUE, BELFAST - Lane closure, U0527, ROYAL LODGE AVENUE, BELFAST",
+          "summary": "42 Royal Lodge Avenue Roadworks will operate from 08:00 on Fri 8th Jan 2027 to 18:00 on Fri 8th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:37aff61ddcfffc4f4824cbf7",
+          "title": "U7015, MAGHERALAVE PARK EAST, LISBURN - Lane closure, U7015, MAGHERALAVE PARK EAST, LISBURN",
+          "summary": "20 Magheralave Park East Roadworks will operate from 08:00 on Fri 8th Jan 2027 to 18:00 on Fri 8th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:5641be8cc90d32c82f40b7a5",
+          "title": "U0103, DROMARA ROAD, LISBURN - Lane closure, U0103, DROMARA ROAD, LISBURN",
+          "summary": "U0103 DROMARA RD Roadworks will operate from 09:30 on Wed 2nd Dec 2026 to 16:30 on Fri 4th Dec 2026. Reason: POLE AND CABLE WORKS TO BE CARRIED OUT",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ad4f5abc31d47e6bb0bb2ca1",
+          "title": "U7024, HILDEN COURT, LISBURN - Lane closure, U7024, HILDEN COURT, LISBURN",
+          "summary": "83 Hilden Court Roadworks will operate from 08:00 on Fri 8th Jan 2027 to 18:00 on Fri 8th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:2e7ae0d467b83b016cc0558f",
+          "title": "U7000, BLARIS PARK, LISBURN - Lane closure, U7000, BLARIS PARK, LISBURN",
+          "summary": "6 Blaris Park Roadworks will operate from 08:00 on Fri 8th Jan 2027 to 18:00 on Fri 8th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4de80cf448600f0e32bd5e86",
+          "title": "U0848, RIDGEWAY STREET, BELFAST - Road closure, U0848, RIDGEWAY STREET, BELFAST",
+          "summary": "Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Wed 13th Jan 2027. Reason: NI Water Desilting works Diversion in place. Alternative Route Via: Diversion 1: U0301 STRANMILLIS ROAD, U0301 STRANMILLIS EMBANKMENT",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9d231a772e5116c80bf57726",
+          "title": "B0128, REHAGHY ROAD, AUGHNACLOY - Lane closure, B0128, REHAGHY ROAD, AUGHNACLOY",
+          "summary": "Roadworks will operate from 09:30 on Fri 18th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: BT Openreach New Connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:29211b7b18cbadd6dc5a1d1e",
+          "title": "U0060, HALFPENNY GATE ROAD, MOIRA - Road closure, U0060, HALFPENNY GATE ROAD, MOIRA",
+          "summary": "road closure Roadworks will operate from 08:00 on Fri 18th Dec 2026 to 18:00 on Fri 18th Dec 2026. Reason: NIE CIVILS AND CABLING WORKS Diversion in place. Alternative Route Via: Diversion 1: U0060 INNISLOUGHLIN ROAD, C0008 HILLSBOROUGH ROAD, C0008 MEADOW ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:abae10b5a1c47cd6cfae6f3b",
+          "title": "U0053, RIVERDALE ROAD, BALLINDERRY - Road closure, U0053, RIVERDALE ROAD, BALLINDERRY",
+          "summary": "road closure Roadworks will operate from 08:00 on Fri 18th Dec 2026 to 18:00 on Fri 18th Dec 2026. Reason: NIE CIVILS AND CABLING WORKS Diversion in place. Alternative Route Via: Diversion 1: B0012 CRUMLIN ROAD, C0012 STATION ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1b8e48545eef12a67c67ed1f",
+          "title": "U0408, ST. JAMES ROAD, LISBURN - Road closure, U0408, ST. JAMES ROAD, LISBURN",
+          "summary": "location of works Roadworks will operate from 08:00 on Tue 22nd Dec 2026 to 18:00 on Tue 22nd Dec 2026. Reason: NIW - Replace boundary box Diversion in place. Alternative Route Via: Diversion 1: U0408 ST. JAMES ROAD, U0408 St. James Park, C0363 MOIRA ROAD, U0410 AGHNATRISK ROAD, U0411 KESH ROAD, U0409 COCKHILL ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ab6ee65c44e66cef43d2e6b8",
+          "title": "U0023, BALLYCOLIN ROAD, DUNMURRY - Road closure, U0023, BALLYCOLIN ROAD, DUNMURRY",
+          "summary": "Location of works Roadworks will operate from 08:00 on Mon 21st Dec 2026 to 18:00 on Mon 21st Dec 2026. Reason: NIW works Diversion in place. Alternative Route Via: Diversion 1: B0038 HANNAHSTOWN ROAD, U0035 RUSHEYHILL ROAD, U0023 FLOWBOG ROAD, U0023 BALLYCOLIN ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:427bd11f8f0b2aa58cb91d50",
+          "title": "U0023, BALLYCOLIN ROAD, LISBURN - Road closure, U0023, BALLYCOLIN ROAD, LISBURN",
+          "summary": "location of works Roadworks will operate from 08:00 on Mon 21st Dec 2026 to 18:00 on Mon 21st Dec 2026. Reason: NIW works Diversion in place. Alternative Route Via: Diversion 1: U0035 RUSHEYHILL ROAD, B0038 HANNAHSTOWN ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e6076d0f36c4a9297cf62a64",
+          "title": "U0154, GLEN ROAD, LISBURN - Road closure, U0154, GLEN ROAD, LISBURN",
+          "summary": "Location of works Roadworks will operate from 08:00 on Mon 21st Dec 2026 to 18:00 on Mon 21st Dec 2026. Reason: NIW - Rebuild SV AV FH Chamber Diversion in place. Alternative Route Via: Diversion 1: B0023 HILLHALL ROAD, C0298 DRUMBO ROAD, C0298 TULLYARD ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:0db6f9ce67a3322dafd2f860",
+          "title": "M0002, M2 FORTWILLIAM RBT ON-SLIP ROAD (SOUTH BOUND), BELFAST - Road closure, M0002, M2 FORTWILLIAM RBT ON-SLIP ROAD (SOUTH BOUND), BELFAST",
+          "summary": "Jct 1 onslip Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: U0619 DARGAN ROAD, U0603 FORTWILLIAM OFFSLIP, A0002 SHORE ROAD, A0002 YORK ROAD, A0002 YORK STREET, A0002 DOCK STREET, A0002 NELSON STREET",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e017e79de105f85e79594689",
+          "title": "M0002, M2 MOTORWAY (SOUTH BOUND), BELFAST - Lane closure with Diversionary Measures, M0002, M2 MOTORWAY (SOUTH BOUND), BELFAST",
+          "summary": "M2 Southbound L1,2,3 Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: M0003 M3 MOTORWAY (SOUTH BOUND), M0003 M3, M0003 M3 MOTORWAY (EAST BOUND), M0003 M3 MIDDLEPATH STREET OFF-SLIP ROAD (EAST BOUND), U0824 SYDENHAM ROAD ACCESS ROAD, UNASSIGNED SYDENHAM ROAD, U0824 SYDENHAM",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:7add4778020ad7aa7406bdab",
+          "title": "C0296, CHURCH ROAD, LISBURN - Road closure, C0296, CHURCH ROAD, LISBURN",
+          "summary": "Location of works Roadworks will operate from 08:00 on Fri 18th Dec 2026 to 18:00 on Fri 18th Dec 2026. Reason: NIW - Replace or Relevel (SV AV FH) Boxes Diversion in place. Alternative Route Via: Diversion 1: C0296 CHURCH ROAD, C0296 DRENNAN ROAD, A0049 OLD BALLYNAHINCH ROAD, A0049 MAGHERAKNOCK ROAD, C0295 CREEVYTENANT ROAD, A0024 CARRYDUFF ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:723e5ff3a3d747b96365e7d5",
+          "title": "B0506, RAVENHILL ROAD, BELFAST - Road closure, B0506, RAVENHILL ROAD, BELFAST",
+          "summary": "Location of works Roadworks will operate as follows:- 07:00 - 12:00 Reason: NIW - Replace Lead Pipe Diversion in place. Alternative Route Via: Diversion 1: B0506 RAVENHILL ROAD, A0024 ORMEAU ROAD, C0701 ROSETTA PARK, C0701 KNOCKBREDA ROAD, C0701 MOUNT MERRION AVENUE, C0704 CREGAGH ROAD, U0820 HILLSBOROUGH DRIVE, C0704 WOODSTOCK ROAD, C0704 WOODSTOCK LINK, A0020 ALBERTBRIDGE ROAD, A0020 null Divers",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:cf75375eedcc24db71c1fb06",
           "title": "U3105, HIGH STREET, CARRICKFERGUS - Lane closure, U3105, HIGH STREET, CARRICKFERGUS",
@@ -8800,13 +9231,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-02T08:22:01.427041+00:00",
+      "checked_at": "2026-12-02T12:10:57.804909+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-02T08:22:01.427041+00:00",
+      "checked_at": "2026-12-02T12:10:57.804909+00:00",
       "items": []
     }
   }
