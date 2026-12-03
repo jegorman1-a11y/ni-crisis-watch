@@ -1,279 +1,17 @@
 {
-  "generated_at": "2026-12-03T02:14:18.215528+00:00",
+  "generated_at": "2026-12-03T06:19:47.186589+00:00",
   "weather": {
     "County Down": {
-      "status": "ok",
-      "days": [
-        {
-          "date": "2026-12-03",
-          "max_c": 7.9,
-          "min_c": 0.1,
-          "rain_pct": 0,
-          "wind_kmh": 10.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-04",
-          "max_c": 11.3,
-          "min_c": 5.9,
-          "rain_pct": 49,
-          "wind_kmh": 20.9,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-05",
-          "max_c": 11.3,
-          "min_c": 6.2,
-          "rain_pct": 67,
-          "wind_kmh": 23.0,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-06",
-          "max_c": 10.4,
-          "min_c": 5.6,
-          "rain_pct": 35,
-          "wind_kmh": 22.3,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-07",
-          "max_c": 11.0,
-          "min_c": 10.0,
-          "rain_pct": 52,
-          "wind_kmh": 25.2,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-08",
-          "max_c": 10.6,
-          "min_c": 5.9,
-          "rain_pct": 53,
-          "wind_kmh": 23.0,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-09",
-          "max_c": 8.7,
-          "min_c": 4.9,
-          "rain_pct": 27,
-          "wind_kmh": 23.8,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-10",
-          "max_c": 8.5,
-          "min_c": 5.5,
-          "rain_pct": 17,
-          "wind_kmh": 10.6,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-11",
-          "max_c": 9.0,
-          "min_c": 5.0,
-          "rain_pct": 14,
-          "wind_kmh": 12.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-12",
-          "max_c": 8.9,
-          "min_c": 6.7,
-          "rain_pct": 6,
-          "wind_kmh": 20.4,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-13",
-          "max_c": 8.8,
-          "min_c": 6.2,
-          "rain_pct": 23,
-          "wind_kmh": 32.0,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-14",
-          "max_c": 8.4,
-          "min_c": 5.2,
-          "rain_pct": 24,
-          "wind_kmh": 30.6,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-15",
-          "max_c": 8.7,
-          "min_c": 3.8,
-          "rain_pct": 33,
-          "wind_kmh": 30.4,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-16",
-          "max_c": 10.2,
-          "min_c": 3.1,
-          "rain_pct": 24,
-          "wind_kmh": 30.2,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-17",
-          "max_c": null,
-          "min_c": null,
-          "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
-        },
-        {
-          "date": "2026-12-18",
-          "max_c": null,
-          "min_c": null,
-          "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
-        }
-      ],
-      "checked_at": "2026-12-03T02:14:18.215528+00:00",
-      "source": "Open-Meteo composite forecast",
-      "source_url": "https://open-meteo.com/",
-      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
+      "status": "unavailable",
+      "days": [],
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "source_url": "https://weather.metoffice.gov.uk/"
     },
     "London": {
-      "status": "ok",
-      "days": [
-        {
-          "date": "2026-12-03",
-          "max_c": 11.3,
-          "min_c": 8.8,
-          "rain_pct": 90,
-          "wind_kmh": 17.6,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-04",
-          "max_c": 11.5,
-          "min_c": 10.1,
-          "rain_pct": 2,
-          "wind_kmh": 9.7,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-05",
-          "max_c": 10.7,
-          "min_c": 7.6,
-          "rain_pct": 2,
-          "wind_kmh": 7.2,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-06",
-          "max_c": 10.3,
-          "min_c": 7.6,
-          "rain_pct": 10,
-          "wind_kmh": 11.2,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-07",
-          "max_c": 7.6,
-          "min_c": 4.7,
-          "rain_pct": 2,
-          "wind_kmh": 7.6,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-08",
-          "max_c": 10.0,
-          "min_c": 5.3,
-          "rain_pct": 23,
-          "wind_kmh": 14.0,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-09",
-          "max_c": 10.0,
-          "min_c": 4.6,
-          "rain_pct": 25,
-          "wind_kmh": 13.0,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-10",
-          "max_c": 5.9,
-          "min_c": 2.1,
-          "rain_pct": 14,
-          "wind_kmh": 4.7,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-11",
-          "max_c": 6.0,
-          "min_c": 2.1,
-          "rain_pct": 6,
-          "wind_kmh": 5.7,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-12",
-          "max_c": 6.6,
-          "min_c": 1.8,
-          "rain_pct": 6,
-          "wind_kmh": 6.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-13",
-          "max_c": 7.1,
-          "min_c": 1.2,
-          "rain_pct": 16,
-          "wind_kmh": 10.2,
-          "weather_code": 45
-        },
-        {
-          "date": "2026-12-14",
-          "max_c": 6.3,
-          "min_c": -0.1,
-          "rain_pct": 18,
-          "wind_kmh": 11.4,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-15",
-          "max_c": 9.2,
-          "min_c": 4.8,
-          "rain_pct": 20,
-          "wind_kmh": 18.8,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-16",
-          "max_c": 8.2,
-          "min_c": 4.2,
-          "rain_pct": 12,
-          "wind_kmh": 16.1,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-17",
-          "max_c": null,
-          "min_c": null,
-          "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
-        },
-        {
-          "date": "2026-12-18",
-          "max_c": null,
-          "min_c": null,
-          "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
-        }
-      ],
-      "checked_at": "2026-12-03T02:14:18.215528+00:00",
-      "source": "Open-Meteo composite forecast",
-      "source_url": "https://open-meteo.com/",
-      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
+      "status": "unavailable",
+      "days": [],
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "source_url": "https://weather.metoffice.gov.uk/"
     }
   },
   "news": {
@@ -298,16 +36,16 @@
           "published_at": "2026-12-03T00:52:38+00:00"
         },
         {
-          "title": "Five things that could shape this year's Scottish Budget",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss",
+          "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-02T22:46:39+00:00"
+          "published_at": "2026-12-03T00:01:15+00:00"
         },
         {
-          "title": "Decision on Rosebank oil field likely to be pushed into next year",
-          "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+          "title": "'I'm on a low income. This economy's like a bin fire'",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-02T22:37:03+00:00"
+          "published_at": "2026-12-02T22:48:25+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,34 +82,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Russian strikes on Ukraine kill 24, German embassy hit",
-          "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-03T01:28:01+00:00"
-        },
-        {
-          "title": "Congress resolution on US role in UI to be tabled - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MWlVDX043Z0dNQS15MFBQMFNCWUlZa1JvcXh0TzlKS0JaWG9xRUhrS1hDdEoySWR3QXBEbGRTRWZyc1FqTlltMDV4UmpPSkdsakhGR2FKZ2JvTGZzNXktSmJJc0RMYXhPeHpyRA?oc=5",
+          "title": "Finn McRedmond: Paul McGuinness lent Ireland a confidence it otherwise lacked - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeWhRblUyYjg3bXdfLS1TdHM0VmVBeDJrU0Z4Z09YU21DVnhyVTkzcjZtUHc5YnQ0bUNjUk5aNDdscHR4YWlYOUpzTldIUnZUWmFDbm1MMDB5SDNOUXNOWk9paGI0RzNHWTNsYVVuQnVKY05yOUJHRWtnVzVZeGRMYV9BVE5jcTNOWV8zX19XZ0lxSjZPc0ZYWTJKenFVUEdYZThTS2NhekFOR09MeGlZa3hxaGdrQ0x5SVEwWWxzaGY?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-03T00:02:37+00:00"
+          "published_at": "2026-12-03T06:02:42+00:00"
         },
         {
-          "title": "Call for stronger response to help vulnerable children",
-          "url": "https://www.rte.ie/news/2026/1203/1601494-oco-report/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-03T00:02:01+00:00"
+          "title": "John Gibbons: If we want to break free of fossil fuels, we need to stop objecting to solar farms - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM3lFdGd0VFhDS3lzbUctR1pJM0tSVXJxOGY1cWR3ZEpMbnhSc25pbFFWODBRbjk4TGZpbmliNXNHeVFMTUEwQzV0VVlEWjhkdzVWdkViWS1CUTZycFE1MDAzWEZaR2V6Tl9RM3VSeUVHVktZdzdHLWdtam5nUlYwWjYwcGtScTRvSXpZOHljSkhBZVBwT2hVTkpSRHMySEdpSjVwMW1JZElVUnZDTm5SdlNSQ3pUZEtRWGxyZTM5UnFVbTZMVnE4UDdTUUcyUWJGeFRKYjhLdnY?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T06:02:18+00:00"
         },
         {
-          "title": "CCPC stops sale of 40,000 unsafe squishies in Ireland",
-          "url": "https://www.rte.ie/news/ireland/2026/1203/1601498-squishy-toys/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-03T00:01:00+00:00"
+          "title": "Women being gaslit by the Government, the EU and business on gender pay gap - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXhaRGdSU0dUdi1MbnR2WHFxOFpkRUc4N0dQOG9HV1BzUThXelRON2FiLU85R2paUkRsMVZ3eVl6TFR6SnFpWjBWUUJSMDAzeG9JWkVYenlYZy1rcURvQUdIMGxvY2VxLU1uSGU1ckkxdzZVTWZVOHlsNHhwNFBEV1BCMGw3RjZNXzFpV0FtOUw3eGZlNk1KRWhUY2lRUVlhZGhtUHd5aFVYRUx1NW00Z0hoVW1wUnBmbnpudkJiMnpMa0xweHc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T06:01:48+00:00"
         },
         {
-          "title": "Congress resolution on US role in UI to be tabled",
-          "url": "https://www.rte.ie/news/2026/1203/1601497-us-united-ireland/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-03T00:01:00+00:00"
+          "title": "Can global warming be reversed after an inevitable 1.5-degree overshoot? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYkFGejAxalI0X2FPY2tqMkZXQXp4eTVINlcwcG9EU2U5bk1GWm96Rmk1N0Nnb0FDLWVQQzV0S3FtMXRrWVRDcnNxUWs5Y1NhVjV2am1hZmpGNXNkUnVNQUVDVXVKVFZTY0ZxVnd5Z2s2bGZTSGdKb2VTZmZmYUlFZVpaUGdzOGFvWjdVdndxOG9ySk1aNWctUTlmbnRzRXVzZUZGbmlleGV0STIwOXdTTjNZNDZVMF9YT2dEUEdDdkJtU0pvbzNlT0Yzai1PVXh0eFE?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T06:01:08+00:00"
+        },
+        {
+          "title": "Debating the triple lock - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRW5LX25UQlZrNGpYZzd6MkdCY2hJV2YwSXNRandMY09mWTJUeGlKZU9OcGFUaWxIbklyRGVScUVPSkZVb1ZlUzZnWHk4RVFKWlJZcTZKZ1BZNW9uRXBRVUpVemxSdERMemNXTFRIQVN3WXJyZVNmQmd5NXk2NW9wX1NlcUVnUQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T06:01:08+00:00"
         }
       ]
     },
@@ -418,7 +156,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 34
+          "count": 35
         },
         {
           "source": "BBC Politics",
@@ -5788,12 +5526,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:e32abcd17cf709e4ebed8597",
-          "title": "M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK - Lane closure, M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK",
-          "summary": "M2 NB J5-J6 Lane 2 Roadworks will operate from 23:00 on Wed 2nd Dec 2026 to 06:00 on Thu 3rd Dec 2026. Reason: DBFO1 Routine Maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:75f252869b758b7e9c324af6",
           "title": "U8024, BROADWAY, BANGOR - Lane closure, U8024, BROADWAY, BANGOR",
           "summary": "Roadworks will operate from 09:30 on Fri 4th Dec 2026 to 16:30 on Fri 4th Dec 2026. Reason: NIE short duration just to cut wires across the road.",
@@ -9063,13 +8795,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-03T02:14:18.215528+00:00",
+      "checked_at": "2026-12-03T06:19:47.186589+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-03T02:14:18.215528+00:00",
+      "checked_at": "2026-12-03T06:19:47.186589+00:00",
       "items": []
     }
   }
