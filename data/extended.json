@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T19:54:37.684935+00:00",
+  "generated_at": "2026-12-03T21:53:16.963347+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-03",
-          "max_c": 8.7,
+          "max_c": 8.6,
           "min_c": -0.8,
           "rain_pct": 0,
           "wind_kmh": 10.4,
@@ -14,58 +14,58 @@
         },
         {
           "date": "2026-12-04",
-          "max_c": 11.3,
-          "min_c": 5.7,
+          "max_c": 11.2,
+          "min_c": 6.2,
           "rain_pct": 57,
-          "wind_kmh": 19.8,
+          "wind_kmh": 20.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
           "max_c": 11.2,
-          "min_c": 6.8,
+          "min_c": 6.1,
           "rain_pct": 76,
-          "wind_kmh": 21.6,
-          "weather_code": 53
+          "wind_kmh": 22.3,
+          "weather_code": 61
         },
         {
           "date": "2026-12-06",
-          "max_c": 10.5,
-          "min_c": 7.3,
+          "max_c": 10.1,
+          "min_c": 6.0,
           "rain_pct": 28,
-          "wind_kmh": 18.4,
+          "wind_kmh": 20.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-07",
-          "max_c": 9.8,
-          "min_c": 8.7,
+          "max_c": 10.1,
+          "min_c": 8.5,
           "rain_pct": 21,
-          "wind_kmh": 17.6,
-          "weather_code": 51
+          "wind_kmh": 18.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-08",
           "max_c": 11.2,
-          "min_c": 9.4,
+          "min_c": 8.5,
           "rain_pct": 28,
-          "wind_kmh": 21.2,
-          "weather_code": 3
+          "wind_kmh": 14.8,
+          "weather_code": 51
         },
         {
           "date": "2026-12-09",
-          "max_c": 11.7,
-          "min_c": 7.1,
+          "max_c": 12.0,
+          "min_c": 9.7,
           "rain_pct": 27,
-          "wind_kmh": 19.1,
-          "weather_code": 3
+          "wind_kmh": 15.5,
+          "weather_code": 53
         },
         {
           "date": "2026-12-10",
-          "max_c": 10.2,
+          "max_c": 10.7,
           "min_c": 6.8,
           "rain_pct": 27,
-          "wind_kmh": 23.0,
+          "wind_kmh": 20.5,
           "weather_code": 51
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-03T19:54:37.684935+00:00",
+      "checked_at": "2026-12-03T21:53:16.963347+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-03",
-          "max_c": 10.9,
+          "max_c": 11.0,
           "min_c": 8.6,
           "rain_pct": 93,
           "wind_kmh": 17.6,
@@ -151,58 +151,58 @@
         },
         {
           "date": "2026-12-04",
-          "max_c": 11.8,
-          "min_c": 10.0,
+          "max_c": 11.1,
+          "min_c": 10.1,
           "rain_pct": 4,
-          "wind_kmh": 8.3,
+          "wind_kmh": 7.9,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
-          "max_c": 11.4,
-          "min_c": 7.4,
+          "max_c": 11.3,
+          "min_c": 6.5,
           "rain_pct": 5,
-          "wind_kmh": 7.6,
+          "wind_kmh": 6.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
-          "max_c": 8.5,
-          "min_c": 6.7,
+          "max_c": 9.3,
+          "min_c": 6.5,
           "rain_pct": 13,
-          "wind_kmh": 8.6,
+          "wind_kmh": 6.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-07",
-          "max_c": 7.3,
-          "min_c": 4.3,
+          "max_c": 8.3,
+          "min_c": 7.3,
           "rain_pct": 2,
-          "wind_kmh": 8.6,
-          "weather_code": 3
+          "wind_kmh": 5.4,
+          "weather_code": 45
         },
         {
           "date": "2026-12-08",
-          "max_c": 10.4,
-          "min_c": 5.5,
+          "max_c": 8.4,
+          "min_c": 7.2,
           "rain_pct": 10,
-          "wind_kmh": 14.8,
+          "wind_kmh": 11.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "max_c": 10.1,
-          "min_c": 8.3,
+          "max_c": 9.4,
+          "min_c": 8.1,
           "rain_pct": 28,
-          "wind_kmh": 14.0,
-          "weather_code": 3
+          "wind_kmh": 13.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-10",
           "max_c": 9.7,
-          "min_c": 6.5,
+          "min_c": 7.4,
           "rain_pct": 25,
-          "wind_kmh": 7.6,
+          "wind_kmh": 10.8,
           "weather_code": 51
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-03T19:54:37.684935+00:00",
+      "checked_at": "2026-12-03T21:53:16.963347+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,42 +280,48 @@
     "stories": {
       "UK": [
         {
-          "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-03T19:01:39+00:00"
-        },
-        {
-          "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
-          "url": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-03T18:44:02+00:00"
-        },
-        {
-          "title": "Director general of No 10 North to leave role",
-          "url": "https://www.bbc.co.uk/news/articles/ckd71z8xzewpo?at_medium=RSS&at_campaign=rss",
+          "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
-          "published_at": "2026-12-03T18:33:51+00:00"
+          "published_at": "2026-12-03T21:36:51+00:00"
         },
         {
           "title": "King Charles and Idris Elba to appear as double act for charity film",
           "url": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-03T18:07:55+00:00"
+          "published_at": "2026-12-03T21:36:06+00:00"
         },
         {
           "title": "Licence fee decision will be made with cost of living in mind, PM says",
           "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-03T21:29:18+00:00"
+        },
+        {
+          "title": "Government backs 'next generation' nuclear plans",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
-          "published_at": "2026-12-03T17:51:43+00:00"
+          "published_at": "2026-12-03T20:30:18+00:00"
+        },
+        {
+          "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-03T19:01:39+00:00"
         }
       ],
       "Northern Ireland": [
         {
+          "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-03T21:36:51+00:00"
+        },
+        {
           "title": "People out of their homes in Derry security alert",
           "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-03T19:34:13+00:00"
+          "published_at": "2026-12-03T20:54:36+00:00"
         },
         {
           "title": "Jury in Chloe Mitchell murder trial hears how accused reacted to her body being found",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cvp8602n58rgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-03T18:05:26+00:00"
-        },
-        {
-          "title": "Failures around baby's birth contributed to death, inquest finds",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkgr05r6r2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-03T17:40:48+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Health-related omnishambles a wonderful example of managerial class at its finest - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTN6dGU5UFJxMkVKS0VPZXpZaXZLVFdxY2pEc051VEFCMjNHRDVySkxMcjk2Mk1ZWmZqRWxaaUsyZWxwVEFqMUxTVHNsRF95WXJSeUVmWkpjcTFqRTRqSy1hU19IUXg0UmtpSGdfZGZnT0pPcGVDc2tab2FJand1UTViVWJFbnZJdzk1MU9tTGc0MDhzck85RFVQbEJBc0NRWHpIaVYzd1NYUjJXd0tMWFh5RTJYUWJKV2o3OGk2RWx4Qko5R3pqYg?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T21:01:37+00:00"
+        },
+        {
+          "title": "Proposed changes to give ESB powers to manage storm risks",
+          "url": "https://www.rte.ie/news/ireland/2026/1203/1601646-esb-storm-powers/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-03T20:53:51+00:00"
+        },
+        {
+          "title": "O’Dea confirms he will support Government’s plan to overhaul triple lock - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmdrYnVUUUlLclBlR1hiR2MwZzRMR2lUR3EzVlAyTXUza1NlQm5oYi00RjNXLU9wVURwWDltR29nWnJESkh4ZFhUWG5wb3ZRRlNFN2hEeHctSkVwTWpNaTZJS2k5a01zN0ZET2xWRGpHV2FiZjJCMHZWVDI5OUZLX292RThLWUp0anZCX0d2TG9NZVY1QWZ5c3Ewak13WHl3YWt3WjFwMWJ3QUx1dDhTZThpZ2FzblhWWlE?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T20:04:58+00:00"
+        },
+        {
+          "title": "Minister for Health ‘retains my full confidence’ and that of Government, says Simon Harris - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObTZadzVKVVdyeURhZ2xzenhERlpEMmc3VnRuUnpORTBjR0szQWI5ZkFTNk1zbTlPQjNUMHkxX0xfeUVXdDVrMmNiOEcyaXZ3U3ZFN0NsQkxtLTRydktRRm1HUHk2ODcwek9mU3pBM2JpUXB1dTByeUZ3d2QtZWpvRmhOdWxQWElPYUhva25IOEFnNmxUYmlOQ1dzOGtiX0tkbjVqcFV1NGFmdzhuZHFMY2ZEVVNZTTFJUEVXa29Ud1phWl9wb2kxaGtOdm5ad1k?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T19:59:58+00:00"
+        },
         {
           "title": "Death announced of The Commitments actor Ken McCluskey",
           "url": "https://www.rte.ie/entertainment/movies/2026/1203/1601637-ken-mccluskey-death/",
           "source": "RTÉ News",
           "published_at": "2026-12-03T19:45:41+00:00"
-        },
-        {
-          "title": "Live: Soc Dems to table motion of no confidence in minister - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jbGlybVk5OWdoeTEyUzRLTkFpQXBudWlBRllIaWtabWVpTU1SUDRGYUs5ZjN5b3BjSVNBc3ZYU0xuRTJvYWY0Y2MyVVJpQ1NFYzRiUHFWbEE4bVhZQ0JldElBTlpZY0t3ZWlvLUJuR0hTeWpBOFE?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-03T19:10:52+00:00"
-        },
-        {
-          "title": "State’s ‘irrevocable’ support for Bawag bid for PTSB ‘would lapse’ with higher offer - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVS1zcmxTY2YzVHRsY294TmowWFJTOEJTd2lfckNrdTBjX080UVBhNm90WXhjeDdfYThzeTBhb3VYcHRpUUFRMkZwX2lGX0owTi1lMnRfWXNYem1ZQ1o3T2dWUzAyM3lvbG9XTVdxNXJrODFhSi1yeHpTQ0R3dVRpN0ZHQXk1aVJTb0JEX1Z1bDk2WHA4b2lfdk5xeGZoU1BjcHNNbnNnZ1NjQUpnMnBRMTF3TE1XdzNDQU5jYW5kUE5yWEZla3N4M2E5Zi1acy1VRzNEaQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-03T18:53:35+00:00"
-        },
-        {
-          "title": "Jennifer Carroll MacNeill’s survival hinges on one thing: convincing Simon Harris it’s over - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUkVQQXNJUTdKOXowUy1tSnZWV1hJZ0tvMVRwZF9hMlJ6dFJNdjJhWTBRSGpzbTZoOTZjbHoyUjZlaGh0dG55emtKS1pneTVseS15TzFvSUdJNTJsd1ktSXpnZnFFaHg2T1BEcy1ENE9yS3VDWW1RYzNfOE15R01mR1dwUUg1Z2dIOTFZWmJXeEZvMDJQNlhCWVhwbGN0dWNDZmFtdVlhcnhyMmI0VG9qaEtkbzJLRUNLSEFIZXV0VmVGVHQtWktPU1hYZUNadWJSc1E?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-03T18:51:53+00:00"
-        },
-        {
-          "title": "Five takeaways from Nvidia chief's US Congress hearing",
-          "url": "https://www.rte.ie/news/2026/1203/1601634-nvidia-jensen-huang/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-03T18:51:44+00:00"
         }
       ]
     },
@@ -387,6 +387,12 @@
       "Northern Ireland": [],
       "Republic of Ireland": [
         {
+          "title": "Proposed changes to give ESB powers to manage storm risks",
+          "url": "https://www.rte.ie/news/ireland/2026/1203/1601646-esb-storm-powers/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-03T20:53:51+00:00"
+        },
+        {
           "title": "Patrick Kielty is all calm before the Toy Show storm",
           "url": "https://www.rte.ie/entertainment/2026/1203/1600974-late-late-toy-show/",
           "source": "RTÉ News",
@@ -397,12 +403,6 @@
           "url": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
           "source": "RTÉ News",
           "published_at": "2026-12-02T00:12:22+00:00"
-        },
-        {
-          "title": "Political storm over sacking of HSE chief Anne O’Connor has yet to abate - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmZRbGd4NDhOQkFBaDMwV3FlUVZDRzVqcXJqVi1aSXZOeHBPSzlFVHpiWDM5MzV6Z1BDYS14d0hidFRiMGhyMWtFUjBJZlNheGp6dXhhV1gwRnFWSFQybjFqTmFuSy1kQUFHR2FMVjYwTEkxdm9zOGZvSXJTTllwbmZjbElYQ2tBc05HZDRRNXdkbmNIYjFHalM5NHRpVnRKVEVYd1FycGFLUlprRXF3cF9XcWprYTF3TS04?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-11-30T20:21:45+00:00"
         }
       ]
     },
@@ -9020,13 +9020,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-03T19:54:37.684935+00:00",
+      "checked_at": "2026-12-03T21:53:16.963347+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-03T19:54:37.684935+00:00",
+      "checked_at": "2026-12-03T21:53:16.963347+00:00",
       "items": []
     }
   }
