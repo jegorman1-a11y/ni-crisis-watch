@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T06:19:44.997310Z",
+  "generated_at": "2026-12-03T10:42:16.986776Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-03T06:19:44.997310Z",
+      "checked_at": "2026-12-03T10:42:16.986776Z",
       "status": "ok",
-      "last_success": "2026-12-03T06:19:44.997310Z",
+      "last_success": "2026-12-03T10:42:16.986776Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-03T06:19:44.997310Z",
+      "checked_at": "2026-12-03T10:42:16.986776Z",
       "status": "ok",
-      "last_success": "2026-12-03T06:19:44.997310Z",
+      "last_success": "2026-12-03T10:42:16.986776Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-03T06:19:44.997310Z",
+      "checked_at": "2026-12-03T10:42:16.986776Z",
       "status": "ok",
-      "last_success": "2026-12-03T06:19:44.997310Z",
+      "last_success": "2026-12-03T10:42:16.986776Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,139 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-03T06:19:44.997310Z",
+      "checked_at": "2026-12-03T10:42:16.986776Z",
       "status": "ok",
-      "last_success": "2026-12-03T06:19:44.997310Z",
+      "last_success": "2026-12-03T10:42:16.986776Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Guidance: Varicella vaccine (live): PGD template",
+      "summary": "Patient group direction (PGD) template to support outbreaks where chickenpox is co-circulating with scarlet fever in non-immune children from 9 months of age and adults.",
+      "published": "2026-12-03T09:46:56Z",
+      "url": "https://www.gov.uk/government/publications/varicella-vaccine-live-pgd-template",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Salmonella statistical releases",
+      "summary": "Statistical release in response to cases of Salmonella in England connected to the outbreak likely associated with imported eggs.",
+      "published": "2026-12-03T09:30:07Z",
+      "url": "https://www.gov.uk/government/publications/salmonella-statistical-releases",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Andes hantavirus: epidemiology and general information",
+      "summary": "Guidance on the epidemiology, transmission, clinical features, diagnosis, management, travel advice and UK risk assessment of Andes hantavirus infection.",
+      "published": "2026-12-03T09:30:07Z",
+      "url": "https://www.gov.uk/guidance/andes-hantavirus-epidemiology-and-general-information",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "When to suspect Andes hantavirus infection",
+      "summary": "This guidance is for healthcare professionals and health protection teams on identifying and managing cases of Andes hantavirus (ANDV).",
+      "published": "2026-12-03T09:30:06Z",
+      "url": "https://www.gov.uk/guidance/when-to-suspect-andes-hantavirus-infection",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Biological principles: assumptions about transmission and biology of Andes virus",
+      "summary": "Current knowledge and assumptions about the biology and transmission of Andes virus.",
+      "published": "2026-12-03T09:30:06Z",
+      "url": "https://www.gov.uk/guidance/biological-principles-assumptions-about-transmission-and-biology-of-andes-virus",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: National norovirus and rotavirus surveillance reports: 2026 to 2027 season",
+      "summary": "Reports of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in hospital settings in England during the 2026 to 2027 season.",
+      "published": "2026-12-03T09:30:06Z",
+      "url": "https://www.gov.uk/government/statistics/national-norovirus-and-rotavirus-surveillance-reports-2026-to-2027-season",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Andes hantavirus infection: information sheet for category 3 contacts",
+      "summary": "Advice for people who have been in possible contact with Andes hantavirus.",
+      "published": "2026-12-03T09:30:05Z",
+      "url": "https://www.gov.uk/guidance/andes-hantavirus-infection-information-sheet-for-category-3-contacts",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: Andes hantavirus contact tracing matrix",
+      "summary": "How to classify and manage people who have been exposed to Andes hantavirus.",
+      "published": "2026-12-03T09:30:05Z",
+      "url": "https://www.gov.uk/government/publications/andes-hantavirus-contact-tracing-matrix",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Andes hantavirus infection: information sheet for category 1 contacts",
+      "summary": "Advice for people who have been in possible contact with Andes hantavirus.",
+      "published": "2026-12-03T09:30:05Z",
+      "url": "https://www.gov.uk/guidance/andes-hantavirus-infection-information-sheet-for-category-1-contacts",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Andes hantavirus infection: information sheet for category 2 contacts",
+      "summary": "Advice for people who have been in possible contact with Andes hantavirus.",
+      "published": "2026-12-03T09:30:05Z",
+      "url": "https://www.gov.uk/guidance/andes-hantavirus-infection-information-sheet-for-category-2-contacts",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Respiratory syncytial virus (RSV) maternal vaccination coverage in England",
+      "summary": "Official statistics data and reporting on vaccine uptake for the RSV (respiratory syncytial virus) vaccination programme for pregnant women.",
+      "published": "2026-12-03T09:30:04Z",
+      "url": "https://www.gov.uk/government/statistics/respiratory-syncytial-virus-rsv-maternal-vaccination-coverage-in-england",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Respiratory syncytial virus (RSV) older adults vaccination coverage in England",
+      "summary": "Vaccine uptake data for the respiratory syncytial virus (RSV) vaccination programme for older adults.",
+      "published": "2026-12-03T09:30:04Z",
+      "url": "https://www.gov.uk/government/statistics/respiratory-syncytial-virus-rsv-older-adults-vaccination-coverage-in-england",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Epidemiology of COVID-19 in England",
+      "summary": "These reports summarise trends in the epidemiology of COVID-19 in England. Reports will be published approximately every 6 months",
+      "published": "2026-12-03T09:30:03Z",
+      "url": "https://www.gov.uk/government/publications/epidemiology-of-covid-19-in-england",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in England",
+      "summary": "UKHSA hepatitis B virus reports and supporting documents for England.",
+      "published": "2026-12-03T09:30:02Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-england",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Flu hospitalisations almost double",
       "summary": "Flu hospital admissions up nearly 80% in a week as NHS prepares for winter pressures",
@@ -100,129 +226,12 @@
       "category": "news"
     },
     {
-      "title": "Research: Notifiable diseases: causative agents reports for 2026",
-      "summary": "Weekly data from UK laboratories on the number of cases of notifiable bacteria and viruses (see important note in Details section, below).",
-      "published": "2026-12-01T16:16:43Z",
-      "url": "https://www.gov.uk/government/publications/notifiable-diseases-causative-agents-reports-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Cluster of meningitis cases in South East London",
-      "summary": "UKHSA is working with local councils, the NHS and partners after a small cluster of suspected and confirmed invasive meningococcal disease cases in London.",
-      "published": "2026-12-01T14:09:28Z",
-      "url": "https://www.gov.uk/government/news/cluster-of-meningitis-cases-in-south-east-london",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: National reference laboratory for food microbiology: annual report",
-      "summary": "Reports summarising the activities of the UK's national reference laboratory (NRL) for food microbiology.",
-      "published": "2026-12-01T10:42:54Z",
-      "url": "https://www.gov.uk/government/publications/national-reference-laboratory-for-food-microbiology-annual-report",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Chikungunya: the green book chapter",
-      "summary": "Chikungunya immunisation information for public health professionals.",
-      "published": "2026-12-01T09:30:02Z",
-      "url": "https://www.gov.uk/government/publications/chikungunya-the-green-book-chapter",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Open Innovation in AMR",
-      "summary": "The Open Innovation programme gives researchers and organisations access to UKHSA expertise and facilities to support antimicrobial resistance (AMR) research.",
-      "published": "2026-11-30T18:32:26Z",
-      "url": "https://www.gov.uk/guidance/open-innovation-in-amr",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Antimicrobial resistance (AMR) in VDEC",
-      "summary": "VDEC responds strategically to AMR pathogens and new emerging threats (fungi, viruses, and bacteria), by determining the most appropriate research goals to combat these pathogens",
-      "published": "2026-11-30T18:31:51Z",
-      "url": "https://www.gov.uk/guidance/antimicrobial-resistance-amr",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Meningococcal disease: guidance on public health management",
-      "summary": "Advice for health protection professionals on the management of meningococcal disease in the UK.",
-      "published": "2026-11-30T17:14:19Z",
-      "url": "https://www.gov.uk/government/publications/meningococcal-disease-guidance-on-public-health-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: UK One Health Report on antimicrobial consumption and resistance",
-      "summary": "This fourth UK One Health Report provides an overview of antimicrobial consumption and resistance across human and animal health sectors between 2014 and 2023",
-      "published": "2026-11-30T14:00:01Z",
-      "url": "https://www.gov.uk/government/publications/uk-one-health-report-on-antimicrobial-consumption-and-resistance",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: National norovirus and rotavirus report, week 49 report: data to week 48 (data up to 29 November 2026)",
-      "summary": "Summary of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in England during the 2026 to 2027 season.",
-      "published": "2026-11-30T11:34:03Z",
-      "url": "https://www.gov.uk/government/statistics/announcements/national-norovirus-and-rotavirus-report-week-49-report-data-to-week-48-data-up-to-29-november-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Complete routine immunisation schedule",
-      "summary": "Immunisation information for health professionals and immunisation practitioners.",
-      "published": "2026-11-30T08:01:07Z",
-      "url": "https://www.gov.uk/government/publications/the-complete-routine-immunisation-schedule",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Transparency data: UKHSA spend over £25,000: 2026",
-      "summary": "Details of UK Health Security Agency (UKHSA) transactions over £25,000 in 2026.",
-      "published": "2026-11-27T16:00:00Z",
-      "url": "https://www.gov.uk/government/publications/ukhsa-spend-over-25000-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Just a third of people with long-term health conditions vaccinated against flu",
-      "summary": "UKHSA is reminding those at severe risk from flu to get vaccinated as soon as possible.",
-      "published": "2026-11-27T13:34:07Z",
-      "url": "https://www.gov.uk/government/news/just-a-third-of-people-with-long-term-health-conditions-vaccinated-against-flu",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Health Protection Report volume 20 (2026)",
-      "summary": "A national public health bulletin from the UK Health Security Agency (UKHSA).",
-      "published": "2026-11-26T16:37:22Z",
-      "url": "https://www.gov.uk/government/publications/health-protection-report-volume-20-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
-      "summary": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
-      "published": "2026-11-26T15:30:04Z",
-      "url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
+      "title": "Publication of the Quarterly Northern Ireland Outpatient, Inpatient and Day Case, and Diagnostic Waiting Times Statistics - Position on 30 September 2026",
+      "summary": "The Department of Health today published the quarterly Northern Ireland Outpatient, Inpatient and Day Case, and Diagnostic Waiting Times Statistics, relating to the position on 30 September 2026.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/publication-quarterly-northern-ireland-outpatient-inpatient-and-day-case-and-diagnostic-waiting-times-statistics-position-30-september-2026",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
       "category": "news"
     },
     {
@@ -347,15 +356,6 @@
       "summary": "‘Ask your Pharmacist’ is the message Health Minister Robbie Butler shared at a visit to a community pharmacy in Lisburn.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/health-minister-urges-public-ask-your-pharmacist-winter",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Over 1,350 vasectomy procedures delivered locally by GPs",
-      "summary": "More than 1,350 routine vasectomy procedures were carried out in GP practices across Northern Ireland last year, helping patients access treatment closer to home and reducing pressure on hospital services.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/over-1350-vasectomy-procedures-delivered-locally-gps",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"
