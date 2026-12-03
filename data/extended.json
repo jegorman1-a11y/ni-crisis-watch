@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:53:16.963347+00:00",
+  "generated_at": "2026-12-03T23:44:46.976628+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -15,24 +15,24 @@
         {
           "date": "2026-12-04",
           "max_c": 11.2,
-          "min_c": 6.2,
-          "rain_pct": 57,
-          "wind_kmh": 20.5,
+          "min_c": 5.9,
+          "rain_pct": 63,
+          "wind_kmh": 20.9,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
           "max_c": 11.2,
-          "min_c": 6.1,
-          "rain_pct": 76,
-          "wind_kmh": 22.3,
-          "weather_code": 61
+          "min_c": 5.6,
+          "rain_pct": 75,
+          "wind_kmh": 22.7,
+          "weather_code": 55
         },
         {
           "date": "2026-12-06",
           "max_c": 10.1,
           "min_c": 6.0,
-          "rain_pct": 28,
+          "rain_pct": 29,
           "wind_kmh": 20.2,
           "weather_code": 51
         },
@@ -64,7 +64,7 @@
           "date": "2026-12-10",
           "max_c": 10.7,
           "min_c": 6.8,
-          "rain_pct": 27,
+          "rain_pct": 20,
           "wind_kmh": 20.5,
           "weather_code": 51
         },
@@ -80,7 +80,7 @@
           "date": "2026-12-12",
           "max_c": 8.3,
           "min_c": 5.8,
-          "rain_pct": 16,
+          "rain_pct": 20,
           "wind_kmh": 8.6,
           "weather_code": 45
         },
@@ -88,7 +88,7 @@
           "date": "2026-12-13",
           "max_c": 10.3,
           "min_c": 7.0,
-          "rain_pct": 21,
+          "rain_pct": 29,
           "wind_kmh": 20.0,
           "weather_code": 51
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-14",
           "max_c": 9.9,
           "min_c": 7.6,
-          "rain_pct": 27,
+          "rain_pct": 33,
           "wind_kmh": 26.1,
           "weather_code": 3
         },
@@ -104,7 +104,7 @@
           "date": "2026-12-15",
           "max_c": 10.9,
           "min_c": 6.9,
-          "rain_pct": 24,
+          "rain_pct": 37,
           "wind_kmh": 28.0,
           "weather_code": 53
         },
@@ -112,7 +112,7 @@
           "date": "2026-12-16",
           "max_c": 9.1,
           "min_c": 5.0,
-          "rain_pct": 26,
+          "rain_pct": 34,
           "wind_kmh": 13.3,
           "weather_code": 45
         },
@@ -120,7 +120,7 @@
           "date": "2026-12-17",
           "max_c": 10.4,
           "min_c": 6.5,
-          "rain_pct": 20,
+          "rain_pct": 35,
           "wind_kmh": 17.5,
           "weather_code": 51
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-03T21:53:16.963347+00:00",
+      "checked_at": "2026-12-03T23:44:46.976628+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-03",
-          "max_c": 11.0,
+          "max_c": 10.9,
           "min_c": 8.6,
           "rain_pct": 93,
           "wind_kmh": 17.6,
@@ -151,25 +151,25 @@
         },
         {
           "date": "2026-12-04",
-          "max_c": 11.1,
-          "min_c": 10.1,
-          "rain_pct": 4,
-          "wind_kmh": 7.9,
+          "max_c": 11.9,
+          "min_c": 10.4,
+          "rain_pct": 11,
+          "wind_kmh": 7.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
           "max_c": 11.3,
-          "min_c": 6.5,
-          "rain_pct": 5,
-          "wind_kmh": 6.8,
+          "min_c": 7.4,
+          "rain_pct": 3,
+          "wind_kmh": 7.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
           "max_c": 9.3,
           "min_c": 6.5,
-          "rain_pct": 13,
+          "rain_pct": 4,
           "wind_kmh": 6.5,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-07",
           "max_c": 8.3,
           "min_c": 7.3,
-          "rain_pct": 2,
+          "rain_pct": 3,
           "wind_kmh": 5.4,
           "weather_code": 45
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-08",
           "max_c": 8.4,
           "min_c": 7.2,
-          "rain_pct": 10,
+          "rain_pct": 14,
           "wind_kmh": 11.9,
           "weather_code": 3
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-09",
           "max_c": 9.4,
           "min_c": 8.1,
-          "rain_pct": 28,
+          "rain_pct": 22,
           "wind_kmh": 13.0,
           "weather_code": 51
         },
@@ -209,7 +209,7 @@
           "date": "2026-12-11",
           "max_c": 9.4,
           "min_c": 6.0,
-          "rain_pct": 12,
+          "rain_pct": 2,
           "wind_kmh": 5.4,
           "weather_code": 3
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-12",
           "max_c": 7.9,
           "min_c": 2.0,
-          "rain_pct": 12,
+          "rain_pct": 6,
           "wind_kmh": 7.6,
           "weather_code": 3
         },
@@ -225,7 +225,7 @@
           "date": "2026-12-13",
           "max_c": 5.8,
           "min_c": 0.3,
-          "rain_pct": 6,
+          "rain_pct": 12,
           "wind_kmh": 4.7,
           "weather_code": 3
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-14",
           "max_c": 6.6,
           "min_c": 1.4,
-          "rain_pct": 16,
+          "rain_pct": 20,
           "wind_kmh": 8.4,
           "weather_code": 0
         },
@@ -241,7 +241,7 @@
           "date": "2026-12-15",
           "max_c": 9.5,
           "min_c": 2.2,
-          "rain_pct": 21,
+          "rain_pct": 24,
           "wind_kmh": 12.1,
           "weather_code": 0
         },
@@ -249,7 +249,7 @@
           "date": "2026-12-16",
           "max_c": 9.5,
           "min_c": 4.0,
-          "rain_pct": 26,
+          "rain_pct": 24,
           "wind_kmh": 9.8,
           "weather_code": 3
         },
@@ -257,7 +257,7 @@
           "date": "2026-12-17",
           "max_c": 9.1,
           "min_c": 7.3,
-          "rain_pct": 23,
+          "rain_pct": 29,
           "wind_kmh": 10.1,
           "weather_code": 53
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-03T21:53:16.963347+00:00",
+      "checked_at": "2026-12-03T23:44:46.976628+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,7 +283,7 @@
           "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
-          "published_at": "2026-12-03T21:36:51+00:00"
+          "published_at": "2026-12-03T22:57:51+00:00"
         },
         {
           "title": "King Charles and Idris Elba to appear as double act for charity film",
@@ -315,7 +315,7 @@
           "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-03T21:36:51+00:00"
+          "published_at": "2026-12-03T22:57:51+00:00"
         },
         {
           "title": "People out of their homes in Derry security alert",
@@ -344,6 +344,24 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Taoiseach expresses confidence in Minister for Health - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CYmdha0o5VVZ6cmV0VTBzMXNrSEY4c2JXbmpLcEg5TUFqcGxCVER4MGNSZW5tZEt4U1VaS0pxb1BvYzl0ZHgtUGhlZ2ctb3UtaGsycS1paDNWbnhEdWE0dERKaFFFVVlFbDJ5Sk4xSE1qM2Q3bC1WaEdtbUM?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T22:46:34+00:00"
+        },
+        {
+          "title": "Coalition rallies behind Jennifer Carroll MacNeill after PAC claims - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2xBMkhwTFdNeHlkYW1QNE5nU3ViWnpsa2FLaGZsX0x1QUFIdnA4eERMTnhkTWxucWhkME50UkJURGFiWGZQMHFLWVJFZ0lGbGlOQ2pLSk9VaWVtWE5NeGd2WTE3UXUzZVdwM1JfSk9jSVJHVTZoekU0SzhGaDZ4amdsV1BTVVZlLWFVRk1jcUtoUjduc0JnY0FZQkUtZW5vWGhhbWxUckRUY0FPT3oyc1Q0MjFWZw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-03T22:32:15+00:00"
+        },
+        {
+          "title": "Russell Brand lodges appeal against convictions",
+          "url": "https://www.rte.ie/news/world/2026/1203/1601651-brand-appeal/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-03T22:15:09+00:00"
+        },
+        {
           "title": "Health-related omnishambles a wonderful example of managerial class at its finest - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTN6dGU5UFJxMkVKS0VPZXpZaXZLVFdxY2pEc051VEFCMjNHRDVySkxMcjk2Mk1ZWmZqRWxaaUsyZWxwVEFqMUxTVHNsRF95WXJSeUVmWkpjcTFqRTRqSy1hU19IUXg0UmtpSGdfZGZnT0pPcGVDc2tab2FJand1UTViVWJFbnZJdzk1MU9tTGc0MDhzck85RFVQbEJBc0NRWHpIaVYzd1NYUjJXd0tMWFh5RTJYUWJKV2o3OGk2RWx4Qko5R3pqYg?oc=5",
           "source": "Google News / Ireland",
@@ -354,24 +372,6 @@
           "url": "https://www.rte.ie/news/ireland/2026/1203/1601646-esb-storm-powers/",
           "source": "RTÉ News",
           "published_at": "2026-12-03T20:53:51+00:00"
-        },
-        {
-          "title": "O’Dea confirms he will support Government’s plan to overhaul triple lock - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmdrYnVUUUlLclBlR1hiR2MwZzRMR2lUR3EzVlAyTXUza1NlQm5oYi00RjNXLU9wVURwWDltR29nWnJESkh4ZFhUWG5wb3ZRRlNFN2hEeHctSkVwTWpNaTZJS2k5a01zN0ZET2xWRGpHV2FiZjJCMHZWVDI5OUZLX292RThLWUp0anZCX0d2TG9NZVY1QWZ5c3Ewak13WHl3YWt3WjFwMWJ3QUx1dDhTZThpZ2FzblhWWlE?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-03T20:04:58+00:00"
-        },
-        {
-          "title": "Minister for Health ‘retains my full confidence’ and that of Government, says Simon Harris - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObTZadzVKVVdyeURhZ2xzenhERlpEMmc3VnRuUnpORTBjR0szQWI5ZkFTNk1zbTlPQjNUMHkxX0xfeUVXdDVrMmNiOEcyaXZ3U3ZFN0NsQkxtLTRydktRRm1HUHk2ODcwek9mU3pBM2JpUXB1dTByeUZ3d2QtZWpvRmhOdWxQWElPYUhva25IOEFnNmxUYmlOQ1dzOGtiX0tkbjVqcFV1NGFmdzhuZHFMY2ZEVVNZTTFJUEVXa29Ud1phWl9wb2kxaGtOdm5ad1k?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-03T19:59:58+00:00"
-        },
-        {
-          "title": "Death announced of The Commitments actor Ken McCluskey",
-          "url": "https://www.rte.ie/entertainment/movies/2026/1203/1601637-ken-mccluskey-death/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-03T19:45:41+00:00"
         }
       ]
     },
@@ -423,7 +423,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 31
+          "count": 26
         },
         {
           "source": "BBC NI Politics",
@@ -9020,13 +9020,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-03T21:53:16.963347+00:00",
+      "checked_at": "2026-12-03T23:44:46.976628+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-03T21:53:16.963347+00:00",
+      "checked_at": "2026-12-03T23:44:46.976628+00:00",
       "items": []
     }
   }
