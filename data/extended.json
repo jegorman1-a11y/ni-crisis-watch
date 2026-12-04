@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:06:09.232409+00:00",
+  "generated_at": "2026-12-04T10:57:51.975646+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,18 +7,18 @@
         {
           "date": "2026-12-04",
           "max_c": 11.3,
-          "min_c": 5.6,
+          "min_c": 6.0,
           "rain_pct": 73,
-          "wind_kmh": 21.6,
+          "wind_kmh": 21.2,
           "weather_code": 53
         },
         {
           "date": "2026-12-05",
-          "max_c": 10.9,
+          "max_c": 10.7,
           "min_c": 5.0,
           "rain_pct": 74,
-          "wind_kmh": 18.0,
-          "weather_code": 53
+          "wind_kmh": 14.0,
+          "weather_code": 55
         },
         {
           "date": "2026-12-06",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T09:06:09.232409+00:00",
+      "checked_at": "2026-12-04T10:57:51.975646+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,23 +143,23 @@
       "days": [
         {
           "date": "2026-12-04",
-          "max_c": 12.7,
-          "min_c": 10.5,
+          "max_c": 12.3,
+          "min_c": 10.3,
           "rain_pct": 10,
-          "wind_kmh": 6.8,
+          "wind_kmh": 7.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
-          "max_c": 11.4,
-          "min_c": 9.7,
+          "max_c": 11.6,
+          "min_c": 9.5,
           "rain_pct": 2,
-          "wind_kmh": 6.8,
+          "wind_kmh": 7.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
-          "max_c": 10.4,
+          "max_c": 10.3,
           "min_c": 7.2,
           "rain_pct": 4,
           "wind_kmh": 4.7,
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T09:06:09.232409+00:00",
+      "checked_at": "2026-12-04T10:57:51.975646+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,24 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Whistleblowers reveal 'real mess' that left 24,000 homes without water",
+          "url": "https://www.bbc.co.uk/news/articles/cm8794ryweqvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T10:14:22+00:00"
+        },
+        {
+          "title": "Hospital doors destroyed when car ploughed into them still broken 3 years on",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnw27k2yzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T10:01:02+00:00"
+        },
+        {
+          "title": "Mum dropped me at school - two hours later she was raped and murdered",
+          "url": "https://www.bbc.co.uk/news/articles/crz6qypjeq5lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T08:30:59+00:00"
+        },
         {
           "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
           "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
@@ -290,38 +308,26 @@
           "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-04T07:12:22+00:00"
-        },
-        {
-          "title": "Dolphin sightings off west coast of Scotland reach record levels",
-          "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T06:37:32+00:00"
-        },
-        {
-          "title": "Who are the winners and losers from the Scottish Budget?",
-          "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T06:26:00+00:00"
-        },
-        {
-          "title": "Whistleblowers reveal 'real mess' that left 24,000 homes without water",
-          "url": "https://www.bbc.co.uk/news/articles/cm8794ryweqvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T06:03:19+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Homes evacuated during security alert",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o?at_medium=RSS&at_campaign=rss",
+          "title": "Northern Ireland 'on cusp of significant breakdown of public service finance'",
+          "url": "https://www.bbc.co.uk/news/articles/cv1j6e2nennlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-04T07:40:01+00:00"
+          "published_at": "2026-12-04T10:42:03+00:00"
         },
         {
           "title": "The Late Late Toy Show is back... to the future",
           "url": "https://www.bbc.co.uk/news/articles/cm0rk4z5wwn4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-04T06:32:50+00:00"
+          "published_at": "2026-12-04T09:29:40+00:00"
+        },
+        {
+          "title": "Homes evacuated due to 'suspicious package'",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-04T09:08:57+00:00"
         },
         {
           "title": "'I'm still having shrapnel removed 30 years after bomb'",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-04T00:00:08+00:00"
-        },
-        {
-          "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-03T22:57:51+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "84 people due in court over theft from shops in Dublin",
-          "url": "https://www.rte.ie/news/ireland/2026/1204/1601674-retail-crime/",
+          "title": "All eyes on Trinity for Dior's first Irish runway show",
+          "url": "https://www.rte.ie/news/ireland/2026/1204/1601685-dior-fashion-show/",
           "source": "RTÉ News",
-          "published_at": "2026-12-04T08:12:15+00:00"
+          "published_at": "2026-12-04T10:40:35+00:00"
         },
         {
-          "title": "UK firms explore 'pre-nups' amid unfair dismissal reforms",
-          "url": "https://www.rte.ie/news/world/2026/1204/1601672-uk-employment-law/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T07:51:06+00:00"
-        },
-        {
-          "title": "Japan court recognises overseas same-sex marriage",
-          "url": "https://www.rte.ie/news/2026/1204/1601671-japan-same-sex-marriage/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T07:47:44+00:00"
-        },
-        {
-          "title": "Three sentenced to life for murder of Hong Kong model",
-          "url": "https://www.rte.ie/news/world/2026/1204/1601669-abby-choi/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T07:36:44+00:00"
-        },
-        {
-          "title": "Support for minister amid growing calls for resignation - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1VlRnhwaVAxMzhwRDExeUZHeURMS0MzamppSXo2M2RUbEVmNVpxQmx1aXVnNmYwb0ZhOURnYjN5RFdqd1lOQXRmQWxJNDBmbk03WjFubHpvR29yRXk5eHRYbGFnMXo5UURmeGIxM3pGRG8zQUZoRnFsT3VOSjE4RA?oc=5",
+          "title": "Outcome of Kearney meeting key to minister's survival after tumultuous fortnight - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHZ5ZXUyTFFyM1BrLUd4Y29ybHVyUWtUWl9QQVYxM1FZZ0xOQkpNM1hLNW1XcElnTmVvS3BGUEt3ZUwxSWx0UGY1SENENE45eUo4dlc4djI1VnZTZ0hZWEFCbmVydEpZRUFyNURHbWgxc1o0akdTb05yUTlqWjF3V0d3ZEJpVGdubloxTGVZTVo4Zw?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-04T06:56:21+00:00"
+          "published_at": "2026-12-04T09:44:16+00:00"
+        },
+        {
+          "title": "Outcome of Kearney meeting key to minister's survival",
+          "url": "https://www.rte.ie/news/analysis-and-comment/2026/1204/1601681-health-minister-analysis/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T09:43:34+00:00"
+        },
+        {
+          "title": "5 dead after incident at Russian nuclear research centre",
+          "url": "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T09:06:06+00:00"
+        },
+        {
+          "title": "Arachas expands into health insurance broking with Lockton Ireland deal - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaFh3VW1yV1lSNXBpcUxHNGlTYlpoRGs1UlF4NGxybDd4ZC1lZ3NYX3FZSUd2dzZTOWx5bktZUHRwRDVmTzAtM2liOUZ1Q2VYVVo2eEQ1MEhMazZKR3Y4cGVSRXBEckpYOEJpVkUxTHhkbnF4ZEhDTXhnSHRKLXViSUFDSDBxTzdQMTcteEFQY1N1bm9qZUZlWXpwWVJUZGVKbDhDdnd1T1UtQl9lM2pIZE80QXc1MUhGX1kyTlE1NE9GMVBKYUIwejBBSjc2UGxyQ0YtcQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-04T08:58:26+00:00"
         }
       ]
     },
@@ -405,19 +405,19 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 24
+          "count": 26
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 37
+          "count": 38
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 29
+          "count": 28
         },
         {
           "source": "BBC NI Politics",
@@ -488,6 +488,18 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:df3a9253fa7530590b13fc6f",
+          "title": "U0812, MYRTLEFIELD PARK, BELFAST - Road closure, U0812, MYRTLEFIELD PARK, BELFAST",
+          "summary": "Closure Roadworks will operate from Mon 14th Dec 2026 to Fri 18th Dec 2026. Continuously from first day / last day on following times:- Starting at 07:30 on 14.12 to 18:00 on 18.12 Reason: Footway & Carriageway Resurfacing for DFI Roads Diversion in place. Alternative Route Via: Diversion 1: A0001 LISBURN ROAD, A0055 BALMORAL AVENUE, A0055 MALONE ROAD, B0023 MALONE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:dca1423a187789a2242d8082",
+          "title": "U0301, KING'S BRIDGE, BELFAST - Road closure, U0301, KING'S BRIDGE, BELFAST",
+          "summary": "Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: DFI Bridge Investigation works - Trial Holes required. Diversion in place. Alternative Route Via: Diversion 1: U0301 STRANMILLIS EMBANKMENT, A0024 ORMEAU ROAD, U0302 ANNADALE EMBANKMENT, U0301 GOVERNOR'S BRIDGE Diversion 2:",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:5ebb01f1c57aee98163e08ce",
           "title": "C0077, BALLYPOLLARD ROAD, LARNE - Lane closure, C0077, BALLYPOLLARD ROAD, LARNE",
@@ -8948,13 +8960,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-04T09:06:09.232409+00:00",
+      "checked_at": "2026-12-04T10:57:51.975646+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-04T09:06:09.232409+00:00",
+      "checked_at": "2026-12-04T10:57:51.975646+00:00",
       "items": []
     }
   }
