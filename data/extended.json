@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:15:56.685250+00:00",
+  "generated_at": "2026-12-04T09:06:09.232409+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,57 +7,57 @@
         {
           "date": "2026-12-04",
           "max_c": 11.3,
-          "min_c": 3.7,
+          "min_c": 5.6,
           "rain_pct": 73,
-          "wind_kmh": 21.2,
-          "weather_code": 51
+          "wind_kmh": 21.6,
+          "weather_code": 53
         },
         {
           "date": "2026-12-05",
           "max_c": 10.9,
           "min_c": 5.0,
           "rain_pct": 74,
-          "wind_kmh": 17.6,
+          "wind_kmh": 18.0,
           "weather_code": 53
         },
         {
           "date": "2026-12-06",
-          "max_c": 10.1,
-          "min_c": 4.6,
+          "max_c": 10.6,
+          "min_c": 4.7,
           "rain_pct": 27,
-          "wind_kmh": 20.2,
+          "wind_kmh": 17.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-07",
           "max_c": 10.1,
-          "min_c": 8.5,
+          "min_c": 8.2,
           "rain_pct": 18,
-          "wind_kmh": 18.4,
+          "wind_kmh": 15.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 11.2,
-          "min_c": 8.5,
+          "max_c": 10.6,
+          "min_c": 7.3,
           "rain_pct": 35,
-          "wind_kmh": 14.8,
+          "wind_kmh": 11.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-09",
-          "max_c": 12.0,
-          "min_c": 9.7,
+          "max_c": 11.3,
+          "min_c": 9.4,
           "rain_pct": 22,
-          "wind_kmh": 15.5,
-          "weather_code": 53
+          "wind_kmh": 23.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 10.7,
-          "min_c": 8.2,
+          "max_c": 9.9,
+          "min_c": 7.7,
           "rain_pct": 20,
-          "wind_kmh": 25.8,
+          "wind_kmh": 23.8,
           "weather_code": 51
         },
         {
@@ -66,7 +66,7 @@
           "min_c": 1.2,
           "rain_pct": 22,
           "wind_kmh": 15.6,
-          "weather_code": 51
+          "weather_code": 3
         },
         {
           "date": "2026-12-12",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T07:15:56.685250+00:00",
+      "checked_at": "2026-12-04T09:06:09.232409+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,58 +143,58 @@
       "days": [
         {
           "date": "2026-12-04",
-          "max_c": 12.6,
-          "min_c": 10.4,
+          "max_c": 12.7,
+          "min_c": 10.5,
           "rain_pct": 10,
-          "wind_kmh": 7.6,
+          "wind_kmh": 6.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
-          "max_c": 10.9,
-          "min_c": 8.9,
+          "max_c": 11.4,
+          "min_c": 9.7,
           "rain_pct": 2,
           "wind_kmh": 6.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
-          "max_c": 10.3,
-          "min_c": 6.7,
+          "max_c": 10.4,
+          "min_c": 7.2,
           "rain_pct": 4,
-          "wind_kmh": 6.5,
+          "wind_kmh": 4.7,
           "weather_code": 3
         },
         {
           "date": "2026-12-07",
-          "max_c": 8.3,
-          "min_c": 7.3,
+          "max_c": 8.2,
+          "min_c": 6.6,
           "rain_pct": 2,
-          "wind_kmh": 5.4,
-          "weather_code": 45
+          "wind_kmh": 6.1,
+          "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 8.4,
-          "min_c": 7.2,
+          "max_c": 7.7,
+          "min_c": 6.5,
           "rain_pct": 16,
-          "wind_kmh": 11.9,
+          "wind_kmh": 7.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-09",
-          "max_c": 9.4,
-          "min_c": 8.1,
+          "max_c": 7.6,
+          "min_c": 6.4,
           "rain_pct": 22,
-          "wind_kmh": 13.0,
-          "weather_code": 51
+          "wind_kmh": 13.7,
+          "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "max_c": 13.1,
-          "min_c": 8.6,
+          "max_c": 10.6,
+          "min_c": 7.2,
           "rain_pct": 25,
-          "wind_kmh": 16.2,
+          "wind_kmh": 19.4,
           "weather_code": 51
         },
         {
@@ -203,7 +203,7 @@
           "min_c": 1.1,
           "rain_pct": 2,
           "wind_kmh": 14.8,
-          "weather_code": 3
+          "weather_code": 51
         },
         {
           "date": "2026-12-12",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T07:15:56.685250+00:00",
+      "checked_at": "2026-12-04T09:06:09.232409+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+          "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T08:02:54+00:00"
+        },
         {
           "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
@@ -298,19 +304,19 @@
           "published_at": "2026-12-04T06:26:00+00:00"
         },
         {
-          "title": "Parcel-theft victims tackle the crimes police can't stop",
-          "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
+          "title": "Whistleblowers reveal 'real mess' that left 24,000 homes without water",
+          "url": "https://www.bbc.co.uk/news/articles/cm8794ryweqvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-04T05:58:39+00:00"
-        },
-        {
-          "title": "How 2026 became one of the most extraordinary weather years on record",
-          "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T00:56:00+00:00"
+          "published_at": "2026-12-04T06:03:19+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Homes evacuated during security alert",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-04T07:40:01+00:00"
+        },
         {
           "title": "The Late Late Toy Show is back... to the future",
           "url": "https://www.bbc.co.uk/news/articles/cm0rk4z5wwn4o?at_medium=RSS&at_campaign=rss",
@@ -318,7 +324,7 @@
           "published_at": "2026-12-04T06:32:50+00:00"
         },
         {
-          "title": "I'm still having shrapnel removed 30 years after bomb",
+          "title": "'I'm still having shrapnel removed 30 years after bomb'",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn45eg909o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-04T06:23:23+00:00"
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-03T22:57:51+00:00"
-        },
-        {
-          "title": "Homes evacuated during security alert",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-03T20:54:36+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "84 people due in court over theft from shops in Dublin",
+          "url": "https://www.rte.ie/news/ireland/2026/1204/1601674-retail-crime/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T08:12:15+00:00"
+        },
+        {
+          "title": "UK firms explore 'pre-nups' amid unfair dismissal reforms",
+          "url": "https://www.rte.ie/news/world/2026/1204/1601672-uk-employment-law/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T07:51:06+00:00"
+        },
+        {
+          "title": "Japan court recognises overseas same-sex marriage",
+          "url": "https://www.rte.ie/news/2026/1204/1601671-japan-same-sex-marriage/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T07:47:44+00:00"
+        },
+        {
+          "title": "Three sentenced to life for murder of Hong Kong model",
+          "url": "https://www.rte.ie/news/world/2026/1204/1601669-abby-choi/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T07:36:44+00:00"
+        },
+        {
           "title": "Support for minister amid growing calls for resignation - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1VlRnhwaVAxMzhwRDExeUZHeURMS0MzamppSXo2M2RUbEVmNVpxQmx1aXVnNmYwb0ZhOURnYjN5RFdqd1lOQXRmQWxJNDBmbk03WjFubHpvR29yRXk5eHRYbGFnMXo5UURmeGIxM3pGRG8zQUZoRnFsT3VOSjE4RA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-04T06:56:15+00:00"
-        },
-        {
-          "title": "Support for minister amid growing calls for resignation",
-          "url": "https://www.rte.ie/news/politics/2026/1204/1601666-carroll-macneill-health/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T06:55:08+00:00"
-        },
-        {
-          "title": "Ireland’s top schools are changing hands and State eyes alternative PTSB suitors - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQTllMEVGRVRiVkJPSDd5UVJyTHktZTYtRy01RnNReDgyNl9TMzI4SVRscjRmcU51Y2YxSWgxanFjS0EzYkJ1ZW9EZzE0dEk1WWtxQ1BGTkdoRF9xRVdHNm13MkRXRXQ5b25zZlB6MmZwSE9FQ25VTVQ3WkR6QzNiVGxjWlRUR0d5bVJTaGdYWEtCZ1JGOXhsc0Y2VGgxVGY0QVY3N3VyaVpwdFBNd2wtWVdXM2pDME8zZnNrbzUzc2RybVhWdXc?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-04T06:30:59+00:00"
-        },
-        {
-          "title": "Kathy Sheridan is right about committee hearings but politicians perform for a reason - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbUtlMzZyX3pTcUVrT1kxVjRrU1JGTWh0UDRkVkliU0gzV1E5M0sxZjJFajlUbkktS3dxQjE5MS1VVFBXVTlBbXRETzBWeURHRjJTVDZxU3NYLXJuUkM5ZEp2all5eWJSV1lteWhtcjVJWFFmOU51d2R6bWo1MjhOb3JfUnpuM1hLdDdhU1pVOA?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-04T06:02:48+00:00"
-        },
-        {
-          "title": "Justine McCarthy: HSE board says Anne O’Connor had to go. Question now is why the board should stay - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcnB5RjYwdHJhVzNQQkoxUWFWeXRPaFlPRHJRUHp1bzMtWHhnU09ITHc4bnlWRlpRRVEyTW5SX0k4ckpsR01vUlFCamVSdnZJeFJmWDlHZTFXTmg4VkMzRlljUWRDWnJvQWVFNHcyYnJ2dFVwRm5lc0hRT2xITjBXZ2FsV1I4OVlPZGFFSFNZWE5aYmJyLWl0b3NlclhoZ3ZidXJUU0piOG5TdXZfUjhhQVhJOUpMVDRYMVRMQTg2ZFJMTUxPTWJ2LVg0RktTLVZPLUtfaUl6eWRnd1k?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-04T06:02:43+00:00"
+          "published_at": "2026-12-04T06:56:21+00:00"
         }
       ]
     },
@@ -405,7 +405,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 23
+          "count": 24
         },
         {
           "source": "BBC Politics",
@@ -8948,13 +8948,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-04T07:15:56.685250+00:00",
+      "checked_at": "2026-12-04T09:06:09.232409+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-04T07:15:56.685250+00:00",
+      "checked_at": "2026-12-04T09:06:09.232409+00:00",
       "items": []
     }
   }
