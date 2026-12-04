@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:51:40.782216+00:00",
+  "generated_at": "2026-12-04T22:54:08.788897+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,63 +9,63 @@
           "max_c": 11.2,
           "min_c": 6.0,
           "rain_pct": 83,
-          "wind_kmh": 22.7,
+          "wind_kmh": 22.0,
           "weather_code": 53
         },
         {
           "date": "2026-12-05",
-          "max_c": 11.2,
-          "min_c": 4.8,
+          "max_c": 11.3,
+          "min_c": 5.3,
           "rain_pct": 82,
-          "wind_kmh": 22.3,
-          "weather_code": 53
+          "wind_kmh": 20.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-06",
-          "max_c": 10.9,
-          "min_c": 4.7,
+          "max_c": 11.1,
+          "min_c": 4.8,
           "rain_pct": 29,
-          "wind_kmh": 17.3,
+          "wind_kmh": 19.1,
           "weather_code": 61
         },
         {
           "date": "2026-12-07",
-          "max_c": 10.1,
+          "max_c": 9.8,
           "min_c": 8.2,
           "rain_pct": 4,
-          "wind_kmh": 15.8,
+          "wind_kmh": 14.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 10.6,
-          "min_c": 7.3,
+          "max_c": 11.0,
+          "min_c": 7.7,
           "rain_pct": 20,
-          "wind_kmh": 11.2,
+          "wind_kmh": 14.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-09",
-          "max_c": 11.3,
-          "min_c": 9.4,
+          "max_c": 12.6,
+          "min_c": 9.3,
           "rain_pct": 35,
           "wind_kmh": 23.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 9.9,
-          "min_c": 4.4,
+          "max_c": 10.1,
+          "min_c": 6.6,
           "rain_pct": 29,
-          "wind_kmh": 23.8,
+          "wind_kmh": 31.7,
           "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 7.5,
+          "max_c": 9.0,
           "min_c": 3.8,
           "rain_pct": 16,
-          "wind_kmh": 16.7,
+          "wind_kmh": 32.0,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T20:51:40.782216+00:00",
+      "checked_at": "2026-12-04T22:54:08.788897+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,8 +143,8 @@
       "days": [
         {
           "date": "2026-12-04",
-          "max_c": 11.7,
-          "min_c": 10.6,
+          "max_c": 11.9,
+          "min_c": 10.7,
           "rain_pct": 24,
           "wind_kmh": 7.2,
           "weather_code": 51
@@ -152,7 +152,7 @@
         {
           "date": "2026-12-05",
           "max_c": 11.0,
-          "min_c": 8.7,
+          "min_c": 9.0,
           "rain_pct": 0,
           "wind_kmh": 7.9,
           "weather_code": 3
@@ -160,50 +160,50 @@
         {
           "date": "2026-12-06",
           "max_c": 10.7,
-          "min_c": 7.2,
+          "min_c": 7.5,
           "rain_pct": 0,
-          "wind_kmh": 5.4,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-07",
-          "max_c": 8.2,
-          "min_c": 6.6,
-          "rain_pct": 2,
-          "wind_kmh": 6.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-08",
-          "max_c": 7.7,
-          "min_c": 6.5,
-          "rain_pct": 11,
           "wind_kmh": 7.6,
           "weather_code": 3
         },
         {
+          "date": "2026-12-07",
+          "max_c": 6.8,
+          "min_c": 4.6,
+          "rain_pct": 2,
+          "wind_kmh": 8.6,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-08",
+          "max_c": 9.0,
+          "min_c": 4.6,
+          "rain_pct": 11,
+          "wind_kmh": 10.4,
+          "weather_code": 3
+        },
+        {
           "date": "2026-12-09",
-          "max_c": 7.6,
-          "min_c": 6.4,
+          "max_c": 11.9,
+          "min_c": 8.6,
           "rain_pct": 16,
-          "wind_kmh": 13.7,
+          "wind_kmh": 18.4,
           "weather_code": 3
         },
         {
           "date": "2026-12-10",
-          "max_c": 10.3,
-          "min_c": 7.0,
+          "max_c": 12.5,
+          "min_c": 9.0,
           "rain_pct": 28,
-          "wind_kmh": 19.4,
-          "weather_code": 51
+          "wind_kmh": 20.2,
+          "weather_code": 61
         },
         {
           "date": "2026-12-11",
-          "max_c": 7.3,
+          "max_c": 9.0,
           "min_c": 5.1,
           "rain_pct": 19,
-          "wind_kmh": 12.3,
-          "weather_code": 51
+          "wind_kmh": 13.7,
+          "weather_code": 61
         },
         {
           "date": "2026-12-12",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T20:51:40.782216+00:00",
+      "checked_at": "2026-12-04T22:54:08.788897+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,7 +280,25 @@
     "stories": {
       "UK": [
         {
-          "title": "Woman claims £12m lottery prize six months after ticket put in bin",
+          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T21:32:30+00:00"
+        },
+        {
+          "title": "Chancellor confirms £1.2bn miners' pension cash move",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T20:51:29+00:00"
+        },
+        {
+          "title": "British runner still in intensive care after crash",
+          "url": "https://www.bbc.co.uk/news/articles/cxm2my53p66do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T20:32:58+00:00"
+        },
+        {
+          "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
           "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-04T20:19:27+00:00"
@@ -290,27 +308,15 @@
           "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-04T19:29:18+00:00"
-        },
-        {
-          "title": "Welsh gender service review finds five patients unsuitable for surgery, with 21 to go ahead",
-          "url": "https://www.bbc.co.uk/news/articles/cq62pvplynedo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T19:24:07+00:00"
-        },
-        {
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-04T18:34:47+00:00"
-        },
-        {
-          "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T18:26:00+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "The Late Late Toy Show is back... to the future",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rk4z5wwn4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-04T22:24:47+00:00"
+        },
         {
           "title": "Second lights switch-on event held after Christmas tree complaints",
           "url": "https://www.bbc.co.uk/news/articles/cj20qdx756vno?at_medium=RSS&at_campaign=rss",
@@ -334,20 +340,26 @@
           "url": "https://www.bbc.co.uk/news/articles/cv1j6e2nennlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-04T15:42:57+00:00"
-        },
-        {
-          "title": "BBC Newsline signed summary",
-          "url": "https://www.bbc.co.uk/news/videos/ckdd22kyq81o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-04T13:39:45+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "Is the Minister still in hot water? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdEZkQ0IyTlFEQWh6RTczWVZtNEstZ2dYREZmdUtuT0xzelczckFSRTU4ZGl6MGFUNXN3NHNpRnBTaS10WWtwRWZUZlc1VVhjbmpvMVU1MlJrTjFFSkxCVnJ1bGhUa2lSaU9RV1ZET0lqSi12elBNNEdBTGNfMkhQcUJwbTB0bUNUU05yb01n?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-04T21:43:50+00:00"
+        },
+        {
           "title": "Jennifer Kearney pitched health minister back into question of political survival - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlRDcUdvYzk4TXhXR3U5aW9jN19jdjJ5cG9IaHBYdlktM2VEYkQ0WDktcmJ0V2hDc1FUdmNlTUYzaDlXRS1UUlZHS1AwXzFlYXdiVE1ycmlxTDVuX2Rnb0lKLWN0THFpMVk1NjgySmVaaW5sNDhNdWUwbjVuSUFGR1l6SXlUa2tfRENQWXBpcVlma1BRNjktUWJ0enJaX1VNZjFOVnJ4SlBHVXp2Ym41UnZlQXVhSWJIdF9aNlZYRW1RNkRjU3Q4d0NuMDc?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-04T19:59:35+00:00"
+          "published_at": "2026-12-04T21:33:46+00:00"
+        },
+        {
+          "title": "Euro 2028 draw: What time is it at, who can Ireland play and how can they qualify as co-hosts? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNzYzYlFRei0wLXlxREtnZ3QxMjBxa2tWT3A0N0lqRGRZZm8zZ2ZZVTFSeG9NckYzcVVfNGlyNWR0XzRCdzNPaG9PXzRleFlKS01nMmtkSjFhWlJtdVlOR3FmWFVhMFU1V1FmU1YzeGJkTGliV1Q1a21aeUVDSU5oaGFqU0ZMbjg4RHJXYkFhMVktRG5EZ25yNnBfdlc0d2stRWZ5a0NnQ0hfTUdnQ3ltOWdhN29mQkREa3ZYSmtjXzNDa0pz?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-04T20:12:15+00:00"
         },
         {
           "title": "Gardaí recover stolen data following credit union breach - RTE.ie",
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/news/us/2026/1204/1601761-us-execution/",
           "source": "RTÉ News",
           "published_at": "2026-12-04T19:46:26+00:00"
-        },
-        {
-          "title": "Time travel activated: Toy Show countdown begins!",
-          "url": "https://www.rte.ie/entertainment/2026/1204/1601760-time-travel-activated-toy-show-countdown-begins/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T19:36:05+00:00"
-        },
-        {
-          "title": "Moscow summons UK and French ambassadors over alleged Macron-Burnham call - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDlsWHFtRld3VktJamJpaTJjZGxTdVZHLTBRM2UwZGpRUmRCT2FfZ003VUZBamxsM2w3VkJBeW4tQ3d6c0dOaXFWVnN5c1Axbld3VE1UNzZ1N1ZNSUpQcl82eWdXZU5pVzVESWhjNVdkRmNXMXQzMGp1Y0h5UEF6YXB2RXpRbkZKWnRJVEE5bVVvaXdBVVNqMHRiVlpYdzg3TXNxYUJrMTBKdEdhN1FwUWt5QTdhZ0ZfSW5ZRWgtYjRjbVdVQ1VfbGphTkR0RWZFMGRXMElBM2NFZw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-04T19:19:15+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 26
+          "count": 27
         },
         {
           "source": "BBC Politics",
@@ -8791,13 +8791,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-04T20:51:40.782216+00:00",
+      "checked_at": "2026-12-04T22:54:08.788897+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-04T20:51:40.782216+00:00",
+      "checked_at": "2026-12-04T22:54:08.788897+00:00",
       "items": []
     }
   }
