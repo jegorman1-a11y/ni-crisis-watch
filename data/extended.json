@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:10:24.705846+00:00",
+  "generated_at": "2026-12-04T07:15:56.685250+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-04",
           "max_c": 11.3,
-          "min_c": 5.6,
+          "min_c": 3.7,
           "rain_pct": 73,
           "wind_kmh": 21.2,
           "weather_code": 51
@@ -55,74 +55,74 @@
         {
           "date": "2026-12-10",
           "max_c": 10.7,
-          "min_c": 6.8,
+          "min_c": 8.2,
           "rain_pct": 20,
-          "wind_kmh": 20.5,
+          "wind_kmh": 25.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 8.8,
-          "min_c": 5.8,
+          "max_c": 8.2,
+          "min_c": 1.2,
           "rain_pct": 22,
-          "wind_kmh": 11.8,
-          "weather_code": 45
+          "wind_kmh": 15.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 8.3,
-          "min_c": 5.8,
+          "max_c": 7.7,
+          "min_c": -0.2,
           "rain_pct": 20,
-          "wind_kmh": 8.6,
-          "weather_code": 45
+          "wind_kmh": 23.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.3,
-          "min_c": 7.0,
+          "max_c": 9.1,
+          "min_c": 7.1,
           "rain_pct": 29,
-          "wind_kmh": 20.0,
+          "wind_kmh": 28.4,
           "weather_code": 51
         },
         {
           "date": "2026-12-14",
-          "max_c": 9.9,
-          "min_c": 7.6,
+          "max_c": 9.4,
+          "min_c": 6.1,
           "rain_pct": 33,
-          "wind_kmh": 26.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-15",
-          "max_c": 10.9,
-          "min_c": 6.9,
-          "rain_pct": 37,
-          "wind_kmh": 28.0,
+          "wind_kmh": 33.6,
           "weather_code": 53
         },
         {
+          "date": "2026-12-15",
+          "max_c": 11.5,
+          "min_c": 8.2,
+          "rain_pct": 37,
+          "wind_kmh": 34.5,
+          "weather_code": 80
+        },
+        {
           "date": "2026-12-16",
-          "max_c": 9.1,
-          "min_c": 5.0,
+          "max_c": 11.8,
+          "min_c": 8.6,
           "rain_pct": 34,
-          "wind_kmh": 13.3,
-          "weather_code": 45
+          "wind_kmh": 40.2,
+          "weather_code": 55
         },
         {
           "date": "2026-12-17",
-          "max_c": 10.4,
-          "min_c": 6.5,
+          "max_c": 10.9,
+          "min_c": 7.6,
           "rain_pct": 35,
-          "wind_kmh": 17.5,
+          "wind_kmh": 34.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-18",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 9.1,
+          "min_c": 4.6,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 24.7,
+          "weather_code": 80
         },
         {
           "date": "2026-12-19",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T05:10:24.705846+00:00",
+      "checked_at": "2026-12-04T07:15:56.685250+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,10 +143,10 @@
       "days": [
         {
           "date": "2026-12-04",
-          "max_c": 12.3,
+          "max_c": 12.6,
           "min_c": 10.4,
           "rain_pct": 10,
-          "wind_kmh": 7.9,
+          "wind_kmh": 7.6,
           "weather_code": 51
         },
         {
@@ -191,75 +191,75 @@
         },
         {
           "date": "2026-12-10",
-          "max_c": 9.7,
-          "min_c": 7.4,
+          "max_c": 13.1,
+          "min_c": 8.6,
           "rain_pct": 25,
-          "wind_kmh": 10.8,
+          "wind_kmh": 16.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 9.4,
-          "min_c": 6.0,
+          "max_c": 9.8,
+          "min_c": 1.1,
           "rain_pct": 2,
-          "wind_kmh": 5.4,
+          "wind_kmh": 14.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "max_c": 7.9,
-          "min_c": 2.0,
+          "max_c": 4.0,
+          "min_c": -0.9,
           "rain_pct": 6,
-          "wind_kmh": 7.6,
+          "wind_kmh": 7.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-13",
-          "max_c": 5.8,
-          "min_c": 0.3,
+          "max_c": 3.6,
+          "min_c": -1.0,
           "rain_pct": 12,
-          "wind_kmh": 4.7,
-          "weather_code": 3
+          "wind_kmh": 8.5,
+          "weather_code": 45
         },
         {
           "date": "2026-12-14",
-          "max_c": 6.6,
-          "min_c": 1.4,
+          "max_c": 8.0,
+          "min_c": -1.0,
           "rain_pct": 20,
-          "wind_kmh": 8.4,
-          "weather_code": 0
-        },
-        {
-          "date": "2026-12-15",
-          "max_c": 9.5,
-          "min_c": 2.2,
-          "rain_pct": 24,
-          "wind_kmh": 12.1,
-          "weather_code": 0
-        },
-        {
-          "date": "2026-12-16",
-          "max_c": 9.5,
-          "min_c": 4.0,
-          "rain_pct": 24,
-          "wind_kmh": 9.8,
+          "wind_kmh": 11.2,
           "weather_code": 3
         },
         {
+          "date": "2026-12-15",
+          "max_c": 13.9,
+          "min_c": 8.0,
+          "rain_pct": 24,
+          "wind_kmh": 27.1,
+          "weather_code": 80
+        },
+        {
+          "date": "2026-12-16",
+          "max_c": 13.9,
+          "min_c": 10.8,
+          "rain_pct": 24,
+          "wind_kmh": 21.1,
+          "weather_code": 53
+        },
+        {
           "date": "2026-12-17",
-          "max_c": 9.1,
-          "min_c": 7.3,
+          "max_c": 11.6,
+          "min_c": 9.4,
           "rain_pct": 29,
-          "wind_kmh": 10.1,
+          "wind_kmh": 19.0,
           "weather_code": 53
         },
         {
           "date": "2026-12-18",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 11.1,
+          "min_c": 6.9,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 30.0,
+          "weather_code": 95
         },
         {
           "date": "2026-12-19",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T05:10:24.705846+00:00",
+      "checked_at": "2026-12-04T07:15:56.685250+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
-          "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-04T03:39:36+00:00"
+          "published_at": "2026-12-04T07:12:22+00:00"
+        },
+        {
+          "title": "Dolphin sightings off west coast of Scotland reach record levels",
+          "url": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T06:37:32+00:00"
+        },
+        {
+          "title": "Who are the winners and losers from the Scottish Budget?",
+          "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T06:26:00+00:00"
+        },
+        {
+          "title": "Parcel-theft victims tackle the crimes police can't stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T05:58:39+00:00"
         },
         {
           "title": "How 2026 became one of the most extraordinary weather years on record",
           "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-04T00:56:00+00:00"
-        },
-        {
-          "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
-          "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T00:42:54+00:00"
-        },
-        {
-          "title": "The Papers: David Jason says he is 'not a sexual predator' and Trump on 'Netflix tax'",
-          "url": "https://www.bbc.co.uk/news/articles/crn4k2w03pp5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T00:36:34+00:00"
-        },
-        {
-          "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-          "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T00:09:49+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "The Late Late Toy Show is back... to the future",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rk4z5wwn4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-04T06:32:50+00:00"
+        },
+        {
+          "title": "I'm still having shrapnel removed 30 years after bomb",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn45eg909o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-04T06:23:23+00:00"
+        },
         {
           "title": "How raising cows taught city kids about their food",
           "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
@@ -324,54 +336,42 @@
           "published_at": "2026-12-03T22:57:51+00:00"
         },
         {
-          "title": "People out of their homes in Derry security alert",
+          "title": "Homes evacuated during security alert",
           "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-03T20:54:36+00:00"
-        },
-        {
-          "title": "Jury in Chloe Mitchell murder trial hears how accused reacted to her body being found",
-          "url": "https://www.bbc.co.uk/news/articles/ck8dv01423p4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-03T18:26:49+00:00"
-        },
-        {
-          "title": "Maternity hospital whistleblowers to meet committee",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-03T18:23:22+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Former opposition leader Gonzalez returns to Venezuela",
-          "url": "https://www.rte.ie/news/world/2026/1204/1601662-gonzalez-venezuela-return/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T04:28:36+00:00"
-        },
-        {
-          "title": "New Russian attacks on Kyiv amid diplomatic hostilities",
-          "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T01:35:19+00:00"
-        },
-        {
-          "title": "Nvidia CEO faces ridicule, rebuke over affair scandal",
-          "url": "https://www.rte.ie/news/world/2026/1204/1601660-nvidia-jensen-huang/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T01:11:07+00:00"
-        },
-        {
-          "title": "Taoiseach expresses confidence in Minister for Health - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CYmdha0o5VVZ6cmV0VTBzMXNrSEY4c2JXbmpLcEg5TUFqcGxCVER4MGNSZW5tZEt4U1VaS0pxb1BvYzl0ZHgtUGhlZ2ctb3UtaGsycS1paDNWbnhEdWE0dERKaFFFVVlFbDJ5Sk4xSE1qM2Q3bC1WaEdtbUM?oc=5",
+          "title": "Support for minister amid growing calls for resignation - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1VlRnhwaVAxMzhwRDExeUZHeURMS0MzamppSXo2M2RUbEVmNVpxQmx1aXVnNmYwb0ZhOURnYjN5RFdqd1lOQXRmQWxJNDBmbk03WjFubHpvR29yRXk5eHRYbGFnMXo5UURmeGIxM3pGRG8zQUZoRnFsT3VOSjE4RA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-04T00:17:56+00:00"
+          "published_at": "2026-12-04T06:56:15+00:00"
         },
         {
-          "title": "Fórsa to announce result of public sector pay deal vote",
-          "url": "https://www.rte.ie/news/business/2026/1204/1601636-forsa-pay-deal/",
+          "title": "Support for minister amid growing calls for resignation",
+          "url": "https://www.rte.ie/news/politics/2026/1204/1601666-carroll-macneill-health/",
           "source": "RTÉ News",
-          "published_at": "2026-12-04T00:01:00+00:00"
+          "published_at": "2026-12-04T06:55:08+00:00"
+        },
+        {
+          "title": "Ireland’s top schools are changing hands and State eyes alternative PTSB suitors - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQTllMEVGRVRiVkJPSDd5UVJyTHktZTYtRy01RnNReDgyNl9TMzI4SVRscjRmcU51Y2YxSWgxanFjS0EzYkJ1ZW9EZzE0dEk1WWtxQ1BGTkdoRF9xRVdHNm13MkRXRXQ5b25zZlB6MmZwSE9FQ25VTVQ3WkR6QzNiVGxjWlRUR0d5bVJTaGdYWEtCZ1JGOXhsc0Y2VGgxVGY0QVY3N3VyaVpwdFBNd2wtWVdXM2pDME8zZnNrbzUzc2RybVhWdXc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-04T06:30:59+00:00"
+        },
+        {
+          "title": "Kathy Sheridan is right about committee hearings but politicians perform for a reason - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbUtlMzZyX3pTcUVrT1kxVjRrU1JGTWh0UDRkVkliU0gzV1E5M0sxZjJFajlUbkktS3dxQjE5MS1VVFBXVTlBbXRETzBWeURHRjJTVDZxU3NYLXJuUkM5ZEp2all5eWJSV1lteWhtcjVJWFFmOU51d2R6bWo1MjhOb3JfUnpuM1hLdDdhU1pVOA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-04T06:02:48+00:00"
+        },
+        {
+          "title": "Justine McCarthy: HSE board says Anne O’Connor had to go. Question now is why the board should stay - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcnB5RjYwdHJhVzNQQkoxUWFWeXRPaFlPRHJRUHp1bzMtWHhnU09ITHc4bnlWRlpRRVEyTW5SX0k4ckpsR01vUlFCamVSdnZJeFJmWDlHZTFXTmg4VkMzRlljUWRDWnJvQWVFNHcyYnJ2dFVwRm5lc0hRT2xITjBXZ2FsV1I4OVlPZGFFSFNZWE5aYmJyLWl0b3NlclhoZ3ZidXJUU0piOG5TdXZfUjhhQVhJOUpMVDRYMVRMQTg2ZFJMTUxPTWJ2LVg0RktTLVZPLUtfaUl6eWRnd1k?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-04T06:02:43+00:00"
         }
       ]
     },
@@ -405,7 +405,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 21
+          "count": 23
         },
         {
           "source": "BBC Politics",
@@ -417,7 +417,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 27
+          "count": 29
         },
         {
           "source": "BBC NI Politics",
@@ -488,6 +488,24 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:5ebb01f1c57aee98163e08ce",
+          "title": "C0077, BALLYPOLLARD ROAD, LARNE - Lane closure, C0077, BALLYPOLLARD ROAD, LARNE",
+          "summary": "C0077, BALLYPOLLARD ROAD, LARNE Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Testing, Rodding and Roping with possible minor excavation on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:2d7c40064a97ae444502d8d4",
+          "title": "B0099, WATERFALL ROAD, GLENOE - Lane closure, B0099, WATERFALL ROAD, GLENOE",
+          "summary": "B0099, WATERFALL ROAD, GLENOE Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Testing, Rodding and Roping with possible minor excavation on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:2a6490a800932587bc34cf40",
+          "title": "A0002, COAST ROAD, LARNE - Lane closure, A0002, COAST ROAD, LARNE",
+          "summary": "A0002, COAST ROAD, LARNE Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Testing, Rodding and Roping with possible minor excavation on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:6eecdbe928766069393abbaa",
           "title": "U1148, SILVERWOOD LEAVES, LURGAN - Lane closure, U1148, SILVERWOOD LEAVES, LURGAN",
@@ -1698,12 +1716,6 @@
           "id": "roadworks:b0236aef41e48df4373cd433",
           "title": "U4086, COASTGUARD ROAD, LARNE - Lane closure, U4086, COASTGUARD ROAD, LARNE",
           "summary": "Lane Closure Roadworks will operate from 09:30 on Mon 7th Dec 2026 to 16:30 on Tue 8th Dec 2026. Reason: Defective apparatus- valve maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:bf6415733bbff7520add7ea7",
-          "title": "A0042, GALGORM ROAD, BALLYMENA - Lane closure, A0042, GALGORM ROAD, BALLYMENA",
-          "summary": "Roadworks will operate from 23:00 on Thu 3rd Dec 2026 to 06:00 on Fri 4th Dec 2026. Reason: WHITE LINING & STUD WORKS",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -5067,12 +5079,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:a59efefc45f751e7de50889c",
-          "title": "A1 Dromore S/B at Grove Road Lane Closure, A1, Dromore",
-          "summary": "Lane Closure required to Testing, Rodding & Roping ﻿ Closure to operate: overnight only Traffic control to operate, delays expected. Alternative Route Via : N/A",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:8c5f073a4a25a0c7b78ed469",
           "title": "A0002, ARDGLASS ROAD, KILCLIEF - Lane closure, A0002, ARDGLASS ROAD, KILCLIEF",
           "summary": "location of works Roadworks will operate from 09:30 on Thu 17th Dec 2026 to 16:30 on Thu 17th Dec 2026. Reason: NIW - Repair Comms Pipe",
@@ -6126,12 +6132,6 @@
           "id": "roadworks:361c61117dfd2940f25c2c0c",
           "title": "M0022, M22 MOTORWAY (NORTH BOUND), RANDALSTOWN - Lane closure, M0022, M22 MOTORWAY (NORTH BOUND), RANDALSTOWN",
           "summary": "M22 NB J1-J3 Lane 2 Roadworks will operate from 23:00 on Fri 4th Dec 2026 to 06:00 on Sat 5th Dec 2026. Reason: DBFO1 Routine Maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:775637d55fe4ad6872960b3a",
-          "title": "M0002, M2 MOTORWAY (NORTH BOUND), ANTRIM - Lane closure, M0002, M2 MOTORWAY (NORTH BOUND), ANTRIM",
-          "summary": "M2 NB J6-J1 Lane 2 Roadworks will operate from 23:00 on Thu 3rd Dec 2026 to 06:00 on Fri 4th Dec 2026. Reason: DBFO1 Routine Maintenance",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8948,13 +8948,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-04T05:10:24.705846+00:00",
+      "checked_at": "2026-12-04T07:15:56.685250+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-04T05:10:24.705846+00:00",
+      "checked_at": "2026-12-04T07:15:56.685250+00:00",
       "items": []
     }
   }
