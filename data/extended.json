@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-04T02:13:00.749338+00:00",
+  "generated_at": "2026-12-04T05:10:24.705846+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-04",
-          "max_c": 11.2,
-          "min_c": 6.3,
-          "rain_pct": 63,
-          "wind_kmh": 20.2,
-          "weather_code": 53
+          "max_c": 11.3,
+          "min_c": 5.6,
+          "rain_pct": 73,
+          "wind_kmh": 21.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-05",
-          "max_c": 11.2,
-          "min_c": 4.9,
-          "rain_pct": 75,
-          "wind_kmh": 21.2,
+          "max_c": 10.9,
+          "min_c": 5.0,
+          "rain_pct": 74,
+          "wind_kmh": 17.6,
           "weather_code": 53
         },
         {
           "date": "2026-12-06",
           "max_c": 10.1,
-          "min_c": 5.4,
-          "rain_pct": 29,
+          "min_c": 4.6,
+          "rain_pct": 27,
           "wind_kmh": 20.2,
           "weather_code": 51
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-07",
           "max_c": 10.1,
           "min_c": 8.5,
-          "rain_pct": 21,
+          "rain_pct": 18,
           "wind_kmh": 18.4,
           "weather_code": 3
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-08",
           "max_c": 11.2,
           "min_c": 8.5,
-          "rain_pct": 28,
+          "rain_pct": 35,
           "wind_kmh": 14.8,
           "weather_code": 51
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-09",
           "max_c": 12.0,
           "min_c": 9.7,
-          "rain_pct": 27,
+          "rain_pct": 22,
           "wind_kmh": 15.5,
           "weather_code": 53
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T02:13:00.749338+00:00",
+      "checked_at": "2026-12-04T05:10:24.705846+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,23 +143,23 @@
       "days": [
         {
           "date": "2026-12-04",
-          "max_c": 12.5,
-          "min_c": 10.0,
-          "rain_pct": 11,
-          "wind_kmh": 7.6,
+          "max_c": 12.3,
+          "min_c": 10.4,
+          "rain_pct": 10,
+          "wind_kmh": 7.9,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
           "max_c": 10.9,
-          "min_c": 8.7,
-          "rain_pct": 3,
-          "wind_kmh": 7.6,
+          "min_c": 8.9,
+          "rain_pct": 2,
+          "wind_kmh": 6.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
-          "max_c": 9.3,
+          "max_c": 10.3,
           "min_c": 6.7,
           "rain_pct": 4,
           "wind_kmh": 6.5,
@@ -169,7 +169,7 @@
           "date": "2026-12-07",
           "max_c": 8.3,
           "min_c": 7.3,
-          "rain_pct": 3,
+          "rain_pct": 2,
           "wind_kmh": 5.4,
           "weather_code": 45
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-08",
           "max_c": 8.4,
           "min_c": 7.2,
-          "rain_pct": 14,
+          "rain_pct": 16,
           "wind_kmh": 11.9,
           "weather_code": 3
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-04T02:13:00.749338+00:00",
+      "checked_at": "2026-12-04T05:10:24.705846+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T03:39:36+00:00"
+        },
         {
           "title": "How 2026 became one of the most extraordinary weather years on record",
           "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-04T00:09:49+00:00"
-        },
-        {
-          "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-03T22:57:51+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,12 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Former opposition leader Gonzalez returns to Venezuela",
+          "url": "https://www.rte.ie/news/world/2026/1204/1601662-gonzalez-venezuela-return/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T04:28:36+00:00"
+        },
+        {
           "title": "New Russian attacks on Kyiv amid diplomatic hostilities",
           "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/",
           "source": "RTÉ News",
@@ -366,12 +372,6 @@
           "url": "https://www.rte.ie/news/business/2026/1204/1601636-forsa-pay-deal/",
           "source": "RTÉ News",
           "published_at": "2026-12-04T00:01:00+00:00"
-        },
-        {
-          "title": "More needed to protect customers from fraud - report",
-          "url": "https://www.rte.ie/news/business/2026/1204/1601640-fraud-central-bank/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-04T00:00:01+00:00"
         }
       ]
     },
@@ -8948,13 +8948,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-04T02:13:00.749338+00:00",
+      "checked_at": "2026-12-04T05:10:24.705846+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-04T02:13:00.749338+00:00",
+      "checked_at": "2026-12-04T05:10:24.705846+00:00",
       "items": []
     }
   }
