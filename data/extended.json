@@ -1,37 +1,29 @@
 {
-  "generated_at": "2026-12-03T23:44:46.976628+00:00",
+  "generated_at": "2026-12-04T02:13:00.749338+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-03",
-          "max_c": 8.6,
-          "min_c": -0.8,
-          "rain_pct": 0,
-          "wind_kmh": 10.4,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-04",
           "max_c": 11.2,
-          "min_c": 5.9,
+          "min_c": 6.3,
           "rain_pct": 63,
-          "wind_kmh": 20.9,
-          "weather_code": 51
+          "wind_kmh": 20.2,
+          "weather_code": 53
         },
         {
           "date": "2026-12-05",
           "max_c": 11.2,
-          "min_c": 5.6,
+          "min_c": 4.9,
           "rain_pct": 75,
-          "wind_kmh": 22.7,
-          "weather_code": 55
+          "wind_kmh": 21.2,
+          "weather_code": 53
         },
         {
           "date": "2026-12-06",
           "max_c": 10.1,
-          "min_c": 6.0,
+          "min_c": 5.4,
           "rain_pct": 29,
           "wind_kmh": 20.2,
           "weather_code": 51
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-19",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-03T23:44:46.976628+00:00",
+      "checked_at": "2026-12-04T02:13:00.749338+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,33 +142,25 @@
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-03",
-          "max_c": 10.9,
-          "min_c": 8.6,
-          "rain_pct": 93,
-          "wind_kmh": 17.6,
-          "weather_code": 53
-        },
-        {
           "date": "2026-12-04",
-          "max_c": 11.9,
-          "min_c": 10.4,
+          "max_c": 12.5,
+          "min_c": 10.0,
           "rain_pct": 11,
-          "wind_kmh": 7.2,
+          "wind_kmh": 7.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-05",
-          "max_c": 11.3,
-          "min_c": 7.4,
+          "max_c": 10.9,
+          "min_c": 8.7,
           "rain_pct": 3,
-          "wind_kmh": 7.9,
+          "wind_kmh": 7.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
           "max_c": 9.3,
-          "min_c": 6.5,
+          "min_c": 6.7,
           "rain_pct": 4,
           "wind_kmh": 6.5,
           "weather_code": 3
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-19",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-03T23:44:46.976628+00:00",
+      "checked_at": "2026-12-04T02:13:00.749338+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
+          "title": "How 2026 became one of the most extraordinary weather years on record",
+          "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T00:56:00+00:00"
+        },
+        {
+          "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+          "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T00:42:54+00:00"
+        },
+        {
+          "title": "The Papers: David Jason says he is 'not a sexual predator' and Trump on 'Netflix tax'",
+          "url": "https://www.bbc.co.uk/news/articles/crn4k2w03pp5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T00:36:34+00:00"
+        },
+        {
+          "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+          "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-04T00:09:49+00:00"
+        },
+        {
           "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "published_at": "2026-12-03T22:57:51+00:00"
-        },
-        {
-          "title": "King Charles and Idris Elba to appear as double act for charity film",
-          "url": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-03T21:36:06+00:00"
-        },
-        {
-          "title": "Licence fee decision will be made with cost of living in mind, PM says",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-03T21:29:18+00:00"
-        },
-        {
-          "title": "Government backs 'next generation' nuclear plans",
-          "url": "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-03T20:30:18+00:00"
-        },
-        {
-          "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-03T19:01:39+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "How raising cows taught city kids about their food",
+          "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-04T00:00:08+00:00"
+        },
         {
           "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmx2rxq3d0gro?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-03T18:23:22+00:00"
-        },
-        {
-          "title": "Tributes paid as The Commitments star Ken McCluskey dies",
-          "url": "https://www.bbc.co.uk/news/articles/cvp8602n58rgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-03T18:05:26+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "New Russian attacks on Kyiv amid diplomatic hostilities",
+          "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T01:35:19+00:00"
+        },
+        {
+          "title": "Nvidia CEO faces ridicule, rebuke over affair scandal",
+          "url": "https://www.rte.ie/news/world/2026/1204/1601660-nvidia-jensen-huang/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-04T01:11:07+00:00"
+        },
+        {
           "title": "Taoiseach expresses confidence in Minister for Health - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CYmdha0o5VVZ6cmV0VTBzMXNrSEY4c2JXbmpLcEg5TUFqcGxCVER4MGNSZW5tZEt4U1VaS0pxb1BvYzl0ZHgtUGhlZ2ctb3UtaGsycS1paDNWbnhEdWE0dERKaFFFVVlFbDJ5Sk4xSE1qM2Q3bC1WaEdtbUM?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-03T22:46:34+00:00"
+          "published_at": "2026-12-04T00:17:56+00:00"
         },
         {
-          "title": "Coalition rallies behind Jennifer Carroll MacNeill after PAC claims - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN2xBMkhwTFdNeHlkYW1QNE5nU3ViWnpsa2FLaGZsX0x1QUFIdnA4eERMTnhkTWxucWhkME50UkJURGFiWGZQMHFLWVJFZ0lGbGlOQ2pLSk9VaWVtWE5NeGd2WTE3UXUzZVdwM1JfSk9jSVJHVTZoekU0SzhGaDZ4amdsV1BTVVZlLWFVRk1jcUtoUjduc0JnY0FZQkUtZW5vWGhhbWxUckRUY0FPT3oyc1Q0MjFWZw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-03T22:32:15+00:00"
-        },
-        {
-          "title": "Russell Brand lodges appeal against convictions",
-          "url": "https://www.rte.ie/news/world/2026/1203/1601651-brand-appeal/",
+          "title": "Fórsa to announce result of public sector pay deal vote",
+          "url": "https://www.rte.ie/news/business/2026/1204/1601636-forsa-pay-deal/",
           "source": "RTÉ News",
-          "published_at": "2026-12-03T22:15:09+00:00"
+          "published_at": "2026-12-04T00:01:00+00:00"
         },
         {
-          "title": "Health-related omnishambles a wonderful example of managerial class at its finest - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTN6dGU5UFJxMkVKS0VPZXpZaXZLVFdxY2pEc051VEFCMjNHRDVySkxMcjk2Mk1ZWmZqRWxaaUsyZWxwVEFqMUxTVHNsRF95WXJSeUVmWkpjcTFqRTRqSy1hU19IUXg0UmtpSGdfZGZnT0pPcGVDc2tab2FJand1UTViVWJFbnZJdzk1MU9tTGc0MDhzck85RFVQbEJBc0NRWHpIaVYzd1NYUjJXd0tMWFh5RTJYUWJKV2o3OGk2RWx4Qko5R3pqYg?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-03T21:01:37+00:00"
-        },
-        {
-          "title": "Proposed changes to give ESB powers to manage storm risks",
-          "url": "https://www.rte.ie/news/ireland/2026/1203/1601646-esb-storm-powers/",
+          "title": "More needed to protect customers from fraud - report",
+          "url": "https://www.rte.ie/news/business/2026/1204/1601640-fraud-central-bank/",
           "source": "RTÉ News",
-          "published_at": "2026-12-03T20:53:51+00:00"
+          "published_at": "2026-12-04T00:00:01+00:00"
         }
       ]
     },
@@ -397,12 +397,6 @@
           "url": "https://www.rte.ie/entertainment/2026/1203/1600974-late-late-toy-show/",
           "source": "RTÉ News",
           "published_at": "2026-12-03T06:00:00+00:00"
-        },
-        {
-          "title": "Met Éireann launches new flood forecast service",
-          "url": "https://www.rte.ie/news/ireland/2026/1202/1601385-flood-forecast-service/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-02T00:12:22+00:00"
         }
       ]
     },
@@ -411,7 +405,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 20
+          "count": 21
         },
         {
           "source": "BBC Politics",
@@ -423,7 +417,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 26
+          "count": 27
         },
         {
           "source": "BBC NI Politics",
@@ -603,18 +597,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:852e48188b0336b016b7482b",
-          "title": "B0066, MARKET STREET, BALLYMONEY - Lane closure, B0066, MARKET STREET, BALLYMONEY",
-          "summary": "lane closure Roadworks will operate as follows:- 21:00 start Reason: damaged cables",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:3c485187dd4f51116b40c2d2",
-          "title": "U4508, CAFE LANE, BALLYMONEY - One Way closure, U4508, CAFE LANE, BALLYMONEY",
-          "summary": "road closure Roadworks will operate as follows:- 21:00 start Reason: damaged cables Diversion in place. Alternative Route Via: Diversion 1: U4508 JOHN STREET, B0062 VICTORIA STREET, B0066 MARKET STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:20ae64ee9c94ac4f8ee057de",
           "title": "U0508, DUNLADY MANOR, BELFAST - Lane closure, U0508, DUNLADY MANOR, BELFAST",
           "summary": "98 Dunlady Manor Roadworks will operate from 08:00 on Wed 13th Jan 2027 to 18:00 on Wed 13th Jan 2027. Reason: new gas connection",
@@ -789,12 +771,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:796dfa36774db65961c03607",
-          "title": "A0515, MADAM'S BANK ROAD, LONDONDERRY - Road closure, A0515, MADAM'S BANK ROAD, LONDONDERRY",
-          "summary": "A0515 Madam's Bank Road, Derry Roadworks will operate from Thu 3rd Dec 2026 to Thu 3rd Dec 2026. Continuously from first day / last day on following times:- 05.00am till 07.00am Reason: Litter picking, mechanical sweeping and any other maintenance activities arising. Diversion in place. Alternative Route Via: Diversion 1: A1002 CRAIGAVON BRIDGE UPPER",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:515cb9c86cf2f3c609546edd",
           "title": "A0005, VICTORIA ROAD, NEWBUILD - Lane closure, A0005, VICTORIA ROAD, NEWBUILD",
           "summary": "Work Location Roadworks will operate from 09:30 on Fri 18th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: Fibre Install to 85 Victoria Road",
@@ -846,12 +822,6 @@
           "id": "roadworks:3337401cdef075e84db41e9b",
           "title": "B0147, MAIN STREET, STRANOCUM - Lane closure, B0147, MAIN STREET, STRANOCUM",
           "summary": "B0147, KIRK ROAD, STRANOCUM Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: Testing, Rodding and Roping & Cabling with possible minor excavation on the Fibrus Network",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:bee6507e7402173b80ad3493",
-          "title": "U4508, CAFE LANE, BALLYMONEY - Lane closure with Diversionary Measures, U4508, CAFE LANE, BALLYMONEY",
-          "summary": "CAFE LANE, BALLYMONEY Roadworks will operate as follows:- 2100 - 0000 Reason: installation of BT cable Diversion in place. Alternative Route Via: Diversion 1: U4508 JOHN STREET, B0062 VICTORIA STREET, B0066 MARKET STREET",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -1110,12 +1080,6 @@
           "id": "roadworks:f0ddbf24b15b0a83861c8a6e",
           "title": "U1051, DRUMSOUGH ROAD, RANDALSTOWN - Road closure, U1051, DRUMSOUGH ROAD, RANDALSTOWN",
           "summary": "Roadworks will operate from 08:00 on Mon 7th Dec 2026 to 18:00 on Tue 8th Dec 2026. Reason: NIW Connection Residential & Local access maintained Diversion in place. Alternative Route Via: Diversion 1: C0049 BARNISH ROAD, B0053 CRAIGSTOWN ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:5032ca6b5077fc6eace3fbbb",
-          "title": "A0001, A1 HILLSBOROUGH BY-PASS DUAL CARRIAGEWAY (NORTH BOUND), LISBURN - Hard Shoulder closure, A0001, A1 HILLSBOROUGH BY-PASS DUAL CARRIAGEWAY (NORTH BO, LISBURN",
-          "summary": "A1 Northbound McKees Dam HS Closure Roadworks will operate as follows:- 09:00 to 15:00 Reason: Resurfacing Works at McKee's Dam Layby",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -3090,12 +3054,6 @@
           "id": "roadworks:d34848d9a9ec80fe1324b256",
           "title": "A5002, QUAY ROAD, BALLYCASTLE - Lane closure, A5002, QUAY ROAD, BALLYCASTLE",
           "summary": "Roadworks will operate from Tue 1st Dec 2026 to Fri 4th Dec 2026. Continuously from first day / last day on following times:- Traffic Control will need to remain up overnight due to depth of excavation, Works will take up to 3 days to complete. Works planned to start 8am Tuesday and completed by 4pm Friday Reason: Foul and Storm Sewer Connections",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:051e419395d756117ab9b6cc",
-          "title": "B0062, BANN ROAD, BALLYMONEY - Lane closure, B0062, BANN ROAD, BALLYMONEY",
-          "summary": "lane closure Roadworks will operate as follows:- 19:00 start Reason: BLOCKAGE",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -5319,12 +5277,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:bece03bbbeb1177c4bdbfd06",
-          "title": "B0170, BALLYMISCAW ROAD, NEWTOWNARDS - Road closure, B0170, BALLYMISCAW ROAD, NEWTOWNARDS",
-          "summary": "Roadworks will operate as follows:- Permit times 09:30-15:00 Reason: Felling trees close to the roadside Diversion in place. Alternative Route Via: Diversion 1: C0263 WHINNEY HILL, A0002 BANGOR ROAD, A0002 HOLYWOOD BY-PASS, U1103 CHURCH ROAD, C0303 CHURCH ROAD, U8104 SHORE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:0a06b356893bdda938f463a3",
           "title": "U8037, PINEHILL GARDENS, BANGOR - Lane closure, U8037, PINEHILL GARDENS, BANGOR",
           "summary": "6 Pinehill Gardens Roadworks will operate from 08:00 on Mon 14th Dec 2026 to 18:00 on Mon 14th Dec 2026. Reason: new gas connection",
@@ -5496,12 +5448,6 @@
           "id": "roadworks:0292bb4eaaf58885c7e0ec8c",
           "title": "A0020, CHICHESTER STREET, BELFAST - Lane closure, A0020, CHICHESTER STREET, BELFAST",
           "summary": "Location of works Roadworks will operate as follows:- Sunday 07:00 - 12:00 Reason: Replace Lead Pipe",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:5b6f108f6325ab99d32c9017",
-          "title": "U2219, FOYLE AVENUE, GREYSTEEL - Road closure, U2219, FOYLE AVENUE, GREYSTEEL",
-          "summary": "Roadworks will operate as follows:- 09:30 to 15:00 Reason: NIE Overhead Line Work Diversion in place. Alternative Route Via: Diversion 1: A2002 CLOONEY ROAD, U2219 FOYLE AVENUE",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8217,18 +8163,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:51d3908a79a67e7771ded0e2",
-          "title": "U1353, ARDMORE CRESCENT, PORTADOWN - Lane closure, U1353, ARDMORE CRESCENT, PORTADOWN",
-          "summary": "Roadworks will operate from Thu 26th Nov 2026 to Thu 3rd Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 18 ardmore crescent as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:4399445e3407c7c7ad981069",
-          "title": "U1351, ALEXANDRA AVENUE, PORTADOWN - Lane closure, U1351, ALEXANDRA AVENUE, PORTADOWN",
-          "summary": "os 10 alexandra avenue Roadworks will operate from Thu 26th Nov 2026 to Thu 3rd Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 10 alexandra avenue as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:1c2d1821ba6dd3f970f34757",
           "title": "U0608, BENVIEW PARK, BELFAST - Road closure, U0608, BENVIEW PARK, BELFAST",
           "summary": "Roadworks will operate from 09:00 on Tue 24th Nov 2026 to 17:00 on Fri 4th Dec 2026. Reason: Lead pipe replacement for NIW Diversion in place. Alternative Route Via: Diversion 1: U0608 BENVIEW PARK, U0200 BALLYSILLAN PARK, A0055 BALLYSILLAN ROAD",
@@ -8667,12 +8601,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:edaff013c2ceacffc1af9df3",
-          "title": "U4550, OZONE AVENUE, BALLYMONEY - One Way closure, U4550, OZONE AVENUE, BALLYMONEY",
-          "summary": "Ozone Avenue Roadworks will operate from Tue 3rd Nov 2026 to Thu 3rd Dec 2026. Continuously from first day / last day on following times:- Continuous closure due to nature of opencut excavation works Reason: Ni Water new storm sewer laying Diversion in place. Alternative Route Via: Diversion 1: U4550 HENRY STREET, B0062 QUEEN STREET, B0147 NEWAL ROAD, B0062 MEETING HOUSE STREET, U4550 UNION STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:b648a594ec44ee26610b5c17",
           "title": "A0001, A1 NEWRY BY-PASS OFF-SLIP ROAD (NORTH BOUND), NEWRY - 15 min Obstruction, A0001, A1 DUBLIN ROAD ON-SLIP ROAD (NORTH BOUND), NEWRY",
           "summary": "A1 North Newry slips Roadworks will operate from 23:00 on Tue 27th Oct 2026 to 06:00 on Mon 18th Jan 2027. Reason: Routine Maintenance : Grass cutting, weed spraying, sweeping & gully cleaning",
@@ -9020,13 +8948,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-03T23:44:46.976628+00:00",
+      "checked_at": "2026-12-04T02:13:00.749338+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-03T23:44:46.976628+00:00",
+      "checked_at": "2026-12-04T02:13:00.749338+00:00",
       "items": []
     }
   }
