@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:59:14.936821+00:00",
+  "generated_at": "2026-12-05T07:06:45.844694+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -10,7 +10,7 @@
           "min_c": 5.2,
           "rain_pct": 89,
           "wind_kmh": 18.4,
-          "weather_code": 53
+          "weather_code": 51
         },
         {
           "date": "2026-12-06",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-05T04:59:14.936821+00:00",
+      "checked_at": "2026-12-05T07:06:45.844694+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-05",
           "max_c": 10.6,
-          "min_c": 8.7,
+          "min_c": 9.0,
           "rain_pct": 0,
           "wind_kmh": 10.1,
           "weather_code": 3
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-05T04:59:14.936821+00:00",
+      "checked_at": "2026-12-05T07:06:45.844694+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,16 @@
     "stories": {
       "UK": [
         {
+          "title": "Mayor Luke Campbell quits Reform UK",
+          "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-05T05:10:55+00:00"
+        },
+        {
           "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-04T23:45:37+00:00"
-        },
-        {
-          "title": "Mayor Luke Campbell quits Reform UK",
-          "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-04T23:19:32+00:00"
         },
         {
           "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
@@ -312,6 +312,18 @@
       ],
       "Northern Ireland": [
         {
+          "title": "NI left watching from sidelines during UK's two massive sporting summers",
+          "url": "https://www.bbc.co.uk/news/articles/c0m3wxv9zw8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-05T06:43:34+00:00"
+        },
+        {
+          "title": "Thousands to march in Apprentice Boys of Derry parade",
+          "url": "https://www.bbc.co.uk/news/articles/cmn0lyg17y1go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-05T06:38:04+00:00"
+        },
+        {
           "title": "Crumbling budgets and crumbling buildings: The state of NI schools",
           "url": "https://www.bbc.co.uk/news/articles/c39w97nz42kwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cj20qdx756vno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-04T20:10:46+00:00"
-        },
-        {
-          "title": "Dior Dublin show is 'not a cliché', says Jonathan Anderson",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgdnqxznkno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-04T18:17:20+00:00"
-        },
-        {
-          "title": "Viable device posted to serving police officer",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylgmp3n06o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-04T17:33:55+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "ICE agent critically injures man in Texas shooting",
-          "url": "https://www.rte.ie/news/us/2026/1205/1601780-ice-shooting-texas/",
+          "title": "Jury is still out as rental supply rises but so has cost",
+          "url": "https://www.rte.ie/news/analysis-and-comment/2026/1205/1601749-rent-regulations-galway/",
           "source": "RTÉ News",
-          "published_at": "2026-12-05T04:28:11+00:00"
+          "published_at": "2026-12-05T07:01:02+00:00"
         },
         {
-          "title": "RTÉ Archives | Arts and Culture | The Treaty Drama - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mamhYblhzck45dzkxMHdzYTBMdGZNY1c4X3pJQ2lacUxwd2Q3dmNKcFFvQUxKTEQxZjhnUUx0aDB5VHhfRHhKNEVmR2UyemI0VmlYWkJkQmRfNjYwTVYtTU9oSmVpXzk1NHREMzBrZ3Q?oc=5",
+          "title": "Spain: Watershed defeat for left and portent for Europe?",
+          "url": "https://www.rte.ie/news/analysis-and-comment/2026/1205/1601743-spain-snap-election/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-05T07:01:01+00:00"
+        },
+        {
+          "title": "Drogheda charity helps older people save on energy bills",
+          "url": "https://www.rte.ie/news/2026/1205/1601734-drogheda-energy/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-05T07:01:00+00:00"
+        },
+        {
+          "title": "Israeli parties set to cross red lines to oust Netanyahu - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2loUDM2MTZseVV0S1pYWHdhYnVadkJYTkVyR0JoWEhtaWhkQUZOWlZBTkVMbDM0cnBNWHJjTGNzbHRSODNWUGx3aVJTMWg1SWVpZ0h5VThYUURNVFFTejNzcDRxWEFmSGl4cDZpbHNkQWVMdW5rLW5YOWRjZVM1cUZWdjgwVng4TG9YMk9vNkwwZ0k0WXBIVktSbWF5TXg0bGFRVmdBeXBSSDNTN1BLWEZvZFBqLThKaUpxLQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-05T01:36:44+00:00"
+          "published_at": "2026-12-05T07:00:15+00:00"
         },
         {
-          "title": "US Congress releases transcript of Nvidia CEO testimony",
-          "url": "https://www.rte.ie/news/world/2026/1205/1601779-nvidia-jensen-huang/",
+          "title": "Future is now for Girls in Green after years of growth",
+          "url": "https://www.rte.ie/news/2026/1205/1601765-ireland-poland-world-cup/",
           "source": "RTÉ News",
-          "published_at": "2026-12-05T01:18:48+00:00"
-        },
-        {
-          "title": "RTÉ Toy Show Appeal 2026 raises over €4.5 million so far",
-          "url": "https://www.rte.ie/entertainment/2026/1205/1601777-rte-toy-show-appeal-2026-raises-over-4-5-million-so-far/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-05T00:57:22+00:00"
-        },
-        {
-          "title": "Euro 2028 draw: What time is it at, who can Ireland play and how can they qualify as co-hosts? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNzYzYlFRei0wLXlxREtnZ3QxMjBxa2tWT3A0N0lqRGRZZm8zZ2ZZVTFSeG9NckYzcVVfNGlyNWR0XzRCdzNPaG9PXzRleFlKS01nMmtkSjFhWlJtdVlOR3FmWFVhMFU1V1FmU1YzeGJkTGliV1Q1a21aeUVDSU5oaGFqU0ZMbjg4RHJXYkFhMVktRG5EZ25yNnBfdlc0d2stRWZ5a0NnQ0hfTUdnQ3ltOWdhN29mQkREa3ZYSmtjXzNDa0pz?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-05T00:42:15+00:00"
+          "published_at": "2026-12-05T07:00:01+00:00"
         }
       ]
     },
@@ -397,19 +397,19 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 40
+          "count": 39
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 32
+          "count": 26
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 5
+          "count": 6
         }
       ],
       "Republic of Ireland": [
@@ -5612,12 +5612,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:0e8e995927c634eb93408050",
-          "title": "C0003, UPPER DUNMURRY LANE, BELFAST - Road closure, C0003, UPPER DUNMURRY LANE, BELFAST",
-          "summary": "Work location Roadworks will operate from 23:00 on Mon 30th Nov 2026 to 06:00 on Sat 5th Dec 2026. Reason: Railway bridge repairs and inspection Diversion in place. Alternative Route Via: Diversion 1: C0003 UPPER DUNMURRY LANE, U7106 GLEBE ROAD, A0001 KINGSWAY",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:ed97791d845e3039a2df9a9b",
           "title": "U0124, LISNABREENY ROAD, BELFAST - Road closure, U0124, LISNABREENY ROAD, BELFAST",
           "summary": "Road Closure Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: New PMA Pressure Monitor Diversion in place. Alternative Route Via: Diversion 1: U0124 LISNABREENY ROAD, C0270 KNOCKBRACKEN ROAD, U0184 LISNABREENY ROAD EAST",
@@ -6386,12 +6380,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:361c61117dfd2940f25c2c0c",
-          "title": "M0022, M22 MOTORWAY (NORTH BOUND), RANDALSTOWN - Lane closure, M0022, M22 MOTORWAY (NORTH BOUND), RANDALSTOWN",
-          "summary": "M22 NB J1-J3 Lane 2 Roadworks will operate from 23:00 on Fri 4th Dec 2026 to 06:00 on Sat 5th Dec 2026. Reason: DBFO1 Routine Maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:e68f14ea9e0861d595f71c3a",
           "title": "B0007, UPPER DROMORE ROAD, WARRENPOINT - Lane closure, B0007, UPPER DROMORE ROAD, WARRENPOINT",
           "summary": "lane closure Roadworks will operate from 08:00 on Tue 8th Dec 2026 to 18:00 on Wed 9th Dec 2026. Reason: NIE CIVILS AND CABLING WORKS",
@@ -6413,12 +6401,6 @@
           "id": "roadworks:292e4d76fbb0c9832a254f4d",
           "title": "M0001, M1 MOTORWAY (EAST BOUND), LISBURN - Lane closure, M0001, M1 MOTORWAY (EAST BOUND), LISBURN",
           "summary": "M1 EB Lane 2 Roadworks will operate from 23:00 on Mon 7th Dec 2026 to 06:00 on Sat 12th Dec 2026. Reason: VRS Works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:dd9adb0fc654b22a4afbd6b9",
-          "title": "M0001, M1 MOTORWAY (EAST BOUND), LISBURN - Lane closure, M0001, M1 MOTORWAY (EAST BOUND), LISBURN",
-          "summary": "M1 EB lane 2 Roadworks will operate from 23:00 on Mon 30th Nov 2026 to 06:00 on Sat 5th Dec 2026. Reason: VRS Works",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8683,13 +8665,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-05T04:59:14.936821+00:00",
+      "checked_at": "2026-12-05T07:06:45.844694+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-05T04:59:14.936821+00:00",
+      "checked_at": "2026-12-05T07:06:45.844694+00:00",
       "items": []
     }
   }
