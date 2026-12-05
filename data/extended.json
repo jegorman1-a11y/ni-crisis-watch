@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-05T02:56:35.282176+00:00",
+  "generated_at": "2026-12-05T04:59:14.936821+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-05",
-          "max_c": 10.9,
+          "max_c": 11.2,
           "min_c": 5.2,
-          "rain_pct": 90,
-          "wind_kmh": 16.6,
-          "weather_code": 55
+          "rain_pct": 89,
+          "wind_kmh": 18.4,
+          "weather_code": 53
         },
         {
           "date": "2026-12-06",
-          "max_c": 11.2,
+          "max_c": 11.0,
           "min_c": 5.0,
-          "rain_pct": 57,
-          "wind_kmh": 20.9,
-          "weather_code": 61
+          "rain_pct": 55,
+          "wind_kmh": 18.7,
+          "weather_code": 53
         },
         {
           "date": "2026-12-07",
-          "max_c": 9.8,
+          "max_c": 10.4,
           "min_c": 8.2,
-          "rain_pct": 8,
-          "wind_kmh": 13.7,
+          "rain_pct": 10,
+          "wind_kmh": 16.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
           "max_c": 11.0,
           "min_c": 7.7,
-          "rain_pct": 25,
+          "rain_pct": 29,
           "wind_kmh": 14.8,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-09",
           "max_c": 12.6,
           "min_c": 9.3,
-          "rain_pct": 30,
+          "rain_pct": 33,
           "wind_kmh": 23.0,
           "weather_code": 51
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-10",
           "max_c": 10.1,
           "min_c": 6.6,
-          "rain_pct": 39,
+          "rain_pct": 37,
           "wind_kmh": 31.7,
           "weather_code": 51
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-05T02:56:35.282176+00:00",
+      "checked_at": "2026-12-05T04:59:14.936821+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,23 +143,23 @@
       "days": [
         {
           "date": "2026-12-05",
-          "max_c": 10.5,
-          "min_c": 8.1,
+          "max_c": 10.6,
+          "min_c": 8.7,
           "rain_pct": 0,
-          "wind_kmh": 9.4,
+          "wind_kmh": 10.1,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
-          "max_c": 10.5,
-          "min_c": 9.5,
-          "rain_pct": 2,
-          "wind_kmh": 7.6,
+          "max_c": 10.2,
+          "min_c": 9.0,
+          "rain_pct": 4,
+          "wind_kmh": 6.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-07",
-          "max_c": 9.1,
+          "max_c": 9.7,
           "min_c": 4.6,
           "rain_pct": 0,
           "wind_kmh": 8.6,
@@ -169,7 +169,7 @@
           "date": "2026-12-08",
           "max_c": 9.0,
           "min_c": 4.6,
-          "rain_pct": 18,
+          "rain_pct": 23,
           "wind_kmh": 10.4,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-09",
           "max_c": 11.9,
           "min_c": 8.6,
-          "rain_pct": 18,
+          "rain_pct": 25,
           "wind_kmh": 18.4,
           "weather_code": 3
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-10",
           "max_c": 12.5,
           "min_c": 9.0,
-          "rain_pct": 38,
+          "rain_pct": 27,
           "wind_kmh": 20.2,
           "weather_code": 61
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-05T02:56:35.282176+00:00",
+      "checked_at": "2026-12-05T04:59:14.936821+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,6 +344,12 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "ICE agent critically injures man in Texas shooting",
+          "url": "https://www.rte.ie/news/us/2026/1205/1601780-ice-shooting-texas/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-05T04:28:11+00:00"
+        },
+        {
           "title": "RTÉ Archives | Arts and Culture | The Treaty Drama - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mamhYblhzck45dzkxMHdzYTBMdGZNY1c4X3pJQ2lacUxwd2Q3dmNKcFFvQUxKTEQxZjhnUUx0aDB5VHhfRHhKNEVmR2UyemI0VmlYWkJkQmRfNjYwTVYtTU9oSmVpXzk1NHREMzBrZ3Q?oc=5",
           "source": "Google News / Ireland",
@@ -366,12 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNzYzYlFRei0wLXlxREtnZ3QxMjBxa2tWT3A0N0lqRGRZZm8zZ2ZZVTFSeG9NckYzcVVfNGlyNWR0XzRCdzNPaG9PXzRleFlKS01nMmtkSjFhWlJtdVlOR3FmWFVhMFU1V1FmU1YzeGJkTGliV1Q1a21aeUVDSU5oaGFqU0ZMbjg4RHJXYkFhMVktRG5EZ25yNnBfdlc0d2stRWZ5a0NnQ0hfTUdnQ3ltOWdhN29mQkREa3ZYSmtjXzNDa0pz?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-05T00:42:15+00:00"
-        },
-        {
-          "title": "Pilot rescued as US F-16 fighter jet downed near Hormuz",
-          "url": "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-05T00:27:03+00:00"
         }
       ]
     },
@@ -8683,13 +8683,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-05T02:56:35.282176+00:00",
+      "checked_at": "2026-12-05T04:59:14.936821+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-05T02:56:35.282176+00:00",
+      "checked_at": "2026-12-05T04:59:14.936821+00:00",
       "items": []
     }
   }
