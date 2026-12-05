@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:50:10.166994+00:00",
+  "generated_at": "2026-12-05T10:54:51.585402+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,25 +7,25 @@
         {
           "date": "2026-12-05",
           "max_c": 11.2,
-          "min_c": 5.2,
-          "rain_pct": 89,
+          "min_c": 5.1,
+          "rain_pct": 100,
           "wind_kmh": 18.4,
-          "weather_code": 61
+          "weather_code": 51
         },
         {
           "date": "2026-12-06",
           "max_c": 11.0,
-          "min_c": 5.2,
-          "rain_pct": 55,
-          "wind_kmh": 17.3,
-          "weather_code": 53
+          "min_c": 5.1,
+          "rain_pct": 63,
+          "wind_kmh": 20.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-07",
-          "max_c": 10.2,
+          "max_c": 10.3,
           "min_c": 7.9,
-          "rain_pct": 10,
-          "wind_kmh": 18.4,
+          "rain_pct": 4,
+          "wind_kmh": 15.5,
           "weather_code": 3
         },
         {
@@ -40,7 +40,7 @@
           "date": "2026-12-09",
           "max_c": 11.7,
           "min_c": 7.7,
-          "rain_pct": 33,
+          "rain_pct": 26,
           "wind_kmh": 27.0,
           "weather_code": 51
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-10",
           "max_c": 10.6,
           "min_c": 6.3,
-          "rain_pct": 37,
+          "rain_pct": 39,
           "wind_kmh": 14.0,
           "weather_code": 51
         },
@@ -56,7 +56,7 @@
           "date": "2026-12-11",
           "max_c": 10.0,
           "min_c": 2.7,
-          "rain_pct": 16,
+          "rain_pct": 8,
           "wind_kmh": 15.8,
           "weather_code": 51
         },
@@ -64,7 +64,7 @@
           "date": "2026-12-12",
           "max_c": 6.0,
           "min_c": 1.9,
-          "rain_pct": 24,
+          "rain_pct": 23,
           "wind_kmh": 8.6,
           "weather_code": 45
         },
@@ -72,7 +72,7 @@
           "date": "2026-12-13",
           "max_c": 9.3,
           "min_c": 3.6,
-          "rain_pct": 45,
+          "rain_pct": 31,
           "wind_kmh": 19.2,
           "weather_code": 51
         },
@@ -80,7 +80,7 @@
           "date": "2026-12-14",
           "max_c": 8.8,
           "min_c": 4.8,
-          "rain_pct": 47,
+          "rain_pct": 31,
           "wind_kmh": 23.2,
           "weather_code": 3
         },
@@ -88,7 +88,7 @@
           "date": "2026-12-15",
           "max_c": 10.2,
           "min_c": 7.5,
-          "rain_pct": 33,
+          "rain_pct": 31,
           "wind_kmh": 28.1,
           "weather_code": 51
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-16",
           "max_c": 11.3,
           "min_c": 7.8,
-          "rain_pct": 29,
+          "rain_pct": 32,
           "wind_kmh": 32.6,
           "weather_code": 51
         },
@@ -104,7 +104,7 @@
           "date": "2026-12-17",
           "max_c": 11.4,
           "min_c": 5.7,
-          "rain_pct": 34,
+          "rain_pct": 39,
           "wind_kmh": 35.5,
           "weather_code": 53
         },
@@ -112,7 +112,7 @@
           "date": "2026-12-18",
           "max_c": 10.2,
           "min_c": 5.3,
-          "rain_pct": 37,
+          "rain_pct": 31,
           "wind_kmh": 43.5,
           "weather_code": 55
         },
@@ -120,7 +120,7 @@
           "date": "2026-12-19",
           "max_c": 13.7,
           "min_c": 10.2,
-          "rain_pct": null,
+          "rain_pct": 31,
           "wind_kmh": 44.8,
           "weather_code": 55
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-05T08:50:10.166994+00:00",
+      "checked_at": "2026-12-05T10:54:51.585402+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,22 +144,22 @@
         {
           "date": "2026-12-05",
           "max_c": 10.9,
-          "min_c": 8.4,
+          "min_c": 9.2,
           "rain_pct": 0,
           "wind_kmh": 10.1,
           "weather_code": 3
         },
         {
           "date": "2026-12-06",
-          "max_c": 10.5,
-          "min_c": 8.3,
-          "rain_pct": 4,
-          "wind_kmh": 7.2,
+          "max_c": 10.8,
+          "min_c": 9.6,
+          "rain_pct": 0,
+          "wind_kmh": 7.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-07",
-          "max_c": 9.8,
+          "max_c": 10.0,
           "min_c": 5.2,
           "rain_pct": 0,
           "wind_kmh": 7.6,
@@ -169,7 +169,7 @@
           "date": "2026-12-08",
           "max_c": 8.5,
           "min_c": 4.5,
-          "rain_pct": 23,
+          "rain_pct": 28,
           "wind_kmh": 12.6,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-09",
           "max_c": 12.2,
           "min_c": 8.5,
-          "rain_pct": 25,
+          "rain_pct": 29,
           "wind_kmh": 16.6,
           "weather_code": 3
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-10",
           "max_c": 8.5,
           "min_c": 7.3,
-          "rain_pct": 27,
+          "rain_pct": 29,
           "wind_kmh": 11.9,
           "weather_code": 3
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-11",
           "max_c": 10.5,
           "min_c": 4.7,
-          "rain_pct": 16,
+          "rain_pct": 12,
           "wind_kmh": 12.2,
           "weather_code": 53
         },
@@ -201,7 +201,7 @@
           "date": "2026-12-12",
           "max_c": 3.8,
           "min_c": 0.4,
-          "rain_pct": 20,
+          "rain_pct": 10,
           "wind_kmh": 7.4,
           "weather_code": 51
         },
@@ -209,7 +209,7 @@
           "date": "2026-12-13",
           "max_c": 3.9,
           "min_c": 0.9,
-          "rain_pct": 39,
+          "rain_pct": 14,
           "wind_kmh": 7.9,
           "weather_code": 45
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-14",
           "max_c": 5.1,
           "min_c": 1.2,
-          "rain_pct": 22,
+          "rain_pct": 10,
           "wind_kmh": 8.1,
           "weather_code": 45
         },
@@ -225,7 +225,7 @@
           "date": "2026-12-15",
           "max_c": 6.2,
           "min_c": 2.4,
-          "rain_pct": 31,
+          "rain_pct": 18,
           "wind_kmh": 9.7,
           "weather_code": 45
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-16",
           "max_c": 10.8,
           "min_c": 4.7,
-          "rain_pct": 25,
+          "rain_pct": 20,
           "wind_kmh": 8.8,
           "weather_code": 3
         },
@@ -241,7 +241,7 @@
           "date": "2026-12-17",
           "max_c": 10.6,
           "min_c": 7.9,
-          "rain_pct": 20,
+          "rain_pct": 24,
           "wind_kmh": 12.8,
           "weather_code": 3
         },
@@ -249,7 +249,7 @@
           "date": "2026-12-18",
           "max_c": 11.1,
           "min_c": 8.4,
-          "rain_pct": 29,
+          "rain_pct": 31,
           "wind_kmh": 18.4,
           "weather_code": 51
         },
@@ -257,7 +257,7 @@
           "date": "2026-12-19",
           "max_c": 12.2,
           "min_c": 10.7,
-          "rain_pct": null,
+          "rain_pct": 27,
           "wind_kmh": 20.3,
           "weather_code": 3
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-05T08:50:10.166994+00:00",
+      "checked_at": "2026-12-05T10:54:51.585402+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,34 +280,34 @@
     "stories": {
       "UK": [
         {
-          "title": "Mayor Luke Campbell quits Reform UK",
-          "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
+          "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-05T05:10:55+00:00"
+          "published_at": "2026-12-05T08:53:14+00:00"
         },
         {
-          "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
+          "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+          "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-04T23:45:37+00:00"
+          "published_at": "2026-12-05T08:53:13+00:00"
         },
         {
-          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+          "title": "'I moved abroad for a dream life - then reality hit'",
+          "url": "https://www.bbc.co.uk/news/articles/cmx27ej6x556o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-04T21:32:30+00:00"
+          "published_at": "2026-12-05T07:29:53+00:00"
         },
         {
-          "title": "Chancellor confirms £1.2bn miners' pension cash move",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+          "title": "'We're in survival mode' - the real cost of dine and dash",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6lwj2lygno?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-04T20:51:29+00:00"
+          "published_at": "2026-12-05T07:08:41+00:00"
         },
         {
-          "title": "British runner still in intensive care after crash",
-          "url": "https://www.bbc.co.uk/news/articles/cxm2my53p66do?at_medium=RSS&at_campaign=rss",
+          "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+          "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-04T20:32:58+00:00"
+          "published_at": "2026-12-05T06:02:51+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,24 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Firing squad to execute convicted military base shooter",
+          "url": "https://www.rte.ie/news/2026/1205/1601786-firing-squad-to-execute-convicted-military-base-shooter/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-05T09:58:24+00:00"
+        },
+        {
+          "title": "Patrick O’Donovan’s replacement warned oversight ‘critical’ to avoid reputational damage - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc21GUEhrMWlTbENvejJVVEtJRDI1Y2ItNlFLTE9SNmVHMXlPY0Nyb2pLdDhzbklXNGF1RTJGMlB6RTVJQklsMmhXUUtKVV8yLUNxUkRIOEQyMkwyWEk5LWhpNVl3Z2dlRDZxQUcxZ2F3Wks5T3BLeHhIcDByMkJFc3FJak8yVnZrMENRcWlfOTlVQ1pFb3FRcnJKV3dwVHJfd05FS2Y1SlpiTF8yTmtuNlRYVnNzSklNak9rSU16U1VURU9QeUo1S2c3V1k?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-05T09:05:46+00:00"
+        },
+        {
+          "title": "RTÉ Archives | Arts and Culture | The Treaty Drama - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mamhYblhzck45dzkxMHdzYTBMdGZNY1c4X3pJQ2lacUxwd2Q3dmNKcFFvQUxKTEQxZjhnUUx0aDB5VHhfRHhKNEVmR2UyemI0VmlYWkJkQmRfNjYwTVYtTU9oSmVpXzk1NHREMzBrZ3Q?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-05T07:28:32+00:00"
+        },
+        {
           "title": "Euro 2028 draw: What time is it at, who can Ireland play and how can they qualify as co-hosts? - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNzYzYlFRei0wLXlxREtnZ3QxMjBxa2tWT3A0N0lqRGRZZm8zZ2ZZVTFSeG9NckYzcVVfNGlyNWR0XzRCdzNPaG9PXzRleFlKS01nMmtkSjFhWlJtdVlOR3FmWFVhMFU1V1FmU1YzeGJkTGliV1Q1a21aeUVDSU5oaGFqU0ZMbjg4RHJXYkFhMVktRG5EZ25yNnBfdlc0d2stRWZ5a0NnQ0hfTUdnQ3ltOWdhN29mQkREa3ZYSmtjXzNDa0pz?oc=5",
           "source": "Google News / Ireland",
@@ -354,24 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yTXdCeC1KYTh2cndiSHVtNXV4U2xPNVNHSHJ2ZGY4SUI5ZE1NVENFN2JjWG1iSXFkU1ltSV9Da0FNYW5wMFhvbXpadndKMzd3QTBxN3UwZFVNak1GeUhwd3RjR0dUdEpFVmQyOGo1VWtWNWJYby1qNmExeW1ZZw?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-05T07:05:48+00:00"
-        },
-        {
-          "title": "Jury is still out as rental supply rises but so has cost",
-          "url": "https://www.rte.ie/news/analysis-and-comment/2026/1205/1601749-rent-regulations-galway/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-05T07:01:02+00:00"
-        },
-        {
-          "title": "Spain: Watershed defeat for left and portent for Europe?",
-          "url": "https://www.rte.ie/news/analysis-and-comment/2026/1205/1601743-spain-snap-election/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-05T07:01:01+00:00"
-        },
-        {
-          "title": "Drogheda charity helps older people save on energy bills",
-          "url": "https://www.rte.ie/news/2026/1205/1601734-drogheda-energy/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-05T07:01:00+00:00"
         }
       ]
     },
@@ -392,12 +392,12 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 29
+          "count": 31
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 39
+          "count": 37
         }
       ],
       "Northern Ireland": [
@@ -8665,13 +8665,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-05T08:50:10.166994+00:00",
+      "checked_at": "2026-12-05T10:54:51.585402+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-05T08:50:10.166994+00:00",
+      "checked_at": "2026-12-05T10:54:51.585402+00:00",
       "items": []
     }
   }
