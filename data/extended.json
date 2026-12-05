@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:54:51.585402+00:00",
+  "generated_at": "2026-12-05T12:58:46.737528+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-05T10:54:51.585402+00:00",
+      "checked_at": "2026-12-05T12:58:46.737528+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-05T10:54:51.585402+00:00",
+      "checked_at": "2026-12-05T12:58:46.737528+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Pipe bomb explodes at a house in 'reckless attack'",
+          "url": "https://www.bbc.co.uk/news/articles/ck9q85482xngo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-05T11:48:58+00:00"
+        },
+        {
+          "title": "Mostly dry but murky cloud and fog persists for much of UK",
+          "url": "https://www.bbc.co.uk/weather/articles/c3vg2n8ndxego?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-05T10:10:47+00:00"
+        },
         {
           "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
           "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
@@ -292,30 +304,24 @@
           "published_at": "2026-12-05T08:53:13+00:00"
         },
         {
-          "title": "'I moved abroad for a dream life - then reality hit'",
-          "url": "https://www.bbc.co.uk/news/articles/cmx27ej6x556o?at_medium=RSS&at_campaign=rss",
+          "title": "Wife 'can't grieve' husband as she fights battle for his pension",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4gk75dpwqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-05T07:29:53+00:00"
-        },
-        {
-          "title": "'We're in survival mode' - the real cost of dine and dash",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6lwj2lygno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-05T07:08:41+00:00"
-        },
-        {
-          "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-          "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-05T06:02:51+00:00"
+          "published_at": "2026-12-05T08:40:52+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Homes evacuated in overnight security alert",
+          "title": "Man in his 80s dies after being struck by a car",
+          "url": "https://www.bbc.co.uk/news/articles/c5pv98j3d7y4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-05T12:08:45+00:00"
+        },
+        {
+          "title": "Pipe bomb explodes at a house in 'reckless attack'",
           "url": "https://www.bbc.co.uk/news/articles/ck9q85482xngo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-05T07:08:23+00:00"
+          "published_at": "2026-12-05T11:48:58+00:00"
         },
         {
           "title": "NI left watching from sidelines during UK's two massive sporting summers",
@@ -324,7 +330,7 @@
           "published_at": "2026-12-05T06:43:34+00:00"
         },
         {
-          "title": "Thousands to march in Apprentice Boys of Derry parade",
+          "title": "Thousands march in Apprentice Boys of Derry parade",
           "url": "https://www.bbc.co.uk/news/articles/cmn0lyg17y1go?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-05T06:38:04+00:00"
@@ -334,15 +340,27 @@
           "url": "https://www.bbc.co.uk/news/articles/c39w97nz42kwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-05T00:00:15+00:00"
-        },
-        {
-          "title": "The Late Late Toy Show is back... to the future",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rk4z5wwn4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-04T23:19:04+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "'Viable pipe bomb-type device' explodes in Derry",
+          "url": "https://www.rte.ie/news/2026/1205/1601803-pipe-bomb-derry/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-05T11:49:48+00:00"
+        },
+        {
+          "title": "Joanne McNally dedicates 3Arena show to PJ Gallagher",
+          "url": "https://www.rte.ie/entertainment/2026/1205/1601802-joanne-mcnally-dedicates-3arena-show-to-pj-gallagher/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-05T11:25:30+00:00"
+        },
+        {
+          "title": "Drivetime - 4 December 2026 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmF3eGhFc3ZvMzc4V1JHU3BleEpNdENwSUtYR255TEVqclVlcGxUaEVaUEhmRlE3YW14TElMZEFkalhzNllSTEs5TWZOTWQ2TFFJVkUxV2dEXzBDYVVRWlE5OWF1bTJWRXJWTkZkN1Q0QW96ajJXc1ZSeDhKeFNXMzZ1Z1RGYzVtOGdreW95Vkw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-05T11:08:36+00:00"
+        },
         {
           "title": "Firing squad to execute convicted military base shooter",
           "url": "https://www.rte.ie/news/2026/1205/1601786-firing-squad-to-execute-convicted-military-base-shooter/",
@@ -354,24 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc21GUEhrMWlTbENvejJVVEtJRDI1Y2ItNlFLTE9SNmVHMXlPY0Nyb2pLdDhzbklXNGF1RTJGMlB6RTVJQklsMmhXUUtKVV8yLUNxUkRIOEQyMkwyWEk5LWhpNVl3Z2dlRDZxQUcxZ2F3Wks5T3BLeHhIcDByMkJFc3FJak8yVnZrMENRcWlfOTlVQ1pFb3FRcnJKV3dwVHJfd05FS2Y1SlpiTF8yTmtuNlRYVnNzSklNak9rSU16U1VURU9QeUo1S2c3V1k?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-05T09:05:46+00:00"
-        },
-        {
-          "title": "RTÉ Archives | Arts and Culture | The Treaty Drama - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mamhYblhzck45dzkxMHdzYTBMdGZNY1c4X3pJQ2lacUxwd2Q3dmNKcFFvQUxKTEQxZjhnUUx0aDB5VHhfRHhKNEVmR2UyemI0VmlYWkJkQmRfNjYwTVYtTU9oSmVpXzk1NHREMzBrZ3Q?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-05T07:28:32+00:00"
-        },
-        {
-          "title": "Euro 2028 draw: What time is it at, who can Ireland play and how can they qualify as co-hosts? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNzYzYlFRei0wLXlxREtnZ3QxMjBxa2tWT3A0N0lqRGRZZm8zZ2ZZVTFSeG9NckYzcVVfNGlyNWR0XzRCdzNPaG9PXzRleFlKS01nMmtkSjFhWlJtdVlOR3FmWFVhMFU1V1FmU1YzeGJkTGliV1Q1a21aeUVDSU5oaGFqU0ZMbjg4RHJXYkFhMVktRG5EZ25yNnBfdlc0d2stRWZ5a0NnQ0hfTUdnQ3ltOWdhN29mQkREa3ZYSmtjXzNDa0pz?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-05T07:22:46+00:00"
-        },
-        {
-          "title": "How the Triple Lock bill would change the UN's role - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yTXdCeC1KYTh2cndiSHVtNXV4U2xPNVNHSHJ2ZGY4SUI5ZE1NVENFN2JjWG1iSXFkU1ltSV9Da0FNYW5wMFhvbXpadndKMzd3QTBxN3UwZFVNak1GeUhwd3RjR0dUdEpFVmQyOGo1VWtWNWJYby1qNmExeW1ZZw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-05T07:05:48+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 31
+          "count": 29
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 29
+          "count": 31
         },
         {
           "source": "BBC NI Politics",
@@ -8665,13 +8665,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-05T10:54:51.585402+00:00",
+      "checked_at": "2026-12-05T12:58:46.737528+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-05T10:54:51.585402+00:00",
+      "checked_at": "2026-12-05T12:58:46.737528+00:00",
       "items": []
     }
   }
