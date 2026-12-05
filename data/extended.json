@@ -1,39 +1,295 @@
 {
-  "generated_at": "2026-12-05T18:50:24.920548+00:00",
+  "generated_at": "2026-12-05T20:49:00.823547+00:00",
   "weather": {
     "County Down": {
-      "status": "unavailable",
-      "days": [],
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source_url": "https://weather.metoffice.gov.uk/"
+      "status": "ok",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "max_c": 11.2,
+          "min_c": 6.0,
+          "rain_pct": 95,
+          "wind_kmh": 18.4,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-06",
+          "max_c": 10.9,
+          "min_c": 6.0,
+          "rain_pct": 75,
+          "wind_kmh": 16.6,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-07",
+          "max_c": 10.4,
+          "min_c": 6.9,
+          "rain_pct": 4,
+          "wind_kmh": 12.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-08",
+          "max_c": 11.8,
+          "min_c": 8.0,
+          "rain_pct": 29,
+          "wind_kmh": 28.8,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-09",
+          "max_c": 11.5,
+          "min_c": 7.4,
+          "rain_pct": 29,
+          "wind_kmh": 28.4,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-10",
+          "max_c": 11.4,
+          "min_c": 6.2,
+          "rain_pct": 41,
+          "wind_kmh": 15.8,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-11",
+          "max_c": 9.9,
+          "min_c": 7.0,
+          "rain_pct": 16,
+          "wind_kmh": 15.5,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-12",
+          "max_c": 10.0,
+          "min_c": 6.5,
+          "rain_pct": 23,
+          "wind_kmh": 13.3,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-13",
+          "max_c": 10.8,
+          "min_c": 7.3,
+          "rain_pct": 31,
+          "wind_kmh": 23.9,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-14",
+          "max_c": 11.6,
+          "min_c": 9.9,
+          "rain_pct": 31,
+          "wind_kmh": 24.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-15",
+          "max_c": 11.2,
+          "min_c": 10.1,
+          "rain_pct": 31,
+          "wind_kmh": 28.1,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-16",
+          "max_c": 12.4,
+          "min_c": 10.7,
+          "rain_pct": 32,
+          "wind_kmh": 32.6,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-17",
+          "max_c": 12.7,
+          "min_c": 5.7,
+          "rain_pct": 39,
+          "wind_kmh": 31.9,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-18",
+          "max_c": 9.8,
+          "min_c": 5.4,
+          "rain_pct": 31,
+          "wind_kmh": 28.4,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-19",
+          "max_c": 10.0,
+          "min_c": 6.5,
+          "rain_pct": 31,
+          "wind_kmh": 25.5,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-20",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
+        }
+      ],
+      "checked_at": "2026-12-05T20:49:00.823547+00:00",
+      "source": "Open-Meteo composite forecast",
+      "source_url": "https://open-meteo.com/",
+      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
     },
     "London": {
-      "status": "unavailable",
-      "days": [],
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source_url": "https://weather.metoffice.gov.uk/"
+      "status": "ok",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "max_c": 10.4,
+          "min_c": 9.0,
+          "rain_pct": 0,
+          "wind_kmh": 10.1,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-06",
+          "max_c": 10.0,
+          "min_c": 9.0,
+          "rain_pct": 0,
+          "wind_kmh": 9.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-07",
+          "max_c": 9.3,
+          "min_c": 4.3,
+          "rain_pct": 4,
+          "wind_kmh": 8.6,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-08",
+          "max_c": 9.9,
+          "min_c": 4.1,
+          "rain_pct": 19,
+          "wind_kmh": 12.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-09",
+          "max_c": 12.2,
+          "min_c": 8.2,
+          "rain_pct": 18,
+          "wind_kmh": 17.3,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-10",
+          "max_c": 8.6,
+          "min_c": 6.8,
+          "rain_pct": 36,
+          "wind_kmh": 11.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-11",
+          "max_c": 10.3,
+          "min_c": 7.5,
+          "rain_pct": 14,
+          "wind_kmh": 13.0,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-12",
+          "max_c": 8.2,
+          "min_c": 3.6,
+          "rain_pct": 10,
+          "wind_kmh": 7.2,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-13",
+          "max_c": 6.1,
+          "min_c": 0.8,
+          "rain_pct": 14,
+          "wind_kmh": 9.6,
+          "weather_code": 45
+        },
+        {
+          "date": "2026-12-14",
+          "max_c": 9.2,
+          "min_c": 5.4,
+          "rain_pct": 10,
+          "wind_kmh": 9.0,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-15",
+          "max_c": 7.9,
+          "min_c": 2.5,
+          "rain_pct": 18,
+          "wind_kmh": 8.9,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-16",
+          "max_c": 9.2,
+          "min_c": 1.3,
+          "rain_pct": 20,
+          "wind_kmh": 9.5,
+          "weather_code": 2
+        },
+        {
+          "date": "2026-12-17",
+          "max_c": 11.0,
+          "min_c": 3.2,
+          "rain_pct": 24,
+          "wind_kmh": 11.7,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-18",
+          "max_c": 9.6,
+          "min_c": 3.0,
+          "rain_pct": 31,
+          "wind_kmh": 10.3,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-19",
+          "max_c": 9.2,
+          "min_c": 3.2,
+          "rain_pct": 27,
+          "wind_kmh": 11.2,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-20",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
+        }
+      ],
+      "checked_at": "2026-12-05T20:49:00.823547+00:00",
+      "source": "Open-Meteo composite forecast",
+      "source_url": "https://open-meteo.com/",
+      "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
     }
   },
   "news": {
     "stories": {
       "UK": [
         {
-          "title": "Man Utd game goes ahead after fan protest blocked team bus",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+          "title": "Two men die in Channel crossing after girl's death",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-05T16:38:39+00:00"
+          "published_at": "2026-12-05T18:59:11+00:00"
         },
         {
           "title": "Windowsill pipe bomb explosion treated as 'sectarian hate crime'",
           "url": "https://www.bbc.co.uk/news/articles/ck9q85482xngo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-05T15:40:17+00:00"
-        },
-        {
-          "title": "Girl who died crossing Channel was 11 and Turkish",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-05T13:37:00+00:00"
         },
         {
           "title": "After the Burnham bounce, is this week the government's first wobble?",
@@ -46,9 +302,21 @@
           "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-05T12:57:42+00:00"
+        },
+        {
+          "title": "Are weather forecasts predicting a cold snap next week?",
+          "url": "https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-05T12:25:29+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Three crates of petrol bombs seized by police in Derry",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wglzne3zjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-05T20:34:40+00:00"
+        },
         {
           "title": "Windowsill pipe bomb explosion treated as 'sectarian hate crime'",
           "url": "https://www.bbc.co.uk/news/articles/ck9q85482xngo?at_medium=RSS&at_campaign=rss",
@@ -72,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmn0lyg17y1go?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-05T06:38:04+00:00"
-        },
-        {
-          "title": "Desk lunches and leaky pipes: The squeeze on ageing school buildings",
-          "url": "https://www.bbc.co.uk/news/articles/c39w97nz42kwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-05T00:00:15+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Brazil-bound Ireland treat a rumbustious Aviva to a night of pure bliss - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFhNaW1pVEhYMjVQQUMyU0I3dWtCSGpDczBqek5IN1IydXRnQTB2NWt6YUNZemk5NXdFdU1fNVZvT0NJTGNKVGs3N1hHbjNCM2g5UEFyaEt3NGxNdGhuYTlxMXhRMkNrUjZkVkI1YkViV2tOSnEtZVZZWGcyQ2k1cWM2RFFCWGxTSFJ5b1QxTVl5ekNzek0tRmpTQ2ZTQXpnS3hBNE9tRUdYaGhHNkxqTHI5eHhFWjQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-05T20:26:15+00:00"
+        },
+        {
+          "title": "Republic of Ireland overwhelm Poland to secure place at 2027 World Cup - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWUJGcEsydzZibWtsWVBfOFc2andMb0RkV3lmUFlzYmhHYkp4ODdwR3NjZWUyRjAxLU96VFRqb0lKNWFBaE1FVE9MUXdoTFhldUhieDhDWk5zVVdiYVR1V2hKLVNhUTJ0MW5LTmJVMG1TSjBiV0d3Y2tqTy0tQS1kazNkSjFwZDA1WTg0eGtLVDJjemEzNGJxenFhblRUUDZjMGFHQVVrdXBSdVlQUmdlbFdQOVJyYVVXdUNCVl9sQQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-05T19:25:35+00:00"
+        },
+        {
+          "title": "Girls in Green qualify for World Cup on dream Aviva night",
+          "url": "https://www.rte.ie/sport/soccer/2026/1205/1601789-girls-in-green-qualify-for-world-cup-on-dream-aviva-night/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-05T18:52:19+00:00"
+        },
+        {
+          "title": "On this week: David Gray sings and Haughey becomes Taoiseach - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHl2NlBZdFJTSUJOcjNTb1FUUWV6TlZjOVNNV1lpUDZIUEhZc3ljWWs1LW01WEFSdW5VVUlhMVczcXR0R2otajdUWW5wZEQ4akZ2b2w3Ni1ycDJQdktTZ1hWMl9VZTZWbTl0WS1fOEQ3T21MdkdlSnZnVGM2RjBJRUd2UzZ6ckpXdkppVUlLdVhwOHZWWFNJYUYzNEhERWp2MnNkN2FxeExOWktDQVE?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-05T18:29:57+00:00"
+        },
         {
           "title": "Anthropic investor warns of 'human extinction' in years",
           "url": "https://www.rte.ie/news/2026/1205/1601825-ai-human-extinction/",
           "source": "RTÉ News",
           "published_at": "2026-12-05T17:27:32+00:00"
-        },
-        {
-          "title": "Jennifer Carroll MacNeill’s position untenable, says CUH consultant as criticism mounts - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmdaQVZrRzc5aDg4YkpsRjh6SmFuSm42aTRVQktuZG53bU5IWUF0MUlPaXFSc3VTT2hyMjF5REh2cF9oNC1nZXlkdGR2RVBlNW1YU0QwOXh0OVpabmxpYVhTRTByU29mOXUta3BkTkIybTlVbklhY1R6LVVvWExoRU9FeEtvekRPdlRuWDdEMF9zdXozV0N4SHBtbkhqTUphZmotTkxTTVhBZEJoYkl4b3VFa2NIV2JQeFRZNDdXM3FYNjVrM3FmRDNWRjZQUQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-05T16:54:14+00:00"
-        },
-        {
-          "title": "Tusla urges more families to consider foster care",
-          "url": "https://www.rte.ie/news/2026/1205/1601822-foster-care-tusla/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-05T15:59:00+00:00"
-        },
-        {
-          "title": "World Cup play-off: Rep of Ireland v Poland updates",
-          "url": "https://www.rte.ie/sport/soccer/2026/1205/1601788-world-cup-play-off-rep-of-ireland-v-poland-updates/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-05T15:50:52+00:00"
-        },
-        {
-          "title": "Foreign nationals among dead after Pakistan mine attack",
-          "url": "https://www.rte.ie/news/world/2026/1205/1601817-hostages-pakistan-attack/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-05T15:05:03+00:00"
         }
       ]
     },
@@ -130,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 31
+          "count": 30
         },
         {
           "source": "BBC Politics",
@@ -142,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 30
+          "count": 31
         },
         {
           "source": "BBC NI Politics",
@@ -8373,13 +8635,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-05T18:50:24.920548+00:00",
+      "checked_at": "2026-12-05T20:49:00.823547+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-05T18:50:24.920548+00:00",
+      "checked_at": "2026-12-05T20:49:00.823547+00:00",
       "items": []
     }
   }
