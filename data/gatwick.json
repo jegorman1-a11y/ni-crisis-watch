@@ -2,7 +2,7 @@
   "airport": "London Gatwick",
   "iata": "LGW",
   "icao": "EGKK",
-  "checked_at": "2026-12-05T01:19:29.249374Z",
+  "checked_at": "2026-12-05T02:56:35.071084Z",
   "source": "NOAA Aviation Weather Center METAR",
   "source_url": "https://aviationweather.gov/data/api/",
   "official_flights_url": "https://www.gatwickairport.com/flights",
@@ -13,12 +13,12 @@
   "delay_status": "Not available from an approved live statistics feed",
   "status": "ok",
   "metar": {
-    "observed_at": "2026-12-05T00:50:00Z",
-    "raw": "METAR EGKK 050050Z 09007KT 0300 R08R/0600U FG VV/// 09/09 Q1035",
-    "wind_kt": 7,
+    "observed_at": "2026-12-05T02:50:00Z",
+    "raw": "METAR EGKK 050250Z VRB01KT 3000 BR SCT003 09/09 Q1034",
+    "wind_kt": 1,
     "gust_kt": null,
-    "visibility_miles": 0.19,
-    "flight_category": "LIFR"
+    "visibility_miles": 1.86,
+    "flight_category": "IFR"
   },
-  "last_success": "2026-12-05T01:19:29.249374Z"
+  "last_success": "2026-12-05T02:56:35.071084Z"
 }
