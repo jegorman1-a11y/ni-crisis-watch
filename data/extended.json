@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:56:13.471372+00:00",
+  "generated_at": "2026-12-06T14:48:10.253257+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -14,16 +14,16 @@
         },
         {
           "date": "2026-12-07",
-          "max_c": 10.2,
-          "min_c": 7.7,
+          "max_c": 9.9,
+          "min_c": 6.9,
           "rain_pct": 4,
-          "wind_kmh": 13.3,
+          "wind_kmh": 12.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 11.3,
-          "min_c": 7.4,
+          "max_c": 11.2,
+          "min_c": 6.9,
           "rain_pct": 43,
           "wind_kmh": 21.2,
           "weather_code": 51
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-06T12:56:13.471372+00:00",
+      "checked_at": "2026-12-06T14:48:10.253257+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-06",
-          "max_c": 9.9,
+          "max_c": 9.6,
           "min_c": 8.7,
           "rain_pct": 0,
           "wind_kmh": 8.3,
@@ -151,16 +151,16 @@
         },
         {
           "date": "2026-12-07",
-          "max_c": 9.2,
-          "min_c": 7.4,
+          "max_c": 9.1,
+          "min_c": 7.6,
           "rain_pct": 4,
-          "wind_kmh": 7.9,
+          "wind_kmh": 7.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
           "max_c": 10.0,
-          "min_c": 5.5,
+          "min_c": 6.6,
           "rain_pct": 14,
           "wind_kmh": 16.6,
           "weather_code": 3
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-06T12:56:13.471372+00:00",
+      "checked_at": "2026-12-06T14:48:10.253257+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,31 +283,31 @@
           "title": "Business secretary warns against laws to slow AI development",
           "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-06T11:56:35+00:00"
+          "published_at": "2026-12-06T14:43:37+00:00"
+        },
+        {
+          "title": "Mince pies litter road after lorry strikes bridge",
+          "url": "https://www.bbc.co.uk/news/articles/cw24edj2p17mo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-06T14:21:58+00:00"
+        },
+        {
+          "title": "Police probe part of Lucy Letby investigation",
+          "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-06T14:06:13+00:00"
+        },
+        {
+          "title": "Two men arrested after girl dies crossing Channel",
+          "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-06T13:48:30+00:00"
         },
         {
           "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
           "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-06T11:11:29+00:00"
-        },
-        {
-          "title": "Two British men freed after 18 years in Dubai prison",
-          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-06T11:04:08+00:00"
-        },
-        {
-          "title": "British runner 'stable' after Colombia crash",
-          "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-06T10:48:06+00:00"
-        },
-        {
-          "title": "Ireland's Dunne makes history with Formula 2 title",
-          "url": "https://www.bbc.co.uk/sport/formula1/articles/c3rrgxykexv7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-06T10:31:55+00:00"
+          "published_at": "2026-12-06T13:17:16+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Man injured after pipe bomb put through Lisburn letterbox",
-          "url": "https://www.rte.ie/news/2026/1206/1601868-pipebomb-lisburn/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-06T11:51:15+00:00"
-        },
-        {
-          "title": "Le Pen to meet Meloni in surprise rapprochement - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSnBMOEJodkNrelR0MWRIOENfcHh1cXhzbWFuZEs3NGhnMG8zR1ZZNlAtNkZvNk1DaTVyZDJlOHREd2VhREM5ODdoYlZKX19mbk13S2lxLU1FT1ZTSDVWdWJMR25hXzNIMGN2S05nT1BFRG8yN3YwWW03RmxfalZDMnA2TXYzbXJacXg1cnlNdVpPdlktRHBqVThWVFNXNE1v?oc=5",
+          "title": "Consultant 'burst into tears' after meeting with Minister for Health - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjYUhPaWxtYmRGWHVpdGkwY2FzTEtTNThOY3dNblhCY280WEtfOFkxTzBJWHBFU2tPS0EyODdNTy0xaEFpU1NHLVJVZDEzTGVTSXRFbU51M3N2d0dkU0Y3SXJ2cVhmQUltdjhMcG1aaXRYQlA3azk4?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-06T10:03:24+00:00"
+          "published_at": "2026-12-06T14:38:45+00:00"
         },
         {
-          "title": "Dunne is Formula 2 champion after main rival crashes",
-          "url": "https://www.rte.ie/sport/motorsport/2026/1206/1601858-dunne-is-formula-2-champion-after-main-rival-crashes/",
+          "title": "Consultant 'burst into tears' after meeting with Minister",
+          "url": "https://www.rte.ie/news/2026/1206/1601873-jennifer-carroll-macneill/",
           "source": "RTÉ News",
-          "published_at": "2026-12-06T09:53:33+00:00"
+          "published_at": "2026-12-06T14:38:00+00:00"
         },
         {
-          "title": "Search for long-missing flight MH370 resumes",
-          "url": "https://www.rte.ie/news/2026/1206/1601855-malaysia-airlines-mh370/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-06T09:17:54+00:00"
+          "title": "Ireland finish with two medals at World Short Course Championships in Beijing - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYUFlU0l3LUxiQTZ0ZTA1ZjBYWFBBR1o3MEJKOTJPNlFkb3RIeF9iR3FzeDE2OUtZc3g0dUkteXFlRjVpMFF3eVhfWEliMGVWOEhCa1JKV01pbl84NlBZOWVHWHF3ZHo4VXlpMlRXc0MyUmdIVGFKMlY3R2FzNGV5bmJiLXZWa3hicEc2YjFhcTR5NWlEcWVQUXNVRDNHVmxSVFFBQVQ5dGNqQ3ViUmNsNU9ORVJTZ2NjYnVab0FVTEo4cm9rRmVtTWhRMG4?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-06T14:36:38+00:00"
         },
         {
-          "title": "Israeli military says chief of Hamas' armed wing killed",
-          "url": "https://www.rte.ie/news/2026/1206/1601853-israel-gaza/",
+          "title": "Wegovy weight loss tablets to be available in Ireland from January - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHdZejlvNXJsSTRQcU5jX2dPVUZMZEhiZks1Y2xnNlhKTHFlRi11cHV0WW1JVnRBY3lOZ0tNUnkzVDhIVjRjSGVBRnhUWFZZRjdMUFNYRWtSWGx6eVNsbFlZcnVONm1mcUZqT1JUZExzOU5ZNk5VSXVqUTNBV3p3Y0NPaElPZU1UNUx2SU9aWHJ6MmlCMFlycDdqczQ5d0l6NWNnejQ4YzFNZDZBbncxa09R?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-06T14:31:46+00:00"
+        },
+        {
+          "title": "One-year pilot programme for Dublin city safety wardens",
+          "url": "https://www.rte.ie/news/dublin/2026/1206/1601870-safety-wardens-dublin-city/",
           "source": "RTÉ News",
-          "published_at": "2026-12-06T08:44:06+00:00"
+          "published_at": "2026-12-06T13:35:58+00:00"
         }
       ]
     },
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 31
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -8568,13 +8568,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-06T12:56:13.471372+00:00",
+      "checked_at": "2026-12-06T14:48:10.253257+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-06T12:56:13.471372+00:00",
+      "checked_at": "2026-12-06T14:48:10.253257+00:00",
       "items": []
     }
   }
