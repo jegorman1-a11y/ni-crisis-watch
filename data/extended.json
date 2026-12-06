@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:46:22.254273+00:00",
+  "generated_at": "2026-12-06T18:48:57.187935+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-06T16:46:22.254273+00:00",
+      "checked_at": "2026-12-06T18:48:57.187935+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,15 +143,15 @@
       "days": [
         {
           "date": "2026-12-06",
-          "max_c": 9.6,
+          "max_c": 9.4,
           "min_c": 8.7,
           "rain_pct": 0,
-          "wind_kmh": 8.6,
+          "wind_kmh": 9.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-07",
-          "max_c": 8.9,
+          "max_c": 9.0,
           "min_c": 7.4,
           "rain_pct": 2,
           "wind_kmh": 8.3,
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-06T16:46:22.254273+00:00",
+      "checked_at": "2026-12-06T18:48:57.187935+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Body of missing child found in water, say police",
+          "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-06T17:53:01+00:00"
+        },
         {
           "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
           "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
@@ -302,15 +308,21 @@
           "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-06T14:06:13+00:00"
-        },
-        {
-          "title": "Two men arrested after girl dies crossing Channel",
-          "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-06T13:48:30+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Machete and hurl used in vehicle attack after ramming",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3k7mnpx2go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-06T17:40:55+00:00"
+        },
+        {
+          "title": "Crossmaglen beat Scotstown to end Ulster title wait",
+          "url": "https://www.bbc.co.uk/sport/articles/cqly4rl10174o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-06T16:57:28+00:00"
+        },
         {
           "title": "Woman injured after pipe bomb posted through letterbox",
           "url": "https://www.bbc.co.uk/news/articles/cmglr5r95002o?at_medium=RSS&at_campaign=rss",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cm62p0r6xq2wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-06T06:27:08+00:00"
-        },
-        {
-          "title": "People going without heating due to 'diabolical' price of oil",
-          "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-06T00:04:01+00:00"
-        },
-        {
-          "title": "Windowsill pipe bomb explosion treated as 'sectarian hate crime'",
-          "url": "https://www.bbc.co.uk/news/articles/ck9q85482xngo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-05T15:40:17+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Scientists test response to Atlantic current collapse",
-          "url": "https://www.rte.ie/news/ireland/2026/1206/1601879-current-collapse-test/",
+          "title": "Ireland to face Spain or France in Euro 2028 qualifiers",
+          "url": "https://www.rte.ie/sport/soccer/2026/1206/1601887-ireland-to-face-spain-or-france-in-euro-2028-qualifiers/",
           "source": "RTÉ News",
-          "published_at": "2026-12-06T16:00:03+00:00"
+          "published_at": "2026-12-06T17:47:53+00:00"
         },
         {
-          "title": "Consultant 'burst into tears' after meeting with Minister for Health - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjYUhPaWxtYmRGWHVpdGkwY2FzTEtTNThOY3dNblhCY280WEtfOFkxTzBJWHBFU2tPS0EyODdNTy0xaEFpU1NHLVJVZDEzTGVTSXRFbU51M3N2d0dkU0Y3SXJ2cVhmQUltdjhMcG1aaXRYQlA3azk4?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-06T15:34:54+00:00"
-        },
-        {
-          "title": "'No reason' why Govt can't address 180-day redress rule - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85a1VKTEwwaXlrVzVaSXFDdUtTRVNmRDRfTTkxeUw1alpQQmIxNlkzYUNNbXpWekl4aW9CZ0RXd2lvRC1MZDBlZktaeFlyWHJuTE02MlN2cG51R1lOaS03V01sbnNURXEzY3ptY1VZY3hoeF8wOW9SVm93?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-06T15:28:21+00:00"
-        },
-        {
-          "title": "'No reason' why Govt can't address 180-day redress rule",
-          "url": "https://www.rte.ie/news/2026/1206/1601878-180-day-rule-redress-scheme/",
+          "title": "Le Pen in Italy to rebuild ties with Meloni",
+          "url": "https://www.rte.ie/news/world/2026/1206/1601883-le-pen-meloni/",
           "source": "RTÉ News",
-          "published_at": "2026-12-06T15:27:57+00:00"
+          "published_at": "2026-12-06T16:55:23+00:00"
         },
         {
-          "title": "Amber Barrett pays emotional tribute to Ciara Mageean after Ireland qualify for World Cup - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ214S1JoMTItTjZHanUzbHBINXJMcGdTOThQemNicUVDcHRWTGtxb1pobDF0ejd0NmlqRjlrNjM0LUM4a2RiVE56ZVdGWXhlVkZMU2RJN1pVNzJaV1ZCc2ZJTWFoMkdRamU5S0E2aDZuaWI0YWFZTm1mSmFoRTBCaVhlZmVnMnh6UFpPa2h5dUx1V2pYbzU3NzFHT0ZxZEVUTkZNRU5UR0ZhTmVIcEJYeGdwV0VxakNnaThVcWMxREFkbkpqVU9DbnJCMHVwNzJxTDJIREN6am8?oc=5",
+          "title": "Israel government formation talks latest | This Week - RTÉ Radio 1 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQVhyUU1BZVp5N1I3bFRvQm1xWWpKSXVOOXhwNnRPYzJoa1RIa0VlTEw2a1RHazI1dk5rSnZnbzFiZTk5c1NadVU2MXh2ekt3MTV1d2hyNkVXMmxoVlBQSFVTZDMxdnhFWmNmQ3lmUmF0bTZjN1FCN1VyV0NzQ3NWcQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-06T15:23:13+00:00"
+          "published_at": "2026-12-06T16:51:23+00:00"
+        },
+        {
+          "title": "Position of Minister for Health in doubt | This Week - RTÉ Radio 1 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT0tzTmxWQm5xWUhkOFVmbk1OU3pnamtjN3NaSWg4N0dnNmtnLVpmVTYyV29oWmVfZmh0OHh2Yk1ya09QRzBmSU5VdHJLdE9HVGpLbkwzZVdzZnQwSjdrX0U0ZVVVWHVGamt4VkU2a2lGaFd0RXdjTzk1YjgzeFpvbA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-06T16:51:22+00:00"
+        },
+        {
+          "title": "Euro 2028 qualifying draw recap",
+          "url": "https://www.rte.ie/sport/soccer/2026/1206/1601859-euro-2028-qualifying-draw-updates/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-06T16:45:24+00:00"
         }
       ]
     },
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 29
+          "count": 30
         },
         {
           "source": "BBC Politics",
@@ -3100,12 +3100,6 @@
           "id": "roadworks:6de103ac8e06d076c19a0551",
           "title": "U9011, NORTH ROAD, NEWTOWNARDS - Lane closure, U9011, NORTH ROAD, NEWTOWNARDS",
           "summary": "Lane Closure Roadworks will operate from 09:30 on Thu 10th Dec 2026 to 16:30 on Thu 10th Dec 2026. Reason: Defective apparatus",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:23b640013eecd2cf7bbcfb0a",
-          "title": "C0263, BELFAST ROAD, NEWTOWNARDS - Lane closure, C0263, BELFAST ROAD, NEWTOWNARDS",
-          "summary": "Lane Closure Roadworks will operate from 08:00 on Sun 6th Dec 2026 to 18:00 on Sun 6th Dec 2026. Reason: Defective apparatus",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7303,12 +7297,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:83db13ff600fc0dc2ea477f2",
-          "title": "U1365, DIVINY DRIVE, PORTADOWN - Lane closure, U1365, DIVINY DRIVE, PORTADOWN",
-          "summary": "Roadworks will operate from 08:00 on Sun 6th Dec 2026 to 18:00 on Sun 6th Dec 2026. Reason: NIE Generator Parking",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:54e75a535698809ef51ade22",
           "title": "B0028, MOY ROAD, PORTADOWN - Lane closure, B0028, MOY ROAD, PORTADOWN",
           "summary": "Works Location Roadworks will operate from 09:30 on Mon 7th Dec 2026 to 16:30 on Mon 7th Dec 2026. Reason: Fibre install to customers house, 18A Moy Road Diversion in place. Alternative Route Via: Diversion 2:",
@@ -7633,12 +7621,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:e7730b7bb06582c6bec5fdcd",
-          "title": "B0021, NEW ROAD, DONAGHADEE - Lane closure, B0021, NEW ROAD, DONAGHADEE",
-          "summary": "Roadworks will operate from 08:00 on Sun 6th Dec 2026 to 18:00 on Sun 6th Dec 2026. Reason: NEW GAS CONNECTION",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:3cd48140cedd44d044549ae7",
           "title": "U4072, BALLYMONEY ROAD, BANBRIDGE - Lane closure, U4072, BALLYMONEY ROAD, BANBRIDGE",
           "summary": "U4072, BALLYMONEY ROAD, BANBRIDGE Roadworks will operate from 09:30 on Mon 7th Dec 2026 to 16:30 on Tue 8th Dec 2026. Reason: Cabling on the Fibrus Network",
@@ -7957,18 +7939,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:83a8f9a406e8bbca37ae4b8e",
-          "title": "U0412, BALLYHENRY ROAD, NEWTOWNABBEY - Lane closure, U0412, BALLYHENRY ROAD, NEWTOWNABBEY",
-          "summary": "Lane Closure Roadworks will operate from 08:00 on Sun 6th Dec 2026 to 18:00 on Sun 6th Dec 2026. Reason: Defective apparatus",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:97ec7e2846dacd72848a1140",
-          "title": "B0090, BALLYHENRY ROAD, NEWTOWNABBEY - Lane closure, B0090, BALLYHENRY ROAD, NEWTOWNABBEY",
-          "summary": "Lane Closure Roadworks will operate from 08:00 on Sun 6th Dec 2026 to 18:00 on Sun 6th Dec 2026. Reason: Defective apparatus",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:2c2e97fa37097b4388fb140f",
           "title": "U0839, ARDENLEE AVENUE, BELFAST - Lane closure, U0839, ARDENLEE AVENUE, BELFAST",
           "summary": "Location of works Roadworks will operate from Mon 7th Dec 2026 to Fri 11th Dec 2026. Continuously from first day / last day on following times:- Continuous for 5 days 07-12-26 to 11-12-26 Reason: NEW SEWER CONNECTION",
@@ -8200,12 +8170,6 @@
           "id": "roadworks:b2e031ac3fa70fc85aae44cd",
           "title": "C0004, BELSIZE ROAD, LISBURN - Lane closure, C0004, BELSIZE ROAD, LISBURN",
           "summary": "Lane Closure Roadworks will operate from 09:30 on Mon 19th Oct 2026 to 16:30 on Wed 23rd Dec 2026. Reason: Footway Resurfacing Works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:93221faeb85d5b6dbc55920f",
-          "title": "C0262, ROBBS ROAD, BELFAST - Lane closure, C0262, ROBBS ROAD, BELFAST",
-          "summary": "Roadworks will operate from 08:00 on Sun 6th Dec 2026 to 18:00 on Sun 6th Dec 2026. Reason: Telecoms Works",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8544,13 +8508,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-06T16:46:22.254273+00:00",
+      "checked_at": "2026-12-06T18:48:57.187935+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-06T16:46:22.254273+00:00",
+      "checked_at": "2026-12-06T18:48:57.187935+00:00",
       "items": []
     }
   }
