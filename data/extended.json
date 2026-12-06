@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T14:48:10.253257+00:00",
+  "generated_at": "2026-12-06T16:46:22.254273+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-06",
-          "max_c": 10.8,
+          "max_c": 10.6,
           "min_c": 6.6,
           "rain_pct": 49,
           "wind_kmh": 14.8,
@@ -15,16 +15,16 @@
         {
           "date": "2026-12-07",
           "max_c": 9.9,
-          "min_c": 6.9,
-          "rain_pct": 4,
-          "wind_kmh": 12.2,
+          "min_c": 7.4,
+          "rain_pct": 2,
+          "wind_kmh": 11.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 11.2,
-          "min_c": 6.9,
-          "rain_pct": 43,
+          "max_c": 11.1,
+          "min_c": 7.9,
+          "rain_pct": 59,
           "wind_kmh": 21.2,
           "weather_code": 51
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-09",
           "max_c": 9.8,
           "min_c": 7.8,
-          "rain_pct": 37,
+          "rain_pct": 43,
           "wind_kmh": 22.0,
           "weather_code": 3
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-10",
           "max_c": 12.0,
           "min_c": 7.9,
-          "rain_pct": 59,
+          "rain_pct": 69,
           "wind_kmh": 20.2,
           "weather_code": 53
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-06T14:48:10.253257+00:00",
+      "checked_at": "2026-12-06T16:46:22.254273+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -146,22 +146,22 @@
           "max_c": 9.6,
           "min_c": 8.7,
           "rain_pct": 0,
-          "wind_kmh": 8.3,
+          "wind_kmh": 8.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-07",
-          "max_c": 9.1,
-          "min_c": 7.6,
-          "rain_pct": 4,
-          "wind_kmh": 7.6,
+          "max_c": 8.9,
+          "min_c": 7.4,
+          "rain_pct": 2,
+          "wind_kmh": 8.3,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
           "max_c": 10.0,
-          "min_c": 6.6,
-          "rain_pct": 14,
+          "min_c": 6.5,
+          "rain_pct": 18,
           "wind_kmh": 16.6,
           "weather_code": 3
         },
@@ -169,7 +169,7 @@
           "date": "2026-12-09",
           "max_c": 11.1,
           "min_c": 8.5,
-          "rain_pct": 14,
+          "rain_pct": 6,
           "wind_kmh": 19.1,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-10",
           "max_c": 11.0,
           "min_c": 6.0,
-          "rain_pct": 62,
+          "rain_pct": 73,
           "wind_kmh": 14.0,
           "weather_code": 51
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-11",
           "max_c": 9.6,
           "min_c": 8.2,
-          "rain_pct": 12,
+          "rain_pct": 10,
           "wind_kmh": 13.7,
           "weather_code": 3
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-06T14:48:10.253257+00:00",
+      "checked_at": "2026-12-06T16:46:22.254273+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-06T15:00:43+00:00"
+        },
         {
           "title": "Business secretary warns against laws to slow AI development",
           "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-06T13:48:30+00:00"
-        },
-        {
-          "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-06T13:17:16+00:00"
         }
       ],
       "Northern Ireland": [
@@ -324,12 +324,6 @@
           "published_at": "2026-12-06T10:51:28+00:00"
         },
         {
-          "title": "Ireland's Dunne makes history with Formula 2 title",
-          "url": "https://www.bbc.co.uk/sport/formula1/articles/c3rrgxykexv7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-06T10:31:55+00:00"
-        },
-        {
           "title": "The Derry boy who inspired Saturday Night Fever",
           "url": "https://www.bbc.co.uk/news/articles/cm62p0r6xq2wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
@@ -340,38 +334,44 @@
           "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-06T00:04:01+00:00"
+        },
+        {
+          "title": "Windowsill pipe bomb explosion treated as 'sectarian hate crime'",
+          "url": "https://www.bbc.co.uk/news/articles/ck9q85482xngo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-05T15:40:17+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "Scientists test response to Atlantic current collapse",
+          "url": "https://www.rte.ie/news/ireland/2026/1206/1601879-current-collapse-test/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-06T16:00:03+00:00"
+        },
+        {
           "title": "Consultant 'burst into tears' after meeting with Minister for Health - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjYUhPaWxtYmRGWHVpdGkwY2FzTEtTNThOY3dNblhCY280WEtfOFkxTzBJWHBFU2tPS0EyODdNTy0xaEFpU1NHLVJVZDEzTGVTSXRFbU51M3N2d0dkU0Y3SXJ2cVhmQUltdjhMcG1aaXRYQlA3azk4?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-06T14:38:45+00:00"
+          "published_at": "2026-12-06T15:34:54+00:00"
         },
         {
-          "title": "Consultant 'burst into tears' after meeting with Minister",
-          "url": "https://www.rte.ie/news/2026/1206/1601873-jennifer-carroll-macneill/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-06T14:38:00+00:00"
-        },
-        {
-          "title": "Ireland finish with two medals at World Short Course Championships in Beijing - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYUFlU0l3LUxiQTZ0ZTA1ZjBYWFBBR1o3MEJKOTJPNlFkb3RIeF9iR3FzeDE2OUtZc3g0dUkteXFlRjVpMFF3eVhfWEliMGVWOEhCa1JKV01pbl84NlBZOWVHWHF3ZHo4VXlpMlRXc0MyUmdIVGFKMlY3R2FzNGV5bmJiLXZWa3hicEc2YjFhcTR5NWlEcWVQUXNVRDNHVmxSVFFBQVQ5dGNqQ3ViUmNsNU9ORVJTZ2NjYnVab0FVTEo4cm9rRmVtTWhRMG4?oc=5",
+          "title": "'No reason' why Govt can't address 180-day redress rule - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85a1VKTEwwaXlrVzVaSXFDdUtTRVNmRDRfTTkxeUw1alpQQmIxNlkzYUNNbXpWekl4aW9CZ0RXd2lvRC1MZDBlZktaeFlyWHJuTE02MlN2cG51R1lOaS03V01sbnNURXEzY3ptY1VZY3hoeF8wOW9SVm93?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-06T14:36:38+00:00"
+          "published_at": "2026-12-06T15:28:21+00:00"
         },
         {
-          "title": "Wegovy weight loss tablets to be available in Ireland from January - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHdZejlvNXJsSTRQcU5jX2dPVUZMZEhiZks1Y2xnNlhKTHFlRi11cHV0WW1JVnRBY3lOZ0tNUnkzVDhIVjRjSGVBRnhUWFZZRjdMUFNYRWtSWGx6eVNsbFlZcnVONm1mcUZqT1JUZExzOU5ZNk5VSXVqUTNBV3p3Y0NPaElPZU1UNUx2SU9aWHJ6MmlCMFlycDdqczQ5d0l6NWNnejQ4YzFNZDZBbncxa09R?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-06T14:31:46+00:00"
-        },
-        {
-          "title": "One-year pilot programme for Dublin city safety wardens",
-          "url": "https://www.rte.ie/news/dublin/2026/1206/1601870-safety-wardens-dublin-city/",
+          "title": "'No reason' why Govt can't address 180-day redress rule",
+          "url": "https://www.rte.ie/news/2026/1206/1601878-180-day-rule-redress-scheme/",
           "source": "RTÉ News",
-          "published_at": "2026-12-06T13:35:58+00:00"
+          "published_at": "2026-12-06T15:27:57+00:00"
+        },
+        {
+          "title": "Amber Barrett pays emotional tribute to Ciara Mageean after Ireland qualify for World Cup - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ214S1JoMTItTjZHanUzbHBINXJMcGdTOThQemNicUVDcHRWTGtxb1pobDF0ejd0NmlqRjlrNjM0LUM4a2RiVE56ZVdGWXhlVkZMU2RJN1pVNzJaV1ZCc2ZJTWFoMkdRamU5S0E2aDZuaWI0YWFZTm1mSmFoRTBCaVhlZmVnMnh6UFpPa2h5dUx1V2pYbzU3NzFHT0ZxZEVUTkZNRU5UR0ZhTmVIcEJYeGdwV0VxakNnaThVcWMxREFkbkpqVU9DbnJCMHVwNzJxTDJIREN6am8?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-06T15:23:13+00:00"
         }
       ]
     },
@@ -385,19 +385,19 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 28
+          "count": 29
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 37
+          "count": 36
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 34
+          "count": 33
         },
         {
           "source": "BBC NI Politics",
@@ -2587,12 +2587,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:3504acbe883040f05b5a37f6",
-          "title": "C0265, KINGS ROAD, BELFAST - Lane closure, C0265, KINGS ROAD, BELFAST",
-          "summary": "Roadworks will operate from 09:30 on Sun 6th Dec 2026 to 16:30 on Sun 6th Dec 2026. Reason: URGENT GAS CONNECTION",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:6a916518be6f990680094800",
           "title": "U0835, ENID DRIVE, BELFAST - Lane closure, U0835, ENID DRIVE, BELFAST",
           "summary": "15 Enid Drive Roadworks will operate from 08:00 on Thu 7th Jan 2027 to 18:00 on Thu 7th Jan 2027. Reason: new gas connection",
@@ -4336,12 +4330,6 @@
           "id": "roadworks:7a71f3011d6c16e427a0f2de",
           "title": "A0003, DOBBIN ROAD, PORTADOWN - Lane closure, A0003, DOBBIN ROAD, PORTADOWN",
           "summary": "Roadworks will operate from 09:30 on Mon 21st Dec 2026 to 16:30 on Mon 21st Dec 2026. Reason: BT Openreach New Connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:8c5e3cdbad0760b33ab09b7b",
-          "title": "C0265, SANDOWN ROAD, BELFAST - Lane closure, C0265, SANDOWN ROAD, BELFAST",
-          "summary": "70 sandown road Roadworks will operate from 09:30 on Sun 6th Dec 2026 to 16:30 on Sun 6th Dec 2026. Reason: new gas connection",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -6475,12 +6463,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:a70e78313353a2d238d77fae",
-          "title": "C0281, SAUL STREET, DOWNPATRICK - Lane closure, C0281, SAUL STREET, DOWNPATRICK",
-          "summary": "3 Saul Street Roadworks will operate from 09:30 on Sun 6th Dec 2026 to 16:30 on Sun 6th Dec 2026. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:6b190df7d407b85ed0803522",
           "title": "A0025, NEWTOWN ROAD, BELLEEK - Lane closure, A0025, NEWTOWN ROAD, BELLEEK",
           "summary": "lane closure Roadworks will operate from 09:30 on Tue 8th Dec 2026 to 16:30 on Tue 8th Dec 2026. Reason: frame & cover",
@@ -7897,12 +7879,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:abe65aa4d94bf62587dd1683",
-          "title": "U4018, MAYPOLE ROAD, DROMORE - Road closure, U4018, MAYPOLE ROAD, DROMORE",
-          "summary": "location of works Roadworks will operate from 09:30 on Mon 23rd Nov 2026 to 16:30 on Sun 6th Dec 2026. Reason: NIE works Diversion in place. Alternative Route Via: Diversion 1: U4018 MAYPOLE ROAD, U4450 MILEBUSH ROAD, C0360 MAGHERABEG ROAD, U4016 MOORFIELD ROAD, C0360 KILNTOWN ROAD, U4017 CONNELLYSTOWN ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:efed46ba953a8ab1066c5f66",
           "title": "B0006, LISBURN ROAD, SAINTFIELD - Road closure, B0006, LISBURN ROAD, SAINTFIELD",
           "summary": "location of works Roadworks will operate from Thu 7th Jan 2027 to Wed 20th Jan 2027. Continuously from first day / last day on following times:- 08:00 07-01-2026 - 18:00 20-01-2026 Reason: NIE works Diversion in place. Alternative Route Via: Diversion 1: B0006 LISBURN ROAD, B0006 SAINTFIELD ROAD, A0024 CARRYDUFF ROAD, A0024 BELFAST ROAD, A0021 SAINTFIELD ROAD, A0021 BALLYNAHINCH ROAD",
@@ -8568,13 +8544,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-06T14:48:10.253257+00:00",
+      "checked_at": "2026-12-06T16:46:22.254273+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-06T14:48:10.253257+00:00",
+      "checked_at": "2026-12-06T16:46:22.254273+00:00",
       "items": []
     }
   }
