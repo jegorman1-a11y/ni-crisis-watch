@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:05:57.634341+00:00",
+  "generated_at": "2026-12-07T02:57:50.778113+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,26 +7,26 @@
         {
           "date": "2026-12-07",
           "max_c": 10.2,
-          "min_c": 7.5,
+          "min_c": 7.0,
           "rain_pct": 2,
-          "wind_kmh": 11.5,
+          "wind_kmh": 15.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
           "max_c": 11.3,
-          "min_c": 7.0,
+          "min_c": 7.4,
           "rain_pct": 62,
-          "wind_kmh": 25.2,
-          "weather_code": 51
+          "wind_kmh": 28.1,
+          "weather_code": 53
         },
         {
           "date": "2026-12-09",
-          "max_c": 11.5,
+          "max_c": 11.3,
           "min_c": 9.4,
           "rain_pct": 44,
           "wind_kmh": 26.3,
-          "weather_code": 3
+          "weather_code": 51
         },
         {
           "date": "2026-12-10",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T01:05:57.634341+00:00",
+      "checked_at": "2026-12-07T02:57:50.778113+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,19 +143,19 @@
       "days": [
         {
           "date": "2026-12-07",
-          "max_c": 8.7,
-          "min_c": 7.2,
+          "max_c": 8.8,
+          "min_c": 7.1,
           "rain_pct": 0,
-          "wind_kmh": 8.3,
+          "wind_kmh": 7.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 9.1,
-          "min_c": 6.7,
+          "max_c": 9.9,
+          "min_c": 6.9,
           "rain_pct": 25,
-          "wind_kmh": 12.1,
-          "weather_code": 3
+          "wind_kmh": 11.9,
+          "weather_code": 51
         },
         {
           "date": "2026-12-09",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T01:05:57.634341+00:00",
+      "checked_at": "2026-12-07T02:57:50.778113+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,8 +344,20 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Gaza documentary 'NAZA' becomes available online for free",
+          "url": "https://www.rte.ie/news/world/2026/1207/1601905-naza-documentary/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-07T02:27:08+00:00"
+        },
+        {
           "title": "Funeral of PJ Gallagher to take place in Dublin",
           "url": "https://www.rte.ie/entertainment/2026/1207/1601888-pj-gallagher-funeral/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "title": "Harris reminds finance firms not to market in schools",
+          "url": "https://www.rte.ie/news/ireland/2026/1207/1601893-harris-finance-school/",
           "source": "RTÉ News",
           "published_at": "2026-12-07T00:00:00+00:00"
         },
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/sport/soccer/2026/1206/1601900-late-late-troy-show-saves-betis-in-11-goal-thriller/",
           "source": "RTÉ News",
           "published_at": "2026-12-06T22:11:54+00:00"
-        },
-        {
-          "title": "Israel's Eisenkot ready for 'emergency government' - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9udU1NZk1rVU1ubzY5VjBxbzI2cWc4Q1dqanBqUnNVMS0wRjVnZTlIbW1SSE9OMlBqcjNKS2JIQ2kxTEVKSFJ5NHRac25ubThZSTJ0aGJhX3E0MGJJZGwySHBMN1FnZlRiaHpfTG9Menc1dnBCR2VpTENudFc0QQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-06T22:02:04+00:00"
-        },
-        {
-          "title": "Gadi Eisenkot - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hLUFqSkxvOGRvMXd4RkwwLTNTSmQwekZqcEJza0U3dm9BcmRMSGdScTJHYzh3YkF3bnUyX0x4WHhKQkhNN3hhdlowYUI3cFFSN2VqRTl5dVdudw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-06T21:49:41+00:00"
         }
       ]
     },
@@ -8418,13 +8418,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-07T01:05:57.634341+00:00",
+      "checked_at": "2026-12-07T02:57:50.778113+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-07T01:05:57.634341+00:00",
+      "checked_at": "2026-12-07T02:57:50.778113+00:00",
       "items": []
     }
   }
