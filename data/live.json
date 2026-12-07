@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T15:02:15.919282Z",
+  "generated_at": "2026-12-07T17:01:43.058308Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-07T15:02:15.919282Z",
+      "checked_at": "2026-12-07T17:01:43.058308Z",
       "status": "ok",
-      "last_success": "2026-12-07T15:02:15.919282Z",
+      "last_success": "2026-12-07T17:01:43.058308Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-07T15:02:15.919282Z",
+      "checked_at": "2026-12-07T17:01:43.058308Z",
       "status": "ok",
-      "last_success": "2026-12-07T15:02:15.919282Z",
+      "last_success": "2026-12-07T17:01:43.058308Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-07T15:02:15.919282Z",
+      "checked_at": "2026-12-07T17:01:43.058308Z",
       "status": "ok",
-      "last_success": "2026-12-07T15:02:15.919282Z",
+      "last_success": "2026-12-07T17:01:43.058308Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,58 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-07T15:02:15.919282Z",
+      "checked_at": "2026-12-07T17:01:43.058308Z",
       "status": "ok",
-      "last_success": "2026-12-07T15:02:15.919282Z",
+      "last_success": "2026-12-07T17:01:43.058308Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Guidance: HPV vaccination: guidance for healthcare practitioners",
+      "summary": "Comprehensive guidance on HPV vaccination programmes.",
+      "published": "2026-12-07T16:36:28Z",
+      "url": "https://www.gov.uk/government/publications/hpv-universal-vaccination-guidance-for-health-professionals",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Promotional material: Guide to having multiple vaccines in one SHS visit",
+      "summary": "A flyer, posters and a record card for sexual health service (SHS) users to support vaccination with up to 5 vaccines if eligible.",
+      "published": "2026-12-07T16:31:58Z",
+      "url": "https://www.gov.uk/government/publications/guide-to-having-multiple-vaccines-in-one-shs-visit",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: Multiple vaccines in one visit: it is safe and effective",
+      "summary": "This is a guide for sexual health services staff delivering multiple vaccines with the fewest visits.",
+      "published": "2026-12-07T16:21:34Z",
+      "url": "https://www.gov.uk/government/publications/multiple-vaccines-in-one-visit-it-is-safe-and-effective",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: A guide to hepatitis A and B vaccines",
+      "summary": "This guide is for eligible people at risk of hepatitis A and B infection. It explains the vaccines offered by sexual health services, to help protect them.",
+      "published": "2026-12-07T16:16:00Z",
+      "url": "https://www.gov.uk/government/publications/a-guide-to-hepatitis-a-and-b-vaccines",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: Combined COVID-19 and flu tests: use in ARI outbreaks in adult social care homes",
+      "summary": "SARS-CoV-2 and influenza A+B antigen combo rapid tests for COVID-19 and 2 types of flu (A and B) during an outbreak of acute respiratory infection (ARI)",
+      "published": "2026-12-07T15:50:26Z",
+      "url": "https://www.gov.uk/government/publications/combined-covid-19-and-flu-tests-use-in-ari-outbreaks-in-adult-social-care-homes",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Guidance: MenACWY programme: training slides for healthcare professionals",
       "summary": "Meningococcal ACWY immunisation programme for adolescents training slideset, aimed at healthcare professionals.",
@@ -176,51 +221,6 @@
       "summary": "Information on petrol (also known as gasoline), for use in responding to chemical incidents.",
       "published": "2026-12-04T10:02:56Z",
       "url": "https://www.gov.uk/government/publications/petrol-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Nickel: information for the public, toxicology and incident management",
-      "summary": "Information on nickel and nickel compounds, including nickel carbonyl, nickel sulphate and nickel subsulphide, for responding to chemical incidents.",
-      "published": "2026-12-04T10:02:48Z",
-      "url": "https://www.gov.uk/government/publications/nickel-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Naphthalene: information for the public, toxicology and incident management",
-      "summary": "Information on naphthalene (also called naphthene or naphthalin), for responding to chemical incidents.",
-      "published": "2026-12-04T10:02:41Z",
-      "url": "https://www.gov.uk/government/publications/naphthalene-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Methyl ethyl ketone: information for the public, toxicology and incident management",
-      "summary": "Information on methyl ethyl ketone (MEK) (also known as 2-butanone) for use in responding to chemical incidents.",
-      "published": "2026-12-04T10:02:35Z",
-      "url": "https://www.gov.uk/government/publications/methyl-ethyl-ketone-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Methanol: information for the public, toxicology and incident management",
-      "summary": "Information about methanol (also known as methyl alcohol, wood alcohol, carbinol), for use in chemical incidents.",
-      "published": "2026-12-04T10:02:27Z",
-      "url": "https://www.gov.uk/government/publications/methanol-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Methane: information for the public and incident management",
-      "summary": "Information on methane, for use in responding to chemical incidents.",
-      "published": "2026-12-04T10:02:19Z",
-      "url": "https://www.gov.uk/government/publications/methane-information-for-the-public-and-incident-management",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
