@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:06:27.135857+00:00",
+  "generated_at": "2026-12-07T20:54:22.179658+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-07",
           "max_c": 10.2,
-          "min_c": 7.2,
+          "min_c": 6.8,
           "rain_pct": 4,
           "wind_kmh": 13.0,
           "weather_code": 3
@@ -15,17 +15,17 @@
         {
           "date": "2026-12-08",
           "max_c": 11.2,
-          "min_c": 6.4,
+          "min_c": 7.2,
           "rain_pct": 54,
-          "wind_kmh": 24.8,
-          "weather_code": 53
+          "wind_kmh": 20.9,
+          "weather_code": 51
         },
         {
           "date": "2026-12-09",
-          "max_c": 12.0,
-          "min_c": 10.5,
+          "max_c": 11.9,
+          "min_c": 10.6,
           "rain_pct": 59,
-          "wind_kmh": 24.5,
+          "wind_kmh": 26.6,
           "weather_code": 53
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T19:06:27.135857+00:00",
+      "checked_at": "2026-12-07T20:54:22.179658+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -151,19 +151,19 @@
         },
         {
           "date": "2026-12-08",
-          "max_c": 9.7,
-          "min_c": 7.1,
+          "max_c": 9.6,
+          "min_c": 6.6,
           "rain_pct": 24,
-          "wind_kmh": 10.4,
-          "weather_code": 53
+          "wind_kmh": 11.5,
+          "weather_code": 55
         },
         {
           "date": "2026-12-09",
-          "max_c": 12.6,
-          "min_c": 9.7,
+          "max_c": 12.2,
+          "min_c": 9.6,
           "rain_pct": 15,
-          "wind_kmh": 15.8,
-          "weather_code": 3
+          "wind_kmh": 15.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-10",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T19:06:27.135857+00:00",
+      "checked_at": "2026-12-07T20:54:22.179658+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
+          "title": "Man Utd drawn away to Chelsea in FA Cup third round",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-07T19:31:34+00:00"
+        },
+        {
+          "title": "The unexpected and surprising details in the 958-page Man City document",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-07T18:37:10+00:00"
+        },
+        {
           "title": "Arrest after two men died in Channel crossing",
           "url": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-07T18:23:59+00:00"
         },
         {
-          "title": "Police respond to more suspicious items at barracks",
-          "url": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo?at_medium=RSS&at_campaign=rss",
+          "title": "Dame Prue Leith says Welsh cakes dish was the worst thing she has judged on TV",
+          "url": "https://www.bbc.co.uk/news/articles/crgj30z11l51o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-07T18:11:14+00:00"
+          "published_at": "2026-12-07T18:18:45+00:00"
         },
         {
-          "title": "Banksy tribute to Michael Caine appears in London",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+          "title": "Family tucks into gran's final Christmas pudding made in 1974",
+          "url": "https://www.bbc.co.uk/news/articles/c5pv9x7x1zkjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-07T18:02:07+00:00"
-        },
-        {
-          "title": "Peers reject call for Hillsborough Law duty of candour to cover MPs and Lords",
-          "url": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-07T17:57:57+00:00"
-        },
-        {
-          "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-07T17:46:32+00:00"
+          "published_at": "2026-12-07T18:15:14+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Strabane businessman is new president of Londonderry Chamber of Commerce",
+          "url": "https://www.bbc.co.uk/news/articles/cwe854j1jmzzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-07T20:36:53+00:00"
+        },
+        {
+          "title": "Four men jailed after failed attempt to smuggle cocaine worth over €30m",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05vv1vyr8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-07T19:16:03+00:00"
+        },
         {
           "title": "New IRA suspected to have sent letter bomb to army barracks in England",
           "url": "https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c8zx9rg6223go?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-07T14:58:21+00:00"
-        },
-        {
-          "title": "New Derry City training facility planned at university campus",
-          "url": "https://www.bbc.co.uk/news/articles/c63egx0dl5yzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-07T14:54:17+00:00"
-        },
-        {
-          "title": "I save £10k a year in childcare by crossing the border",
-          "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-07T14:52:24+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "PSNI alerted as suspicious items sent to Oxford barracks",
-          "url": "https://www.rte.ie/news/2026/1207/1602054-psni-consulted-oxford-barracks-devices/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-07T18:56:45+00:00"
-        },
-        {
-          "title": "Some FF ministers express confidence in Carroll MacNeill ahead of Dáil vote - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcjJkZm9SMXctRHR5d3ZRMl8zZnJ3d2dnZmkwOUJEV3FrWThBWUJ3X2lOcjR4THMzb2FXWi1YdjFFSGNBWG1meldLZUF6aF9rOW9sZHlVZWdlWkt6YkhEWTQ5ZVJ0S1ptcm5UZkk1cVl5Q3FCODZLcGEyRzcwZTJCTEVZRQ?oc=5",
+          "title": "Behind The Story: Minister fights on and Girls in Green - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0hVODJGN3A4cktTN0hEUmlyQVFVWjJodUpWRnlwMjBFWXZqd2pZdExPRHNmZC1mYVhKYnpXZFNubktYQjR6U01lLUlwSHdWaC1mc19DM2VxTjhTaU03Smx1cloySGR3bEprdWlobV93OUFmeWdxbFcwQ2RwZGZPaTVpSUFpQzdySG5CQTRjbzFManl1amNKeXlaQ1FCdlN0YWh1cjdfVXJWeUtQVkdncUlhRHN0b1FCZVdxQVJ0RDZVeEJJZ2RxZmpsV3V0X1JFM3NR?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-07T18:53:52+00:00"
+          "published_at": "2026-12-07T20:25:13+00:00"
         },
         {
-          "title": "British government remain undecided on IRA agent apology",
-          "url": "https://www.rte.ie/news/2026/1207/1602052-kenova-apology/",
+          "title": "Behind The Story: Minister fights on and Girls in Green",
+          "url": "https://www.rte.ie/news/2026/1207/1602030-behind-the-story-minister-fighting-for-political-life-and-how-far-the-girls-in-green-have-come/",
           "source": "RTÉ News",
-          "published_at": "2026-12-07T18:49:59+00:00"
+          "published_at": "2026-12-07T20:23:38+00:00"
+        },
+        {
+          "title": "The Irish Times view on Israel: Eisenkot’s balancing act - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVVQZ0tkSmhfWW1qcUxQSE5QVnhxdWtOM0JnT3RTZ2k2ZzhVS3RPTEdqcURicDVrNXJTcm42dWI3T3hqbFdfYUhSTHFKZERiUVVfOEVTaHY4MmdMLUNtc2FLZjNybzFoX0NQVFNuVlV1QWo2OGtabmJhUVJXcFJOUTIycGh2OThxUWE4a3ltY3VKZ1R2ZXdtWUdweUFFNHU5Nk1uNWhZYUhQTUEycVpRUnVR?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-07T20:10:32+00:00"
+        },
+        {
+          "title": "A survivor who ‘feels free’ after Ireland’s longest criminal trial - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUF2R1dvTDNZVmtMbFE5dm9kc2lhNS1aRTUwbTUyLVcyY2lDcVprLXRSZk0yQ3ZHZHNkOVMwb195dnA2UVo1ZzEwbjZTdmVRRkZidzlQdkNralpidXF5VGNiaGVqdEFlRUhhVVJmNXR1Yi1GVWZlOWEyeFNIMTJFb2lnQmhDTTR5WU1ZX0VmLVhFSXFFeEN2aTQwM0x5YXFPRmRkSDB4VWtLTWlRakdlQ1ZpZFJrMmFaazBvVEd1dW9uWExQQ0NfaV8tQUpuR2c?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-07T19:36:49+00:00"
         },
         {
           "title": "President says Irish public would ‘welcome an opportunity’ to vote on neutrality - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMUxGM0FtSll0dmdza2NiWm9ienZfMFNNVUhad2hWcHdnX29zMlFMbmMya3ZLNUJaTm9Ma1RmcVAxYnVuUG14ZmNWcW03UW9kXy0wc1FFU0dINzFaWEI1X1BOTzhKemt4QjVuS1hKd1FfVzJxRFM3elVCNXUzN2lFbEVTRGtNczhUc1BtZ2tUaTFOQWlHT1FXbW5jMkVycVJPb0pvUVRLbHJSS0dYWDhlMlJuY3paLWhKaEt1SFZlRVNSd3J5?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-07T18:20:40+00:00"
-        },
-        {
-          "title": "'Incredible' F2 champion Alex Dunne to return home",
-          "url": "https://www.rte.ie/news/2026/1207/1602043-alex-dunne/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-07T18:15:03+00:00"
+          "published_at": "2026-12-07T19:31:26+00:00"
         }
       ]
     },
@@ -399,7 +399,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 25
+          "count": 26
         },
         {
           "source": "BBC Politics",
@@ -411,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 37
+          "count": 39
         },
         {
           "source": "BBC NI Politics",
@@ -8672,13 +8672,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-07T19:06:27.135857+00:00",
+      "checked_at": "2026-12-07T20:54:22.179658+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-07T19:06:27.135857+00:00",
+      "checked_at": "2026-12-07T20:54:22.179658+00:00",
       "items": []
     }
   }
