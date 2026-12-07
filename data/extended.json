@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:54:22.179658+00:00",
+  "generated_at": "2026-12-07T22:59:50.308693+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,18 +7,18 @@
         {
           "date": "2026-12-07",
           "max_c": 10.2,
-          "min_c": 6.8,
+          "min_c": 8.5,
           "rain_pct": 4,
           "wind_kmh": 13.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 11.2,
-          "min_c": 7.2,
+          "max_c": 11.3,
+          "min_c": 8.5,
           "rain_pct": 54,
-          "wind_kmh": 20.9,
-          "weather_code": 51
+          "wind_kmh": 20.2,
+          "weather_code": 53
         },
         {
           "date": "2026-12-09",
@@ -26,47 +26,47 @@
           "min_c": 10.6,
           "rain_pct": 59,
           "wind_kmh": 26.6,
-          "weather_code": 53
+          "weather_code": 55
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.3,
-          "min_c": 8.3,
+          "max_c": 11.6,
+          "min_c": 8.9,
           "rain_pct": 71,
-          "wind_kmh": 21.2,
-          "weather_code": 51
+          "wind_kmh": 22.0,
+          "weather_code": 3
         },
         {
           "date": "2026-12-11",
-          "max_c": 10.1,
-          "min_c": 6.4,
+          "max_c": 9.3,
+          "min_c": 7.0,
           "rain_pct": 16,
-          "wind_kmh": 17.6,
+          "wind_kmh": 19.4,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 12.0,
-          "min_c": 7.6,
+          "max_c": 10.5,
+          "min_c": 6.5,
           "rain_pct": 35,
-          "wind_kmh": 22.0,
+          "wind_kmh": 20.5,
           "weather_code": 55
         },
         {
           "date": "2026-12-13",
-          "max_c": 7.6,
-          "min_c": 5.7,
+          "max_c": 10.5,
+          "min_c": 4.8,
           "rain_pct": 34,
-          "wind_kmh": 19.4,
-          "weather_code": 3
+          "wind_kmh": 21.2,
+          "weather_code": 53
         },
         {
           "date": "2026-12-14",
           "max_c": 9.8,
-          "min_c": 4.9,
+          "min_c": 5.3,
           "rain_pct": 18,
-          "wind_kmh": 19.8,
-          "weather_code": 51
+          "wind_kmh": 18.3,
+          "weather_code": 3
         },
         {
           "date": "2026-12-15",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T20:54:22.179658+00:00",
+      "checked_at": "2026-12-07T22:59:50.308693+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,65 +144,65 @@
         {
           "date": "2026-12-07",
           "max_c": 9.2,
-          "min_c": 7.3,
+          "min_c": 7.0,
           "rain_pct": 0,
           "wind_kmh": 9.4,
           "weather_code": 3
         },
         {
           "date": "2026-12-08",
-          "max_c": 9.6,
-          "min_c": 6.6,
+          "max_c": 9.8,
+          "min_c": 6.3,
           "rain_pct": 24,
-          "wind_kmh": 11.5,
-          "weather_code": 55
+          "wind_kmh": 11.2,
+          "weather_code": 53
         },
         {
           "date": "2026-12-09",
           "max_c": 12.2,
-          "min_c": 9.6,
+          "min_c": 9.8,
           "rain_pct": 15,
-          "wind_kmh": 15.5,
-          "weather_code": 51
+          "wind_kmh": 15.1,
+          "weather_code": 53
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.4,
-          "min_c": 9.6,
+          "max_c": 11.8,
+          "min_c": 9.1,
           "rain_pct": 71,
-          "wind_kmh": 17.6,
+          "wind_kmh": 19.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 10.0,
-          "min_c": 6.5,
+          "max_c": 9.1,
+          "min_c": 6.4,
           "rain_pct": 20,
-          "wind_kmh": 13.0,
-          "weather_code": 3
+          "wind_kmh": 12.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 11.3,
-          "min_c": 6.5,
+          "max_c": 7.0,
+          "min_c": 5.8,
           "rain_pct": 29,
-          "wind_kmh": 11.9,
-          "weather_code": 55
+          "wind_kmh": 5.0,
+          "weather_code": 3
         },
         {
           "date": "2026-12-13",
-          "max_c": 11.3,
-          "min_c": 6.0,
+          "max_c": 11.2,
+          "min_c": 6.5,
           "rain_pct": 31,
-          "wind_kmh": 14.4,
-          "weather_code": 3
+          "wind_kmh": 16.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-14",
           "max_c": 7.6,
-          "min_c": 4.1,
+          "min_c": 4.4,
           "rain_pct": 12,
-          "wind_kmh": 14.2,
+          "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T20:54:22.179658+00:00",
+      "checked_at": "2026-12-07T22:59:50.308693+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,24 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "I'm A Celebrity 2026 winner crowned in series final",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-07T22:47:03+00:00"
+        },
+        {
+          "title": "Seven key questions about the UK's social media ban for under-16s",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-07T22:30:14+00:00"
+        },
+        {
+          "title": "UK social media ban for under-16s to start on 26 May",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-07T22:30:03+00:00"
+        },
         {
           "title": "Man Utd drawn away to Chelsea in FA Cup third round",
           "url": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
@@ -290,27 +308,15 @@
           "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-07T18:37:10+00:00"
-        },
-        {
-          "title": "Arrest after two men died in Channel crossing",
-          "url": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-07T18:23:59+00:00"
-        },
-        {
-          "title": "Dame Prue Leith says Welsh cakes dish was the worst thing she has judged on TV",
-          "url": "https://www.bbc.co.uk/news/articles/crgj30z11l51o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-07T18:18:45+00:00"
-        },
-        {
-          "title": "Family tucks into gran's final Christmas pudding made in 1974",
-          "url": "https://www.bbc.co.uk/news/articles/c5pv9x7x1zkjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-07T18:15:14+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Frustration over lack of apology for IRA spy Stakeknife",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9x3vj2v1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-07T22:19:00+00:00"
+        },
         {
           "title": "Strabane businessman is new president of Londonderry Chamber of Commerce",
           "url": "https://www.bbc.co.uk/news/articles/cwe854j1jmzzo?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c6x2ed5g1rrxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-07T16:49:58+00:00"
-        },
-        {
-          "title": "Critical week for budget talks, says Michelle O'Neill",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9rg6223go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-07T14:58:21+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Behind The Story: Minister fights on and Girls in Green - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0hVODJGN3A4cktTN0hEUmlyQVFVWjJodUpWRnlwMjBFWXZqd2pZdExPRHNmZC1mYVhKYnpXZFNubktYQjR6U01lLUlwSHdWaC1mc19DM2VxTjhTaU03Smx1cloySGR3bEprdWlobV93OUFmeWdxbFcwQ2RwZGZPaTVpSUFpQzdySG5CQTRjbzFManl1amNKeXlaQ1FCdlN0YWh1cjdfVXJWeUtQVkdncUlhRHN0b1FCZVdxQVJ0RDZVeEJJZ2RxZmpsV3V0X1JFM3NR?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-07T20:25:13+00:00"
-        },
-        {
-          "title": "Behind The Story: Minister fights on and Girls in Green",
-          "url": "https://www.rte.ie/news/2026/1207/1602030-behind-the-story-minister-fighting-for-political-life-and-how-far-the-girls-in-green-have-come/",
+          "title": "UK social media ban for under-16s set for May 2027",
+          "url": "https://www.rte.ie/news/uk/2026/1207/1602074-uk-social-media-ban/",
           "source": "RTÉ News",
-          "published_at": "2026-12-07T20:23:38+00:00"
-        },
-        {
-          "title": "The Irish Times view on Israel: Eisenkot’s balancing act - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYVVQZ0tkSmhfWW1qcUxQSE5QVnhxdWtOM0JnT3RTZ2k2ZzhVS3RPTEdqcURicDVrNXJTcm42dWI3T3hqbFdfYUhSTHFKZERiUVVfOEVTaHY4MmdMLUNtc2FLZjNybzFoX0NQVFNuVlV1QWo2OGtabmJhUVJXcFJOUTIycGh2OThxUWE4a3ltY3VKZ1R2ZXdtWUdweUFFNHU5Nk1uNWhZYUhQTUEycVpRUnVR?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-07T20:10:32+00:00"
+          "published_at": "2026-12-07T22:43:53+00:00"
         },
         {
           "title": "A survivor who ‘feels free’ after Ireland’s longest criminal trial - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUF2R1dvTDNZVmtMbFE5dm9kc2lhNS1aRTUwbTUyLVcyY2lDcVprLXRSZk0yQ3ZHZHNkOVMwb195dnA2UVo1ZzEwbjZTdmVRRkZidzlQdkNralpidXF5VGNiaGVqdEFlRUhhVVJmNXR1Yi1GVWZlOWEyeFNIMTJFb2lnQmhDTTR5WU1ZX0VmLVhFSXFFeEN2aTQwM0x5YXFPRmRkSDB4VWtLTWlRakdlQ1ZpZFJrMmFaazBvVEd1dW9uWExQQ0NfaV8tQUpuR2c?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-07T19:36:49+00:00"
+          "published_at": "2026-12-07T22:36:49+00:00"
         },
         {
-          "title": "President says Irish public would ‘welcome an opportunity’ to vote on neutrality - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMUxGM0FtSll0dmdza2NiWm9ienZfMFNNVUhad2hWcHdnX29zMlFMbmMya3ZLNUJaTm9Ma1RmcVAxYnVuUG14ZmNWcW03UW9kXy0wc1FFU0dINzFaWEI1X1BOTzhKemt4QjVuS1hKd1FfVzJxRFM3elVCNXUzN2lFbEVTRGtNczhUc1BtZ2tUaTFOQWlHT1FXbW5jMkVycVJPb0pvUVRLbHJSS0dYWDhlMlJuY3paLWhKaEt1SFZlRVNSd3J5?oc=5",
+          "title": "As it happened: Minister for Health defends her record - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjQyWUJ1SldxYzc1VjZBczR1aDR5VDlOalh5ckhGdlZfeGdoVzZ6dDVSWXdIX0VQNEtOc0ItLWNBZkxYaGVIYUxiYndMeVU0dWd0RWhCbkpyX1liWmZsQUw3UFNNcDFuVHhpSFVQd2ZUcHpVd2VZdnYwV1ZDVnRMSA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-07T19:31:26+00:00"
+          "published_at": "2026-12-07T21:38:00+00:00"
+        },
+        {
+          "title": "Israeli parliament to vote within a week on government to replace Netanyahu - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZVlwWU1xMDlfcndBVnhDemZrWVpBdGc1TjhaaERwY3VMR2YyS2EySlA5dTJ5WWlHMU5IV0xTVjdIalhMSXdpTVNTOFJhSUR5d0tlQm9ZbmVFQnl5Z09kbjlGTmlKQkpBZkFLZnM2SkVoeUZ6Q0w3R19FQ3BzOFR2bGFKelRRY21jU0NGZ2YzZ1ktVFFXNjV1X25sLXMwajFZQldPdm5sT3FwdkxCT1Nfc2tlMm5OajAya0YwMjV6WEFPWDg2b1h1Q1Z3?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-07T20:54:12+00:00"
+        },
+        {
+          "title": "Behind The Story: Minister fights on and Girls in Green - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0hVODJGN3A4cktTN0hEUmlyQVFVWjJodUpWRnlwMjBFWXZqd2pZdExPRHNmZC1mYVhKYnpXZFNubktYQjR6U01lLUlwSHdWaC1mc19DM2VxTjhTaU03Smx1cloySGR3bEprdWlobV93OUFmeWdxbFcwQ2RwZGZPaTVpSUFpQzdySG5CQTRjbzFManl1amNKeXlaQ1FCdlN0YWh1cjdfVXJWeUtQVkdncUlhRHN0b1FCZVdxQVJ0RDZVeEJJZ2RxZmpsV3V0X1JFM3NR?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-07T20:25:13+00:00"
         }
       ]
     },
@@ -399,7 +399,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 26
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -411,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 39
+          "count": 40
         },
         {
           "source": "BBC NI Politics",
@@ -8672,13 +8672,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-07T20:54:22.179658+00:00",
+      "checked_at": "2026-12-07T22:59:50.308693+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-07T20:54:22.179658+00:00",
+      "checked_at": "2026-12-07T22:59:50.308693+00:00",
       "items": []
     }
   }
