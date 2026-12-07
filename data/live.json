@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T09:29:25.035763Z",
+  "generated_at": "2026-12-07T11:12:12.984320Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-07T09:29:25.035763Z",
+      "checked_at": "2026-12-07T11:12:12.984320Z",
       "status": "ok",
-      "last_success": "2026-12-07T09:29:25.035763Z",
+      "last_success": "2026-12-07T11:12:12.984320Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-07T09:29:25.035763Z",
+      "checked_at": "2026-12-07T11:12:12.984320Z",
       "status": "ok",
-      "last_success": "2026-12-07T09:29:25.035763Z",
+      "last_success": "2026-12-07T11:12:12.984320Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-07T09:29:25.035763Z",
+      "checked_at": "2026-12-07T11:12:12.984320Z",
       "status": "ok",
-      "last_success": "2026-12-07T09:29:25.035763Z",
+      "last_success": "2026-12-07T11:12:12.984320Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,67 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-07T09:29:25.035763Z",
+      "checked_at": "2026-12-07T11:12:12.984320Z",
       "status": "ok",
-      "last_success": "2026-12-07T09:29:25.035763Z",
+      "last_success": "2026-12-07T11:12:12.984320Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Guidance: MenACWY programme: training slides for healthcare professionals",
+      "summary": "Meningococcal ACWY immunisation programme for adolescents training slideset, aimed at healthcare professionals.",
+      "published": "2026-12-07T10:50:29Z",
+      "url": "https://www.gov.uk/government/publications/menacwy-programme-training-slides-for-healthcare-professionals",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Weekly all-cause mortality surveillance: week ending 3 January 2027 (week 2)",
+      "summary": "How the actual number of deaths in England compare with expected numbers for each week.",
+      "published": "2026-12-07T10:19:47Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/weekly-all-cause-mortality-surveillance-week-ending-3-january-2027-week-2",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: National norovirus and rotavirus report, week 1 report: data to week 53 (data up to 3 January 2027)",
+      "summary": "Summary of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in England during the 2026 to 2027 season.",
+      "published": "2026-12-07T10:19:39Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/national-norovirus-and-rotavirus-report-week-2-report-data-to-week-1-data-up-to-3-january-2027--4",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: National flu and COVID-19 surveillance report, week 1 report: data to week 53 (data up to 3 January 2027)",
+      "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+      "published": "2026-12-07T10:19:33Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-1-report-data-to-week-53-data-up-to-3-january-2027",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: Water supply disruptions in adult social care: prepare and respond",
+      "summary": "Key principles for adult social care providers to prepare for, respond to and recover from water supply disruptions",
+      "published": "2026-12-07T09:30:03Z",
+      "url": "https://www.gov.uk/government/publications/water-supply-disruptions-in-adult-social-care-prepare-and-respond",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: MMRV programme: information for healthcare practitioners",
+      "summary": "This guidance is for health practitioners implementing the MMRV (measles, mumps, rubella and varicella) vaccination programme from 1 January 2026.",
+      "published": "2026-12-07T09:30:03Z",
+      "url": "https://www.gov.uk/government/publications/mmrv-programme-information-for-healthcare-practitioners",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Guidance: MenACWY programme: information for healthcare professionals",
       "summary": "Information about the meningococcal ACWY (MenACWY) programme for adolescents, aimed at healthcare professionals.",
@@ -172,57 +226,12 @@
       "category": "news"
     },
     {
-      "title": "Guidance: Mercury: information for the public, toxicology and incident management",
-      "summary": "Information about mercury, for use in responding to chemical incidents.",
-      "published": "2026-12-04T10:02:13Z",
-      "url": "https://www.gov.uk/government/publications/mercury-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Liquid petroleum gas: information for the public and incident management",
-      "summary": "Information on liquefied petroleum gas (LPG), for use in responding to chemical incidents.",
-      "published": "2026-12-04T10:02:02Z",
-      "url": "https://www.gov.uk/government/publications/liquid-petroleum-gas-information-for-the-public-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Lead: information for the public, toxicology and incident management",
-      "summary": "Information on lead, for use in responding to chemical incidents.",
-      "published": "2026-12-04T10:01:54Z",
-      "url": "https://www.gov.uk/government/publications/lead-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Isopropanol: information for the public and incident management",
-      "summary": "Information on isopropanol for use in responding to chemical incidents.",
-      "published": "2026-12-04T10:01:46Z",
-      "url": "https://www.gov.uk/government/publications/isopropanol-information-for-the-public-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Hydrogen sulphide: information for the public, toxicology and incident management",
-      "summary": "Information on hydrogen sulphide (also known as hydrosulphuric acid, sulphur hydride or dihydrogen monosulphide) for use in responding to chemical incidents.",
-      "published": "2026-12-04T10:01:35Z",
-      "url": "https://www.gov.uk/government/publications/hydrogen-sulphide-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Hydrogen peroxide: information for the public, toxicology and incident management",
-      "summary": "Information on hydrogen peroxide (also known as dihydrogen dioxide, hydrogen dioxide, hydroperoxide) for use in responding to chemical incidents.",
-      "published": "2026-12-04T10:01:28Z",
-      "url": "https://www.gov.uk/government/publications/hydrogen-peroxide-information-for-the-public-toxicology-and-incident-management",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
+      "title": "Health Minister announces major recurrent funding increase for Children’s Hospice",
+      "summary": "Health Minister Robbie Butler has announced an additional £603,000 in recurrent annual funding for the Northern Ireland Children’s Hospice.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/health-minister-announces-major-recurrent-funding-increase-childrens-hospice",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
       "category": "news"
     },
     {
@@ -347,15 +356,6 @@
       "summary": "Health Minister Robbie Butler has introduced the Health and Social Care (Staffing) Bill to the Northern Ireland Assembly.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/butler-new-legislation-will-support-safe-effective-care",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Statistics on Smoking Cessation Services In Northern Ireland: 4 week follow up figures for 2025/26, and 52 week follow up figures for 2024/25",
-      "summary": "The Department of Health today published statistical tables relating to smoking cessation services for 2025/26.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/statistics-smoking-cessation-services-northern-ireland-4-week-follow-figures-202526-and-52-week-follow-figures-202425",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"
