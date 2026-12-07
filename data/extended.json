@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T05:19:34.752868+00:00",
+  "generated_at": "2026-12-07T07:35:18.089632+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-07",
-          "max_c": 10.4,
+          "max_c": 10.3,
           "min_c": 8.4,
           "rain_pct": 4,
-          "wind_kmh": 13.7,
+          "wind_kmh": 12.2,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T05:19:34.752868+00:00",
+      "checked_at": "2026-12-07T07:35:18.089632+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -146,7 +146,7 @@
           "max_c": 8.5,
           "min_c": 7.2,
           "rain_pct": 0,
-          "wind_kmh": 9.4,
+          "wind_kmh": 8.6,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T05:19:34.752868+00:00",
+      "checked_at": "2026-12-07T07:35:18.089632+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,42 +280,54 @@
     "stories": {
       "UK": [
         {
+          "title": "Meghan shares rare Christmas message from Prince Archie and Princess Lilibet",
+          "url": "https://www.bbc.co.uk/news/videos/cve87jz4e2d8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-07T07:08:58+00:00"
+        },
+        {
           "title": "Hospital bosses given one month to draw up plans to end corridor care",
           "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-07T00:56:27+00:00"
+          "published_at": "2026-12-07T07:08:15+00:00"
         },
         {
-          "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
-          "url": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
+          "title": "Otters make 'remarkable' return to Welsh rivers after 50 years",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-06T21:45:56+00:00"
+          "published_at": "2026-12-07T06:30:24+00:00"
         },
         {
-          "title": "Body of missing child found in pond, say police",
-          "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
+          "title": "Peter Murrell: Who will get the motorhome?",
+          "url": "https://www.bbc.co.uk/news/articles/cxp805068436o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-06T20:36:16+00:00"
+          "published_at": "2026-12-07T06:13:35+00:00"
         },
         {
-          "title": "Runner hurt in Colombia crash improving, say team",
-          "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+          "title": "Only one train a week will stop at the UK's newest station - for now",
+          "url": "https://www.bbc.co.uk/news/articles/c6qx50j3r1g7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-06T19:42:03+00:00"
-        },
-        {
-          "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-06T18:46:09+00:00"
+          "published_at": "2026-12-07T06:05:17+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "I save £10k a year in childcare by crossing the border",
+          "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-07T06:19:22+00:00"
+        },
         {
           "title": "NI Children's Hospice to get £600,000 annual funding boost",
           "url": "https://www.bbc.co.uk/news/articles/cqrkg10km3m6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-07T00:04:43+00:00"
+        },
+        {
+          "title": "Who stands between Northern Ireland and Euro 2028?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq8e0jl5r6ejo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-06T22:48:49+00:00"
         },
         {
           "title": "Hallgrimsson pleased by four-team qualifying group",
@@ -324,54 +336,42 @@
           "published_at": "2026-12-06T20:16:47+00:00"
         },
         {
-          "title": "O'Neill content with NI's Euro 2028 qualifying group",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-06T19:25:38+00:00"
-        },
-        {
           "title": "'You'll never get a better buzz' - O'Neill revels in Cross triumph",
           "url": "https://www.bbc.co.uk/sport/articles/cvlyjer45zy3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-06T18:28:51+00:00"
-        },
-        {
-          "title": "Machete and hurl used in vehicle attack after ramming",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3k7mnpx2go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-06T17:40:55+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "South Korea battery giant halts work after cyber attack",
-          "url": "https://www.rte.ie/news/world/2026/1207/1601908-korea-cyber-attack/",
+          "title": "RTÉ Toy Show Appeal 2026 reaches €5 million",
+          "url": "https://www.rte.ie/entertainment/2026/1207/1601913-rte-toy-show-appeal-2026-reaches-5-million/",
           "source": "RTÉ News",
-          "published_at": "2026-12-07T05:06:31+00:00"
+          "published_at": "2026-12-07T07:25:55+00:00"
         },
         {
-          "title": "Unification would cost the Republic about 6.5% of national income - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkZLakRXOFR1TEk0NWZ0ZGRlZEEyMGhweWhHV1UtV1VXbDJEYzRsVUZIOFpOZm5OX1FRRnQ5Y09CVHRhak8zYWxfdncwalIxUXJnemk1ZFJfdkF2UGtCajZ6bVdadWlCdjIxVVBRT0ZYcWJ1UDlvT0hMdHBpNGRPUDVjZ3Yxb3B0bEQ5aVI5U2lxUEdScmtpN0M0a0RlUzhBdTc0TklMNW9fcXRfUzZsN2JMRXZmT09zRmpj?oc=5",
+          "title": "Carroll MacNeill under pressure amid claims of abrasive behaviour and seeking preferential treatment for patient - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZDkweXNaZFdJX1pjdzIwUGpTSXl0cnVBUkFJbE13TWxVRUtHeXVjVHg1NjdNZDJ5N2djWmlQNEc1SmY3ajV4Q3p6M2FfT29SSkdjMmx6V3RJa0pQZ1F6Q1F3Mzd2UTl4MTIyQS1iRkJCaFdNd0pacFpCcEpXSjNwTlREZVQtUlpySnp4NjB3?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-07T05:00:06+00:00"
+          "published_at": "2026-12-07T06:53:07+00:00"
         },
         {
-          "title": "Pilot who dropped leaflets over Cuba missing after crash",
-          "url": "https://www.rte.ie/news/world/2026/1207/1601907-cuba-pilot/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-07T04:59:00+00:00"
+          "title": "Minister to address claims of treatment list interference - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcjJkZm9SMXctRHR5d3ZRMl8zZnJ3d2dnZmkwOUJEV3FrWThBWUJ3X2lOcjR4THMzb2FXWi1YdjFFSGNBWG1meldLZUF6aF9rOW9sZHlVZWdlWkt6YkhEWTQ5ZVJ0S1ptcm5UZkk1cVl5Q3FCODZLcGEyRzcwZTJCTEVZRQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-07T06:50:56+00:00"
         },
         {
-          "title": "US government to oversee cryptography - OpenAI's Altman",
-          "url": "https://www.rte.ie/news/2026/1207/1601906-openai-altman/",
+          "title": "Minister to address claims of treatment list interference",
+          "url": "https://www.rte.ie/news/politics/2026/1207/1601910-minister-carroll-macneill/",
           "source": "RTÉ News",
-          "published_at": "2026-12-07T04:07:36+00:00"
+          "published_at": "2026-12-07T06:50:10+00:00"
         },
         {
-          "title": "Gaza documentary 'NAZA' becomes available online for free",
-          "url": "https://www.rte.ie/news/world/2026/1207/1601905-naza-documentary/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-07T02:27:08+00:00"
+          "title": "US security agency mulls curbs on AI cryptography work - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vT2o4cXlWb2pRN0lqb3BXYVlBdmhuOG1tWFlpUkJEME9Ca1E5N04xRmwydGx1Z1FfdTFoTG5zbnZCdDlxNU03OUtKYkYxUjFicmYteDRlbEJYSlhoR1FSRXZkOEFYRk1iVHdDMUFsTkJUUXFjWGI1N01zRQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-07T06:31:01+00:00"
         }
       ]
     },
@@ -381,7 +381,7 @@
       "Republic of Ireland": [
         {
           "title": "South Korea battery giant halts work after cyber attack",
-          "url": "https://www.rte.ie/news/world/2026/1207/1601908-korea-cyber-attack/",
+          "url": "https://www.rte.ie/news/world/2026/1207/1601908-south-korea-cyber-attack/",
           "source": "RTÉ News",
           "published_at": "2026-12-07T05:06:31+00:00"
         }
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 33
+          "count": 37
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 34
+          "count": 35
         },
         {
           "source": "BBC NI Politics",
@@ -8425,13 +8425,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-07T05:19:34.752868+00:00",
+      "checked_at": "2026-12-07T07:35:18.089632+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-07T05:19:34.752868+00:00",
+      "checked_at": "2026-12-07T07:35:18.089632+00:00",
       "items": []
     }
   }
