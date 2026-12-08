@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-08T20:53:56.309984+00:00",
+  "generated_at": "2026-12-08T22:57:25.957600+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 11.6,
+          "max_c": 11.5,
           "min_c": 8.4,
           "rain_pct": 41,
-          "wind_kmh": 19.4,
+          "wind_kmh": 19.1,
           "weather_code": 53
         },
         {
           "date": "2026-12-09",
-          "max_c": 12.5,
-          "min_c": 10.5,
+          "max_c": 12.4,
+          "min_c": 10.4,
           "rain_pct": 85,
           "wind_kmh": 23.0,
-          "weather_code": 61
+          "weather_code": 55
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.0,
+          "max_c": 11.8,
           "min_c": 6.3,
           "rain_pct": 84,
-          "wind_kmh": 27.0,
-          "weather_code": 51
+          "wind_kmh": 24.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-11",
           "max_c": 6.3,
           "min_c": 0.9,
           "rain_pct": 18,
-          "wind_kmh": 18.4,
+          "wind_kmh": 18.1,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T20:53:56.309984+00:00",
+      "checked_at": "2026-12-08T22:57:25.957600+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 10.0,
+          "max_c": 10.1,
           "min_c": 6.9,
           "rain_pct": 45,
           "wind_kmh": 10.4,
@@ -151,26 +151,26 @@
         },
         {
           "date": "2026-12-09",
-          "max_c": 12.4,
-          "min_c": 10.0,
+          "max_c": 12.2,
+          "min_c": 10.1,
           "rain_pct": 18,
-          "wind_kmh": 16.6,
+          "wind_kmh": 15.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.1,
-          "min_c": 9.4,
+          "max_c": 12.0,
+          "min_c": 9.7,
           "rain_pct": 75,
-          "wind_kmh": 19.4,
-          "weather_code": 51
+          "wind_kmh": 18.7,
+          "weather_code": 53
         },
         {
           "date": "2026-12-11",
           "max_c": 9.4,
           "min_c": 1.8,
           "rain_pct": 32,
-          "wind_kmh": 12.6,
+          "wind_kmh": 13.3,
           "weather_code": 51
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T20:53:56.309984+00:00",
+      "checked_at": "2026-12-08T22:57:25.957600+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,42 +280,54 @@
     "stories": {
       "UK": [
         {
+          "title": "Flexibility on £1.5bn budget offer, but Stormont must raise £600m",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T22:25:55+00:00"
+        },
+        {
+          "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+          "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T22:15:19+00:00"
+        },
+        {
+          "title": "Woman dies after brick thrown at bus",
+          "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T22:04:10+00:00"
+        },
+        {
           "title": "MPs approve initial £3bn to begin revamp of Parliament",
           "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-08T20:35:24+00:00"
         },
         {
-          "title": "Woman dies after brick thrown at bus",
-          "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T20:03:18+00:00"
-        },
-        {
           "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
           "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-08T19:53:16+00:00"
-        },
-        {
-          "title": "School trust fined £140k for Russia sanction breach",
-          "url": "https://www.bbc.co.uk/news/articles/cmlydpzl2d5go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T18:32:59+00:00"
-        },
-        {
-          "title": "Men plead guilty to arson over mosque fire",
-          "url": "https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T18:10:34+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Suspicious package causes security alert at army reserve centre",
+          "title": "Flexibility on £1.5bn budget offer, but Stormont must raise £600m",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-08T22:25:55+00:00"
+        },
+        {
+          "title": "Court backs Shankill bomber's conviction over IRA jacket",
+          "url": "https://www.bbc.co.uk/news/articles/c6y802nz7vn4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-08T21:47:32+00:00"
+        },
+        {
+          "title": "Security alerts in Portadown and Newry 'very concerning'",
           "url": "https://www.bbc.co.uk/news/articles/cm9d73e5dxjlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-08T20:03:10+00:00"
+          "published_at": "2026-12-08T21:30:11+00:00"
         },
         {
           "title": "Irish health minister survives confidence motion in parliament",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cxp80py0n852o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-08T17:37:17+00:00"
-        },
-        {
-          "title": "Elderly man dies in two-vehicle crash",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r6kvlywvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-08T17:12:12+00:00"
-        },
-        {
-          "title": "Mary Ward murder accused was on bail for previous attack, court hears",
-          "url": "https://www.bbc.co.uk/news/articles/cjx2r1yx16z9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-08T15:33:36+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "'It is so doable' - Woman beats addiction with Ana Liffey",
-          "url": "https://www.rte.ie/news/2026/1208/1602220-it-is-so-doable-woman-beats-addiction-with-ana-liffey/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-08T20:41:32+00:00"
-        },
-        {
-          "title": "TUI members vote to accept public sector pay deal",
-          "url": "https://www.rte.ie/news/2026/1208/1602219-tui-public-sector-pay-deal/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-08T20:08:47+00:00"
-        },
-        {
-          "title": "Multiple protein bar batches recalled by FSAI",
-          "url": "https://www.rte.ie/news/ireland/2026/1208/1602217-protein-bars-recalled-peanuts/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-08T19:49:55+00:00"
-        },
-        {
-          "title": "GAA to comprise 60% of proposed integrated body",
-          "url": "https://www.rte.ie/sport/football/2026/1208/1602216-gaa-to-comprise-60-of-proposed-integrated-body/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-08T19:27:32+00:00"
-        },
-        {
-          "title": "Live: Minister has 'many questions to answer' - Whitmore - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0dTNBZkJCMkhCbldwTHJvY1VlR1N4bjVRZWVObzloRDlqOVhsS1lIWXZxcGtCTmFROERSSGtNWGNMa254R3F5SmtNbmw0aVUteHcwa2FmWlliUFY4bWU2TV8zYlhXNTVNLXNXTklVbTd1Rm1xLVZWN3hmVEVtaVU?oc=5",
+          "title": "Minister goes forward damaged and Govt suffers major blow - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbTJmNlBMdGVOcUg0OVpnRXJ4SExaNmtrcjlCcTBtS2JGX0tfZ2EwRm9kUVVZVmltMkY5bENQaEwtaTdTeE1vNHZvSnh6d2VoLTZ2OEdTQ2xmQUs3R29XbWRqNmtTS1ZqRDg0eXExajFpbXZiX2REODdkN2NUQWVqTTJzVQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-08T19:20:12+00:00"
+          "published_at": "2026-12-08T22:01:10+00:00"
+        },
+        {
+          "title": "Minister goes forward damaged and Govt suffers major blow",
+          "url": "https://www.rte.ie/news/analysis-and-comment/2026/1208/1602231-jennifer-carroll-macneill-analysis/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-08T22:00:08+00:00"
+        },
+        {
+          "title": "President Catherine Connolly visits the site where Jesus Christ was baptised. - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU0MzazQ5QWNSYjRjN28wY2Vfd2U4ZVVaTGl3clY1ZDhOemRHdHNwem9QN3MtT2NZaTBhTjJ1ZlhQYjRKMy12MGdMV3pyN1hfcjNOVjczTTV6WWpHM09hN19fUVFidEtLWkZMbkVjOTZCTTA2RTF1UUsxajdRNHdES3NBT1pQTEdhaHBRQ0FOUWNMSEpqeGxJWk5rUFRCTlZRRWlhRHlFODloRGpRalEwMGoxd1pURkxEVDB4akNSeGRQTXBfX2c?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T21:45:00+00:00"
+        },
+        {
+          "title": "Jennifer Carroll MacNeill insists she sought ‘no preferential treatment’ for friend - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1pFdHpwenZiODNCLVo1NUR6SnNCTFIxZ2F6OHdNT0V0U25Ybm1sWmJrWkdkMjBnZVVSUlpIbWwwX21Ma2phWlhyTTJuSkhWTEJtRVo0Q3huNC13RHBFQk54eTM3N2ZGdk1WcG5zYTc2OTRuVHB3M3hnMXhNc015b3M2MVN2WHVXVGZkX3Uxd0NIak5rYmFnbmI2RW1wZm9QWHo5YnVfVV91WXlWbUFWMzB5VUZWR3RHM2xyRnhMN3JXSHRTRUo3Wg?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T21:32:38+00:00"
+        },
+        {
+          "title": "Centenarians at Dublin nursing home celebrate milestones",
+          "url": "https://www.rte.ie/news/2026/1208/1602224-centenarians-birthdays/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-08T21:21:55+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 26
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 36
+          "count": 37
         },
         {
           "source": "BBC NI Politics",
@@ -8737,13 +8737,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-08T20:53:56.309984+00:00",
+      "checked_at": "2026-12-08T22:57:25.957600+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-08T20:53:56.309984+00:00",
+      "checked_at": "2026-12-08T22:57:25.957600+00:00",
       "items": [
         {
           "title": "Security alert in Newry",
