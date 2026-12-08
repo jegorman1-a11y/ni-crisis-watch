@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-08T13:15:40.594356+00:00",
+  "generated_at": "2026-12-08T15:00:40.322682+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 11.0,
+          "max_c": 11.2,
           "min_c": 8.4,
           "rain_pct": 41,
-          "wind_kmh": 20.9,
-          "weather_code": 51
+          "wind_kmh": 22.0,
+          "weather_code": 53
         },
         {
           "date": "2026-12-09",
-          "max_c": 12.3,
-          "min_c": 10.0,
+          "max_c": 12.1,
+          "min_c": 10.1,
           "rain_pct": 84,
-          "wind_kmh": 22.7,
+          "wind_kmh": 23.4,
           "weather_code": 61
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.3,
+          "max_c": 12.1,
           "min_c": 6.9,
           "rain_pct": 92,
-          "wind_kmh": 24.5,
-          "weather_code": 51
+          "wind_kmh": 24.1,
+          "weather_code": 53
         },
         {
           "date": "2026-12-11",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T13:15:40.594356+00:00",
+      "checked_at": "2026-12-08T15:00:40.322682+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,18 +143,18 @@
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 10.2,
+          "max_c": 10.5,
           "min_c": 6.9,
           "rain_pct": 67,
-          "wind_kmh": 10.4,
-          "weather_code": 51
+          "wind_kmh": 11.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-09",
-          "max_c": 11.7,
-          "min_c": 10.2,
+          "max_c": 12.2,
+          "min_c": 10.5,
           "rain_pct": 24,
-          "wind_kmh": 15.5,
+          "wind_kmh": 16.2,
           "weather_code": 51
         },
         {
@@ -162,7 +162,7 @@
           "max_c": 12.3,
           "min_c": 9.1,
           "rain_pct": 67,
-          "wind_kmh": 17.6,
+          "wind_kmh": 19.4,
           "weather_code": 53
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T13:15:40.594356+00:00",
+      "checked_at": "2026-12-08T15:00:40.322682+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
+          "title": "Lauren Laverne to step down as Desert Island Discs host",
+          "url": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T14:49:39+00:00"
+        },
+        {
+          "title": "TRNSMT organisers axe Scotland's biggest music festival",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T14:34:49+00:00"
+        },
+        {
+          "title": "'Sexualised features' of AI chatbots will be regulated, says Lisa Nandy",
+          "url": "https://www.bbc.co.uk/news/videos/c52e82gx8ww1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-08T14:13:05+00:00"
+        },
+        {
+          "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+          "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T13:37:16+00:00"
+        },
+        {
           "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
           "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-08T13:08:20+00:00"
-        },
-        {
-          "title": "Mother of Henry Nowak's killer detained after early prison sentence release",
-          "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-08T13:08:20+00:00"
-        },
-        {
-          "title": "I was 14. How could the man accused of raping me successfully argue I consented to sex?",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T13:03:14+00:00"
-        },
-        {
-          "title": "A conversion practices ban is long awaited - why is there debate over what it should cover?",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T12:52:52+00:00"
-        },
-        {
-          "title": "Double killer admits murdering security guard",
-          "url": "https://www.bbc.co.uk/news/articles/ckregpzn3572o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T12:44:03+00:00"
+          "published_at": "2026-12-08T13:31:17+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Ministers told they must raise £600m in two years as part of budget deal",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-08T14:28:47+00:00"
+        },
+        {
+          "title": "Two men arrested after devices posted to police officer and hotel",
+          "url": "https://www.bbc.co.uk/news/articles/ckq5vpggg357o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-08T14:19:58+00:00"
+        },
         {
           "title": "Chloe Mitchell murder accused heard voices at time of killing, court hears",
           "url": "https://www.bbc.co.uk/news/articles/cmy0e294r4l4o?at_medium=RSS&at_campaign=rss",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmr4g15z676xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-08T06:16:37+00:00"
-        },
-        {
-          "title": "We saw a pool of our murdered dad's blood but don't qualify for victims' aid",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn89x8lq7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-08T06:07:17+00:00"
-        },
-        {
-          "title": "Frustration over lack of apology for IRA spy Stakeknife",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9x3vj2v1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-07T22:19:00+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Summary of evidence begins in Private Rooney inquest",
-          "url": "https://www.rte.ie/news/2026/1208/1602157-private-sean-rooney-inquest/",
+          "title": "What does the future AfD government plan to do? - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZk53amVRbUpOaUhBenVyc3Fycm51ajVyS3g0bGhiRmh5dWd3bU5kdXZqLTlJM19EeDVsUm9DbGJKYUVoTkRWRmpFb2E2Ulc5TkNNcEJ2dWFMdHVkaG0xNGltTF9SYUh2cGxEaVM2NDE5bC1CY1hQNURPVE8zUWhuM2FMZzJkeG0wcV9EcjBlUQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T14:56:36+00:00"
+        },
+        {
+          "title": "People hospitalised after stabbing, assaults in Galway",
+          "url": "https://www.rte.ie/news/ireland/2026/1208/1602172-galway-city-incident/",
           "source": "RTÉ News",
-          "published_at": "2026-12-08T12:59:36+00:00"
+          "published_at": "2026-12-08T14:49:44+00:00"
         },
         {
           "title": "Far-right politician elected premier of east German state - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ubEdlMC1kV1c4VEdhNnBGdmgweFZNRkpmN080RWx3VDJBTVYxM1Y3V3FjYlhxUmFXakJPbHA5OWpSbG9MX1Y3clRldXJvMW1EZVJsb0lRbmM3T2lKdW9ROXFKdzVWV0xBUGI4YnNvWHJ4R2c?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hSEN2ZzhOZnIyQkE0QnVJdW1kVkdobmZGcUxiQjJuSkVhQnp5dEhGX2diZkk2U3pIdi1feW1sOFdNUVAwYlpsb2paNXFobGJhandUX2ZNeF9VZ211bnNDeFppUm95WnE4NzRzSHF6c0NWeC1W?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-08T12:26:09+00:00"
+          "published_at": "2026-12-08T14:26:51+00:00"
         },
         {
-          "title": "Live: Green Party leader to vote no confidence in Minister - RTE.ie",
+          "title": "Live: Dáil debate ahead of confidence motion to begin - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0dTNBZkJCMkhCbldwTHJvY1VlR1N4bjVRZWVObzloRDlqOVhsS1lIWXZxcGtCTmFROERSSGtNWGNMa254R3F5SmtNbmw0aVUteHcwa2FmWlliUFY4bWU2TV8zYlhXNTVNLXNXTklVbTd1Rm1xLVZWN3hmVEVtaVU?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-08T12:13:27+00:00"
+          "published_at": "2026-12-08T14:23:32+00:00"
         },
         {
-          "title": "US healthcare firm plans 500 jobs at Mullingar facility",
-          "url": "https://www.rte.ie/news/business/2026/1208/1602148-jobs-mullingar/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-08T12:06:33+00:00"
-        },
-        {
-          "title": "Local services bring migrant communities together - Pobal",
-          "url": "https://www.rte.ie/news/ireland/2026/1208/1602140-communities-organisations-pobal-research/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-08T12:00:00+00:00"
+          "title": "Irish Miscarriage Association 'welcomes' paid leave plans - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UN2VkTTdxOUZJSWlvV1Y0VWM1MHRxZTJ1NDdfcU5XT2laejh5Z1dGNWJnY2h1b0cxdXlIV1RoLWtTMVVyd1ZkeTNiR3hHNm9YcTNYMHZ6SFd5c1N6VzJsLTNIZk5xYmNmalJybXF5cXoyXzdY?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T14:00:46+00:00"
         }
       ]
     },
@@ -392,24 +392,24 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 23
+          "count": 24
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 35
+          "count": 36
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 35
+          "count": 37
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 6
+          "count": 7
         }
       ],
       "Republic of Ireland": [
@@ -493,6 +493,18 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:009929447499855c412b2d48",
+          "title": "B0059, DOAGH ROAD, NEWTOWNABBEY - Lane closure, B0059, DOAGH ROAD, NEWTOWNABBEY",
+          "summary": "Lane Closure Roadworks will operate as follows:- 07:00-13:00 Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:db0f8a40d7c34550dbea8b00",
+          "title": "C0026, BERNICE ROAD, TEMPLEPATRICK - Lane closure, C0026, BERNICE ROAD, TEMPLEPATRICK",
+          "summary": "Roadworks will operate from Mon 7th Dec 2026 to Tue 8th Dec 2026. Continuously from first day / last day on following times:- 7.12 5pm - 8.12 9.30am Reason: DFI Roads - Drainage Repairs",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:02b2f71c2162497dfe567c3f",
           "title": "B0008, NEWRY ROAD, HILLTOWN - Lane closure, B0008, NEWRY ROAD, HILLTOWN",
@@ -8953,13 +8965,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-08T13:15:40.594356+00:00",
+      "checked_at": "2026-12-08T15:00:40.322682+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-08T13:15:40.594356+00:00",
+      "checked_at": "2026-12-08T15:00:40.322682+00:00",
       "items": [
         {
           "title": "Appeal for information following burglary in Newcastle",
