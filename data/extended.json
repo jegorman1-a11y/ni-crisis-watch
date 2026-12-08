@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:02:51.568109+00:00",
+  "generated_at": "2026-12-08T10:58:37.738281+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,58 +7,58 @@
         {
           "date": "2026-12-08",
           "max_c": 11.1,
-          "min_c": 8.5,
+          "min_c": 8.4,
           "rain_pct": 53,
-          "wind_kmh": 22.3,
+          "wind_kmh": 23.0,
           "weather_code": 53
         },
         {
           "date": "2026-12-09",
-          "max_c": 11.8,
-          "min_c": 10.1,
+          "max_c": 12.3,
+          "min_c": 10.0,
           "rain_pct": 77,
-          "wind_kmh": 25.9,
+          "wind_kmh": 22.7,
           "weather_code": 61
         },
         {
           "date": "2026-12-10",
-          "max_c": 11.8,
-          "min_c": 8.9,
+          "max_c": 12.3,
+          "min_c": 6.9,
           "rain_pct": 78,
-          "wind_kmh": 22.0,
+          "wind_kmh": 22.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 9.3,
-          "min_c": 7.0,
+          "max_c": 7.8,
+          "min_c": 6.0,
           "rain_pct": 20,
           "wind_kmh": 19.4,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 10.5,
-          "min_c": 6.5,
+          "max_c": 11.6,
+          "min_c": 7.8,
           "rain_pct": 40,
           "wind_kmh": 20.5,
-          "weather_code": 55
+          "weather_code": 61
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.5,
-          "min_c": 4.8,
+          "max_c": 11.6,
+          "min_c": 6.0,
           "rain_pct": 33,
           "wind_kmh": 21.2,
-          "weather_code": 53
+          "weather_code": 51
         },
         {
           "date": "2026-12-14",
-          "max_c": 11.0,
-          "min_c": 5.3,
+          "max_c": 11.1,
+          "min_c": 5.0,
           "rain_pct": 26,
           "wind_kmh": 22.2,
-          "weather_code": 53
+          "weather_code": 55
         },
         {
           "date": "2026-12-15",
@@ -66,7 +66,7 @@
           "min_c": 11.1,
           "rain_pct": 24,
           "wind_kmh": 24.3,
-          "weather_code": 53
+          "weather_code": 55
         },
         {
           "date": "2026-12-16",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T09:02:51.568109+00:00",
+      "checked_at": "2026-12-08T10:58:37.738281+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,56 +143,56 @@
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 9.5,
-          "min_c": 6.5,
+          "max_c": 10.2,
+          "min_c": 6.7,
           "rain_pct": 71,
-          "wind_kmh": 11.2,
-          "weather_code": 53
+          "wind_kmh": 10.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-09",
-          "max_c": 11.2,
-          "min_c": 9.1,
+          "max_c": 11.7,
+          "min_c": 10.2,
           "rain_pct": 48,
-          "wind_kmh": 13.7,
+          "wind_kmh": 15.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 11.8,
+          "max_c": 12.3,
           "min_c": 9.1,
           "rain_pct": 78,
-          "wind_kmh": 19.1,
-          "weather_code": 51
+          "wind_kmh": 18.7,
+          "weather_code": 53
         },
         {
           "date": "2026-12-11",
           "max_c": 9.1,
-          "min_c": 6.4,
+          "min_c": 3.7,
           "rain_pct": 20,
           "wind_kmh": 12.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 7.0,
-          "min_c": 5.8,
+          "max_c": 10.8,
+          "min_c": 3.7,
           "rain_pct": 32,
           "wind_kmh": 5.0,
-          "weather_code": 3
+          "weather_code": 55
         },
         {
           "date": "2026-12-13",
-          "max_c": 11.2,
-          "min_c": 6.5,
+          "max_c": 11.1,
+          "min_c": 6.1,
           "rain_pct": 39,
           "wind_kmh": 16.2,
-          "weather_code": 51
+          "weather_code": 55
         },
         {
           "date": "2026-12-14",
-          "max_c": 10.0,
-          "min_c": 4.2,
+          "max_c": 9.2,
+          "min_c": 4.8,
           "rain_pct": 13,
           "wind_kmh": 14.0,
           "weather_code": 3
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T09:02:51.568109+00:00",
+      "checked_at": "2026-12-08T10:58:37.738281+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,34 +280,34 @@
     "stories": {
       "UK": [
         {
-          "title": "Mother of Henry Nowak's killer set for early prison release",
-          "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+          "title": "Police officer who raped girl and woman in Shetland jailed for nine years",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2n81lqpzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-08T09:00:08+00:00"
+          "published_at": "2026-12-08T10:53:32+00:00"
         },
         {
-          "title": "A conversion practices ban is long awaited - why is there debate over what it should cover?",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
+          "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
+          "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-08T07:42:47+00:00"
+          "published_at": "2026-12-08T10:52:10+00:00"
+        },
+        {
+          "title": "Mother of Henry Nowak's killer detained after early prison sentence release",
+          "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-08T10:52:10+00:00"
+        },
+        {
+          "title": "Seven key questions about the UK's social media ban for under-16s",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T09:59:39+00:00"
         },
         {
           "title": "AI told the BBC how to build and detonate a bomb",
           "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-08T07:30:25+00:00"
-        },
-        {
-          "title": "Is Burnham on track to meet target of ending rough sleeping by Christmas?",
-          "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-08T06:30:34+00:00"
-        },
-        {
-          "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
-          "url": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T04:48:22+00:00"
+          "published_at": "2026-12-08T09:51:06+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Day of reckoning for Jennifer Carroll MacNeill - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGMwb2I3UVNFNWZqOUVGNWpJZGJHR2lpSDM5MmdCM240YW1PRG9ORTd2UVBEX2dlTFNrWDd6MWN6T0xXd3ZqdnNWbHpHTWxyMVNZTUtHRHBMWHRIdnZQSXh6SGJ0VmhLRU5QWUxGcDZOZmxpVFFZMXo3b1BQZVRqMGJRZEh5alRmSF90RmNnUGNSRlZaMndqTGJn?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-08T08:26:19+00:00"
-        },
-        {
-          "title": "Ireland pledges further €3m for Ukrainian shelters",
-          "url": "https://www.rte.ie/news/ireland/2026/1208/1602094-ireland-ukraine/",
+          "title": "Far-right AfD loses first-round vote in east German state",
+          "url": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/",
           "source": "RTÉ News",
-          "published_at": "2026-12-08T08:18:14+00:00"
+          "published_at": "2026-12-08T10:42:46+00:00"
         },
         {
-          "title": "Andrew Scott 'thrilled' by Golden Globe nomination",
-          "url": "https://www.rte.ie/entertainment/2026/1208/1602092-andrew-scott-thrilled-by-golden-globe-nomination/",
+          "title": "Minister for Health faces confidence motion in Dáil - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50XzdOMVI3YVljMXZDQmNzZUJjenpMTEVTQkJDNlVwWHREdExUUDNTVTFVMGFjSktDNVZQa2lOU1N3U2FZalpzR1BOdlcweWh4TzlGZDVkZDRyNTRFajFzSHBXYXFqcGFWYVo4?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T10:41:15+00:00"
+        },
+        {
+          "title": "A survivor who ‘feels free’ after Ireland’s longest criminal trial - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUF2R1dvTDNZVmtMbFE5dm9kc2lhNS1aRTUwbTUyLVcyY2lDcVprLXRSZk0yQ3ZHZHNkOVMwb195dnA2UVo1ZzEwbjZTdmVRRkZidzlQdkNralpidXF5VGNiaGVqdEFlRUhhVVJmNXR1Yi1GVWZlOWEyeFNIMTJFb2lnQmhDTTR5WU1ZX0VmLVhFSXFFeEN2aTQwM0x5YXFPRmRkSDB4VWtLTWlRakdlQ1ZpZFJrMmFaazBvVEd1dW9uWExQQ0NfaV8tQUpuR2c?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T10:36:51+00:00"
+        },
+        {
+          "title": "Live: Minister has questions to answer, says O'Callaghan - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0dTNBZkJCMkhCbldwTHJvY1VlR1N4bjVRZWVObzloRDlqOVhsS1lIWXZxcGtCTmFROERSSGtNWGNMa254R3F5SmtNbmw0aVUteHcwa2FmWlliUFY4bWU2TV8zYlhXNTVNLXNXTklVbTd1Rm1xLVZWN3hmVEVtaVU?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T10:32:08+00:00"
+        },
+        {
+          "title": "Minister has questions to answer, says O'Callaghan",
+          "url": "https://www.rte.ie/news/politics/2026/1208/1602085-dail-confidence-motion/",
           "source": "RTÉ News",
-          "published_at": "2026-12-08T07:59:24+00:00"
-        },
-        {
-          "title": "Cabinet to discuss giving councils more borrowing power for housing - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xdkRiV000UmdRM3BlSDZsbE9NOW05cEpza1A0R3AzM2diT0M3NTV4ZGtIdlNxdjRzNVVNMEtILWZhV2h6MDdqVWd5bmkwRjNDMDBoc2E3MWtRdXNRSG5JdWZBdmN0TFJTbEU1M2lPNDZ5MXNTUEltNWlOQkltUQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-08T07:57:05+00:00"
-        },
-        {
-          "title": "Trump threatens to cut military funding to Ukraine if US government shuts down - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXhaSEFhN3RScGtkVGpzM3h6Z3c0TFU5QVA3S3F1Nkhfc183aUVqcUJxSWw2cFpVemdsSlBxWXpoTm5jTW43WXV0UmF3VmtxblRPcGtGS3ExY3JWMGJrRk1FX1FZellEXzhROGROV1JFT1AzaXBqYTlZU3Nick5PdW52ZjdFU0RGQVlhVlVqUmhuNjIyUzVVNlBvaXhVZ2ZrSFE0d19zVHQ1YWRaQ1BVTEUtQ0VjT2NuT0l2U3REdFptTUlT?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-08T07:50:45+00:00"
+          "published_at": "2026-12-08T09:03:23+00:00"
         }
       ]
     },
@@ -399,7 +399,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 32
+          "count": 31
         },
         {
           "source": "BBC Politics",
@@ -411,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 42
+          "count": 41
         },
         {
           "source": "BBC NI Politics",
@@ -500,6 +500,42 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:3055b9e44bd57f160f9db3ff",
+          "title": "A1 Dromore Lurgan Road N/B off Slip closed, A1, Dromore",
+          "summary": "Road closure required to facilitate Tree and Branch cutting ﻿ Closure to operate: overnight only Diversion to operate, delays expected. Alternative Route Via : A1 Northbound to Hillsborough Road off slip, Princes Street, Market Square and Curch Street",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:74e9a758e7a581bedc609291",
+          "title": "C0293, DUNMORE ROAD, BALLYNAHINCH - Lane closure, C0293, DUNMORE ROAD, BALLYNAHINCH",
+          "summary": "C0293 DUNMORE ROAD Roadworks will operate from 09:30 on Tue 8th Dec 2026 to 16:30 on Fri 11th Dec 2026. Reason: PERMIT EXTENSION NEEDED FOR THE REST OF THIS WEEK TO COMPLETE DUCT WORKS",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:8f889844a8658b29599c2247",
+          "title": "A0003, FRIARY ROAD, ARMAGH - Lane closure, A0003, FRIARY ROAD, ARMAGH",
+          "summary": "Roadworks will operate as follows:- 7:00pm to 7:00am Reason: Fence repairs",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:58ab56a5ab8183da03a68b04",
+          "title": "M0002, M2 MOTORWAY (NORTH BOUND), BELFAST - Lane closure, M0002, M2 MOTORWAY (NORTH BOUND), BELFAST",
+          "summary": "Lane 5 Roadworks will operate from 23:00 on Tue 8th Dec 2026 to 06:00 on Wed 9th Dec 2026. Reason: CAT 2.3 Electrical repairs",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:8809736486e310bc2826a71d",
+          "title": "B0002, DERRYTRASNA ROAD, DERRYTRASNA - Lane closure, B0002, DERRYTRASNA ROAD, DERRYTRASNA",
+          "summary": "Work Location Roadworks will operate from 09:30 on Tue 29th Dec 2026 to 16:30 on Tue 29th Dec 2026. Reason: Fibre install to Customer",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:c8c4dafae012589b4e1c104a",
+          "title": "A1, Banbridge, - Road Closure, A1, Banbridge",
+          "summary": "Road closure required to facilitate Bridge Joint Maintenance ﻿ Closure to operate: overnight only Diversion/Traffic control to operate, delays expected. Alternative Route Via : Dublin Road N/B off Slip, Main Street and Banbridge Road to A1 Northbound",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:6a1ad51d873a6762c50bbb72",
           "title": "A0042, BALLYMENA ROAD, PORTGLENONE - Lane closure, A0042, BALLYMENA ROAD, PORTGLENONE",
@@ -8606,13 +8642,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-08T09:02:51.568109+00:00",
+      "checked_at": "2026-12-08T10:58:37.738281+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-08T09:02:51.568109+00:00",
+      "checked_at": "2026-12-08T10:58:37.738281+00:00",
       "items": [
         {
           "title": "Appeal for information following arson attack in Newry",
