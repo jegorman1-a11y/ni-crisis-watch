@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-08T02:56:10.910943+00:00",
+  "generated_at": "2026-12-08T05:05:29.314216+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 11.2,
-          "min_c": 8.2,
-          "rain_pct": 73,
-          "wind_kmh": 22.7,
+          "max_c": 11.1,
+          "min_c": 8.5,
+          "rain_pct": 53,
+          "wind_kmh": 22.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-09",
-          "max_c": 11.9,
-          "min_c": 10.0,
-          "rain_pct": 80,
-          "wind_kmh": 25.2,
+          "max_c": 11.8,
+          "min_c": 10.1,
+          "rain_pct": 77,
+          "wind_kmh": 25.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-10",
           "max_c": 11.8,
           "min_c": 8.9,
-          "rain_pct": 82,
-          "wind_kmh": 22.3,
+          "rain_pct": 78,
+          "wind_kmh": 22.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-11",
           "max_c": 9.3,
           "min_c": 7.0,
-          "rain_pct": 14,
+          "rain_pct": 20,
           "wind_kmh": 19.4,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-12",
           "max_c": 10.5,
           "min_c": 6.5,
-          "rain_pct": 46,
+          "rain_pct": 40,
           "wind_kmh": 20.5,
           "weather_code": 55
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-13",
           "max_c": 10.5,
           "min_c": 4.8,
-          "rain_pct": 37,
+          "rain_pct": 33,
           "wind_kmh": 21.2,
           "weather_code": 53
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T02:56:10.910943+00:00",
+      "checked_at": "2026-12-08T05:05:29.314216+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,25 +143,25 @@
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 9.8,
-          "min_c": 6.1,
-          "rain_pct": 67,
+          "max_c": 9.1,
+          "min_c": 5.8,
+          "rain_pct": 71,
           "wind_kmh": 11.2,
           "weather_code": 53
         },
         {
           "date": "2026-12-09",
-          "max_c": 11.3,
-          "min_c": 9.8,
-          "rain_pct": 35,
-          "wind_kmh": 14.0,
-          "weather_code": 53
+          "max_c": 11.2,
+          "min_c": 9.1,
+          "rain_pct": 48,
+          "wind_kmh": 13.7,
+          "weather_code": 51
         },
         {
           "date": "2026-12-10",
           "max_c": 11.8,
           "min_c": 9.1,
-          "rain_pct": 84,
+          "rain_pct": 78,
           "wind_kmh": 19.1,
           "weather_code": 51
         },
@@ -169,7 +169,7 @@
           "date": "2026-12-11",
           "max_c": 9.1,
           "min_c": 6.4,
-          "rain_pct": 14,
+          "rain_pct": 20,
           "wind_kmh": 12.2,
           "weather_code": 51
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-12",
           "max_c": 7.0,
           "min_c": 5.8,
-          "rain_pct": 28,
+          "rain_pct": 32,
           "wind_kmh": 5.0,
           "weather_code": 3
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-13",
           "max_c": 11.2,
           "min_c": 6.5,
-          "rain_pct": 30,
+          "rain_pct": 39,
           "wind_kmh": 16.2,
           "weather_code": 51
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T02:56:10.910943+00:00",
+      "checked_at": "2026-12-08T05:05:29.314216+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,16 @@
     "stories": {
       "UK": [
         {
+          "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T04:48:22+00:00"
+        },
+        {
           "title": "Selena Gomez on her hot British summer of 2026",
           "url": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-08T01:05:23+00:00"
-        },
-        {
-          "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
-          "url": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T00:48:39+00:00"
         },
         {
           "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
@@ -344,6 +344,24 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Review recommends further roll out of LEAR programme",
+          "url": "https://www.rte.ie/news/ireland/2026/1208/1602050-lear-programme/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-08T05:01:00+00:00"
+        },
+        {
+          "title": "A survivor who ‘feels free’ after Ireland’s longest criminal trial - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUF2R1dvTDNZVmtMbFE5dm9kc2lhNS1aRTUwbTUyLVcyY2lDcVprLXRSZk0yQ3ZHZHNkOVMwb195dnA2UVo1ZzEwbjZTdmVRRkZidzlQdkNralpidXF5VGNiaGVqdEFlRUhhVVJmNXR1Yi1GVWZlOWEyeFNIMTJFb2lnQmhDTTR5WU1ZX0VmLVhFSXFFeEN2aTQwM0x5YXFPRmRkSDB4VWtLTWlRakdlQ1ZpZFJrMmFaazBvVEd1dW9uWExQQ0NfaV8tQUpuR2c?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T04:36:49+00:00"
+        },
+        {
+          "title": "Ukraine urges US pressure on Putin to end war",
+          "url": "https://www.rte.ie/news/2026/1208/1602077-trump-ukraine-moscow/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-08T04:31:57+00:00"
+        },
+        {
           "title": "Health Minister expected to win confidence motion in Dáil - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93M2tpUWJVcDNsQWt0YWN4VFFaWUliYUZ0WUloTFdzNFd5ejJxd28yX0oyUnRDX09PR0tNLTlUOFI2bVF1UVlxWTkwdndzdVViTFRUcEZLMmJManQtSEw4amJkX3JfMkFGNWhteThFSzc?oc=5",
           "source": "Google News / Ireland",
@@ -354,24 +372,6 @@
           "url": "https://www.rte.ie/news/2026/1208/1602076-health-minister-vote/",
           "source": "RTÉ News",
           "published_at": "2026-12-08T02:36:48+00:00"
-        },
-        {
-          "title": "A survivor who ‘feels free’ after Ireland’s longest criminal trial - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUF2R1dvTDNZVmtMbFE5dm9kc2lhNS1aRTUwbTUyLVcyY2lDcVprLXRSZk0yQ3ZHZHNkOVMwb195dnA2UVo1ZzEwbjZTdmVRRkZidzlQdkNralpidXF5VGNiaGVqdEFlRUhhVVJmNXR1Yi1GVWZlOWEyeFNIMTJFb2lnQmhDTTR5WU1ZX0VmLVhFSXFFeEN2aTQwM0x5YXFPRmRkSDB4VWtLTWlRakdlQ1ZpZFJrMmFaazBvVEd1dW9uWExQQ0NfaV8tQUpuR2c?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-08T01:36:49+00:00"
-        },
-        {
-          "title": "€65m State ICT funding due for schools and maintenance",
-          "url": "https://www.rte.ie/news/2026/1208/1602075-state-ict-funding/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-08T01:28:01+00:00"
-        },
-        {
-          "title": "Immigration down 12%, Ireland's population rises - report",
-          "url": "https://www.rte.ie/news/ireland/2026/1208/1602038-european-migration-network/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-08T00:01:00+00:00"
         }
       ]
     },
@@ -8630,13 +8630,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-08T02:56:10.910943+00:00",
+      "checked_at": "2026-12-08T05:05:29.314216+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-08T02:56:10.910943+00:00",
+      "checked_at": "2026-12-08T05:05:29.314216+00:00",
       "items": []
     }
   }
