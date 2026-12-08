@@ -1,22 +1,14 @@
 {
-  "generated_at": "2026-12-07T22:59:50.308693+00:00",
+  "generated_at": "2026-12-08T00:14:22.993446+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-07",
-          "max_c": 10.2,
-          "min_c": 8.5,
-          "rain_pct": 4,
-          "wind_kmh": 13.0,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
           "max_c": 11.3,
           "min_c": 8.5,
-          "rain_pct": 54,
+          "rain_pct": 73,
           "wind_kmh": 20.2,
           "weather_code": 53
         },
@@ -24,7 +16,7 @@
           "date": "2026-12-09",
           "max_c": 11.9,
           "min_c": 10.6,
-          "rain_pct": 59,
+          "rain_pct": 80,
           "wind_kmh": 26.6,
           "weather_code": 55
         },
@@ -32,7 +24,7 @@
           "date": "2026-12-10",
           "max_c": 11.6,
           "min_c": 8.9,
-          "rain_pct": 71,
+          "rain_pct": 82,
           "wind_kmh": 22.0,
           "weather_code": 3
         },
@@ -40,7 +32,7 @@
           "date": "2026-12-11",
           "max_c": 9.3,
           "min_c": 7.0,
-          "rain_pct": 16,
+          "rain_pct": 14,
           "wind_kmh": 19.4,
           "weather_code": 51
         },
@@ -48,7 +40,7 @@
           "date": "2026-12-12",
           "max_c": 10.5,
           "min_c": 6.5,
-          "rain_pct": 35,
+          "rain_pct": 46,
           "wind_kmh": 20.5,
           "weather_code": 55
         },
@@ -56,7 +48,7 @@
           "date": "2026-12-13",
           "max_c": 10.5,
           "min_c": 4.8,
-          "rain_pct": 34,
+          "rain_pct": 37,
           "wind_kmh": 21.2,
           "weather_code": 53
         },
@@ -64,7 +56,7 @@
           "date": "2026-12-14",
           "max_c": 9.8,
           "min_c": 5.3,
-          "rain_pct": 18,
+          "rain_pct": 26,
           "wind_kmh": 18.3,
           "weather_code": 3
         },
@@ -72,7 +64,7 @@
           "date": "2026-12-15",
           "max_c": 12.4,
           "min_c": 9.9,
-          "rain_pct": 31,
+          "rain_pct": 24,
           "wind_kmh": 29.9,
           "weather_code": 51
         },
@@ -80,7 +72,7 @@
           "date": "2026-12-16",
           "max_c": 9.9,
           "min_c": 3.6,
-          "rain_pct": 31,
+          "rain_pct": 47,
           "wind_kmh": 12.6,
           "weather_code": 51
         },
@@ -88,7 +80,7 @@
           "date": "2026-12-17",
           "max_c": 9.1,
           "min_c": 2.5,
-          "rain_pct": 32,
+          "rain_pct": 33,
           "wind_kmh": 34.7,
           "weather_code": 53
         },
@@ -104,7 +96,7 @@
           "date": "2026-12-19",
           "max_c": 5.2,
           "min_c": 2.8,
-          "rain_pct": 35,
+          "rain_pct": 33,
           "wind_kmh": 32.4,
           "weather_code": 3
         },
@@ -120,7 +112,7 @@
           "date": "2026-12-21",
           "max_c": 6.6,
           "min_c": 4.6,
-          "rain_pct": 37,
+          "rain_pct": 27,
           "wind_kmh": 45.9,
           "weather_code": 51
         },
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-23",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T22:59:50.308693+00:00",
+      "checked_at": "2026-12-08T00:14:22.993446+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,18 +142,10 @@
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-07",
-          "max_c": 9.2,
-          "min_c": 7.0,
-          "rain_pct": 0,
-          "wind_kmh": 9.4,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-08",
           "max_c": 9.8,
-          "min_c": 6.3,
-          "rain_pct": 24,
+          "min_c": 6.2,
+          "rain_pct": 67,
           "wind_kmh": 11.2,
           "weather_code": 53
         },
@@ -161,7 +153,7 @@
           "date": "2026-12-09",
           "max_c": 12.2,
           "min_c": 9.8,
-          "rain_pct": 15,
+          "rain_pct": 35,
           "wind_kmh": 15.1,
           "weather_code": 53
         },
@@ -169,7 +161,7 @@
           "date": "2026-12-10",
           "max_c": 11.8,
           "min_c": 9.1,
-          "rain_pct": 71,
+          "rain_pct": 84,
           "wind_kmh": 19.1,
           "weather_code": 51
         },
@@ -177,7 +169,7 @@
           "date": "2026-12-11",
           "max_c": 9.1,
           "min_c": 6.4,
-          "rain_pct": 20,
+          "rain_pct": 14,
           "wind_kmh": 12.2,
           "weather_code": 51
         },
@@ -185,7 +177,7 @@
           "date": "2026-12-12",
           "max_c": 7.0,
           "min_c": 5.8,
-          "rain_pct": 29,
+          "rain_pct": 28,
           "wind_kmh": 5.0,
           "weather_code": 3
         },
@@ -193,7 +185,7 @@
           "date": "2026-12-13",
           "max_c": 11.2,
           "min_c": 6.5,
-          "rain_pct": 31,
+          "rain_pct": 30,
           "wind_kmh": 16.2,
           "weather_code": 51
         },
@@ -201,7 +193,7 @@
           "date": "2026-12-14",
           "max_c": 7.6,
           "min_c": 4.4,
-          "rain_pct": 12,
+          "rain_pct": 13,
           "wind_kmh": 14.0,
           "weather_code": 3
         },
@@ -209,7 +201,7 @@
           "date": "2026-12-15",
           "max_c": 10.8,
           "min_c": 5.8,
-          "rain_pct": 10,
+          "rain_pct": 15,
           "wind_kmh": 14.7,
           "weather_code": 3
         },
@@ -217,7 +209,7 @@
           "date": "2026-12-16",
           "max_c": 10.9,
           "min_c": 9.5,
-          "rain_pct": 24,
+          "rain_pct": 30,
           "wind_kmh": 14.8,
           "weather_code": 51
         },
@@ -225,7 +217,7 @@
           "date": "2026-12-17",
           "max_c": 9.5,
           "min_c": 4.9,
-          "rain_pct": 19,
+          "rain_pct": 31,
           "wind_kmh": 13.2,
           "weather_code": 51
         },
@@ -233,7 +225,7 @@
           "date": "2026-12-18",
           "max_c": 12.1,
           "min_c": 7.1,
-          "rain_pct": 24,
+          "rain_pct": 26,
           "wind_kmh": 23.9,
           "weather_code": 53
         },
@@ -241,7 +233,7 @@
           "date": "2026-12-19",
           "max_c": 8.6,
           "min_c": 2.7,
-          "rain_pct": 20,
+          "rain_pct": 33,
           "wind_kmh": 15.9,
           "weather_code": 51
         },
@@ -249,7 +241,7 @@
           "date": "2026-12-20",
           "max_c": 11.7,
           "min_c": 2.0,
-          "rain_pct": 24,
+          "rain_pct": 29,
           "wind_kmh": 26.3,
           "weather_code": 51
         },
@@ -257,7 +249,7 @@
           "date": "2026-12-21",
           "max_c": 8.8,
           "min_c": 5.4,
-          "rain_pct": 22,
+          "rain_pct": 16,
           "wind_kmh": 26.8,
           "weather_code": 51
         },
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-23",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-07T22:59:50.308693+00:00",
+      "checked_at": "2026-12-08T00:14:22.993446+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
+          "url": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-07T23:30:17+00:00"
+        },
+        {
+          "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-07T23:15:11+00:00"
+        },
         {
           "title": "I'm A Celebrity 2026 winner crowned in series final",
           "url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
@@ -296,21 +308,15 @@
           "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-07T22:30:03+00:00"
-        },
-        {
-          "title": "Man Utd drawn away to Chelsea in FA Cup third round",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-07T19:31:34+00:00"
-        },
-        {
-          "title": "The unexpected and surprising details in the 958-page Man City document",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-07T18:37:10+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "We saw a pool of our murdered dad's blood but don't qualify for victims' aid",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn89x8lq7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-08T00:01:32+00:00"
+        },
         {
           "title": "Frustration over lack of apology for IRA spy Stakeknife",
           "url": "https://www.bbc.co.uk/news/articles/cqpv9x3vj2v1o?at_medium=RSS&at_campaign=rss",
@@ -334,15 +340,27 @@
           "url": "https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-07T17:55:29+00:00"
-        },
-        {
-          "title": "Man accused of Chloe Mitchell murder will not give evidence",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2ed5g1rrxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-07T16:49:58+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "A survivor who ‘feels free’ after Ireland’s longest criminal trial - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUF2R1dvTDNZVmtMbFE5dm9kc2lhNS1aRTUwbTUyLVcyY2lDcVprLXRSZk0yQ3ZHZHNkOVMwb195dnA2UVo1ZzEwbjZTdmVRRkZidzlQdkNralpidXF5VGNiaGVqdEFlRUhhVVJmNXR1Yi1GVWZlOWEyeFNIMTJFb2lnQmhDTTR5WU1ZX0VmLVhFSXFFeEN2aTQwM0x5YXFPRmRkSDB4VWtLTWlRakdlQ1ZpZFJrMmFaazBvVEd1dW9uWExQQ0NfaV8tQUpuR2c?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T00:06:49+00:00"
+        },
+        {
+          "title": "Immigration down 12%, Ireland's population rises - report",
+          "url": "https://www.rte.ie/news/ireland/2026/1208/1602038-european-migration-network/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-08T00:01:00+00:00"
+        },
+        {
+          "title": "Report finds young people want safer online spaces",
+          "url": "https://www.rte.ie/news/2026/1208/1602059-barnardos-online-safety/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-08T00:00:01+00:00"
+        },
         {
           "title": "UK social media ban for under-16s set for May 2027",
           "url": "https://www.rte.ie/news/uk/2026/1207/1602074-uk-social-media-ban/",
@@ -350,28 +368,10 @@
           "published_at": "2026-12-07T22:43:53+00:00"
         },
         {
-          "title": "A survivor who ‘feels free’ after Ireland’s longest criminal trial - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQUF2R1dvTDNZVmtMbFE5dm9kc2lhNS1aRTUwbTUyLVcyY2lDcVprLXRSZk0yQ3ZHZHNkOVMwb195dnA2UVo1ZzEwbjZTdmVRRkZidzlQdkNralpidXF5VGNiaGVqdEFlRUhhVVJmNXR1Yi1GVWZlOWEyeFNIMTJFb2lnQmhDTTR5WU1ZX0VmLVhFSXFFeEN2aTQwM0x5YXFPRmRkSDB4VWtLTWlRakdlQ1ZpZFJrMmFaazBvVEd1dW9uWExQQ0NfaV8tQUpuR2c?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-07T22:36:49+00:00"
-        },
-        {
-          "title": "As it happened: Minister for Health defends her record - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjQyWUJ1SldxYzc1VjZBczR1aDR5VDlOalh5ckhGdlZfeGdoVzZ6dDVSWXdIX0VQNEtOc0ItLWNBZkxYaGVIYUxiYndMeVU0dWd0RWhCbkpyX1liWmZsQUw3UFNNcDFuVHhpSFVQd2ZUcHpVd2VZdnYwV1ZDVnRMSA?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-07T21:38:00+00:00"
-        },
-        {
           "title": "Israeli parliament to vote within a week on government to replace Netanyahu - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZVlwWU1xMDlfcndBVnhDemZrWVpBdGc1TjhaaERwY3VMR2YyS2EySlA5dTJ5WWlHMU5IV0xTVjdIalhMSXdpTVNTOFJhSUR5d0tlQm9ZbmVFQnl5Z09kbjlGTmlKQkpBZkFLZnM2SkVoeUZ6Q0w3R19FQ3BzOFR2bGFKelRRY21jU0NGZ2YzZ1ktVFFXNjV1X25sLXMwajFZQldPdm5sT3FwdkxCT1Nfc2tlMm5OajAya0YwMjV6WEFPWDg2b1h1Q1Z3?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-07T20:54:12+00:00"
-        },
-        {
-          "title": "Behind The Story: Minister fights on and Girls in Green - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0hVODJGN3A4cktTN0hEUmlyQVFVWjJodUpWRnlwMjBFWXZqd2pZdExPRHNmZC1mYVhKYnpXZFNubktYQjR6U01lLUlwSHdWaC1mc19DM2VxTjhTaU03Smx1cloySGR3bEprdWlobV93OUFmeWdxbFcwQ2RwZGZPaTVpSUFpQzdySG5CQTRjbzFManl1amNKeXlaQ1FCdlN0YWh1cjdfVXJWeUtQVkdncUlhRHN0b1FCZVdxQVJ0RDZVeEJJZ2RxZmpsV3V0X1JFM3NR?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-07T20:25:13+00:00"
         }
       ]
     },
@@ -399,7 +399,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 28
+          "count": 30
         },
         {
           "source": "BBC Politics",
@@ -411,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 40
+          "count": 41
         },
         {
           "source": "BBC NI Politics",
@@ -438,10 +438,34 @@
     "source": "Consumer Council for Northern Ireland",
     "oil_url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
     "forecourt_url": "https://www.consumercouncil.org.uk/ni-fuel-checker",
-    "oil": null,
-    "petrol": null,
-    "diesel": null,
-    "status": "unavailable"
+    "oil": {
+      "value": 861.68,
+      "unit": "£ / 900 litres (NI average)",
+      "observed_date": "26 November 2026",
+      "saved": true,
+      "stale": true,
+      "age_days": 12,
+      "change": null
+    },
+    "petrol": {
+      "value": 146.7,
+      "unit": "pence / litre (NI average)",
+      "observed_date": "26 November 2026",
+      "saved": true,
+      "stale": true,
+      "age_days": 12,
+      "change": null
+    },
+    "diesel": {
+      "value": 179,
+      "unit": "pence / litre (NI average)",
+      "observed_date": "26 November 2026",
+      "saved": true,
+      "stale": true,
+      "age_days": 12,
+      "change": null
+    },
+    "status": "ok"
   },
   "traffic": {
     "incidents": {
@@ -762,12 +786,6 @@
           "id": "roadworks:adf9abdb6eda77744f7f4496",
           "title": "C0037, BALLYEASTON ROAD, BALLYCLARE - Lane closure, C0037, BALLYEASTON ROAD, BALLYCLARE",
           "summary": "Roadworks will operate from 09:30 on Tue 15th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: installation of new gas service to 111 ballyeaston road with lane narrowing and two way traffic maintained as per Chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:d031df897afa6189d02bd445",
-          "title": "U0401, MAYFIELD HIGH STREET, NEWTOWNABBEY - Road closure, U0401, MAYFIELD HIGH STREET, NEWTOWNABBEY",
-          "summary": "Road Closure Roadworks will operate from Fri 4th Dec 2026 to Mon 7th Dec 2026. Continuously from first day / last day on following times:- Continuous for 3 days extension of permit 85179 from 16:30 04-12-26 to 16:30 07-12-26 Reason: SEWER CONNECTION Diversion in place. Alternative Route Via: Diversion 1: U0401 MAYFIELD LINK, B0095 MALLUSK ROAD, B0095 HIGHTOWN ROAD, U0401 MAYFIELD GARDENS, U0401 MA",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -1818,12 +1836,6 @@
           "id": "roadworks:0bda953cb8b8e434e9741183",
           "title": "C0262, CHURCH ROAD, BELFAST - Lane closure, C0262, CHURCH ROAD, BELFAST",
           "summary": "6 Church Road Roadworks will operate from 08:00 on Wed 13th Jan 2027 to 18:00 on Wed 13th Jan 2027. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:0b88e92b4a89e01399c904f5",
-          "title": "C0026, BERNICE ROAD, TEMPLEPATRICK - Lane closure, C0026, BERNICE ROAD, TEMPLEPATRICK",
-          "summary": "Roadworks will operate from Fri 4th Dec 2026 to Mon 7th Dec 2026. Continuously from first day / last day on following times:- extension of existing permit Reason: DFI Roads - Urgent Drainage Works",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -5721,39 +5733,9 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:98d3c3ef88731bd71939d7ab",
-          "title": "C0306, DROMARA ROAD, LISBURN - Lane closure, C0306, DROMARA ROAD, LISBURN",
-          "summary": "Lane Closure Roadworks will operate as follows:- 09:00-16:00 Reason: Valve Maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:dbe0e4d8c06c722b7da70cd3",
-          "title": "C0006, MONEYBROOM ROAD, LISBURN - Lane closure, C0006, MONEYBROOM ROAD, LISBURN",
-          "summary": "Lane Closure Roadworks will operate as follows:- 09:00-16:00 Reason: Valve Maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:917f1e9f6c79811c5fa8cc6a",
           "title": "B0084, BARONSCOURT ROAD, NEWTOWNSTEWART - Lane closure, B0084, BARONSCOURT ROAD, NEWTOWNSTEWART",
           "summary": "B0084, BARONSCOURT ROAD, NEWTOWNSTEWART Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: Civils to clear blockages on the Fibrus Network",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:dfe32bd16b49f8586a46a7fa",
-          "title": "U0411, TRENCH ROAD, HILLSBOROUGH - Lane closure, U0411, TRENCH ROAD, HILLSBOROUGH",
-          "summary": "Lane Closure Roadworks will operate as follows:- 09:00-16:00 Reason: Defective apparatus- valve maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:221cd1a7f7d00dac63c06e3e",
-          "title": "U0411, TRENCH ROAD, HILLSBOROUGH - Lane closure, U0411, TRENCH ROAD, HILLSBOROUGH",
-          "summary": "Lane Closure Roadworks will operate as follows:- 09:00-16:00 Reason: Defective apparatus- valve maintenance",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:2040f7f89f3d715f1d86df67",
-          "title": "A0030, GLENAVY ROAD, LISBURN - Lane closure, A0030, GLENAVY ROAD, LISBURN",
-          "summary": "Lane Closure Roadworks will operate as follows:- 09:00-16:00 Reason: Defective apparatus- valve maintenance",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7767,21 +7749,9 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:aa3252e80cbdfe45f9eec875",
-          "title": "U6299, DARAGH PARK, NEWRY - Lane closure, U6299, DARAGH PARK, NEWRY",
-          "summary": "Roadworks will operate from Mon 30th Nov 2026 to Mon 7th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 7 daragh park as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:6978938ff49f602ae834da33",
           "title": "U4465, TOWNSEND STREET, BANBRIDGE - Lane closure, U4465, TOWNSEND STREET, BANBRIDGE",
           "summary": "Roadworks will operate from 09:30 on Wed 2nd Dec 2026 to 16:30 on Wed 9th Dec 2026. Reason: installation of new gas service to 5 erinvale terrace with traffic lights as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:3e8d1df7cf86dcaa7557ffec",
-          "title": "U6299, DARAGH PARK, NEWRY - Lane closure, U6299, DARAGH PARK, NEWRY",
-          "summary": "Roadworks will operate from Mon 30th Nov 2026 to Mon 7th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 26 daragh park as per chapter 8",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8046,18 +8016,6 @@
           "id": "roadworks:fd5d793b9607934886dbb2ae",
           "title": "U4471, MEADOW BANK, BANBRIDGE - Lane closure, U4471, MEADOW BANK, BANBRIDGE",
           "summary": "Roadworks will operate from Tue 1st Dec 2026 to Tue 8th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 97 meadow bank as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:96604d6ba2569b0376b8f286",
-          "title": "U6287, ARDAVEEN AVENUE, NEWRY - Lane closure, U6287, ARDAVEEN AVENUE, NEWRY",
-          "summary": "Roadworks will operate from Mon 30th Nov 2026 to Mon 7th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 23 ardaveen avenue as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:6b94a317cc7fdc11a8a283a4",
-          "title": "U6285, HAWTHORN HILL, NEWRY - Lane closure, U6285, HAWTHORN HILL, NEWRY",
-          "summary": "os 51 hawthorn hill Roadworks will operate from Mon 30th Nov 2026 to Mon 7th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 51 hawthorn hill as per chapter 8",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8672,13 +8630,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-07T22:59:50.308693+00:00",
+      "checked_at": "2026-12-08T00:14:22.993446+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-07T22:59:50.308693+00:00",
+      "checked_at": "2026-12-08T00:14:22.993446+00:00",
       "items": []
     }
   }
