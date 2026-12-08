@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:15:44.881984+00:00",
+  "generated_at": "2026-12-08T01:08:22.659066+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-08",
           "max_c": 11.3,
-          "min_c": 8.5,
+          "min_c": 8.4,
           "rain_pct": 73,
           "wind_kmh": 20.2,
           "weather_code": 53
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T00:15:44.881984+00:00",
+      "checked_at": "2026-12-08T01:08:22.659066+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-08",
           "max_c": 9.8,
-          "min_c": 6.2,
+          "min_c": 6.0,
           "rain_pct": 67,
           "wind_kmh": 11.2,
           "weather_code": 53
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T00:15:44.881984+00:00",
+      "checked_at": "2026-12-08T01:08:22.659066+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T00:48:39+00:00"
+        },
         {
           "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
           "url": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-07T22:30:14+00:00"
-        },
-        {
-          "title": "UK social media ban for under-16s to start on 26 May",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-07T22:30:03+00:00"
         }
       ],
       "Northern Ireland": [
@@ -8630,13 +8630,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-08T00:15:44.881984+00:00",
+      "checked_at": "2026-12-08T01:08:22.659066+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-08T00:15:44.881984+00:00",
+      "checked_at": "2026-12-08T01:08:22.659066+00:00",
       "items": []
     }
   }
