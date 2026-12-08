@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Source-first dashboard enrichment. No prices/headlines are invented on failure."""
+"""Source-first dashboard enrichment."""
 import datetime as dt
 import email.utils
 import html
@@ -68,7 +68,6 @@ CRISIS_TOPIC = re.compile(
  r'emergency legislation|lockdown|evacuation|road closure|travel disruption|'
  r'rail strike|transport strike)\b', re.I)
 
-
 def collect_news():
  feeds={
  'UK': [('BBC UK','https://feeds.bbci.co.uk/news/uk/rss.xml'),('BBC Politics','https://feeds.bbci.co.uk/news/politics/rss.xml')],
@@ -109,7 +108,6 @@ def collect_weather():
 
 def extract_prices(oil_text,petrol_text):
  prices={'source':'Consumer Council for Northern Ireland','oil_url':'https://www.consumercouncil.org.uk/home-heating/price-checker','forecourt_url':'https://www.consumercouncil.org.uk/ni-fuel-checker','oil':None,'petrol':None,'diesel':None,'status':'unavailable'}
- # All values must have their own nearby unmistakable label and printed date.
  if oil_text:
   date=re.search(r'Average home heating oil price in Northern Ireland on\s+(\d{1,2}\s+\w+\s+20\d\d)',oil_text,re.I)
   segment=oil_text[date.end():date.end()+350] if date else ''
@@ -126,7 +124,7 @@ def extract_prices(oil_text,petrol_text):
  elif any(prices.get(k) for k in ('oil','petrol','diesel')):prices['status']='partial'
  return prices
 
-def read_saved_data(path, key=None):
+def read_saved_data(path,key=None):
  try:
   data=json.loads(path.read_text(encoding='utf-8'))
   if isinstance(data,dict):
@@ -136,8 +134,7 @@ def read_saved_data(path, key=None):
   pass
  return {}
 
-
-def usable_price(item, fuel):
+def usable_price(item,fuel):
  if not isinstance(item,dict):return None
  try:
   observed=dt.datetime.strptime(item['observed_date'],'%d %B %Y').date()
@@ -145,24 +142,26 @@ def usable_price(item, fuel):
   if type(value) not in (int,float):return None
   if fuel=='oil':
    valid=200<=value<=2500 and item['unit']=='£ / 900 litres (NI average)'
-   max_age=10
   else:
    valid=75<value<300 and item['unit']=='pence / litre (NI average)'
-   max_age=3
   age=(NOW.date()-observed).days
-  return observed if valid and 0<=age<=max_age else None
+  return observed if valid and age>=0 else None
  except (KeyError,ValueError,TypeError):
   return None
-
 
 def collect_prices():
  def text_from(url):
   try:
-   parser=TextParser();parser.feed(get(url).decode('utf-8','replace'));return parser.text()
+   parser=TextParser()
+   parser.feed(get(url).decode('utf-8','replace'))
+   return parser.text()
   except Exception as exc:
    print(f'Fuel source {url}: {type(exc).__name__}: {exc}')
    return ''
- prices=extract_prices(text_from('https://www.consumercouncil.org.uk/home-heating/price-checker'),text_from('https://www.consumercouncil.org.uk/ni-fuel-checker'))
+ prices=extract_prices(
+  text_from('https://www.consumercouncil.org.uk/home-heating/price-checker'),
+  text_from('https://www.consumercouncil.org.uk/ni-fuel-checker')
+ )
  previous=read_saved_data(OUT,'fuel')
  seed=read_saved_data(ROOT/'data'/'fuel-baseline.json')
  for fuel in ('oil','petrol','diesel'):
@@ -179,21 +178,25 @@ def collect_prices():
   change=prior.get('change') if prior_date==observed else item.get('change')
   if prior_date and prior_date<observed:
    change=round(item['value']-prior['value'],2)
-  prices[fuel]={**item,'saved':item is not prices[fuel],'change':change}
+  age=(NOW.date()-observed).days
+  stale=age>(10 if fuel=='oil' else 3)
+  saved=item is not prices[fuel] or stale
+  prices[fuel]={**item,'saved':saved,'stale':stale,'age_days':age,'change':change}
  count=sum(prices[fuel] is not None for fuel in ('oil','petrol','diesel'))
  prices['status']=['unavailable','partial','partial','ok'][count]
  return prices
-
 
 def main():
  from disruptions import collect_traffic
  from security_watch import collect_security
  def clean_notice(value):
-  parser=TextParser();parser.feed(value)
+  parser=TextParser()
+  parser.feed(value)
   return parser.text()[:400]
  out={'generated_at':NOW.isoformat(),'weather':collect_weather(),'news':collect_news(),'fuel':collect_prices(),'traffic':collect_traffic(get,clean_notice),'security':collect_security(get,TextParser,read_saved_data(OUT,'security'),NOW)}
  OUT.parent.mkdir(exist_ok=True,parents=True)
  OUT.write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print('Extended source statuses:',[(k,v['status']) for k,v in out['weather'].items()],out['fuel']['status'])
  print('Regional story counts:',{k:len(v) for k,v in out['news']['stories'].items()})
+
 if __name__=='__main__':main()
