@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T18:58:52.865128+00:00",
+  "generated_at": "2026-12-08T20:53:56.309984+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 11.2,
+          "max_c": 11.6,
           "min_c": 8.4,
           "rain_pct": 41,
           "wind_kmh": 19.4,
@@ -14,59 +14,59 @@
         },
         {
           "date": "2026-12-09",
-          "max_c": 12.1,
-          "min_c": 10.1,
+          "max_c": 12.5,
+          "min_c": 10.5,
           "rain_pct": 85,
-          "wind_kmh": 23.4,
-          "weather_code": 63
+          "wind_kmh": 23.0,
+          "weather_code": 61
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.1,
-          "min_c": 6.9,
+          "max_c": 12.0,
+          "min_c": 6.3,
           "rain_pct": 84,
-          "wind_kmh": 25.2,
+          "wind_kmh": 27.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 7.8,
-          "min_c": 6.0,
+          "max_c": 6.3,
+          "min_c": 0.9,
           "rain_pct": 18,
-          "wind_kmh": 14.8,
-          "weather_code": 51
+          "wind_kmh": 18.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "max_c": 11.6,
-          "min_c": 7.8,
+          "max_c": 9.3,
+          "min_c": 2.0,
           "rain_pct": 64,
-          "wind_kmh": 21.6,
+          "wind_kmh": 20.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-13",
-          "max_c": 11.6,
-          "min_c": 6.0,
+          "max_c": 7.5,
+          "min_c": 5.6,
           "rain_pct": 40,
-          "wind_kmh": 33.8,
-          "weather_code": 51
+          "wind_kmh": 20.2,
+          "weather_code": 53
         },
         {
           "date": "2026-12-14",
-          "max_c": 12.0,
-          "min_c": 5.0,
+          "max_c": 13.4,
+          "min_c": 6.8,
           "rain_pct": 43,
-          "wind_kmh": 26.6,
-          "weather_code": 55
+          "wind_kmh": 19.1,
+          "weather_code": 53
         },
         {
           "date": "2026-12-15",
           "max_c": 13.3,
           "min_c": 7.3,
           "rain_pct": 36,
-          "wind_kmh": 30.7,
-          "weather_code": 55
+          "wind_kmh": 28.1,
+          "weather_code": 51
         },
         {
           "date": "2026-12-16",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T18:58:52.865128+00:00",
+      "checked_at": "2026-12-08T20:53:56.309984+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-08",
-          "max_c": 9.9,
+          "max_c": 10.0,
           "min_c": 6.9,
           "rain_pct": 45,
           "wind_kmh": 10.4,
@@ -151,59 +151,59 @@
         },
         {
           "date": "2026-12-09",
-          "max_c": 12.2,
-          "min_c": 9.9,
+          "max_c": 12.4,
+          "min_c": 10.0,
           "rain_pct": 18,
-          "wind_kmh": 17.3,
-          "weather_code": 3
+          "wind_kmh": 16.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.2,
-          "min_c": 9.1,
+          "max_c": 12.1,
+          "min_c": 9.4,
           "rain_pct": 75,
-          "wind_kmh": 19.1,
-          "weather_code": 55
+          "wind_kmh": 19.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 9.1,
-          "min_c": 3.7,
+          "max_c": 9.4,
+          "min_c": 1.8,
           "rain_pct": 32,
-          "wind_kmh": 11.5,
+          "wind_kmh": 12.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 10.8,
-          "min_c": 3.7,
+          "max_c": 10.1,
+          "min_c": -1.5,
           "rain_pct": 51,
-          "wind_kmh": 10.8,
-          "weather_code": 55
+          "wind_kmh": 17.3,
+          "weather_code": 61
         },
         {
           "date": "2026-12-13",
-          "max_c": 11.1,
-          "min_c": 6.1,
+          "max_c": 10.1,
+          "min_c": 7.9,
           "rain_pct": 46,
-          "wind_kmh": 22.7,
-          "weather_code": 55
+          "wind_kmh": 20.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-14",
-          "max_c": 9.7,
-          "min_c": 4.8,
+          "max_c": 13.5,
+          "min_c": 7.7,
           "rain_pct": 29,
-          "wind_kmh": 16.9,
-          "weather_code": 3
+          "wind_kmh": 14.4,
+          "weather_code": 53
         },
         {
           "date": "2026-12-15",
-          "max_c": 12.9,
-          "min_c": 9.5,
+          "max_c": 14.3,
+          "min_c": 10.9,
           "rain_pct": 24,
-          "wind_kmh": 15.5,
-          "weather_code": 3
+          "wind_kmh": 18.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-16",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-08T18:58:52.865128+00:00",
+      "checked_at": "2026-12-08T20:53:56.309984+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,42 +280,48 @@
     "stories": {
       "UK": [
         {
+          "title": "MPs approve initial £3bn to begin revamp of Parliament",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T20:35:24+00:00"
+        },
+        {
+          "title": "Woman dies after brick thrown at bus",
+          "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T20:03:18+00:00"
+        },
+        {
+          "title": "I was 14. How could the man accused of raping me argue successfully I consented to sex?",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyex4p7v3lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T19:53:16+00:00"
+        },
+        {
+          "title": "School trust fined £140k for Russia sanction breach",
+          "url": "https://www.bbc.co.uk/news/articles/cmlydpzl2d5go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-08T18:32:59+00:00"
+        },
+        {
           "title": "Men plead guilty to arson over mosque fire",
           "url": "https://www.bbc.co.uk/news/articles/cq0k62g8v6l6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-08T18:10:34+00:00"
-        },
-        {
-          "title": "MPs set to vote on initial £3bn plan to revamp Parliament",
-          "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-08T17:52:52+00:00"
-        },
-        {
-          "title": "TRNSMT organisers axe Scotland's biggest music festival",
-          "url": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T17:51:37+00:00"
-        },
-        {
-          "title": "Thousands involved in online drug rape networks, says NCA",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T17:39:40+00:00"
-        },
-        {
-          "title": "What we know about Burnham's meetings with Man City",
-          "url": "https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-08T17:30:38+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Homes being evacuated in Portadown security alert",
+          "title": "Suspicious package causes security alert at army reserve centre",
           "url": "https://www.bbc.co.uk/news/articles/cm9d73e5dxjlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-08T18:42:15+00:00"
+          "published_at": "2026-12-08T20:03:10+00:00"
+        },
+        {
+          "title": "Irish health minister survives confidence motion in parliament",
+          "url": "https://www.bbc.co.uk/news/articles/cje39pqnr39yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-08T19:25:09+00:00"
         },
         {
           "title": "Airbus training centre part of a multi million pound investment programme",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cjx2r1yx16z9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-08T15:33:36+00:00"
-        },
-        {
-          "title": "Chloe Mitchell murder accused heard voices at time of killing, court hears",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0e294r4l4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-08T15:32:22+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Three security alerts under way in Northern Ireland",
-          "url": "https://www.rte.ie/news/ulster/2026/1208/1602214-northern-ireland-security-alerts/",
+          "title": "'It is so doable' - Woman beats addiction with Ana Liffey",
+          "url": "https://www.rte.ie/news/2026/1208/1602220-it-is-so-doable-woman-beats-addiction-with-ana-liffey/",
           "source": "RTÉ News",
-          "published_at": "2026-12-08T18:56:56+00:00"
+          "published_at": "2026-12-08T20:41:32+00:00"
         },
         {
-          "title": "AI catastrophe could disrupt food supply, financial system in 2027, says Microsoft president - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWUdOdHdreE1ibzdpZnhXai1SaGh6RDFjMFFQb0Z1WG9kRnRWcURZX2E4YlBUQVpBWThGN1hCZklka0UxLTFoTmJudW1zTk85a0RBMGI0TkNwRjIwQmtXOF85WXpWNkh2SGkyaHpRSUMtbVJtLWx5ak9IN2RFdkt5UFgxLVd0T1NOLXJuVGtXa2UyOVZ2Q2JpOHJvdFBPempRb2x2QWJoc25OVjBpbnpyYVBaUzdrWWRPRjE0WUluNEtmQzVwNGx2OHgzN2EwUmNVMENubQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-08T18:46:03+00:00"
-        },
-        {
-          "title": "Death announced of Siamsa Tíre founder Reverend Fr Pat Ahern",
-          "url": "https://www.rte.ie/culture/2026/1208/1602207-death-announced-of-siamsa-tire-founder-reverend-fr-pat-ahern/",
+          "title": "TUI members vote to accept public sector pay deal",
+          "url": "https://www.rte.ie/news/2026/1208/1602219-tui-public-sector-pay-deal/",
           "source": "RTÉ News",
-          "published_at": "2026-12-08T18:19:24+00:00"
+          "published_at": "2026-12-08T20:08:47+00:00"
         },
         {
-          "title": "Govt wins confidence motion in Minister for Health - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50XzdOMVI3YVljMXZDQmNzZUJjenpMTEVTQkJDNlVwWHREdExUUDNTVTFVMGFjSktDNVZQa2lOU1N3U2FZalpzR1BOdlcweWh4TzlGZDVkZDRyNTRFajFzSHBXYXFqcGFWYVo4?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-08T18:11:42+00:00"
+          "title": "Multiple protein bar batches recalled by FSAI",
+          "url": "https://www.rte.ie/news/ireland/2026/1208/1602217-protein-bars-recalled-peanuts/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-08T19:49:55+00:00"
         },
         {
-          "title": "Live: Govt wins confidence motion in Minister for Health - RTE.ie",
+          "title": "GAA to comprise 60% of proposed integrated body",
+          "url": "https://www.rte.ie/sport/football/2026/1208/1602216-gaa-to-comprise-60-of-proposed-integrated-body/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-08T19:27:32+00:00"
+        },
+        {
+          "title": "Live: Minister has 'many questions to answer' - Whitmore - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0dTNBZkJCMkhCbldwTHJvY1VlR1N4bjVRZWVObzloRDlqOVhsS1lIWXZxcGtCTmFROERSSGtNWGNMa254R3F5SmtNbmw0aVUteHcwa2FmWlliUFY4bWU2TV8zYlhXNTVNLXNXTklVbTd1Rm1xLVZWN3hmVEVtaVU?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-08T17:36:20+00:00"
+          "published_at": "2026-12-08T19:20:12+00:00"
         }
       ]
     },
@@ -404,12 +404,12 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 35
+          "count": 36
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 7
+          "count": 6
         }
       ],
       "Republic of Ireland": [
@@ -493,6 +493,12 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:d2d5a69511ac330c4a8ebb7b",
+          "title": "U2029, WOODTOWN ROAD, BALLYMENA - Road closure, U2029, WOODTOWN ROAD, BALLYMENA",
+          "summary": "Closure Roadworks will operate from 09:30 on Thu 10th Dec 2026 to 16:30 on Fri 11th Dec 2026. Reason: Carriageway Patching Diversion in place. Alternative Route Via: Diversion 1: B0062 CULLYBACKEY ROAD, A0026 NORTH ROAD, A0042 GALGORM ROAD, U2031 OLD GALGORM ROAD, U2030 OLD PARK ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:513608478f1daa2c10af923c",
           "title": "C0091, VOW ROAD, KILREA - Lane closure, C0091, VOW ROAD, KILREA",
@@ -8731,13 +8737,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-08T18:58:52.865128+00:00",
+      "checked_at": "2026-12-08T20:53:56.309984+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-08T18:58:52.865128+00:00",
+      "checked_at": "2026-12-08T20:53:56.309984+00:00",
       "items": [
         {
           "title": "Security alert in Newry",
