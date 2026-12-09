@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-09T21:09:22.104477+00:00",
+  "generated_at": "2026-12-09T23:10:39.980590+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-09",
-          "max_c": 12.4,
+          "max_c": 12.3,
           "min_c": 10.3,
-          "rain_pct": 86,
+          "rain_pct": 100,
           "wind_kmh": 22.7,
           "weather_code": 55
         },
         {
           "date": "2026-12-10",
-          "max_c": 11.9,
-          "min_c": 5.8,
-          "rain_pct": 65,
-          "wind_kmh": 28.8,
-          "weather_code": 51
+          "max_c": 11.8,
+          "min_c": 5.6,
+          "rain_pct": 98,
+          "wind_kmh": 28.4,
+          "weather_code": 55
         },
         {
           "date": "2026-12-11",
-          "max_c": 8.1,
-          "min_c": 3.3,
-          "rain_pct": 8,
-          "wind_kmh": 18.7,
-          "weather_code": 3
+          "max_c": 8.5,
+          "min_c": 3.5,
+          "rain_pct": 10,
+          "wind_kmh": 16.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-12",
           "max_c": 11.7,
           "min_c": 6.7,
-          "rain_pct": 88,
+          "rain_pct": 90,
           "wind_kmh": 24.8,
           "weather_code": 53
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-13",
           "max_c": 10.2,
           "min_c": 6.7,
-          "rain_pct": 63,
+          "rain_pct": 65,
           "wind_kmh": 24.8,
           "weather_code": 53
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-14",
           "max_c": 13.6,
           "min_c": 9.1,
-          "rain_pct": 59,
+          "rain_pct": 63,
           "wind_kmh": 25.9,
           "weather_code": 51
         },
@@ -56,7 +56,7 @@
           "date": "2026-12-15",
           "max_c": 9.8,
           "min_c": 7.4,
-          "rain_pct": 47,
+          "rain_pct": 39,
           "wind_kmh": 30.2,
           "weather_code": 3
         },
@@ -64,7 +64,7 @@
           "date": "2026-12-16",
           "max_c": 7.5,
           "min_c": 5.4,
-          "rain_pct": 43,
+          "rain_pct": 51,
           "wind_kmh": 25.8,
           "weather_code": 3
         },
@@ -72,7 +72,7 @@
           "date": "2026-12-17",
           "max_c": 6.5,
           "min_c": 2.6,
-          "rain_pct": 26,
+          "rain_pct": 39,
           "wind_kmh": 25.8,
           "weather_code": 3
         },
@@ -88,7 +88,7 @@
           "date": "2026-12-19",
           "max_c": 10.5,
           "min_c": 5.1,
-          "rain_pct": 33,
+          "rain_pct": 29,
           "wind_kmh": 35.5,
           "weather_code": 53
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-20",
           "max_c": 5.1,
           "min_c": 1.9,
-          "rain_pct": 29,
+          "rain_pct": 35,
           "wind_kmh": 35.7,
           "weather_code": 2
         },
@@ -104,7 +104,7 @@
           "date": "2026-12-21",
           "max_c": 5.7,
           "min_c": 1.7,
-          "rain_pct": 37,
+          "rain_pct": 21,
           "wind_kmh": 26.9,
           "weather_code": 2
         },
@@ -112,7 +112,7 @@
           "date": "2026-12-22",
           "max_c": 6.6,
           "min_c": 2.9,
-          "rain_pct": 29,
+          "rain_pct": 27,
           "wind_kmh": 28.7,
           "weather_code": 3
         },
@@ -120,7 +120,7 @@
           "date": "2026-12-23",
           "max_c": 5.9,
           "min_c": 1.0,
-          "rain_pct": 29,
+          "rain_pct": 31,
           "wind_kmh": 29.2,
           "weather_code": 3
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T21:09:22.104477+00:00",
+      "checked_at": "2026-12-09T23:10:39.980590+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,26 +143,26 @@
       "days": [
         {
           "date": "2026-12-09",
-          "max_c": 12.4,
+          "max_c": 12.5,
           "min_c": 9.8,
-          "rain_pct": 66,
-          "wind_kmh": 15.5,
+          "rain_pct": 84,
+          "wind_kmh": 16.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.4,
+          "max_c": 12.3,
           "min_c": 8.9,
-          "rain_pct": 92,
-          "wind_kmh": 20.2,
-          "weather_code": 53
+          "rain_pct": 88,
+          "wind_kmh": 19.4,
+          "weather_code": 55
         },
         {
           "date": "2026-12-11",
           "max_c": 8.9,
           "min_c": 3.4,
-          "rain_pct": 35,
-          "wind_kmh": 11.9,
+          "rain_pct": 25,
+          "wind_kmh": 13.0,
           "weather_code": 51
         },
         {
@@ -177,7 +177,7 @@
           "date": "2026-12-13",
           "max_c": 11.1,
           "min_c": 6.7,
-          "rain_pct": 61,
+          "rain_pct": 43,
           "wind_kmh": 18.7,
           "weather_code": 51
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-14",
           "max_c": 13.8,
           "min_c": 6.8,
-          "rain_pct": 47,
+          "rain_pct": 41,
           "wind_kmh": 21.2,
           "weather_code": 3
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-15",
           "max_c": 13.4,
           "min_c": 9.7,
-          "rain_pct": 27,
+          "rain_pct": 23,
           "wind_kmh": 17.6,
           "weather_code": 51
         },
@@ -201,7 +201,7 @@
           "date": "2026-12-16",
           "max_c": 12.2,
           "min_c": 5.8,
-          "rain_pct": 37,
+          "rain_pct": 43,
           "wind_kmh": 23.0,
           "weather_code": 80
         },
@@ -209,7 +209,7 @@
           "date": "2026-12-17",
           "max_c": 8.4,
           "min_c": 4.7,
-          "rain_pct": 31,
+          "rain_pct": 37,
           "wind_kmh": 13.6,
           "weather_code": 3
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-18",
           "max_c": 6.2,
           "min_c": 1.7,
-          "rain_pct": 35,
+          "rain_pct": 39,
           "wind_kmh": 11.3,
           "weather_code": 53
         },
@@ -225,7 +225,7 @@
           "date": "2026-12-19",
           "max_c": 11.3,
           "min_c": 1.2,
-          "rain_pct": 35,
+          "rain_pct": 30,
           "wind_kmh": 24.1,
           "weather_code": 53
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-20",
           "max_c": 7.0,
           "min_c": 2.9,
-          "rain_pct": 22,
+          "rain_pct": 24,
           "wind_kmh": 17.5,
           "weather_code": 51
         },
@@ -241,7 +241,7 @@
           "date": "2026-12-21",
           "max_c": 5.3,
           "min_c": 1.5,
-          "rain_pct": 37,
+          "rain_pct": 25,
           "wind_kmh": 14.6,
           "weather_code": 3
         },
@@ -249,7 +249,7 @@
           "date": "2026-12-22",
           "max_c": 5.6,
           "min_c": -0.1,
-          "rain_pct": 18,
+          "rain_pct": 22,
           "wind_kmh": 15.9,
           "weather_code": 51
         },
@@ -257,7 +257,7 @@
           "date": "2026-12-23",
           "max_c": 5.8,
           "min_c": 1.2,
-          "rain_pct": 24,
+          "rain_pct": 29,
           "wind_kmh": 13.1,
           "weather_code": 3
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T21:09:22.104477+00:00",
+      "checked_at": "2026-12-09T23:10:39.980590+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Named midwife for every woman in maternity overhaul",
+          "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-09T22:30:33+00:00"
+        },
+        {
+          "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-09T22:27:25+00:00"
+        },
         {
           "title": "Peter McDougall: The screenwriter who chronicled Scotland's hard men",
           "url": "https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo?at_medium=RSS&at_campaign=rss",
@@ -294,34 +306,28 @@
         {
           "title": "Labour Party investigating potential hack of members' details",
           "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
+          "source": "BBC UK",
           "published_at": "2026-12-09T20:25:34+00:00"
-        },
-        {
-          "title": "Man arrested after MP's office attacked with hammer",
-          "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-09T20:23:37+00:00"
-        },
-        {
-          "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-09T20:02:32+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Police declare devices 'viable' after separate security alerts",
+          "url": "https://www.bbc.co.uk/news/articles/c62052g511dgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-09T22:20:33+00:00"
+        },
+        {
+          "title": "Newry-born bishop who served three popes and resigned over clerical abuse scandal dies",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dg2glye1jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-09T21:58:19+00:00"
+        },
         {
           "title": "Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison",
           "url": "https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-09T19:07:38+00:00"
-        },
-        {
-          "title": "Bomb plotters will 'continue to try to take life' until caught, warns Long",
-          "url": "https://www.bbc.co.uk/news/articles/c62052g511dgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-09T18:55:25+00:00"
         },
         {
           "title": "Dept of Health accepts all 106 Muckamore inquiry recommendations",
@@ -334,20 +340,26 @@
           "url": "https://www.bbc.co.uk/news/articles/cwzd92m908m2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-09T17:24:32+00:00"
-        },
-        {
-          "title": "MLA writes to PPS  after child cruelty case heard in Magistrates' Court",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05p6qq3nqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-09T17:18:27+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Triple lock: Dáil passes legislation to sever UN link to Defence Forces deployment abroad - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRUZka1FfN1BWd2RlNkdiVzByaldOUXdtMVNQX3A2VUZrWS1aVEJUcXFfNXBhd1dITDJDT04wTGVhLUxuR2p1UXJrZlRsVnllNkExMXN5Wmk3alMyLUROYzRXV0J1cjktZWhSS3hEbHRiT2ZCa0prbHpwVDZwQjl2R2pBMEJBNjhUYnUwd0lFczZHLXY4TzN1NHpoSGM4ODBiR0Z3cXZZNUhXTGpJeElXWlY4OE1JeXJMVXFzZjVrWEg5VmpQRThiSll6eWl4RDZpQ0dycDZranJqZmlBV0xoZA?oc=5",
+          "title": "As it happened: TDs vote to pass Defence Amendment Bill - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WTFyWl9uX3pNVGhUdWZiRTZvQWdJRm96Y1pUczduSFVMSG9iT1lhV3ZOLWFCSDFkWXE2eldzZG9aVTh3RGNCb1ZZMjV5YzgyeF9zMWFBel9hbmpqRmhxN3RwRDdSUGZLOGo0S0tpZ2tZUQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-09T20:55:49+00:00"
+          "published_at": "2026-12-09T22:03:14+00:00"
+        },
+        {
+          "title": "Citizenship changes will ‘strengthen public confidence in the process’, O’Callaghan says - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFhPbllOalplakJXLXJ3a1pjSkpjTVV0WG5uVTNtUmduckd4VDB0blQ3U0NNNXdDRXZkWU4yNWJDNEJZNTVLUVQ4RWpUUVZ3TDdqbzRocUpodkV1akpGMVNEZWRtd0M1Ny1ucmlPZ3NZVFRKV0J4N2NMaUR3d0lmM3cyWkJvUGpOdnh1c19NVFgtUm15SjU1a3g4bnI2Q3BRaUxxUnhHTkRQVmEtbld1UjcxTi1QU2lRM1BPZXo5NXJ2V2tlR0hrMXRVNjc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-09T22:00:22+00:00"
+        },
+        {
+          "title": "Dáil passes legislation to remove Triple Lock - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVE82eVp5Nmc3d09JYm9ySlhKbU9pcWxXbExTWjRFZXBBZmNReTdNNjR0WndOaWVSenliVzAzQUNYNldpbkcxX1QtWEVBZi1DcXpqUnVLVTlhcXVySFBmejJlVUY?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-09T21:34:40+00:00"
         },
         {
           "title": "Triple lock: Government wins vote to sever UN link to Defence Forces deployment abroad - The Irish Times",
@@ -356,22 +368,10 @@
           "published_at": "2026-12-09T20:49:32+00:00"
         },
         {
-          "title": "'Misinformation' over Triple Lock change - McEntee - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WTFyWl9uX3pNVGhUdWZiRTZvQWdJRm96Y1pUczduSFVMSG9iT1lhV3ZOLWFCSDFkWXE2eldzZG9aVTh3RGNCb1ZZMjV5YzgyeF9zMWFBel9hbmpqRmhxN3RwRDdSUGZLOGo0S0tpZ2tZUQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-09T20:24:26+00:00"
-        },
-        {
-          "title": "Eight dead and 77 in Ukrainian attack on Russia - report",
+          "title": "Eight dead, 77 injured in Ukrainian attack on Russia",
           "url": "https://www.rte.ie/news/world/2026/1209/1602379-russia-ukraine/",
           "source": "RTÉ News",
           "published_at": "2026-12-09T19:43:29+00:00"
-        },
-        {
-          "title": "Ken O'Flynn suspended from Dáil for two days after debate - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVNlpKQlYweXpSWEM2ZVhQRDl3MTBmSXAzTUg1TEp1ejR4NVFIUGM2bDNYSFNwV2NYN2xFYUdmSzRWRzlSakVlOHBEY1BsaGFTNVdmVWxuX3NXZ25BcnpkRzJpSGR5RjhubFNpakRKZVc4RG9BS3lZaU5IcmZLZw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-09T19:43:03+00:00"
         }
       ]
     },
@@ -411,7 +411,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 29
+          "count": 31
         },
         {
           "source": "BBC Politics",
@@ -423,7 +423,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 35
+          "count": 34
         },
         {
           "source": "BBC NI Politics",
@@ -9074,13 +9074,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-09T21:09:22.104477+00:00",
+      "checked_at": "2026-12-09T23:10:39.980590+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-09T21:09:22.104477+00:00",
+      "checked_at": "2026-12-09T23:10:39.980590+00:00",
       "items": []
     }
   }
