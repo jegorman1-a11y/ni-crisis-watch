@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:45:14.736092+00:00",
+  "generated_at": "2026-12-09T09:53:28.560388+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,25 +7,25 @@
         {
           "date": "2026-12-09",
           "max_c": 12.2,
-          "min_c": 10.4,
+          "min_c": 10.3,
           "rain_pct": 63,
           "wind_kmh": 24.5,
-          "weather_code": 55
+          "weather_code": 61
         },
         {
           "date": "2026-12-10",
-          "max_c": 11.7,
-          "min_c": 6.7,
+          "max_c": 12.1,
+          "min_c": 6.6,
           "rain_pct": 57,
-          "wind_kmh": 28.1,
-          "weather_code": 53
+          "wind_kmh": 30.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 6.7,
+          "max_c": 6.6,
           "min_c": 0.9,
           "rain_pct": 10,
-          "wind_kmh": 12.6,
+          "wind_kmh": 15.5,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T07:45:14.736092+00:00",
+      "checked_at": "2026-12-09T09:53:28.560388+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-09",
-          "max_c": 12.0,
+          "max_c": 12.2,
           "min_c": 9.8,
           "rain_pct": 25,
           "wind_kmh": 14.8,
@@ -151,18 +151,18 @@
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.0,
-          "min_c": 10.2,
+          "max_c": 12.1,
+          "min_c": 10.5,
           "rain_pct": 71,
-          "wind_kmh": 18.7,
-          "weather_code": 51
+          "wind_kmh": 19.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-11",
-          "max_c": 10.2,
+          "max_c": 10.5,
           "min_c": 1.8,
           "rain_pct": 31,
-          "wind_kmh": 13.3,
+          "wind_kmh": 15.8,
           "weather_code": 51
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T07:45:14.736092+00:00",
+      "checked_at": "2026-12-09T09:53:28.560388+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
-          "title": "Woman dies after brick thrown at bus",
-          "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss",
+          "title": "Burnham to hold cross-party talks on social care ahead of review",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T07:37:36+00:00"
+          "published_at": "2026-12-09T09:35:47+00:00"
         },
         {
-          "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+          "title": "Burnham's Man City disclosures held up by fears of missing meetings",
+          "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T07:34:38+00:00"
+          "published_at": "2026-12-09T08:59:27+00:00"
         },
         {
-          "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-          "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+          "title": "Three charged with murder of woman hit by brick on bus",
+          "url": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T06:45:37+00:00"
+          "published_at": "2026-12-09T08:51:43+00:00"
         },
         {
-          "title": "Cold snap to kick off weekend before milder weather returns",
-          "url": "https://www.bbc.co.uk/weather/articles/c35y19wynr04o?at_medium=RSS&at_campaign=rss",
+          "title": "Man charged with spying on UK Foreign Office staff",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T06:31:04+00:00"
+          "published_at": "2026-12-09T08:39:55+00:00"
         },
         {
-          "title": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
-          "url": "https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-09T06:11:59+00:00"
+          "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+          "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-09T08:31:36+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Overnight explosion is 'disturbing development', says Long",
+          "url": "https://www.bbc.co.uk/news/articles/c62052g511dgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-09T09:32:02+00:00"
+        },
         {
           "title": "Ex-partner 'became more violent' during pregnancies, says domestic abuse survivor",
           "url": "https://www.bbc.co.uk/news/articles/c820q3g9n6pko?at_medium=RSS&at_campaign=rss",
@@ -330,12 +336,6 @@
           "published_at": "2026-12-09T06:20:06+00:00"
         },
         {
-          "title": "Viable devices found during two security alerts",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d73e5dxjlo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-08T23:49:47+00:00"
-        },
-        {
           "title": "Flexibility on £1.5bn budget offer, but Stormont must raise £600m",
           "url": "https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "UK govt launches cyber plan to defend against hackers",
-          "url": "https://www.rte.ie/news/uk/2026/1209/1602240-government-cyber-labour/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-09T07:18:55+00:00"
-        },
-        {
-          "title": "Shoppers reminded of drone regulations ahead of Christmas",
-          "url": "https://www.rte.ie/news/2026/1209/1602213-drones-christmas/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-09T07:00:00+00:00"
-        },
-        {
-          "title": "Pelosi urges sweeping change in farewell to US Congress",
-          "url": "https://www.rte.ie/news/2026/1209/1602238-pelosi-farewell-us-congress/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-09T06:58:01+00:00"
-        },
-        {
-          "title": "Ambushes avoided as Jennifer Carroll MacNeill survives potential bureaucratic Béal na Bláth - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcnB4bXBpQ3huNzZwYkpSZGxjRk12SFVDSWZZM19YU1B5c0hBZHZpWlBUcHI4SXNsSVpyVmpvNzV4cnh4WlF5SUFreTRBN3pBd3poNlFRRlZEbHlnamhpR1BtaDFIVUZhTnZWbUJKZjNlQTg1VlpCMFJBZDRVSGxCWDlrd2pENGNkMjhJQkZLY29NVElMS1FoS0E2MVprVHZyOEFPSEhCVFJWdk1oOHZqclhSMVFSMmlPQ0YtZm05b1pYZm40RlpkUFVzWDNrVS13bGpaUkZLYkp0SVVZcnNrVm41b3c?oc=5",
+          "title": "McEntee amendments to triple lock legislation have done enough to ensure its passage - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0hpa0VrdHc4UDd3elVaYVktM21BcTA2a1BoZmR5bnQ0a1FqUzUyUnpESXd5cUtGOE1tZ0xrZml0TWpTVWxrTWp6RFpicExLT2hoenJKMFJ2bC1xYTlSYXNEdzgxYnpOOVpQWnc3Vjg2NnBSRFI3SGx3eWFKVHlNTm9pRTlrdzBpM1R6ZkIwSUhLZkpHTG1ZejU5Z192SVNZbjg0emdFV1dSeHk4RXJ4eEhCa0UzcnJoS1l1bU9oSHFDV1BkM2p0dk41TWY?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-09T06:27:07+00:00"
+          "published_at": "2026-12-09T09:16:21+00:00"
         },
         {
-          "title": "Taoiseach to face questions following confidence motion - RTE.ie",
+          "title": "Taoiseach to face further questions following confidence motion in health minister - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Wdmx3SmZTeXEtM29vdFM0TXZCSWRaRTZMdTBaMXcyWFRwWlBwQjVrWVF2bUlHaGlFVTZsRDVMT3F3Rk8tMkJnM0J6SjFzMGM5VmNLNExHLWFpM1VOZ29wYXhGZ09QbXp1d1ZmUkdTMXVqWS1wZTNB?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-09T06:15:57+00:00"
+          "published_at": "2026-12-09T09:14:43+00:00"
+        },
+        {
+          "title": "Public shutdown in Iran over fuel shortages, flu outbreak",
+          "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-09T09:02:56+00:00"
+        },
+        {
+          "title": "Furore over Carroll MacNeill’s ministerial tenure and tenor finally eases - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHA3cVA4Q0lZU2l5cWhTTmQtangydTE4N0E3UWVuN0V5NXRkRzZvUFk5NExpWUk1OUVHYmxPLVFGVmx3VEJmd1N1TWpwVUptQXQ2VUlwbW1GVU9sbEdXN1hmNzhMdjNjWWVMTENiZzNIczdiYXdWaC1EWGhYMU55VmljTEU0LWxPZVhvNHJUc212aDN1NW5jTDloZGpTTGtFeGdpcDltVnBSd2NVN1pLanEtcDFxY181Z1YzLQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-09T08:46:47+00:00"
+        },
+        {
+          "title": "Man due in court over Galway public order incident",
+          "url": "https://www.rte.ie/news/2026/1209/1602255-galway-arrest/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-09T08:46:43+00:00"
         }
       ]
     },
@@ -385,14 +385,21 @@
         }
       ],
       "Northern Ireland": [],
-      "Republic of Ireland": []
+      "Republic of Ireland": [
+        {
+          "title": "Public shutdown in Iran over fuel shortages, flu outbreak",
+          "url": "https://www.rte.ie/news/middle-east/2026/1209/1602258-iran-shut-down/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-09T09:02:56+00:00"
+        }
+      ]
     },
     "sources": {
       "UK": [
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 37
+          "count": 39
         },
         {
           "source": "BBC Politics",
@@ -404,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 32
+          "count": 28
         },
         {
           "source": "BBC NI Politics",
@@ -464,6 +471,12 @@
     "incidents": {
       "status": "ok",
       "items": [
+        {
+          "id": "incidents:5b89fa8c1f8ca572cae34ce9",
+          "title": "Derry/L'derry - Security alert Moyola Dr, Shantallow 9 Dec, Moyola Drive, Londonderry",
+          "summary": "Police in Derry/Londonderry are at the scene of a security alert in the area of Moyola Drive in Shantallow this morning, 9 December. Cordons are in place, and a number of homes have been evacuated. Shantallow Community Centre is open for use as a rest centre. (08.03)",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "incidents:c301a9c7d8297767ada2b675",
           "title": "Co Tyrone - Omagh Serious RTC A32 Clanabogan Rd, A32 Clanabogan Rd, Omagh",
@@ -8689,13 +8702,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-09T07:45:14.736092+00:00",
+      "checked_at": "2026-12-09T09:53:28.560388+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-09T07:45:14.736092+00:00",
+      "checked_at": "2026-12-09T09:53:28.560388+00:00",
       "items": [
         {
           "title": "Security alert on the Belfast Road, Newry has now ended",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T07:45:12.744256Z",
+  "generated_at": "2026-12-09T09:53:26.683199Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-09T07:45:12.744256Z",
+      "checked_at": "2026-12-09T09:53:26.683199Z",
       "status": "ok",
-      "last_success": "2026-12-09T07:45:12.744256Z",
+      "last_success": "2026-12-09T09:53:26.683199Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-09T07:45:12.744256Z",
+      "checked_at": "2026-12-09T09:53:26.683199Z",
       "status": "ok",
-      "last_success": "2026-12-09T07:45:12.744256Z",
+      "last_success": "2026-12-09T09:53:26.683199Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-09T07:45:12.744256Z",
+      "checked_at": "2026-12-09T09:53:26.683199Z",
       "status": "ok",
-      "last_success": "2026-12-09T07:45:12.744256Z",
+      "last_success": "2026-12-09T09:53:26.683199Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,22 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-09T07:45:12.744256Z",
+      "checked_at": "2026-12-09T09:53:26.683199Z",
       "status": "ok",
-      "last_success": "2026-12-09T07:45:12.744256Z",
+      "last_success": "2026-12-09T09:53:26.683199Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Research: Tuberculosis: interventions to increase uptake and completion of treatment in migrants",
+      "summary": "Effectiveness of interventions to increase uptake of tuberculosis treatment and treatment completion in migrants, refugees, persons seeking asylum, undocumented migrants and migrants in vulnerable circumstances",
+      "published": "2026-12-09T09:30:01Z",
+      "url": "https://www.gov.uk/government/publications/tuberculosis-interventions-to-increase-uptake-and-completion-of-treatment-in-migrants",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Research: Notifiable diseases: causative agents reports for 2026",
       "summary": "Weekly data from UK laboratories on the number of cases of notifiable bacteria and viruses (see important note in Details section, below).",
@@ -212,15 +221,6 @@
       "summary": "UKHSA provides organisations with radiochemical analysis, environmental monitoring, technical advice and consultancy to support compliance and radiation safety.",
       "published": "2026-12-08T09:30:05Z",
       "url": "https://www.gov.uk/guidance/radiation-protection-sciences-laboratory-services",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Radiation Emergency Preparedness Service",
-      "summary": "UKHSA provides consultancy, training and emergency preparedness support to help organisations plan for, respond to and recover from radiation emergencies.",
-      "published": "2026-12-08T09:30:05Z",
-      "url": "https://www.gov.uk/guidance/radiation-emergency-preparedness-service",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
