@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T18:59:00.725218+00:00",
+  "generated_at": "2026-12-09T21:09:22.104477+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-09",
-          "max_c": 12.5,
+          "max_c": 12.4,
           "min_c": 10.3,
           "rain_pct": 86,
           "wind_kmh": 22.7,
@@ -15,58 +15,58 @@
         {
           "date": "2026-12-10",
           "max_c": 11.9,
-          "min_c": 6.6,
+          "min_c": 5.8,
           "rain_pct": 65,
-          "wind_kmh": 30.2,
-          "weather_code": 55
+          "wind_kmh": 28.8,
+          "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 7.4,
-          "min_c": 2.2,
+          "max_c": 8.1,
+          "min_c": 3.3,
           "rain_pct": 8,
-          "wind_kmh": 14.0,
+          "wind_kmh": 18.7,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "max_c": 10.9,
-          "min_c": 6.5,
+          "max_c": 11.7,
+          "min_c": 6.7,
           "rain_pct": 88,
-          "wind_kmh": 25.2,
-          "weather_code": 63
+          "wind_kmh": 24.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.8,
-          "min_c": 6.4,
+          "max_c": 10.2,
+          "min_c": 6.7,
           "rain_pct": 63,
-          "wind_kmh": 33.1,
+          "wind_kmh": 24.8,
           "weather_code": 53
         },
         {
           "date": "2026-12-14",
-          "max_c": 14.3,
-          "min_c": 8.7,
+          "max_c": 13.6,
+          "min_c": 9.1,
           "rain_pct": 59,
-          "wind_kmh": 33.5,
+          "wind_kmh": 25.9,
           "weather_code": 51
         },
         {
           "date": "2026-12-15",
-          "max_c": 8.7,
+          "max_c": 9.8,
           "min_c": 7.4,
           "rain_pct": 47,
-          "wind_kmh": 35.3,
+          "wind_kmh": 30.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-16",
-          "max_c": 8.9,
+          "max_c": 7.5,
           "min_c": 5.4,
           "rain_pct": 43,
           "wind_kmh": 25.8,
-          "weather_code": 53
+          "weather_code": 3
         },
         {
           "date": "2026-12-17",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T18:59:00.725218+00:00",
+      "checked_at": "2026-12-09T21:09:22.104477+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,66 +143,66 @@
       "days": [
         {
           "date": "2026-12-09",
-          "max_c": 12.2,
+          "max_c": 12.4,
           "min_c": 9.8,
           "rain_pct": 66,
-          "wind_kmh": 15.8,
+          "wind_kmh": 15.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.2,
-          "min_c": 10.4,
+          "max_c": 12.4,
+          "min_c": 8.9,
           "rain_pct": 92,
-          "wind_kmh": 20.9,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-11",
-          "max_c": 10.4,
-          "min_c": 1.7,
-          "rain_pct": 35,
-          "wind_kmh": 14.8,
+          "wind_kmh": 20.2,
           "weather_code": 53
         },
         {
+          "date": "2026-12-11",
+          "max_c": 8.9,
+          "min_c": 3.4,
+          "rain_pct": 35,
+          "wind_kmh": 11.9,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-12",
-          "max_c": 10.9,
-          "min_c": -0.2,
+          "max_c": 11.4,
+          "min_c": 1.8,
           "rain_pct": 55,
-          "wind_kmh": 14.8,
+          "wind_kmh": 17.6,
           "weather_code": 53
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.9,
-          "min_c": 7.5,
+          "max_c": 11.1,
+          "min_c": 6.7,
           "rain_pct": 61,
-          "wind_kmh": 18.4,
+          "wind_kmh": 18.7,
           "weather_code": 51
         },
         {
           "date": "2026-12-14",
-          "max_c": 14.9,
-          "min_c": 8.5,
+          "max_c": 13.8,
+          "min_c": 6.8,
           "rain_pct": 47,
-          "wind_kmh": 19.1,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-15",
-          "max_c": 11.6,
-          "min_c": 9.7,
-          "rain_pct": 27,
-          "wind_kmh": 20.5,
+          "wind_kmh": 21.2,
           "weather_code": 3
         },
         {
+          "date": "2026-12-15",
+          "max_c": 13.4,
+          "min_c": 9.7,
+          "rain_pct": 27,
+          "wind_kmh": 17.6,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-16",
-          "max_c": 12.4,
+          "max_c": 12.2,
           "min_c": 5.8,
           "rain_pct": 37,
-          "wind_kmh": 23.6,
+          "wind_kmh": 23.0,
           "weather_code": 80
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T18:59:00.725218+00:00",
+      "checked_at": "2026-12-09T21:09:22.104477+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,45 +280,51 @@
     "stories": {
       "UK": [
         {
-          "title": "Engineers blow up 300-tonne Rest and Be Thankful boulder",
-          "url": "https://www.bbc.co.uk/news/articles/cxnv4ppp0z8lo?at_medium=RSS&at_campaign=rss",
+          "title": "Peter McDougall: The screenwriter who chronicled Scotland's hard men",
+          "url": "https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T18:42:38+00:00"
+          "published_at": "2026-12-09T20:51:51+00:00"
+        },
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-09T20:30:14+00:00"
+        },
+        {
+          "title": "Labour Party investigating potential hack of members' details",
+          "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-09T20:25:34+00:00"
+        },
+        {
+          "title": "Man arrested after MP's office attacked with hammer",
+          "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-09T20:23:37+00:00"
         },
         {
           "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
           "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T18:29:42+00:00"
-        },
-        {
-          "title": "Boy, 4, found dead in pond named by police",
-          "url": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-09T18:28:27+00:00"
-        },
-        {
-          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-09T18:09:28+00:00"
-        },
-        {
-          "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-09T17:57:17+00:00"
+          "published_at": "2026-12-09T20:02:32+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Those behind bomb attempts will 'continue to try take life' unless caught, warns Long",
+          "title": "Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison",
+          "url": "https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-09T19:07:38+00:00"
+        },
+        {
+          "title": "Bomb plotters will 'continue to try to take life' until caught, warns Long",
           "url": "https://www.bbc.co.uk/news/articles/c62052g511dgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-09T18:55:25+00:00"
         },
         {
-          "title": "Muckamore inquiry recommendations accepted by Department of Health",
+          "title": "Dept of Health accepts all 106 Muckamore inquiry recommendations",
           "url": "https://www.bbc.co.uk/news/articles/ckge3p4n1v82o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-09T18:40:09+00:00"
@@ -334,59 +340,53 @@
           "url": "https://www.bbc.co.uk/news/articles/ckj05p6qq3nqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-09T17:18:27+00:00"
-        },
-        {
-          "title": "Accused lied 'from start to finish', Chloe Mitchell's murder trial told",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy92e1pdw9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-09T16:41:06+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "TD suspended from Dáil for disorderly conduct during debate on Jennifer Carroll MacNeill - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0lGNVpPTXg3anVpSW9oeTZlQ19lSDM1R04wZ0xzSzJlbW4tTU1hMTZxWWF6aTR3Yzhjb2l1SFpUenE5cWtCVl9GbTVRaVNCb3hvcmg3RXdoWnRUczlrU2I0TkVjeWZPc3V0ME1lUkw2MHJmZ24zWmk4VjA0dWNhN3ZwcXExUEpHQVoxa1M5SXl0R0tsb3JxamMwQkRiWGlQNjhuSG4tZGI0eVNEN2hxUWw5b0lEbkhNdDVIdDN2VQ?oc=5",
+          "title": "Triple lock: Dáil passes legislation to sever UN link to Defence Forces deployment abroad - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRUZka1FfN1BWd2RlNkdiVzByaldOUXdtMVNQX3A2VUZrWS1aVEJUcXFfNXBhd1dITDJDT04wTGVhLUxuR2p1UXJrZlRsVnllNkExMXN5Wmk3alMyLUROYzRXV0J1cjktZWhSS3hEbHRiT2ZCa0prbHpwVDZwQjl2R2pBMEJBNjhUYnUwd0lFczZHLXY4TzN1NHpoSGM4ODBiR0Z3cXZZNUhXTGpJeElXWlY4OE1JeXJMVXFzZjVrWEg5VmpQRThiSll6eWl4RDZpQ0dycDZranJqZmlBV0xoZA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-09T18:33:45+00:00"
+          "published_at": "2026-12-09T20:55:49+00:00"
         },
         {
-          "title": "Des Bishop pays tribute to late brother Michael",
-          "url": "https://www.rte.ie/entertainment/2026/1209/1602370-des-bishop-pays-tribute-to-late-brother-michael/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-09T18:19:58+00:00"
-        },
-        {
-          "title": "Donaldson sustains minor facial injury in prison row",
-          "url": "https://www.rte.ie/news/2026/1209/1602372-jeffrey-donaldson/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-09T18:09:26+00:00"
-        },
-        {
-          "title": "Opposition accuses Govt of 'railroading' Triple Lock bill - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVE82eVp5Nmc3d09JYm9ySlhKbU9pcWxXbExTWjRFZXBBZmNReTdNNjR0WndOaWVSenliVzAzQUNYNldpbkcxX1QtWEVBZi1DcXpqUnVLVTlhcXVySFBmejJlVUY?oc=5",
+          "title": "Triple lock: Government wins vote to sever UN link to Defence Forces deployment abroad - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeDd5LTFYZDZIZm85R2VrcXJ3TFpCdTAxODFnM2lGZ1JDUlc2czB2RzhuaDZnaEZIWm10VDZ2TWRCdzMzVjdMZUFQQmZCNTF1bjc0aUZXUTR6WlFIUDJwYmJmWGlRZ0JoSFlIN25UbjVHY2F2MF9ydFJZdlJ0X01McVpZR2kxZ3pkaVdTTnhPbVBMTkRqdEZwVUh6cnY0QzRQZmlvMG01cVJTVEtYelpYNUstZFBKOEU3QVhTT2FFaVJEZ2wtTGs0a1VtZVBSdjIxTEQ5T3ljZmJLR25N?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-09T18:04:52+00:00"
+          "published_at": "2026-12-09T20:49:32+00:00"
         },
         {
-          "title": "New-look Liberty Hall lights up Dublin's night sky",
-          "url": "https://www.rte.ie/news/dublin/2026/1209/1602209-liberty-hall-new-set-of-lights/",
+          "title": "'Misinformation' over Triple Lock change - McEntee - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WTFyWl9uX3pNVGhUdWZiRTZvQWdJRm96Y1pUczduSFVMSG9iT1lhV3ZOLWFCSDFkWXE2eldzZG9aVTh3RGNCb1ZZMjV5YzgyeF9zMWFBel9hbmpqRmhxN3RwRDdSUGZLOGo0S0tpZ2tZUQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-09T20:24:26+00:00"
+        },
+        {
+          "title": "Eight dead and 77 in Ukrainian attack on Russia - report",
+          "url": "https://www.rte.ie/news/world/2026/1209/1602379-russia-ukraine/",
           "source": "RTÉ News",
-          "published_at": "2026-12-09T18:00:26+00:00"
+          "published_at": "2026-12-09T19:43:29+00:00"
+        },
+        {
+          "title": "Ken O'Flynn suspended from Dáil for two days after debate - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVNlpKQlYweXpSWEM2ZVhQRDl3MTBmSXAzTUg1TEp1ejR4NVFIUGM2bDNYSFNwV2NYN2xFYUdmSzRWRzlSakVlOHBEY1BsaGFTNVdmVWxuX3NXZ25BcnpkRzJpSGR5RjhubFNpakRKZVc4RG9BS3lZaU5IcmZLZw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-09T19:43:03+00:00"
         }
       ]
     },
     "priority": {
       "UK": [
         {
-          "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+          "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
           "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T17:56:54+00:00"
+          "published_at": "2026-12-09T19:19:54+00:00"
         },
         {
           "title": "Minister rejects calls to ban new homes on flood-risk land",
           "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
+          "source": "BBC Politics",
           "published_at": "2026-12-09T14:19:12+00:00"
         },
         {
@@ -411,7 +411,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 31
+          "count": 29
         },
         {
           "source": "BBC Politics",
@@ -423,7 +423,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 34
+          "count": 35
         },
         {
           "source": "BBC NI Politics",
@@ -519,18 +519,6 @@
       "status": "ok",
       "items": [
         {
-          "id": "roadworks:d7c20fd25dd673ace9784359",
-          "title": "U1364, THE GLEBE, PORTADOWN - Lane closure, U1364, THE GLEBE, PORTADOWN",
-          "summary": "Roadworks will operate from Wed 27th Jan 2027 to Wed 3rd Feb 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to the glebe as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:ba1267852d8d357694cacc3c",
-          "title": "U1356, DORCHESTER PARK, PORTADOWN - Lane closure, U1356, DORCHESTER PARK, PORTADOWN",
-          "summary": "Roadworks will operate from Fri 15th Jan 2027 to Fri 22nd Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 10 dorchester park as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:23bbafbbcbbd40596c519736",
           "title": "U2009, GORTFAD ROAD, PORTGLENONE - Lane closure, U2009, GORTFAD ROAD, PORTGLENONE",
           "summary": "U2009, GORTFAD ROAD, PORTGLENONE Roadworks will operate from 09:30 on Mon 18th Jan 2027 to 16:30 on Fri 22nd Jan 2027. Reason: Test, Rod and Roping on the Fibrus Network with Possible Minor Excavation",
@@ -543,9 +531,27 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
+          "id": "roadworks:b42ed4a1f6b16efe9eff00f0",
+          "title": "B0096, TOWNHILL ROAD, PORTGLENONE - Lane closure, B0096, TOWNHILL ROAD, PORTGLENONE",
+          "summary": "B0096, TOWNHILL ROAD, PORTGLENONE Roadworks will operate from 09:30 on Mon 18th Jan 2027 to 16:30 on Fri 22nd Jan 2027. Reason: Test, Rod and Roping on the Fibrus Network with Possible Minor Excavation",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
           "id": "roadworks:1eb6e5780bf4fb13746cc314",
           "title": "B0096, BALLYCONNELLY ROAD, CULLYBACKEY - Lane closure, B0096, BALLYCONNELLY ROAD, CULLYBACKEY",
           "summary": "B0096, BALLYCONNELLY ROAD, CULLYBACKEY Roadworks will operate from 09:30 on Mon 18th Jan 2027 to 16:30 on Fri 22nd Jan 2027. Reason: Test, Rod and Roping on the Fibrus Network with Possible Minor Excavation",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d7c20fd25dd673ace9784359",
+          "title": "U1364, THE GLEBE, PORTADOWN - Lane closure, U1364, THE GLEBE, PORTADOWN",
+          "summary": "Roadworks will operate from Wed 27th Jan 2027 to Wed 3rd Feb 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to the glebe as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ba1267852d8d357694cacc3c",
+          "title": "U1356, DORCHESTER PARK, PORTADOWN - Lane closure, U1356, DORCHESTER PARK, PORTADOWN",
+          "summary": "Roadworks will operate from Fri 15th Jan 2027 to Fri 22nd Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 10 dorchester park as per chapter 8",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -9068,13 +9074,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-09T18:59:00.725218+00:00",
+      "checked_at": "2026-12-09T21:09:22.104477+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-09T18:59:00.725218+00:00",
+      "checked_at": "2026-12-09T21:09:22.104477+00:00",
       "items": []
     }
   }
