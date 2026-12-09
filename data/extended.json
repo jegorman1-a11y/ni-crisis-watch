@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-09T01:17:11.170042+00:00",
+  "generated_at": "2026-12-09T03:08:33.060134+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-09",
-          "max_c": 12.4,
+          "max_c": 12.2,
           "min_c": 10.4,
-          "rain_pct": 80,
-          "wind_kmh": 23.8,
+          "rain_pct": 63,
+          "wind_kmh": 22.3,
           "weather_code": 55
         },
         {
           "date": "2026-12-10",
           "max_c": 11.8,
-          "min_c": 6.3,
-          "rain_pct": 69,
-          "wind_kmh": 24.8,
-          "weather_code": 53
+          "min_c": 6.8,
+          "rain_pct": 57,
+          "wind_kmh": 26.3,
+          "weather_code": 51
         },
         {
           "date": "2026-12-11",
-          "max_c": 6.3,
+          "max_c": 6.5,
           "min_c": 0.9,
-          "rain_pct": 14,
-          "wind_kmh": 18.1,
+          "rain_pct": 10,
+          "wind_kmh": 13.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
           "max_c": 9.3,
           "min_c": 2.0,
-          "rain_pct": 73,
+          "rain_pct": 78,
           "wind_kmh": 20.9,
           "weather_code": 61
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-13",
           "max_c": 7.5,
           "min_c": 5.6,
-          "rain_pct": 56,
+          "rain_pct": 54,
           "wind_kmh": 20.2,
           "weather_code": 53
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-14",
           "max_c": 13.4,
           "min_c": 6.8,
-          "rain_pct": 65,
+          "rain_pct": 60,
           "wind_kmh": 19.1,
           "weather_code": 53
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T01:17:11.170042+00:00",
+      "checked_at": "2026-12-09T03:08:33.060134+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,33 +143,33 @@
       "days": [
         {
           "date": "2026-12-09",
-          "max_c": 12.2,
-          "min_c": 9.9,
-          "rain_pct": 20,
-          "wind_kmh": 15.5,
+          "max_c": 11.9,
+          "min_c": 9.7,
+          "rain_pct": 25,
+          "wind_kmh": 14.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-10",
-          "max_c": 12.0,
-          "min_c": 9.7,
-          "rain_pct": 80,
-          "wind_kmh": 18.7,
-          "weather_code": 53
+          "max_c": 11.8,
+          "min_c": 10.5,
+          "rain_pct": 71,
+          "wind_kmh": 18.0,
+          "weather_code": 61
         },
         {
           "date": "2026-12-11",
-          "max_c": 9.4,
+          "max_c": 10.2,
           "min_c": 1.8,
-          "rain_pct": 28,
-          "wind_kmh": 13.3,
+          "rain_pct": 31,
+          "wind_kmh": 14.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
           "max_c": 10.1,
           "min_c": -1.5,
-          "rain_pct": 47,
+          "rain_pct": 57,
           "wind_kmh": 17.3,
           "weather_code": 61
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-13",
           "max_c": 10.1,
           "min_c": 7.9,
-          "rain_pct": 55,
+          "rain_pct": 61,
           "wind_kmh": 20.9,
           "weather_code": 53
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-14",
           "max_c": 13.5,
           "min_c": 7.7,
-          "rain_pct": 47,
+          "rain_pct": 39,
           "wind_kmh": 14.4,
           "weather_code": 53
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T01:17:11.170042+00:00",
+      "checked_at": "2026-12-09T03:08:33.060134+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,34 +280,34 @@
     "stories": {
       "UK": [
         {
+          "title": "Amount jurors can claim for lost earnings should increase, peers say",
+          "url": "https://www.bbc.co.uk/news/articles/ck868dp7pv76o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-09T02:18:13+00:00"
+        },
+        {
+          "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-09T01:21:51+00:00"
+        },
+        {
+          "title": "Councils say local government shake-up has cost millions and delayed decisions",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-09T01:18:02+00:00"
+        },
+        {
+          "title": "More universities at risk of going bust, report says",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-09T01:14:35+00:00"
+        },
+        {
           "title": "AI revision adverts aimed at students banned after making misleading claims",
           "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-09T01:11:36+00:00"
-        },
-        {
-          "title": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
-          "url": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-09T01:10:04+00:00"
-        },
-        {
-          "title": "Burnham's Man City disclosures held up by fears of missing meetings",
-          "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T23:49:11+00:00"
-        },
-        {
-          "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-          "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T23:21:10+00:00"
-        },
-        {
-          "title": "Flexibility on £1.5bn budget offer, but Stormont must raise £600m",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-08T22:25:55+00:00"
         }
       ],
       "Northern Ireland": [
@@ -350,28 +350,28 @@
           "published_at": "2026-12-09T00:00:00+00:00"
         },
         {
-          "title": "Minister damaged and major blow to Coalition cohesion - RTE.ie",
+          "title": "MacNeill survives confidence motion | Drivetime - RTÉ Radio 1 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUpnODFCMS1ld2NvQ2RCUW1NQk9tdnAxWURrcFIyM1VISDRmZ3JiRk9VQmNLSHJIZXE1bWo2YXBkYzJYTnhfZHpVTHBPTlhQLUhsZXNETzZvSDJUWUZrUHlhdWtDOUl0TXI4LWhwMU1vX3g3NC1vLUJtVjBIcmdzNw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T22:30:57+00:00"
+        },
+        {
+          "title": "Minister goes on damaged amid blow to Coalition cohesion - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd1ZLc3Z4ajlXUExyUHNqaEtDeWtmNFBRUVRDYXpLSXVHVExKbHZULTlWbWdoYVVRRjdxcnlwaVpMQ2IwQ1hIWWU0SlNPMWx3d1kzU3IyMllleEF0REZaTnF2T24ydGVhVWlGcHdQbTIwSWZ3dEJBOHFpWHpmTDc0LVphR0NYY2lzX0FDWTJPY1FjeDJTNzBtd1kxdzVGU1k?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-08T22:06:03+00:00"
         },
         {
-          "title": "Minister damaged and major blow to Coalition cohesion",
+          "title": "Former Glamour magazine editor Samantha Barry among appointees to board of RTÉ - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGlwbzBJLU9tRktZcFNJaHRDcUVwSmlXdndlMk1kaFg2YWdCUWJwdGdHaG9RT1JxM19QZHd2Z1picjIxcnRmMVQ4aFY1NUt2a1hTU0thMUpSUzhzVzhCNjlNNWtBa0I5YkRnVE9JbUM5Rk91dlczZ3ozME9oUHBJdGYyOThGbHkzcy0zVE5YNm00djY1a0hHbzd1UVNRMUpTTVJ1cUhpQkpkNFR4aWVQMlNRY0FBZWlSQmE2ZVZOeTlkb19fN3VvN0tZR2hHek0?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-08T22:03:33+00:00"
+        },
+        {
+          "title": "Minister goes on damaged amid blow to Coalition cohesion",
           "url": "https://www.rte.ie/news/analysis-and-comment/2026/1208/1602231-jennifer-carroll-macneill-analysis/",
           "source": "RTÉ News",
           "published_at": "2026-12-08T22:00:08+00:00"
-        },
-        {
-          "title": "President Catherine Connolly visits the site where Jesus Christ was baptised. - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU0MzazQ5QWNSYjRjN28wY2Vfd2U4ZVVaTGl3clY1ZDhOemRHdHNwem9QN3MtT2NZaTBhTjJ1ZlhQYjRKMy12MGdMV3pyN1hfcjNOVjczTTV6WWpHM09hN19fUVFidEtLWkZMbkVjOTZCTTA2RTF1UUsxajdRNHdES3NBT1pQTEdhaHBRQ0FOUWNMSEpqeGxJWk5rUFRCTlZRRWlhRHlFODloRGpRalEwMGoxd1pURkxEVDB4akNSeGRQTXBfX2c?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-08T21:45:00+00:00"
-        },
-        {
-          "title": "Jennifer Carroll MacNeill insists she sought ‘no preferential treatment’ for friend - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1pFdHpwenZiODNCLVo1NUR6SnNCTFIxZ2F6OHdNT0V0U25Ybm1sWmJrWkdkMjBnZVVSUlpIbWwwX21Ma2phWlhyTTJuSkhWTEJtRVo0Q3huNC13RHBFQk54eTM3N2ZGdk1WcG5zYTc2OTRuVHB3M3hnMXhNc015b3M2MVN2WHVXVGZkX3Uxd0NIak5rYmFnbmI2RW1wZm9QWHo5YnVfVV91WXlWbUFWMzB5VUZWR3RHM2xyRnhMN3JXSHRTRUo3Wg?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-08T21:32:38+00:00"
         }
       ]
     },
@@ -392,12 +392,12 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 32
+          "count": 35
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 36
+          "count": 37
         }
       ],
       "Northern Ireland": [
@@ -8689,13 +8689,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-09T01:17:11.170042+00:00",
+      "checked_at": "2026-12-09T03:08:33.060134+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-09T01:17:11.170042+00:00",
+      "checked_at": "2026-12-09T03:08:33.060134+00:00",
       "items": [
         {
           "title": "Security alert on the Belfast Road, Newry has now ended",
