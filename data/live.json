@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T15:38:00.952125Z",
+  "generated_at": "2026-12-09T17:27:22.374449Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-09T15:38:00.952125Z",
+      "checked_at": "2026-12-09T17:27:22.374449Z",
       "status": "ok",
-      "last_success": "2026-12-09T15:38:00.952125Z",
+      "last_success": "2026-12-09T17:27:22.374449Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-09T15:38:00.952125Z",
+      "checked_at": "2026-12-09T17:27:22.374449Z",
       "status": "ok",
-      "last_success": "2026-12-09T15:38:00.952125Z",
+      "last_success": "2026-12-09T17:27:22.374449Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-09T15:38:00.952125Z",
+      "checked_at": "2026-12-09T17:27:22.374449Z",
       "status": "ok",
-      "last_success": "2026-12-09T15:38:00.952125Z",
+      "last_success": "2026-12-09T17:27:22.374449Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,31 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-09T15:38:00.952125Z",
+      "checked_at": "2026-12-09T17:27:22.374449Z",
       "status": "ok",
-      "last_success": "2026-12-09T15:38:00.952125Z",
+      "last_success": "2026-12-09T17:27:22.374449Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Training and events: UKHSA Knowledge and Library Services",
+      "summary": "Knowledge and Library Services provide a range of information skills training for eligible staff. Training is available in group or one-to-one settings.",
+      "published": "2026-12-09T16:07:03Z",
+      "url": "https://www.gov.uk/guidance/training-and-events-ukhsa-knowledge-and-library-services",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: Lead poisoning: advice for the public and healthcare professionals",
+      "summary": "Advice and guidance on lead and the prevention, diagnosis and treatment of lead poisoning.",
+      "published": "2026-12-09T16:00:04Z",
+      "url": "https://www.gov.uk/government/publications/lead-poisoning-advice-for-the-public-and-healthcare-professionals",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Official Statistics: National flu and COVID-19 surveillance report, week 50 report: data to week 49 (data up to 6 December 2026)",
       "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
@@ -208,21 +226,12 @@
       "category": "news"
     },
     {
-      "title": "Guidance: UKHSA RCCE Emergency Response Exercise 2025",
-      "summary": "Explores the use of biological and physical dosimetry techniques to improve radiation exposure assessment during nuclear emergencies.",
-      "published": "2026-12-08T09:30:05Z",
-      "url": "https://www.gov.uk/government/publications/ukhsa-rcce-emergency-response-exercise-2025",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Probabilistic Accident Consequence Evaluation (PACE) Software",
-      "summary": "Software for assessing the consequences of radioactive releases, supporting nuclear licensing, safety assessments and emergency planning.",
-      "published": "2026-12-08T09:30:05Z",
-      "url": "https://www.gov.uk/guidance/probabilistic-accident-consequence-evaluation-pace-software",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
+      "title": "Butler: Muckamore Inquiry recommendations will be implemented",
+      "summary": "The 106 recommendations from the Muckamore Abbey Hospital Inquiry (MAHI) report will be implemented as quickly as possible, Health Minister Robbie Butler has pledged.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/butler-muckamore-inquiry-recommendations-will-be-implemented",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
       "category": "news"
     },
     {
@@ -347,15 +356,6 @@
       "summary": "Health Minister Robbie Butler said: “I remain committed and will do everything in my power to implement this year’s pay award as recommended by the independent Doctors’ and Dentists’ Pay Review Body (DDRB).",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/health-minister-statement-bma-industrial-action",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Dental training boost and new emergency clinic for Omagh",
-      "summary": "Six additional dental training places have been funded across Northern Ireland and a new emergency dental clinic is to be established in Omagh, Health Minister Robbie Butler has confirmed.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/dental-training-boost-and-new-emergency-clinic-omagh",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"
