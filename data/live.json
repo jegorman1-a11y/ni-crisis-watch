@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T11:40:58.044210Z",
+  "generated_at": "2026-12-09T13:31:37.513263Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-09T11:40:58.044210Z",
+      "checked_at": "2026-12-09T13:31:37.513263Z",
       "status": "ok",
-      "last_success": "2026-12-09T11:40:58.044210Z",
+      "last_success": "2026-12-09T13:31:37.513263Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-09T11:40:58.044210Z",
+      "checked_at": "2026-12-09T13:31:37.513263Z",
       "status": "ok",
-      "last_success": "2026-12-09T11:40:58.044210Z",
+      "last_success": "2026-12-09T13:31:37.513263Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-09T11:40:58.044210Z",
+      "checked_at": "2026-12-09T13:31:37.513263Z",
       "status": "ok",
-      "last_success": "2026-12-09T11:40:58.044210Z",
+      "last_success": "2026-12-09T13:31:37.513263Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,40 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-09T11:40:58.044210Z",
+      "checked_at": "2026-12-09T13:31:37.513263Z",
       "status": "ok",
-      "last_success": "2026-12-09T11:40:58.044210Z",
+      "last_success": "2026-12-09T13:31:37.513263Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Official Statistics: National flu and COVID-19 surveillance report, week 50 report: data to week 49 (data up to 6 December 2026)",
+      "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+      "published": "2026-12-09T12:09:50Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-50-report-data-to-week-49-data-up-to-6-december-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Weekly all-cause mortality surveillance: week ending 6 December 2026",
+      "summary": "How the actual number of deaths in England compare with expected numbers for each week.",
+      "published": "2026-12-09T12:09:44Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/weekly-all-cause-mortality-surveillance-week-ending-13-december-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "UKHSA cold-health alerts winter 2026/27",
+      "summary": "Updates on latest cold health alerts.",
+      "published": "2026-12-09T12:00:11Z",
+      "url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Research: Tuberculosis: interventions to increase uptake and completion of treatment in migrants",
       "summary": "Effectiveness of interventions to increase uptake of tuberculosis treatment and treatment completion in migrants, refugees, persons seeking asylum, undocumented migrants and migrants in vulnerable circumstances",
@@ -194,33 +221,6 @@
       "summary": "Software for assessing the consequences of radioactive releases, supporting nuclear licensing, safety assessments and emergency planning.",
       "published": "2026-12-08T09:30:05Z",
       "url": "https://www.gov.uk/guidance/probabilistic-accident-consequence-evaluation-pace-software",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Dental X-ray Protection Services: Trade Companies",
-      "summary": "Dental X-ray Protection Services (DXPS) provides RPA support and X-ray testing for dental trade companies, helping ensure equipment quality and compliance.",
-      "published": "2026-12-08T09:30:05Z",
-      "url": "https://www.gov.uk/guidance/dental-x-ray-protection-services-trade-companies",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "UKHSA Environmental Radiological Assessment Services Resources",
-      "summary": "Access UK Health Security Agency (UKHSA) and predecessor organisation reports, NDWAG guidance and other documents on environmental radiation dose assessments.",
-      "published": "2026-12-08T09:30:05Z",
-      "url": "https://www.gov.uk/guidance/ukhsa-environmental-radiological-assessment-services-resources",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Radiation Protection Sciences: Laboratory Services",
-      "summary": "UKHSA provides organisations with radiochemical analysis, environmental monitoring, technical advice and consultancy to support compliance and radiation safety.",
-      "published": "2026-12-08T09:30:05Z",
-      "url": "https://www.gov.uk/guidance/radiation-protection-sciences-laboratory-services",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
