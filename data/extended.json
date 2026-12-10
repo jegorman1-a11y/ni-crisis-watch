@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10T03:42:30.264401+00:00",
+  "generated_at": "2026-12-10T05:43:26.110458+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-10",
-          "max_c": 12.2,
-          "min_c": 5.3,
+          "max_c": 12.3,
+          "min_c": 5.4,
           "rain_pct": 96,
-          "wind_kmh": 30.2,
-          "weather_code": 61
+          "wind_kmh": 28.4,
+          "weather_code": 55
         },
         {
           "date": "2026-12-11",
-          "max_c": 8.5,
-          "min_c": 4.4,
+          "max_c": 7.7,
+          "min_c": 4.2,
           "rain_pct": 6,
-          "wind_kmh": 13.3,
+          "wind_kmh": 15.5,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-10T03:42:30.264401+00:00",
+      "checked_at": "2026-12-10T05:43:26.110458+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,24 +143,24 @@
       "days": [
         {
           "date": "2026-12-10",
-          "max_c": 12.3,
+          "max_c": 12.1,
           "min_c": 8.9,
           "rain_pct": 94,
           "wind_kmh": 20.2,
-          "weather_code": 55
+          "weather_code": 53
         },
         {
           "date": "2026-12-11",
           "max_c": 8.9,
-          "min_c": 2.9,
+          "min_c": 3.1,
           "rain_pct": 33,
-          "wind_kmh": 12.6,
+          "wind_kmh": 10.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
           "max_c": 11.4,
-          "min_c": -0.1,
+          "min_c": 0.0,
           "rain_pct": 61,
           "wind_kmh": 17.6,
           "weather_code": 53
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-10T03:42:30.264401+00:00",
+      "checked_at": "2026-12-10T05:43:26.110458+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
+          "url": "https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-10T05:19:58+00:00"
+        },
+        {
+          "title": "Watch: A close up look at the four Turner Prize contenders",
+          "url": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-10T04:55:22+00:00"
+        },
         {
           "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
           "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
@@ -296,18 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-10T01:28:27+00:00"
-        },
-        {
-          "title": "Is it safe for teens to lift weights? What the evidence says",
-          "url": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-10T01:27:35+00:00"
-        },
-        {
-          "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
-          "url": "https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-10T01:15:42+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,12 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of fines",
+          "url": "https://www.rte.ie/news/2026/1210/1602397-nvidia-jensen-huang/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-10T05:37:59+00:00"
+        },
+        {
           "title": "Eisenkot on course to become Israel prime minister",
           "url": "https://www.rte.ie/news/2026/1210/1602396-eisenkot-coalition-pm/",
           "source": "RTÉ News",
@@ -366,12 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTNm43NGVMT095QldQMV9QcmpXSHZCUXZsS29CUFRyOWk5S3VQR2w5RGNYUmZBN3VyRFREcFNnUGlxaWVKUDZkbUcxb3dyOHdtU3pOMi1PZFVxYnRNZXEwNjFxeHVRY2tqWG12eg?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-10T00:00:23+00:00"
-        },
-        {
-          "title": "CPCC launch consultation on reducing energy bills",
-          "url": "https://www.rte.ie/news/2026/1210/1602383-cpcc-energy/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-10T00:00:00+00:00"
         }
       ]
     },
@@ -9032,13 +9032,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-10T03:42:30.264401+00:00",
+      "checked_at": "2026-12-10T05:43:26.110458+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-10T03:42:30.264401+00:00",
+      "checked_at": "2026-12-10T05:43:26.110458+00:00",
       "items": []
     }
   }
