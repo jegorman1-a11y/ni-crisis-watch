@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-09T01:17:18.040069+00:00",
-  "checked_day": "2026-12-09",
+  "checked_at": "2026-12-10T01:34:27.934912+00:00",
+  "checked_day": "2026-12-10",
   "rows": [
     {
       "area": "Northern Ireland",
@@ -14,9 +14,9 @@
     },
     {
       "area": "United Kingdom",
-      "period_end": "2026-11-20",
-      "period": "Week ending 20 November 2026",
-      "registered": 13201,
+      "period_end": "2026-11-27",
+      "period": "Week ending 27 November 2026",
+      "registered": 13558,
       "expected": null,
       "source": "ONS UK total",
       "url": "https://www.ons.gov.uk/visualisations/weeklydeathsdashboard/",
@@ -24,10 +24,10 @@
     },
     {
       "area": "England and Wales",
-      "period_end": "2026-11-20",
-      "period": "Week ending 20 November 2026",
-      "registered": 11534,
-      "expected": 11366,
+      "period_end": "2026-11-27",
+      "period": "Week ending 27 November 2026",
+      "registered": 11875,
+      "expected": 11365,
       "source": "ONS",
       "url": "https://www.ons.gov.uk/visualisations/weeklydeathsdashboard/",
       "status": "ok"

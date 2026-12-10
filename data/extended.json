@@ -1,20 +1,12 @@
 {
-  "generated_at": "2026-12-09T23:10:39.980590+00:00",
+  "generated_at": "2026-12-10T01:34:23.141552+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-09",
-          "max_c": 12.3,
-          "min_c": 10.3,
-          "rain_pct": 100,
-          "wind_kmh": 22.7,
-          "weather_code": 55
-        },
-        {
           "date": "2026-12-10",
-          "max_c": 11.8,
+          "max_c": 12.1,
           "min_c": 5.6,
           "rain_pct": 98,
           "wind_kmh": 28.4,
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-25",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T23:10:39.980590+00:00",
+      "checked_at": "2026-12-10T01:34:23.141552+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -141,14 +141,6 @@
     "London": {
       "status": "ok",
       "days": [
-        {
-          "date": "2026-12-09",
-          "max_c": 12.5,
-          "min_c": 9.8,
-          "rain_pct": 84,
-          "wind_kmh": 16.2,
-          "weather_code": 51
-        },
         {
           "date": "2026-12-10",
           "max_c": 12.3,
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-25",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-09T23:10:39.980590+00:00",
+      "checked_at": "2026-12-10T01:34:23.141552+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
-          "title": "Named midwife for every woman in maternity overhaul",
-          "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+          "title": "I started a campaign to spot fake make-up after foundation bought online felt like burning",
+          "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T22:30:33+00:00"
+          "published_at": "2026-12-10T01:28:27+00:00"
         },
         {
-          "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+          "title": "Is it safe for teens to lift weights? What the evidence says",
+          "url": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T22:27:25+00:00"
+          "published_at": "2026-12-10T01:27:35+00:00"
         },
         {
-          "title": "Peter McDougall: The screenwriter who chronicled Scotland's hard men",
-          "url": "https://www.bbc.co.uk/news/articles/cvgm3qvgl8eo?at_medium=RSS&at_campaign=rss",
+          "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
+          "url": "https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T20:51:51+00:00"
-        },
-        {
-          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-09T20:30:14+00:00"
+          "published_at": "2026-12-10T01:15:42+00:00"
         },
         {
           "title": "Labour Party investigating potential hack of members' details",
           "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T20:25:34+00:00"
+          "published_at": "2026-12-10T01:10:17+00:00"
+        },
+        {
+          "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+          "url": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-10T00:54:07+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Crash victim's son says money must be invested in road safety to save lives",
+          "url": "https://www.bbc.co.uk/news/articles/cr868dnjdp40o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-10T00:03:14+00:00"
+        },
         {
           "title": "Police declare devices 'viable' after separate security alerts",
           "url": "https://www.bbc.co.uk/news/articles/c62052g511dgo?at_medium=RSS&at_campaign=rss",
@@ -324,7 +330,7 @@
           "published_at": "2026-12-09T21:58:19+00:00"
         },
         {
-          "title": "Investigation under way after former DUP leader Jeffrey Donaldson assaulted in prison",
+          "title": "Investigation under way as Jeffrey Donaldson treated in hospital following prison assault",
           "url": "https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-09T19:07:38+00:00"
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/ckge3p4n1v82o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-09T18:40:09+00:00"
-        },
-        {
-          "title": "Inquest rules Irish peacekeeper Seán Rooney was unlawfully killed",
-          "url": "https://www.bbc.co.uk/news/articles/cwzd92m908m2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-09T17:24:32+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "As it happened: TDs vote to pass Defence Amendment Bill - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WTFyWl9uX3pNVGhUdWZiRTZvQWdJRm96Y1pUczduSFVMSG9iT1lhV3ZOLWFCSDFkWXE2eldzZG9aVTh3RGNCb1ZZMjV5YzgyeF9zMWFBel9hbmpqRmhxN3RwRDdSUGZLOGo0S0tpZ2tZUQ?oc=5",
+          "title": "Andrew Tate charged in UK with sexual acts with child",
+          "url": "https://www.rte.ie/news/2026/1210/1602391-andrew-tate-uk/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-10T00:35:48+00:00"
+        },
+        {
+          "title": "EU ministers to discuss tax on vapes, nicotine products - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTNm43NGVMT095QldQMV9QcmpXSHZCUXZsS29CUFRyOWk5S3VQR2w5RGNYUmZBN3VyRFREcFNnUGlxaWVKUDZkbUcxb3dyOHdtU3pOMi1PZFVxYnRNZXEwNjFxeHVRY2tqWG12eg?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-09T22:03:14+00:00"
+          "published_at": "2026-12-10T00:00:23+00:00"
+        },
+        {
+          "title": "CPCC launch consultation on reducing energy bills",
+          "url": "https://www.rte.ie/news/2026/1210/1602383-cpcc-energy/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-10T00:00:00+00:00"
+        },
+        {
+          "title": "Triple lock: Dáil passes legislation to sever UN link to Defence Forces deployment abroad - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRUZka1FfN1BWd2RlNkdiVzByaldOUXdtMVNQX3A2VUZrWS1aVEJUcXFfNXBhd1dITDJDT04wTGVhLUxuR2p1UXJrZlRsVnllNkExMXN5Wmk3alMyLUROYzRXV0J1cjktZWhSS3hEbHRiT2ZCa0prbHpwVDZwQjl2R2pBMEJBNjhUYnUwd0lFczZHLXY4TzN1NHpoSGM4ODBiR0Z3cXZZNUhXTGpJeElXWlY4OE1JeXJMVXFzZjVrWEg5VmpQRThiSll6eWl4RDZpQ0dycDZranJqZmlBV0xoZA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-09T22:20:12+00:00"
         },
         {
           "title": "Citizenship changes will ‘strengthen public confidence in the process’, O’Callaghan says - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFhPbllOalplakJXLXJ3a1pjSkpjTVV0WG5uVTNtUmduckd4VDB0blQ3U0NNNXdDRXZkWU4yNWJDNEJZNTVLUVQ4RWpUUVZ3TDdqbzRocUpodkV1akpGMVNEZWRtd0M1Ny1ucmlPZ3NZVFRKV0J4N2NMaUR3d0lmM3cyWkJvUGpOdnh1c19NVFgtUm15SjU1a3g4bnI2Q3BRaUxxUnhHTkRQVmEtbld1UjcxTi1QU2lRM1BPZXo5NXJ2V2tlR0hrMXRVNjc?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-09T22:00:22+00:00"
-        },
-        {
-          "title": "Dáil passes legislation to remove Triple Lock - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YVE82eVp5Nmc3d09JYm9ySlhKbU9pcWxXbExTWjRFZXBBZmNReTdNNjR0WndOaWVSenliVzAzQUNYNldpbkcxX1QtWEVBZi1DcXpqUnVLVTlhcXVySFBmejJlVUY?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-09T21:34:40+00:00"
-        },
-        {
-          "title": "Triple lock: Government wins vote to sever UN link to Defence Forces deployment abroad - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeDd5LTFYZDZIZm85R2VrcXJ3TFpCdTAxODFnM2lGZ1JDUlc2czB2RzhuaDZnaEZIWm10VDZ2TWRCdzMzVjdMZUFQQmZCNTF1bjc0aUZXUTR6WlFIUDJwYmJmWGlRZ0JoSFlIN25UbjVHY2F2MF9ydFJZdlJ0X01McVpZR2kxZ3pkaVdTTnhPbVBMTkRqdEZwVUh6cnY0QzRQZmlvMG01cVJTVEtYelpYNUstZFBKOEU3QVhTT2FFaVJEZ2wtTGs0a1VtZVBSdjIxTEQ5T3ljZmJLR25N?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-09T20:49:32+00:00"
-        },
-        {
-          "title": "Eight dead, 77 injured in Ukrainian attack on Russia",
-          "url": "https://www.rte.ie/news/world/2026/1209/1602379-russia-ukraine/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-09T19:43:29+00:00"
         }
       ]
     },
@@ -411,7 +411,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 31
+          "count": 32
         },
         {
           "source": "BBC Politics",
@@ -423,7 +423,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 34
+          "count": 35
         },
         {
           "source": "BBC NI Politics",
@@ -456,7 +456,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 13,
+      "age_days": 14,
       "change": null
     },
     "petrol": {
@@ -465,7 +465,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 13,
+      "age_days": 14,
       "change": null
     },
     "diesel": {
@@ -474,7 +474,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 13,
+      "age_days": 14,
       "change": null
     },
     "status": "ok"
@@ -3879,12 +3879,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:bb102c6fbf5c2b114f1d9237",
-          "title": "U0147, BALLYATWOOD ROAD, BALLYWALTER - 15 min Obstruction, U0147, BALLYATWOOD ROAD, BALLYWALTER",
-          "summary": "Work Location Roadworks will operate as follows:- 0700hrs - 1230hrs film shoot Reason: To ensure the safety of film crew & road users during filming hours",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:570dc4ae446933c73bc69275",
           "title": "U8016, CENTRAL STREET, BANGOR - Lane closure, U8016, CENTRAL STREET, BANGOR",
           "summary": "Lane Closure Roadworks will operate from 09:30 on Thu 10th Dec 2026 to 16:30 on Thu 10th Dec 2026. Reason: Defective apparatus",
@@ -5175,12 +5169,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:a65b2ff98a9f991840c9fc19",
-          "title": "U1164, CHURCH ROAD, DRUMAHOE - Lane closure, U1164, CHURCH ROAD, DRUMAHOE",
-          "summary": "Roadworks will operate as follows:- Works planned to start 9:30am and 4pm. 4-Way lights will be in operation. Gas supervisor will be on site during works because of high pressure gas main. Reason: Replace Air Valve (Run of Water on carriageway)",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:ecdd296e0b7058f5b0f2ac7e",
           "title": "C0298, TULLYARD ROAD, LISBURN - Lane closure, C0298, TULLYARD ROAD, LISBURN",
           "summary": "Location of works Roadworks will operate from 09:30 on Mon 21st Dec 2026 to 16:30 on Mon 21st Dec 2026. Reason: NIW - Rebuild SV AV FH Chamber",
@@ -5448,30 +5436,6 @@
           "id": "roadworks:426753fd5c90ad6436f573b9",
           "title": "U0131, BALLYMACONAGHY ROAD, BELFAST - Road closure, U0131, BALLYMACONAGHY ROAD, BELFAST",
           "summary": "Roadworks will operate as follows:- Complete Closure of Four Winds Roundabout Sun 13th Dec - 21:00 - 06:00 Mon 14th & Tues 15th Dec - 22:00 - 06:00 Reason: Complete Closure for Surfacing Four Winds Roundabout Diversion in place. Alternative Route Via: Diversion 1: C0270 KNOCKBRACKEN ROAD, A0024 SAINTFIELD ROAD, A0055 UPPER KNOCKBREDA ROAD, A0055 KNOCK ROAD, A0023 BALLYGOWAN ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:f6bb66687225c0bba0ea34b6",
-          "title": "C0369, MANSE ROAD, BELFAST - Road closure, C0369, MANSE ROAD, BELFAST",
-          "summary": "Roadworks will operate as follows:- Complete Closure of Four Winds Roundabout Sun 6th Dec - 19:00 - 06:00 Mon 7th & Tues 8th Dec - 22:00 - 06:00 Reason: Complete Closure for Roundabout Surfacing Diversion in place. Alternative Route Via: Diversion 1: A0023 BALLYGOWAN ROAD, A0055 KNOCK ROAD, A0055 UPPER KNOCKBREDA ROAD, A0024 SAINTFIELD ROAD, C0270 KNOCKBRACKEN ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:9461600c3e550bb8a306d243",
-          "title": "U0181, NEWTON PARK, BELFAST - Road closure, U0181, NEWTON PARK, BELFAST",
-          "summary": "Roadworks will operate as follows:- Complete Closure of Four Winds Roundabout Sun 6th Dec - 19:00 - 06:00 Mon 7th & Tues 8th Dec - 22:00 - 06:00 Reason: Complete Closure of Roundabout for Surfacing Diversion in place. Alternative Route Via: Diversion 1: A0024 SAINTFIELD ROAD, A0055 UPPER KNOCKBREDA ROAD, A0055 KNOCK ROAD, A0023 BALLYGOWAN ROAD, C0270 KNOCKBRACKEN ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:787acd24dda7feafd6df4589",
-          "title": "C0369, CAIRNSHILL ROAD, BELFAST - Road closure, C0369, CAIRNSHILL ROAD, BELFAST",
-          "summary": "Roadworks will operate as follows:- Complete Closure of Four Winds Roundabout Sun 6th Dec - 19:00 - 06:00 Mon 7th & Tues 8th Dec - 22:00 - 06:00 Reason: Complete Closure of Roundabout for Surfacing Diversion in place. Alternative Route Via: Diversion 1: A0024 SAINTFIELD ROAD, A0055 UPPER KNOCKBREDA ROAD, A0023 BALLYGOWAN ROAD, A0055 KNOCK ROAD, C0270 KNOCKBRACKEN ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:e0721eb0f013c326d4bf307b",
-          "title": "U0131, BALLYMACONAGHY ROAD, BELFAST - Road closure, U0131, BALLYMACONAGHY ROAD, BELFAST",
-          "summary": "Roadworks will operate as follows:- Complete Closure of Four Winds Roundabout Sun 6th Dec 19:00 - 06:00 Mon 7th & Tues 8th Dec 22:00 - 06:00 Reason: Roundabout Closure for Surfacing Diversion in place. Alternative Route Via: Diversion 1: C0270 KNOCKBRACKEN ROAD, A0024 SAINTFIELD ROAD, A0055 UPPER KNOCKBREDA ROAD, A0023 BALLYGOWAN ROAD, A0055 KNOCK ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8259,12 +8223,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:409866285eca9df7228f411b",
-          "title": "U4464, BURN BRAE GREEN, BANBRIDGE - Lane closure, U4464, BURN BRAE GREEN, BANBRIDGE",
-          "summary": "Roadworks will operate from Wed 2nd Dec 2026 to Wed 9th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 42 burn brae green as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:e134d101602cc93efd778d1e",
           "title": "C0263, BELFAST ROAD, NEWTOWNARDS - Lane closure, C0263, BELFAST ROAD, NEWTOWNARDS",
           "summary": "location of works Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: NIW - New PMA Pressure Monitor",
@@ -9074,13 +9032,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-09T23:10:39.980590+00:00",
+      "checked_at": "2026-12-10T01:34:23.141552+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-09T23:10:39.980590+00:00",
+      "checked_at": "2026-12-10T01:34:23.141552+00:00",
       "items": []
     }
   }
