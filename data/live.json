@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T07:54:11.883001Z",
+  "generated_at": "2026-12-10T10:02:57.742246Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-10T07:54:11.883001Z",
+      "checked_at": "2026-12-10T10:02:57.742246Z",
       "status": "ok",
-      "last_success": "2026-12-10T07:54:11.883001Z",
+      "last_success": "2026-12-10T10:02:57.742246Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-10T07:54:11.883001Z",
+      "checked_at": "2026-12-10T10:02:57.742246Z",
       "status": "ok",
-      "last_success": "2026-12-10T07:54:11.883001Z",
+      "last_success": "2026-12-10T10:02:57.742246Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-10T07:54:11.883001Z",
+      "checked_at": "2026-12-10T10:02:57.742246Z",
       "status": "ok",
-      "last_success": "2026-12-10T07:54:11.883001Z",
+      "last_success": "2026-12-10T10:02:57.742246Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,148 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-10T07:54:11.883001Z",
+      "checked_at": "2026-12-10T10:02:57.742246Z",
       "status": "ok",
-      "last_success": "2026-12-10T07:54:11.883001Z",
+      "last_success": "2026-12-10T10:02:57.742246Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Research: Measles epidemiology 2023 to 2026",
+      "summary": "Number of laboratory-confirmed cases of measles by age group, region and upper tier local authority from 1 January 2026 onwards.",
+      "published": "2026-12-10T09:30:13Z",
+      "url": "https://www.gov.uk/government/publications/measles-epidemiology-2023-to-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: National norovirus and rotavirus surveillance reports: 2026 to 2027 season",
+      "summary": "Reports of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in hospital settings in England during the 2026 to 2027 season.",
+      "published": "2026-12-10T09:30:11Z",
+      "url": "https://www.gov.uk/government/statistics/national-norovirus-and-rotavirus-surveillance-reports-2026-to-2027-season",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Mpox clade Ib and clade IIb outbreak: epidemiological overview",
+      "summary": "The latest information on mpox clade Ib and clade IIb cases in the UK and mpox vaccine administration in England.",
+      "published": "2026-12-10T09:30:10Z",
+      "url": "https://www.gov.uk/government/publications/monkeypox-outbreak-epidemiological-overview",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Legionellosis in residents of England and Wales: 2024",
+      "summary": "Reported cases of legionellosis in residents of England and Wales with onset of symptoms in 2024.",
+      "published": "2026-12-10T09:30:09Z",
+      "url": "https://www.gov.uk/government/statistics/legionellosis-in-residents-of-england-and-wales-2024",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Surgical site infections (SSI) surveillance: NHS hospitals in England",
+      "summary": "This annual report covers surgical site infection (SSI) data collected by NHS hospitals and independent sector NHS treatment centres.",
+      "published": "2026-12-10T09:30:09Z",
+      "url": "https://www.gov.uk/government/publications/surgical-site-infections-ssi-surveillance-nhs-hospitals-in-england",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Legionellosis in residents of England and Wales: 2025",
+      "summary": "Reported cases of legionellosis in residents of England and Wales with onset of symptoms in 2025.",
+      "published": "2026-12-10T09:30:08Z",
+      "url": "https://www.gov.uk/government/statistics/legionellosis-in-residents-of-england-and-wales-2025",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Candidozyma auris in England: biannual epidemiological commentaries",
+      "summary": "Six-monthly epidemiological reports of Candidozyma auris in England.",
+      "published": "2026-12-10T09:30:07Z",
+      "url": "https://www.gov.uk/government/publications/candidozyma-auris-in-england-biannual-epidemiological-commentaries",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in the North East: annual reports",
+      "summary": "UKHSA hepatitis B reports, describing trends in HBV epidemiology in the North East.",
+      "published": "2026-12-10T09:30:06Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-the-north-east-annual-reports",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in the North West: annual reports",
+      "summary": "UKHSA hepatitis B reports, describing trends in HBV epidemiology in the North West.",
+      "published": "2026-12-10T09:30:06Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-the-north-west-annual-reports",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in the East Midlands: annual reports",
+      "summary": "UKHSA hepatitis B reports, describing trends in HBV epidemiology in the East Midlands.",
+      "published": "2026-12-10T09:30:06Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-the-east-midlands-annual-reports",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in Yorkshire and Humber: annual reports",
+      "summary": "UKHSA hepatitis B reports, describing trends in HBV epidemiology in Yorkshire and Humber.",
+      "published": "2026-12-10T09:30:06Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-yorkshire-and-humber-annual-reports",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in the East of England: annual reports",
+      "summary": "UKHSA hepatitis B reports, describing trends in HBV epidemiology in the East of England.",
+      "published": "2026-12-10T09:30:06Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-the-east-of-england-annual-reports",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in the South West: annual reports",
+      "summary": "UKHSA hepatitis B reports, describing trends in HBV epidemiology in the South West.",
+      "published": "2026-12-10T09:30:06Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-the-south-west-annual-reports",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in the West Midlands: annual reports",
+      "summary": "UKHSA hepatitis B reports, describing trends in HBV epidemiology in the West Midlands.",
+      "published": "2026-12-10T09:30:06Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-the-west-midlands-annual-reports",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Hepatitis B in London: annual reports",
+      "summary": "UKHSA hepatitis B reports, describing trends in HBV epidemiology in London.",
+      "published": "2026-12-10T09:30:05Z",
+      "url": "https://www.gov.uk/government/publications/hepatitis-b-in-london-annual-reports",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Training and events: UKHSA Knowledge and Library Services",
       "summary": "Knowledge and Library Services provide a range of information skills training for eligible staff. Training is available in group or one-to-one settings.",
@@ -86,141 +221,6 @@
       "summary": "Updates on latest cold health alerts.",
       "published": "2026-12-09T12:00:11Z",
       "url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Tuberculosis: interventions to increase uptake and completion of treatment in migrants",
-      "summary": "Effectiveness of interventions to increase uptake of tuberculosis treatment and treatment completion in migrants, refugees, persons seeking asylum, undocumented migrants and migrants in vulnerable circumstances",
-      "published": "2026-12-09T09:30:01Z",
-      "url": "https://www.gov.uk/government/publications/tuberculosis-interventions-to-increase-uptake-and-completion-of-treatment-in-migrants",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Notifiable diseases: causative agents reports for 2026",
-      "summary": "Weekly data from UK laboratories on the number of cases of notifiable bacteria and viruses (see important note in Details section, below).",
-      "published": "2026-12-08T17:24:41Z",
-      "url": "https://www.gov.uk/government/publications/notifiable-diseases-causative-agents-reports-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: National norovirus and rotavirus report, week 50 report: data to week 49 (data up to 6 December 2026)",
-      "summary": "Summary of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in England during the 2026 to 2027 season.",
-      "published": "2026-12-08T14:37:06Z",
-      "url": "https://www.gov.uk/government/statistics/announcements/national-norovirus-and-rotavirus-report-week-50-report-data-to-week-49-data-up-to-6-december-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "UKHSA Chromosome Dosimetry Services",
-      "summary": "UK Health Security Agency’s (UKHSA) Chromosome Dosimetry Service (CDS) offer services to support your organisation to estimate radiation exposure to your DNA.",
-      "published": "2026-12-08T14:01:07Z",
-      "url": "https://www.gov.uk/guidance/ukhsa-chromosome-dosimetry-services",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Hexavalent combination vaccine: programme guidance",
-      "summary": "Guidance for healthcare practitioners on the hexavalent vaccine programme, including its use in the selective neonatal hepatitis B programme.",
-      "published": "2026-12-08T10:11:32Z",
-      "url": "https://www.gov.uk/government/publications/hexavalent-combination-vaccine-programme-guidance",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Oral fluid testing for chickenpox",
-      "summary": "The UK Health Security Agency (UKHSA) is conducting a project to develop oral fluid testing for chickenpox.",
-      "published": "2026-12-08T10:10:32Z",
-      "url": "https://www.gov.uk/guidance/oral-fluid-testing-for-chickenpox",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "UKHSA Medical Exposures Group (MEG)",
-      "summary": "Find advice, guidance and learning from UKHSA on medical exposures to ionising radiation, IR(ME)R, radiation protection and patient safety.",
-      "published": "2026-12-08T09:30:06Z",
-      "url": "https://www.gov.uk/guidance/ukhsa-medical-exposures-group-meg",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Ionising radiation exposure of the UK population: June 2025",
-      "summary": "Information on the sources of ionising radiation exposure in the UK, including average and collective doses from natural and artificial sources.",
-      "published": "2026-12-08T09:30:06Z",
-      "url": "https://www.gov.uk/government/publications/ionising-radiation-exposure-of-the-uk-population-june-2025",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Ionising Radiation (Medical Exposure) Regulations (IR(ME)R)",
-      "summary": "Find IR(ME)R legislation, guidance and resources to help healthcare professionals use ionising radiation safely and protect patients.",
-      "published": "2026-12-08T09:30:06Z",
-      "url": "https://www.gov.uk/guidance/ionising-radiation-medical-exposure-regulations-irmer",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Training for Radiological Protection Professionals",
-      "summary": "Explore radiation protection training courses for radiological professionals, from core knowledge to specialist topics.",
-      "published": "2026-12-08T09:30:06Z",
-      "url": "https://www.gov.uk/guidance/training-for-radiological-protection-professionals",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "PC-CREAM training courses",
-      "summary": "Book PC-CREAM training courses.",
-      "published": "2026-12-08T09:30:06Z",
-      "url": "https://www.gov.uk/guidance/pc-cream-training-courses",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "UKHSA Medical Dosimetry Group",
-      "summary": "The Medical Dosimetry Group improves patient safety by monitoring, assessing and calculating radiation doses used in diagnostic imaging.",
-      "published": "2026-12-08T09:30:06Z",
-      "url": "https://www.gov.uk/guidance/ukhsa-medical-dosimetry-group",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Safer Imaging Resources",
-      "summary": "Learn from clinical imaging, MRI and nuclear medicine incidents with E-Bulletins, reports and videos to help improve local practice and patient safety.",
-      "published": "2026-12-08T09:30:06Z",
-      "url": "https://www.gov.uk/guidance/safer-imaging-resources",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "The Safer Radiotherapy E-Bulletin Series",
-      "summary": "Safer Radiotherapy E-Bulletins provide key messages on the national patient safety initiative for the RT community on a four monthly basis.",
-      "published": "2026-12-08T09:30:06Z",
-      "url": "https://www.gov.uk/guidance/the-safer-radiotherapy-e-bulletin-series",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "UKHSA ERAS News",
-      "summary": "Get the latest news update from Environmental Radiological Assessment Service.",
-      "published": "2026-12-08T09:30:05Z",
-      "url": "https://www.gov.uk/guidance/ukhsa-eras-news",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
