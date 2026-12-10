@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:43:12.942214+00:00",
+  "generated_at": "2026-12-10T13:44:01.455391+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,8 +9,8 @@
           "max_c": 12.3,
           "min_c": 6.4,
           "rain_pct": 96,
-          "wind_kmh": 31.7,
-          "weather_code": 51
+          "wind_kmh": 32.4,
+          "weather_code": 53
         },
         {
           "date": "2026-12-11",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-10T11:43:12.942214+00:00",
+      "checked_at": "2026-12-10T13:44:01.455391+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,10 +143,10 @@
       "days": [
         {
           "date": "2026-12-10",
-          "max_c": 12.3,
+          "max_c": 12.4,
           "min_c": 8.5,
           "rain_pct": 89,
-          "wind_kmh": 20.9,
+          "wind_kmh": 19.4,
           "weather_code": 53
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-10T11:43:12.942214+00:00",
+      "checked_at": "2026-12-10T13:44:01.455391+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,55 @@
     "stories": {
       "UK": [
         {
-          "title": "Eritrean nationals blocked from UK after row over migrant returns",
+          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-10T13:26:22+00:00"
+        },
+        {
+          "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
           "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-10T11:42:05+00:00"
+          "published_at": "2026-12-10T13:12:27+00:00"
         },
         {
-          "title": "Minister says wife's £2m stake in tech firm given NHS deal was declared correctly",
-          "url": "https://www.bbc.co.uk/news/articles/ckz745e7z2g9o?at_medium=RSS&at_campaign=rss",
+          "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+          "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-10T11:26:41+00:00"
+          "published_at": "2026-12-10T12:48:14+00:00"
         },
         {
-          "title": "Tax rebates to help councils clear up illegal waste sites",
-          "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+          "title": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
+          "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-10T11:10:54+00:00"
+          "published_at": "2026-12-10T12:03:26+00:00"
         },
         {
-          "title": "What we know about Burnham's meetings with Man City",
-          "url": "https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-10T10:55:39+00:00"
-        },
-        {
-          "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
-          "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+          "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-10T10:28:52+00:00"
+          "published_at": "2026-12-10T11:48:21+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Man accused of murdering Chloe Mitchell tried to blame UDA, trial hears",
+          "url": "https://www.bbc.co.uk/news/articles/c61wry3np9g3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-10T13:13:18+00:00"
+        },
+        {
+          "title": "I was plagued by mood swings and 'dark thoughts' before diagnosis",
+          "url": "https://www.bbc.co.uk/news/articles/cq7027gzp0rpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-10T12:58:21+00:00"
+        },
+        {
+          "title": "'Faceless cowards' behind letter bombs, says PSNI chief",
+          "url": "https://www.bbc.co.uk/news/articles/cwd01m2m5n4go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-10T12:25:16+00:00"
+        },
         {
           "title": "Man in his 70s dies after being hit by car in Portadown",
           "url": "https://www.bbc.co.uk/news/articles/cjx2rwe620xdo?at_medium=RSS&at_campaign=rss",
@@ -322,66 +340,48 @@
           "url": "https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-10T08:46:15+00:00"
-        },
-        {
-          "title": "No major changes to Parades Commission expected in post-Drumcree review",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2010e7v05o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-10T08:41:39+00:00"
-        },
-        {
-          "title": "Crash victim's son says money must be invested in road safety to save lives",
-          "url": "https://www.bbc.co.uk/news/articles/cr868dnjdp40o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-10T08:38:54+00:00"
-        },
-        {
-          "title": "Men charged after €9m drug seizure in County Laois",
-          "url": "https://www.bbc.co.uk/news/articles/c83vgypnzgeeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-10T07:47:23+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Flooding and extreme cold impacting displaced Gazans",
-          "url": "https://www.rte.ie/news/world/2026/1210/1602450-gaza-flooding/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-10T11:18:42+00:00"
-        },
-        {
-          "title": "EU ministers to discuss tax on vapes, nicotine products - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5obkxPWTdqbi1VMVFxQ1k1WFRDVU1STGJiVWJyZnJWeXlyYlF6ZmRKQjNtNDA5VzZCSWFTWndCaDVXYkVYZU5lQ0tRSzMxVm8xUk1feWlGTkpCVEVpQWtXS1p1aEVuaFZX?oc=5",
+          "title": "Q&A: What is the triple lock and why does the Government want to scrap it? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjhJNmNCQXByUWVuN2Z6QmJFM1hlMEk1bmc4cXZ0OEl3NTI2SHdGaDJMSVFCc2lZTDBCTWZNakhRYk83LWVsOE5pREtKTldCQnp3NC1hUUVuQ3VCRnR0MEZHbnpPNXF5ZU5kT3FIODZDVjFyZnpxcG9iMFFSLWoxS1JBODVYSHNPdVo5MHpESEp1T0NBTTk0MUE4UDN4aldhZGR4QlQ3N0kxYlliSmo0dFptcTBDX1BvTTBF?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-10T10:52:30+00:00"
+          "published_at": "2026-12-10T13:34:10+00:00"
         },
         {
-          "title": "President says her opinions on Triple Lock never changed - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hbUloT1FlYWV0RU9iNkJTUEJDUmhCLWdtRWx5RHduZlZfVVAyTEJ6R1NuM3Nrdnh6dzVUcV9id1hWYnRPdzBUQ2YxMkw1dTZZRnRxQ0dBa05IU001V1N3dGtfcDRWdGNkcklrOFdXZzRneG5zRm8yWE9B?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-10T10:41:02+00:00"
-        },
-        {
-          "title": "President says her opinions on Triple Lock never changed",
-          "url": "https://www.rte.ie/news/ireland/2026/1210/1602436-ireland-triple-lock/",
+          "title": "Two crude letter bombs sent from Republic, say PSNI",
+          "url": "https://www.rte.ie/news/ireland/2026/1210/1602472-ni-letterbomb-investigation/",
           "source": "RTÉ News",
-          "published_at": "2026-12-10T10:40:40+00:00"
+          "published_at": "2026-12-10T13:20:40+00:00"
         },
         {
-          "title": "Who is Eisenkot, the ex-general set to replace Netanyahu?",
-          "url": "https://www.rte.ie/news/middle-east/2026/1210/1602433-gadi-eisenkot-profile/",
+          "title": "Once feared crime lieutenant undone by his own stupidity",
+          "url": "https://www.rte.ie/news/2026/1210/1602448-brian-meehan/",
           "source": "RTÉ News",
-          "published_at": "2026-12-10T10:33:47+00:00"
+          "published_at": "2026-12-10T13:02:20+00:00"
+        },
+        {
+          "title": "Prisoner's murder conviction set aside by appeal court",
+          "url": "https://www.rte.ie/news/courts/2026/1210/1602470-appeal-court/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-10T12:58:40+00:00"
+        },
+        {
+          "title": "Insurance premiums up despite fall in compensation",
+          "url": "https://www.rte.ie/news/business/2026/1210/1602460-insurance-central-bank/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-10T11:53:24+00:00"
         }
       ]
     },
     "priority": {
       "UK": [
         {
-          "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-09T19:19:54+00:00"
+          "published_at": "2026-12-10T13:26:22+00:00"
         },
         {
           "title": "Minister rejects calls to ban new homes on flood-risk land",
@@ -411,7 +411,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 36
+          "count": 26
         },
         {
           "source": "BBC Politics",
@@ -423,7 +423,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 34
+          "count": 35
         },
         {
           "source": "BBC NI Politics",
@@ -519,9 +519,117 @@
       "status": "ok",
       "items": [
         {
+          "id": "roadworks:68b45341fbb4a93f9d6b9b38",
+          "title": "U1386, LIMEFIELD RISE, CRAIGAVON - Lane closure, U1386, LIMEFIELD RISE, CRAIGAVON",
+          "summary": "Roadworks will operate from Tue 19th Jan 2027 to Tue 26th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 5 limefield rise as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9648db68b31604250694d01c",
+          "title": "U1386, LIMEFIELD RISE, CRAIGAVON - Lane closure, U1386, LIMEFIELD RISE, CRAIGAVON",
+          "summary": "Roadworks will operate from Tue 19th Jan 2027 to Tue 26th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 2 and 5 limefield rise as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3305bec9665354c0b77e7d10",
+          "title": "U1356, OAKLEIGH PARK, PORTADOWN - Lane closure, U1356, OAKLEIGH PARK, PORTADOWN",
+          "summary": "Roadworks will operate from Thu 21st Jan 2027 to Thu 28th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 11 oakleigh park as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:418dc2ef0892464d55aaa6a6",
+          "title": "U1356, SHANDON SQUARE, PORTADOWN - Lane closure, U1356, SHANDON SQUARE, PORTADOWN",
+          "summary": "Roadworks will operate from Wed 20th Jan 2027 to Wed 27th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 15 shandon park as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ae4a5031a69372bd9c666327",
+          "title": "C0255, CARROWDORE ROAD, GREYABBEY - Lane closure, C0255, CARROWDORE ROAD, GREYABBEY",
+          "summary": "CARROWDORE ROAD, GREYABBEY Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Mon 4th Jan 2027. Reason: renewal of BT poles",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e35595381848c5cfb8267f63",
+          "title": "U0303, QUINTIN BAY ROAD, PORTAFERRY - Road closure, U0303, QUINTIN BAY ROAD, PORTAFERRY",
+          "summary": "QUINTIN BAY ROAD, PORTAFERRY Roadworks will operate from 08:00 on Mon 4th Jan 2027 to 18:00 on Mon 4th Jan 2027. Reason: replacement of BT poles Diversion in place. Alternative Route Via: Diversion 1: U0301 BALLYFOUNDER ROAD, C0260 BALLYBLACK ROAD, U0307 CRAIGARODDAN ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:60e5394e51845612e1954879",
+          "title": "B0015, WHITEPARK ROAD, BALLYCASTLE - Lane closure, B0015, WHITEPARK ROAD, BALLYCASTLE",
+          "summary": "B0015, WHITEPARK ROAD, BALLYCASTLE Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Blowing Fibre Cable on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:01ead46fab9d85e5098da853",
+          "title": "B0062, CRAIGS ROAD, RASHARKIN - Lane closure, B0062, CRAIGS ROAD, RASHARKIN",
+          "summary": "Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: Fibrus Fibre Connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:5ae746ae591168d424315397",
+          "title": "U0606, HENDERSON AVENUE, BELFAST - Road closure, U0606, HENDERSON AVENUE, BELFAST",
+          "summary": "Roadworks will operate from Mon 4th Jan 2027 to Wed 31st Mar 2027. Continuously from first day / last day on following times:- 04.01 7am start - closure in phases junction to junction to maintain local access Reason: NI Water - Combined Sewer Upgrade Diversion in place. Alternative Route Via: Diversion 1: U0606 OLD CAVEHILL ROAD, A0055 NORTH CIRCULAR ROAD, B0501 CAVEHILL ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:48449715831e0f76c69cf401",
+          "title": "B0015, MAIN STREET, BALLINTOY - Lane closure, B0015, WHITEPARK ROAD, BALLINTOY",
+          "summary": "B0015 WHITE PARK ROAD, BALLINTOY Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Blowing Fibre Cable on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:48c3f0d4d41151af18d0e4bd",
+          "title": "U0638, ADELAIDE STREET, BELFAST - Road closure, U0638, ADELAIDE STREET, BELFAST",
+          "summary": "Roadworks will operate as follows:- 7am - 12pm (5hrs) Reason: Bronto MEWP blocking complete one way lane to allow roof works to be carried out on Adelaide House (Department of Economy) Diversion in place. Alternative Route Via: Diversion 1: U0638 FRANKLIN STREET, U0638 LINENHALL STREET, U0841 CLARENCE STREET",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:0b3b9626f867ee3d70cb6505",
+          "title": "B0147, KIRK ROAD, BALLYMONEY - Lane closure, B0147, KIRK ROAD, BALLYMONEY",
+          "summary": "Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Thu 7th Jan 2027. Reason: NIE Networks - Pole Replacement & Restringing",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
           "id": "roadworks:81f73199ee0ab08c2db04e32",
           "title": "U1170, DRUMCREE ROAD, PORTADOWN - Road closure, U1170, DRUMCREE ROAD, PORTADOWN",
           "summary": "Roadworks will operate from 09:30 on Mon 18th Jan 2027 to 16:30 on Mon 18th Jan 2027. Reason: NIE Overhead Line Work Diversion in place. Alternative Route Via: Diversion 1: C0161 DRUMCREE ROAD, B0028 GARVAGHY ROAD, A0004 DUNGANNON ROAD, C0162 DRUMCREE ROAD, U1170 DRUMCREE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:796fa0fe9d7c79b003726073",
+          "title": "B0112, DERRYMORE ROAD, BESSBROOK - Lane closure, B0112, DERRYMORE ROAD, BESSBROOK",
+          "summary": "Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: Footway Repairs",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ee1507683b6b74cdc62dd267",
+          "title": "U3108, DUNLUSKIN GARDENS, CARRICKFERGUS - Lane closure, U3108, PRINCE ANDREW WAY, CARRICKFERGUS",
+          "summary": "Closure Roadworks will operate from 09:30 on Thu 17th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: Carriageway Patching",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:39ab9a4891243aa8d2990bad",
+          "title": "U4085, MAIN STREET, LARNE - Lane closure, U4085, UPPER MAIN STREET, LARNE",
+          "summary": "Location of works Roadworks will operate as follows:- Sunday 08:00 - 13:00 Reason: Replace or Relevel SV AV FH Box",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ba43ea820f4ea06a640fa4c6",
+          "title": "B0058, WOODBURN ROAD, CARRICKFERGUS - Lane closure, B0058, WOODBURN ROAD, CARRICKFERGUS",
+          "summary": "Location of works Roadworks will operate from 09:30 on Wed 20th Jan 2027 to 16:30 on Wed 20th Jan 2027. Reason: NIW - Replace Lead Pipe",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d5b9a49d1123baaefe06e462",
+          "title": "B0069, MONEYRANNEL ROAD, LIMAVADY - Lane closure, B0069, MONEYRANNEL ROAD, LIMAVADY",
+          "summary": "Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Tue 15th Dec 2026. Reason: Carriageway Resurfacing on Moneyrannel Road",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:def31346c3289f5a7d493274",
+          "title": "A0044, DRONES ROAD, BALLYMONEY - Lane closure, A0044, DRONES ROAD, BALLYMONEY",
+          "summary": "Culbane 2 Roadworks will operate from 09:30 on Mon 7th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: Repairs to masonry bridge",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -9182,13 +9290,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-10T11:43:12.942214+00:00",
+      "checked_at": "2026-12-10T13:44:01.455391+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-10T11:43:12.942214+00:00",
+      "checked_at": "2026-12-10T13:44:01.455391+00:00",
       "items": []
     }
   }
