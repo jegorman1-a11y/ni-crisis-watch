@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:12:50.480429+00:00",
+  "generated_at": "2026-12-10T23:18:07.596975+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-10",
           "max_c": 12.3,
-          "min_c": 6.5,
+          "min_c": 6.4,
           "rain_pct": 96,
           "wind_kmh": 30.2,
           "weather_code": 53
@@ -15,24 +15,24 @@
         {
           "date": "2026-12-11",
           "max_c": 7.5,
-          "min_c": 4.3,
+          "min_c": 4.8,
           "rain_pct": 0,
-          "wind_kmh": 16.9,
+          "wind_kmh": 12.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "max_c": 11.0,
-          "min_c": 6.8,
-          "rain_pct": 86,
-          "wind_kmh": 22.7,
+          "max_c": 11.3,
+          "min_c": 6.6,
+          "rain_pct": 92,
+          "wind_kmh": 24.5,
           "weather_code": 63
         },
         {
           "date": "2026-12-13",
           "max_c": 9.8,
           "min_c": 6.8,
-          "rain_pct": 43,
+          "rain_pct": 29,
           "wind_kmh": 22.3,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-14",
           "max_c": 13.4,
           "min_c": 9.8,
-          "rain_pct": 58,
+          "rain_pct": 55,
           "wind_kmh": 23.4,
           "weather_code": 53
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-15",
           "max_c": 9.9,
           "min_c": 7.8,
-          "rain_pct": 47,
+          "rain_pct": 37,
           "wind_kmh": 20.9,
           "weather_code": 3
         },
@@ -56,7 +56,7 @@
           "date": "2026-12-16",
           "max_c": 8.3,
           "min_c": 2.9,
-          "rain_pct": 49,
+          "rain_pct": 37,
           "wind_kmh": 19.4,
           "weather_code": 3
         },
@@ -64,7 +64,7 @@
           "date": "2026-12-17",
           "max_c": 9.8,
           "min_c": 3.7,
-          "rain_pct": 43,
+          "rain_pct": 56,
           "wind_kmh": 34.5,
           "weather_code": 80
         },
@@ -72,7 +72,7 @@
           "date": "2026-12-18",
           "max_c": 7.1,
           "min_c": 2.5,
-          "rain_pct": 51,
+          "rain_pct": 60,
           "wind_kmh": 45.2,
           "weather_code": 85
         },
@@ -80,7 +80,7 @@
           "date": "2026-12-19",
           "max_c": 6.3,
           "min_c": 3.2,
-          "rain_pct": 43,
+          "rain_pct": 39,
           "wind_kmh": 46.0,
           "weather_code": 85
         },
@@ -88,7 +88,7 @@
           "date": "2026-12-20",
           "max_c": 4.9,
           "min_c": 1.4,
-          "rain_pct": 24,
+          "rain_pct": 18,
           "wind_kmh": 23.4,
           "weather_code": 3
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-21",
           "max_c": 2.9,
           "min_c": 0.2,
-          "rain_pct": 23,
+          "rain_pct": 22,
           "wind_kmh": 15.5,
           "weather_code": 3
         },
@@ -112,7 +112,7 @@
           "date": "2026-12-23",
           "max_c": 2.2,
           "min_c": -1.2,
-          "rain_pct": 22,
+          "rain_pct": 24,
           "wind_kmh": 15.2,
           "weather_code": 45
         },
@@ -120,7 +120,7 @@
           "date": "2026-12-24",
           "max_c": 3.5,
           "min_c": 0.8,
-          "rain_pct": 36,
+          "rain_pct": 23,
           "wind_kmh": 26.4,
           "weather_code": 45
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-10T21:12:50.480429+00:00",
+      "checked_at": "2026-12-10T23:18:07.596975+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,34 +144,34 @@
         {
           "date": "2026-12-10",
           "max_c": 12.3,
-          "min_c": 10.1,
+          "min_c": 10.5,
           "rain_pct": 90,
           "wind_kmh": 19.4,
-          "weather_code": 55
+          "weather_code": 53
         },
         {
           "date": "2026-12-11",
-          "max_c": 10.1,
+          "max_c": 10.5,
           "min_c": 3.0,
-          "rain_pct": 30,
-          "wind_kmh": 14.0,
+          "rain_pct": 73,
+          "wind_kmh": 13.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 10.9,
+          "max_c": 10.7,
           "min_c": 1.1,
-          "rain_pct": 60,
-          "wind_kmh": 14.8,
-          "weather_code": 53
+          "rain_pct": 67,
+          "wind_kmh": 12.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-13",
           "max_c": 10.9,
           "min_c": 6.8,
-          "rain_pct": 69,
+          "rain_pct": 75,
           "wind_kmh": 16.6,
-          "weather_code": 53
+          "weather_code": 61
         },
         {
           "date": "2026-12-14",
@@ -185,7 +185,7 @@
           "date": "2026-12-15",
           "max_c": 13.2,
           "min_c": 12.6,
-          "rain_pct": 14,
+          "rain_pct": 18,
           "wind_kmh": 22.3,
           "weather_code": 53
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-16",
           "max_c": 12.9,
           "min_c": 6.4,
-          "rain_pct": 51,
+          "rain_pct": 50,
           "wind_kmh": 27.4,
           "weather_code": 55
         },
@@ -201,7 +201,7 @@
           "date": "2026-12-17",
           "max_c": 10.6,
           "min_c": 5.5,
-          "rain_pct": 39,
+          "rain_pct": 46,
           "wind_kmh": 26.0,
           "weather_code": 80
         },
@@ -209,7 +209,7 @@
           "date": "2026-12-18",
           "max_c": 11.2,
           "min_c": 5.2,
-          "rain_pct": 39,
+          "rain_pct": 45,
           "wind_kmh": 28.5,
           "weather_code": 80
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-19",
           "max_c": 6.9,
           "min_c": 4.1,
-          "rain_pct": 27,
+          "rain_pct": 32,
           "wind_kmh": 28.7,
           "weather_code": 51
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-21",
           "max_c": 5.2,
           "min_c": 0.8,
-          "rain_pct": 25,
+          "rain_pct": 21,
           "wind_kmh": 13.2,
           "weather_code": 51
         },
@@ -249,7 +249,7 @@
           "date": "2026-12-23",
           "max_c": 3.8,
           "min_c": -0.6,
-          "rain_pct": 27,
+          "rain_pct": 30,
           "wind_kmh": 13.8,
           "weather_code": 53
         },
@@ -257,7 +257,7 @@
           "date": "2026-12-24",
           "max_c": 10.2,
           "min_c": 2.0,
-          "rain_pct": 27,
+          "rain_pct": 24,
           "wind_kmh": 31.1,
           "weather_code": 53
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-10T21:12:50.480429+00:00",
+      "checked_at": "2026-12-10T23:18:07.596975+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -312,6 +312,12 @@
       ],
       "Northern Ireland": [
         {
+          "title": "Man, 21, dies following single vehicle crash in Irvinestown",
+          "url": "https://www.bbc.co.uk/news/articles/cxdd1l52jnvno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-10T22:17:24+00:00"
+        },
+        {
           "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
           "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
@@ -330,48 +336,42 @@
           "published_at": "2026-12-10T18:04:35+00:00"
         },
         {
-          "title": "'We'll work for best outcome' say Stormont leaders as budget talks resume",
+          "title": "'We'll work for best outcome' say Stormont leaders in budget talks",
           "url": "https://www.bbc.co.uk/news/articles/crgj3xgv20g6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-10T17:52:21+00:00"
-        },
-        {
-          "title": "Man in his 70s dies after being hit by car in Portadown",
-          "url": "https://www.bbc.co.uk/news/articles/cjx2rwe620xdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-10T17:36:48+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "President says her opinions on Triple Lock never changed - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hbUloT1FlYWV0RU9iNkJTUEJDUmhCLWdtRWx5RHduZlZfVVAyTEJ6R1NuM3Nrdnh6dzVUcV9id1hWYnRPdzBUQ2YxMkw1dTZZRnRxQ0dBa05IU001V1N3dGtfcDRWdGNkcklrOFdXZzRneG5zRm8yWE9B?oc=5",
+          "title": "Paul Howard wins An Post Irish Book of the Year 2026",
+          "url": "https://www.rte.ie/culture/2026/1210/1602524-paul-howard-wins-an-post-irish-book-of-the-year-2026/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-10T23:15:00+00:00"
+        },
+        {
+          "title": "Bob Geldof, Samantha Power receive awards in Dublin - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VZWYzMm5nckpXSmRGSElEbTJHSlBKUlFDaldxT2l2dzZpNGNmdTBnU0hFMlhWSkt1TkYyeDVJbnBPZkJrSGZSMF9VZ0JxSEFQRjc1NGVtZVpQM2NBLW4tTFhoNTRCMGF5dU1UVDdWSUdqY2JuMFdRMjRn?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-10T21:01:39+00:00"
+          "published_at": "2026-12-10T22:41:15+00:00"
         },
         {
           "title": "'Judge us by our actions', says new PM Eisenkot - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Bd08tS0tBTTloQXdwZHVlbFpTTnFXUUJzZWYyakJIZlpuM2VqWDdaSTJ2dTFxTGpVUmJ2QjByVDZKRnRxbEpSNldNT0ZHMWNfbGxIZHBsazl0dm0zOF9zd2hvR0NUMlZrN3FGSHR5MFotWHd2cHlvejFn?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-10T20:53:35+00:00"
+          "published_at": "2026-12-10T22:23:44+00:00"
         },
         {
-          "title": "Eisenkot dislodges Netanyahu to become Israeli PM - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzTW9DMTdlcm5SMWpMd3N1MmpKcWUwTlB4bGcyNWEwU2lSdEVDSkJBZV82YTd4RHlqajBUQWMxNG5XUGF6dFc1REdQUlFlaWVpWG1RSkF6Q0hraDdRV3ZBb0dndUZBN21ic1BTUjY2dUlaRE5Vc292RkVadw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-10T20:40:55+00:00"
+          "title": "The challenges awaiting Israel's new PM",
+          "url": "https://www.rte.ie/news/middle-east/2026/1210/1602534-explainer-eisenkot-new-government/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-10T22:19:30+00:00"
         },
         {
-          "title": "The Irish Times view on the Northern Ireland budget: a way forward is needed - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYzVIMEU5NXRlbEFhdUZGbUM3TXRvMHEyZnd0ajlQNDZ2YUtBVUs1N0pwOFNCUVFtbUZpYkJJeHJlTkpzeFZKS3dMcDZTUGJLeFZGZmFoc2xKdUZXX1VUOFkweTk4aW1PaElzcDhuUkttMFZDa0lEamllX3dHLWk5V0dSOHFGbm1reEFmci1vUFBDOHlJX1NHZVRGYXQzbzdsT2RYMHlldW51enlXOWNqZ3VLbUIxM0pBRUVLWEp6RGotZ2s3Z1phOEcza0pjdw?oc=5",
+          "title": "HSE asks Oireachtas members to return leaked patient data - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zN3Y3eEkxazhoUHlNclJwWm9udUR1N2VmcC1vRFhVSXFldm9VeFhoWFdva0JsVUNHSHVoZjJYY3FhRV9GaFBza2ZzMU14MnhfbnZacGo1RUVrYy1sRGFRTVpRQVNTZzR4ek5odVZ3S3JnM0lv?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-10T20:38:50+00:00"
-        },
-        {
-          "title": "Ireland faces potential fines of €65m per year over turf cutting, Dáil committee told - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYm5yTHItQ2xzUlJHWE8tMnhKLWtBOHVzN1pOMEx0NUVjbTQycUdLS0RkTnpQRVpmdWNDNVRUajdrV2JaalZ4SUZUSmpESXZKWmpjeERvYy1aMXZ4VGJiQXY3TkM0SXZOOGV5Nms1TUZ4anNERWFQWHg0UUhGN19MTTdrNFJzcmpyNGpiaDdmUl9GSXpPVndQYTVWaGh2MkY1dDJJVVFvUzAtS2tpUVlCYWJnR0hPX0hRbXg2YVJ5OUhGRFZ1ZHpYM0Z3U2szTjBEU0tIWXNRU21BZw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-10T20:32:24+00:00"
+          "published_at": "2026-12-10T22:06:02+00:00"
         }
       ]
     },
@@ -423,7 +423,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 37
+          "count": 38
         },
         {
           "source": "BBC NI Politics",
@@ -9080,13 +9080,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-10T21:12:50.480429+00:00",
+      "checked_at": "2026-12-10T23:18:07.596975+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-10T21:12:50.480429+00:00",
+      "checked_at": "2026-12-10T23:18:07.596975+00:00",
       "items": []
     }
   }
