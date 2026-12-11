@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T07:45:29.798668Z",
+  "generated_at": "2026-12-11T09:48:24.406509Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-11T07:45:29.798668Z",
+      "checked_at": "2026-12-11T09:48:24.406509Z",
       "status": "ok",
-      "last_success": "2026-12-11T07:45:29.798668Z",
+      "last_success": "2026-12-11T09:48:24.406509Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-11T07:45:29.798668Z",
+      "checked_at": "2026-12-11T09:48:24.406509Z",
       "status": "ok",
-      "last_success": "2026-12-11T07:45:29.798668Z",
+      "last_success": "2026-12-11T09:48:24.406509Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-11T07:45:29.798668Z",
+      "checked_at": "2026-12-11T09:48:24.406509Z",
       "status": "ok",
-      "last_success": "2026-12-11T07:45:29.798668Z",
+      "last_success": "2026-12-11T09:48:24.406509Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,22 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-11T07:45:29.798668Z",
+      "checked_at": "2026-12-11T09:48:24.406509Z",
       "status": "ok",
-      "last_success": "2026-12-11T07:45:29.798668Z",
+      "last_success": "2026-12-11T09:48:24.406509Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Research: Survey into the radiological impact of the routine transport of radiopharmaceuticals in the UK",
+      "summary": "This report builds on 3 decades of UKHSA research into the radiological impact of transporting radioactive materials, focusing on the medical sector.",
+      "published": "2026-12-11T08:53:11Z",
+      "url": "https://www.gov.uk/government/publications/survey-into-the-radiological-impact-of-the-routine-transport-of-radiopharmaceuticals-in-the-uk",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Research: Environmental monitoring following the Grenfell Tower fire",
       "summary": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
@@ -212,15 +221,6 @@
       "summary": "Reported cases of legionellosis in residents of England and Wales with onset of symptoms in 2025.",
       "published": "2026-12-10T09:30:08Z",
       "url": "https://www.gov.uk/government/statistics/legionellosis-in-residents-of-england-and-wales-2025",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Candidozyma auris in England: biannual epidemiological commentaries",
-      "summary": "Six-monthly epidemiological reports of Candidozyma auris in England.",
-      "published": "2026-12-10T09:30:07Z",
-      "url": "https://www.gov.uk/government/publications/candidozyma-auris-in-england-biannual-epidemiological-commentaries",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"

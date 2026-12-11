@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-11T07:45:31.811608+00:00",
+  "generated_at": "2026-12-11T09:48:26.067029+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-11",
-          "max_c": 7.5,
-          "min_c": 5.3,
+          "max_c": 7.6,
+          "min_c": 4.7,
           "rain_pct": 6,
           "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "max_c": 12.0,
-          "min_c": 6.2,
+          "max_c": 12.3,
+          "min_c": 6.5,
           "rain_pct": 80,
-          "wind_kmh": 22.0,
+          "wind_kmh": 23.0,
           "weather_code": 61
         },
         {
           "date": "2026-12-13",
-          "max_c": 9.8,
-          "min_c": 6.4,
+          "max_c": 9.3,
+          "min_c": 6.0,
           "rain_pct": 22,
-          "wind_kmh": 22.3,
+          "wind_kmh": 21.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-14",
-          "max_c": 13.4,
-          "min_c": 9.8,
+          "max_c": 13.9,
+          "min_c": 8.7,
           "rain_pct": 55,
-          "wind_kmh": 23.4,
-          "weather_code": 53
+          "wind_kmh": 22.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-15",
-          "max_c": 9.9,
-          "min_c": 7.8,
+          "max_c": 9.8,
+          "min_c": 7.1,
           "rain_pct": 37,
-          "wind_kmh": 20.9,
-          "weather_code": 3
+          "wind_kmh": 16.2,
+          "weather_code": 55
         },
         {
           "date": "2026-12-16",
-          "max_c": 8.3,
-          "min_c": 2.9,
+          "max_c": 12.1,
+          "min_c": 5.6,
           "rain_pct": 36,
-          "wind_kmh": 19.4,
-          "weather_code": 3
+          "wind_kmh": 47.5,
+          "weather_code": 61
         },
         {
           "date": "2026-12-17",
-          "max_c": 8.5,
-          "min_c": 2.0,
+          "max_c": 6.2,
+          "min_c": 2.6,
           "rain_pct": 56,
-          "wind_kmh": 21.7,
-          "weather_code": 61
+          "wind_kmh": 21.2,
+          "weather_code": 3
         },
         {
           "date": "2026-12-18",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T07:45:31.811608+00:00",
+      "checked_at": "2026-12-11T09:48:26.067029+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,17 +144,17 @@
         {
           "date": "2026-12-11",
           "max_c": 10.2,
-          "min_c": 3.3,
+          "min_c": 3.1,
           "rain_pct": 69,
           "wind_kmh": 13.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 10.4,
-          "min_c": 1.8,
+          "max_c": 10.5,
+          "min_c": 1.9,
           "rain_pct": 65,
-          "wind_kmh": 11.2,
+          "wind_kmh": 11.9,
           "weather_code": 55
         },
         {
@@ -162,39 +162,39 @@
           "max_c": 10.7,
           "min_c": 6.8,
           "rain_pct": 76,
-          "wind_kmh": 15.8,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-14",
-          "max_c": 12.9,
-          "min_c": 8.5,
-          "rain_pct": 12,
-          "wind_kmh": 18.4,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-15",
-          "max_c": 13.2,
-          "min_c": 12.6,
-          "rain_pct": 25,
-          "wind_kmh": 22.3,
+          "wind_kmh": 13.3,
           "weather_code": 53
         },
         {
+          "date": "2026-12-14",
+          "max_c": 12.0,
+          "min_c": 7.1,
+          "rain_pct": 12,
+          "wind_kmh": 17.6,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-15",
+          "max_c": 13.9,
+          "min_c": 11.7,
+          "rain_pct": 25,
+          "wind_kmh": 17.3,
+          "weather_code": 3
+        },
+        {
           "date": "2026-12-16",
-          "max_c": 12.9,
-          "min_c": 6.4,
+          "max_c": 12.0,
+          "min_c": 9.3,
           "rain_pct": 48,
-          "wind_kmh": 27.4,
-          "weather_code": 55
+          "wind_kmh": 19.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-17",
-          "max_c": 8.1,
-          "min_c": 3.1,
+          "max_c": 9.6,
+          "min_c": 4.8,
           "rain_pct": 46,
-          "wind_kmh": 16.9,
+          "wind_kmh": 16.6,
           "weather_code": 53
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T07:45:31.811608+00:00",
+      "checked_at": "2026-12-11T09:48:26.067029+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
-          "title": "UK economy stalls in October but overall growth robust, says ONS",
-          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-11T07:41:25+00:00"
-        },
-        {
-          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-11T06:46:28+00:00"
-        },
-        {
-          "title": "All-night trains and extra police as city prepares for Fury v Joshua superfight",
+          "title": "Fury v Joshua superfight sees all-night trains and extra police as city prepares",
           "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T06:15:38+00:00"
+          "published_at": "2026-12-11T09:26:19+00:00"
         },
         {
-          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+          "title": "Eamonn Holmes death like losing a 'member of my family', says Hunniford",
+          "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T06:02:24+00:00"
+          "published_at": "2026-12-11T09:12:51+00:00"
         },
         {
-          "title": "'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+          "title": "UK economy stalls in October but overall growth robust",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T06:00:48+00:00"
+          "published_at": "2026-12-11T09:00:30+00:00"
+        },
+        {
+          "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
+          "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-11T08:48:47+00:00"
+        },
+        {
+          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+          "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-11T08:45:53+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Eamonn Holmes death like losing a 'member of my family', says Hunniford",
+          "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-11T09:12:51+00:00"
+        },
         {
           "title": "Cruise ship to set sail for Miami after multi-million pound refit",
           "url": "https://www.bbc.co.uk/news/articles/c9dr14k00k45o?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cxdd1l52jnvno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-10T22:17:24+00:00"
-        },
-        {
-          "title": "Tributes continue to pour in for TV presenter Eamonn Holmes after he dies aged 67",
-          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-10T21:08:33+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Lengthy queue for Christmas vouchers at Dublin charity",
-          "url": "https://www.rte.ie/news/dublin/2026/1211/1602549-capuchin-christmas-vouchers/",
+          "title": "Punch the monkey of viral internet fame dies in Japan",
+          "url": "https://www.rte.ie/news/world/2026/1211/1602564-punch-monkey-japan/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T07:24:12+00:00"
+          "published_at": "2026-12-11T09:44:46+00:00"
         },
         {
-          "title": "Markle pleads not guilty in child sex abuse images case",
-          "url": "https://www.rte.ie/news/2026/1211/1602543-markle-trial/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-11T07:19:47+00:00"
-        },
-        {
-          "title": "Eisenkot vows to 'strengthen cooperation' in Trump call",
-          "url": "https://www.rte.ie/news/2026/1211/1602546-israel-eisenkot/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-11T06:42:38+00:00"
-        },
-        {
-          "title": "HSE asks Oireachtas members to return leaked patient data - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RUNBMzNKMDY0ZXN3MFhKUlZ4WWdWNXF5NDliLTdENHR4R1c4c2hWSFRlVGV2bjJtYlZhTFp0SWVLaGpMZXhZcWstc1dVc1NJSTBWcVhFajFFRXB4RE4zYkJyd3dmNFlkcTJIdWZXTlF6ZERUNnJSZGVPekxWcGM?oc=5",
+          "title": "7:10am It Says in the Papers - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0Z3YTc4dnZ3RGpCT2NtN29DdS1pQ05nZUpybGQ2MUtmNjNnbzhPdFNjOTljSDZId3A3V2JmWm1td0g3MV9qTWFDM1hqTVpjbXJ5VHI1VTU4blF0a2RIUVFtcU5pa3JnREVYZnpDU3RmaVlFS1lKMGtuS002emZIcjcxS01fcjI5UUZ1bmlzVVo?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-11T06:37:21+00:00"
+          "published_at": "2026-12-11T09:44:21+00:00"
         },
         {
-          "title": "HSE asks Oireachtas members to return leaked patient data",
-          "url": "https://www.rte.ie/news/ireland/2026/1211/1602545-hse-patient-information/",
+          "title": "Afghan polio vaccine drive at risk as new ban hits women",
+          "url": "https://www.rte.ie/news/world/2026/1211/1602562-afghan-women-polio/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T06:35:37+00:00"
+          "published_at": "2026-12-11T09:30:32+00:00"
+        },
+        {
+          "title": "Iconic Meath pub rebuilt after New Year's Eve blaze",
+          "url": "https://www.rte.ie/news/ireland/2026/1211/1602557-fagans-pub-meath/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-11T08:50:18+00:00"
+        },
+        {
+          "title": "RTÉ Archives | Environment | Muckross Traditional Farms - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNaHRhLW9uVGtBTWY1eEMxUEhVYUM5SVQ4Q0JITmFuT29Ba0lhdzJIeUxwLW9JYmtKZmw3VzRwTUNtUU80R1RPYnBVdWV0RXBUclg4LXJyMVAzYll5RVBEMUVwRzM4cUlLWmxmTGthS3ZmcTBkaUdDTDZnV1NYZw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-11T08:26:14+00:00"
         }
       ]
     },
@@ -398,12 +398,12 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 25
+          "count": 24
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 39
+          "count": 38
         }
       ],
       "Northern Ireland": [
@@ -415,7 +415,7 @@
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 5
+          "count": 6
         }
       ],
       "Republic of Ireland": [
@@ -8977,13 +8977,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-11T07:45:31.811608+00:00",
+      "checked_at": "2026-12-11T09:48:26.067029+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-11T07:45:31.811608+00:00",
+      "checked_at": "2026-12-11T09:48:26.067029+00:00",
       "items": []
     }
   }
