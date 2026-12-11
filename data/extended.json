@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-11T03:36:45.709263+00:00",
+  "generated_at": "2026-12-11T05:36:16.261296+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-11",
-          "max_c": 7.6,
-          "min_c": 4.3,
+          "max_c": 7.5,
+          "min_c": 5.3,
           "rain_pct": 6,
-          "wind_kmh": 13.7,
+          "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
           "max_c": 12.0,
-          "min_c": 6.3,
+          "min_c": 6.2,
           "rain_pct": 80,
-          "wind_kmh": 23.8,
+          "wind_kmh": 22.0,
           "weather_code": 61
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T03:36:45.709263+00:00",
+      "checked_at": "2026-12-11T05:36:16.261296+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,26 +143,26 @@
       "days": [
         {
           "date": "2026-12-11",
-          "max_c": 10.5,
-          "min_c": 3.0,
+          "max_c": 10.2,
+          "min_c": 3.3,
           "rain_pct": 69,
-          "wind_kmh": 13.7,
+          "wind_kmh": 13.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 10.3,
-          "min_c": 1.4,
+          "max_c": 10.4,
+          "min_c": 1.8,
           "rain_pct": 65,
-          "wind_kmh": 10.8,
-          "weather_code": 53
+          "wind_kmh": 11.2,
+          "weather_code": 55
         },
         {
           "date": "2026-12-13",
           "max_c": 10.7,
           "min_c": 6.8,
           "rain_pct": 76,
-          "wind_kmh": 16.6,
+          "wind_kmh": 15.8,
           "weather_code": 61
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T03:36:45.709263+00:00",
+      "checked_at": "2026-12-11T05:36:16.261296+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
+          "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-11T04:52:26+00:00"
+        },
         {
           "title": "Chris Mason: Five big moments for PM before Christmas break",
           "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-11T01:06:13+00:00"
-        },
-        {
-          "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-          "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-11T01:04:29+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,12 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Anthropic raises catastrophic AI risk assessment",
+          "url": "https://www.rte.ie/news/2026/1211/1602542-anthropic-ai/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-11T04:31:15+00:00"
+        },
+        {
           "title": "Saudi crown prince pulls out of G20 summit - report",
           "url": "https://www.rte.ie/news/2026/1211/1602539-saudi-g20/",
           "source": "RTÉ News",
@@ -366,12 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDZZRE5HQk1MTWtrRGNLdVBQdkk3RFI5SGdTaHRkUUNRYzZ4VEQyaFNoM0ZoOW1JTEI1ZThkMDh5UUdPOEdnUWVJMDQtVUpTeHFVUVRZSVg4MXNpQjJhcU9TY0hYRTIwMkx5S3k4ZlFRTGsxS3NPV3RGR211a1NYb0kxekIxeElDMUpTZFN4X0puM2tCLVh6djNmMDZVM1NfbVYxUS1jc2gxSm1MM0VjMTA0N2MtQUZBUm8zNjRsbWFiUWM?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-10T23:19:42+00:00"
-        },
-        {
-          "title": "Paul Howard wins An Post Irish Book of the Year 2026",
-          "url": "https://www.rte.ie/culture/2026/1210/1602524-paul-howard-wins-an-post-irish-book-of-the-year-2026/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-10T23:15:00+00:00"
         }
       ]
     },
@@ -382,12 +382,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-10T13:26:22+00:00"
-        },
-        {
-          "title": "Minister rejects calls to ban new homes on flood-risk land",
-          "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-09T14:19:12+00:00"
         }
       ],
       "Northern Ireland": [],
@@ -9032,13 +9026,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-11T03:36:45.709263+00:00",
+      "checked_at": "2026-12-11T05:36:16.261296+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-11T03:36:45.709263+00:00",
+      "checked_at": "2026-12-11T05:36:16.261296+00:00",
       "items": []
     }
   }
