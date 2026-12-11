@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T09:48:24.406509Z",
+  "generated_at": "2026-12-11T11:32:28.317400Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-11T09:48:24.406509Z",
+      "checked_at": "2026-12-11T11:32:28.317400Z",
       "status": "ok",
-      "last_success": "2026-12-11T09:48:24.406509Z",
+      "last_success": "2026-12-11T11:32:28.317400Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-11T09:48:24.406509Z",
+      "checked_at": "2026-12-11T11:32:28.317400Z",
       "status": "ok",
-      "last_success": "2026-12-11T09:48:24.406509Z",
+      "last_success": "2026-12-11T11:32:28.317400Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-11T09:48:24.406509Z",
+      "checked_at": "2026-12-11T11:32:28.317400Z",
       "status": "ok",
-      "last_success": "2026-12-11T09:48:24.406509Z",
+      "last_success": "2026-12-11T11:32:28.317400Z",
       "item_count": 30
     },
     {
@@ -38,9 +38,9 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-11T09:48:24.406509Z",
+      "checked_at": "2026-12-11T11:32:28.317400Z",
       "status": "ok",
-      "last_success": "2026-12-11T09:48:24.406509Z",
+      "last_success": "2026-12-11T11:32:28.317400Z",
       "item_count": 30
     }
   ],
@@ -226,6 +226,24 @@
       "category": "news"
     },
     {
+      "title": "Young Persons Behaviour & Attitudes Survey 2025: Substance Use (Smoking, Alcohol & Drugs)",
+      "summary": "The Department of Health today published the Young Persons Behaviour & Attitudes Survey 2025: Substance Use (Smoking, Alcohol & Drugs) bulletin.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/young-persons-behaviour-attitudes-survey-2025-substance-use-smoking-alcohol-drugs",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
+      "category": "news"
+    },
+    {
+      "title": "Butler announces new Women's Health Champion role in plan to improve services",
+      "summary": "Health Minister Robbie Butler today announced plans to appoint Northern Ireland's first Women's Health Champion.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/butler-announces-new-womens-health-champion-role-plan-improve-services",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
+      "category": "news"
+    },
+    {
       "title": "Butler: Muckamore Inquiry recommendations will be implemented",
       "summary": "The 106 recommendations from the Muckamore Abbey Hospital Inquiry (MAHI) report will be implemented as quickly as possible, Health Minister Robbie Butler has pledged.",
       "published": null,
@@ -338,24 +356,6 @@
       "summary": "Health Minister Robbie Butler has launched a new framework aimed at ensuring the knowledge and expertise of the psychological professions are embedded more effectively across policy and service delivery.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/health-minister-launches-ni-framework-psychological-professions",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Health Minister statement on Royal College of Nursing (RCN) NI vote for industrial action",
-      "summary": "Health Minister Robbie Butler said: “I recognise the deep frustration felt by staff across Health and Social Care (HSC) and understand why nurses have voted for industrial action.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/health-minister-statement-royal-college-nursing-rcn-ni-vote-industrial-action",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Health Minister statement on BMA industrial action",
-      "summary": "Health Minister Robbie Butler said: “I remain committed and will do everything in my power to implement this year’s pay award as recommended by the independent Doctors’ and Dentists’ Pay Review Body (DDRB).",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/health-minister-statement-bma-industrial-action",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"

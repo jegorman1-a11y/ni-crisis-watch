@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-11T09:48:26.067029+00:00",
+  "generated_at": "2026-12-11T11:32:31.493431+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-11",
-          "max_c": 7.6,
-          "min_c": 4.7,
+          "max_c": 7.5,
+          "min_c": 4.4,
           "rain_pct": 6,
           "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "max_c": 12.3,
-          "min_c": 6.5,
-          "rain_pct": 80,
-          "wind_kmh": 23.0,
+          "max_c": 12.2,
+          "min_c": 6.2,
+          "rain_pct": 98,
+          "wind_kmh": 24.1,
           "weather_code": 61
         },
         {
           "date": "2026-12-13",
           "max_c": 9.3,
-          "min_c": 6.0,
-          "rain_pct": 22,
+          "min_c": 5.8,
+          "rain_pct": 33,
           "wind_kmh": 21.6,
           "weather_code": 51
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-14",
           "max_c": 13.9,
           "min_c": 8.7,
-          "rain_pct": 55,
+          "rain_pct": 58,
           "wind_kmh": 22.0,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-15",
           "max_c": 9.8,
           "min_c": 7.1,
-          "rain_pct": 37,
+          "rain_pct": 45,
           "wind_kmh": 16.2,
           "weather_code": 55
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-16",
           "max_c": 12.1,
           "min_c": 5.6,
-          "rain_pct": 36,
+          "rain_pct": 53,
           "wind_kmh": 47.5,
           "weather_code": 61
         },
@@ -56,7 +56,7 @@
           "date": "2026-12-17",
           "max_c": 6.2,
           "min_c": 2.6,
-          "rain_pct": 56,
+          "rain_pct": 45,
           "wind_kmh": 21.2,
           "weather_code": 3
         },
@@ -64,7 +64,7 @@
           "date": "2026-12-18",
           "max_c": 9.7,
           "min_c": 2.9,
-          "rain_pct": 60,
+          "rain_pct": 53,
           "wind_kmh": 39.6,
           "weather_code": 53
         },
@@ -72,7 +72,7 @@
           "date": "2026-12-19",
           "max_c": 6.2,
           "min_c": 2.8,
-          "rain_pct": 39,
+          "rain_pct": 49,
           "wind_kmh": 41.3,
           "weather_code": 51
         },
@@ -80,7 +80,7 @@
           "date": "2026-12-20",
           "max_c": 5.3,
           "min_c": 2.8,
-          "rain_pct": 18,
+          "rain_pct": 39,
           "wind_kmh": 30.5,
           "weather_code": 51
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-22",
           "max_c": 6.0,
           "min_c": 0.7,
-          "rain_pct": 24,
+          "rain_pct": 27,
           "wind_kmh": 20.5,
           "weather_code": 51
         },
@@ -104,7 +104,7 @@
           "date": "2026-12-23",
           "max_c": 5.5,
           "min_c": 0.1,
-          "rain_pct": 24,
+          "rain_pct": 21,
           "wind_kmh": 19.2,
           "weather_code": 51
         },
@@ -112,7 +112,7 @@
           "date": "2026-12-24",
           "max_c": 7.9,
           "min_c": 3.2,
-          "rain_pct": 23,
+          "rain_pct": 31,
           "wind_kmh": 35.4,
           "weather_code": 61
         },
@@ -120,7 +120,7 @@
           "date": "2026-12-25",
           "max_c": 11.7,
           "min_c": 5.5,
-          "rain_pct": null,
+          "rain_pct": 36,
           "wind_kmh": 39.0,
           "weather_code": 51
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T09:48:26.067029+00:00",
+      "checked_at": "2026-12-11T11:32:31.493431+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -145,25 +145,25 @@
           "date": "2026-12-11",
           "max_c": 10.2,
           "min_c": 3.1,
-          "rain_pct": 69,
+          "rain_pct": 88,
           "wind_kmh": 13.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
           "max_c": 10.5,
-          "min_c": 1.9,
-          "rain_pct": 65,
-          "wind_kmh": 11.9,
-          "weather_code": 55
+          "min_c": 1.7,
+          "rain_pct": 77,
+          "wind_kmh": 13.7,
+          "weather_code": 61
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.7,
+          "max_c": 10.8,
           "min_c": 6.8,
-          "rain_pct": 76,
-          "wind_kmh": 13.3,
-          "weather_code": 53
+          "rain_pct": 84,
+          "wind_kmh": 14.4,
+          "weather_code": 55
         },
         {
           "date": "2026-12-14",
@@ -177,7 +177,7 @@
           "date": "2026-12-15",
           "max_c": 13.9,
           "min_c": 11.7,
-          "rain_pct": 25,
+          "rain_pct": 18,
           "wind_kmh": 17.3,
           "weather_code": 3
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-16",
           "max_c": 12.0,
           "min_c": 9.3,
-          "rain_pct": 48,
+          "rain_pct": 39,
           "wind_kmh": 19.4,
           "weather_code": 51
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-17",
           "max_c": 9.6,
           "min_c": 4.8,
-          "rain_pct": 46,
+          "rain_pct": 45,
           "wind_kmh": 16.6,
           "weather_code": 53
         },
@@ -201,7 +201,7 @@
           "date": "2026-12-18",
           "max_c": 11.4,
           "min_c": 2.2,
-          "rain_pct": 45,
+          "rain_pct": 46,
           "wind_kmh": 26.0,
           "weather_code": 53
         },
@@ -209,7 +209,7 @@
           "date": "2026-12-19",
           "max_c": 10.4,
           "min_c": 4.4,
-          "rain_pct": 32,
+          "rain_pct": 39,
           "wind_kmh": 21.1,
           "weather_code": 51
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-20",
           "max_c": 7.4,
           "min_c": 2.8,
-          "rain_pct": 19,
+          "rain_pct": 24,
           "wind_kmh": 19.0,
           "weather_code": 51
         },
@@ -225,7 +225,7 @@
           "date": "2026-12-21",
           "max_c": 6.5,
           "min_c": 1.8,
-          "rain_pct": 21,
+          "rain_pct": 24,
           "wind_kmh": 13.4,
           "weather_code": 1
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-22",
           "max_c": 9.3,
           "min_c": 0.1,
-          "rain_pct": 24,
+          "rain_pct": 22,
           "wind_kmh": 12.2,
           "weather_code": 51
         },
@@ -241,7 +241,7 @@
           "date": "2026-12-23",
           "max_c": 10.9,
           "min_c": 4.9,
-          "rain_pct": 30,
+          "rain_pct": 16,
           "wind_kmh": 17.3,
           "weather_code": 53
         },
@@ -249,7 +249,7 @@
           "date": "2026-12-24",
           "max_c": 12.5,
           "min_c": 4.2,
-          "rain_pct": 24,
+          "rain_pct": 20,
           "wind_kmh": 27.2,
           "weather_code": 55
         },
@@ -257,7 +257,7 @@
           "date": "2026-12-25",
           "max_c": 12.4,
           "min_c": 6.1,
-          "rain_pct": null,
+          "rain_pct": 25,
           "wind_kmh": 18.6,
           "weather_code": 3
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T09:48:26.067029+00:00",
+      "checked_at": "2026-12-11T11:32:31.493431+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,42 +280,42 @@
     "stories": {
       "UK": [
         {
-          "title": "Fury v Joshua superfight sees all-night trains and extra police as city prepares",
-          "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+          "title": "Harry and Meghan surprise Invictus UK team",
+          "url": "https://www.bbc.co.uk/news/articles/cm15eywp4yx8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T09:26:19+00:00"
-        },
-        {
-          "title": "Eamonn Holmes death like losing a 'member of my family', says Hunniford",
-          "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-11T09:12:51+00:00"
+          "published_at": "2026-12-11T11:30:51+00:00"
         },
         {
           "title": "UK economy stalls in October but overall growth robust",
           "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T09:00:30+00:00"
+          "published_at": "2026-12-11T10:07:51+00:00"
         },
         {
-          "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-          "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
+          "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
+          "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T08:48:47+00:00"
+          "published_at": "2026-12-11T10:07:10+00:00"
         },
         {
-          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-          "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+          "title": "School spent £10k on mentors trained in Apprentice star's unproven technique",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T08:45:53+00:00"
+          "published_at": "2026-12-11T09:55:10+00:00"
+        },
+        {
+          "title": "Fury v Joshua superfight sees all-night trains and extra police as city prepares",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-11T09:26:19+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Eamonn Holmes death like losing a 'member of my family', says Hunniford",
+          "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
           "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-11T09:12:51+00:00"
+          "published_at": "2026-12-11T10:07:10+00:00"
         },
         {
           "title": "Cruise ship to set sail for Miami after multi-million pound refit",
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Punch the monkey of viral internet fame dies in Japan",
-          "url": "https://www.rte.ie/news/world/2026/1211/1602564-punch-monkey-japan/",
+          "title": "Bodies of two people found at property in Co Sligo",
+          "url": "https://www.rte.ie/news/ireland/2026/1211/1602559-sligo/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T09:44:46+00:00"
+          "published_at": "2026-12-11T10:53:57+00:00"
         },
         {
-          "title": "7:10am It Says in the Papers - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0Z3YTc4dnZ3RGpCT2NtN29DdS1pQ05nZUpybGQ2MUtmNjNnbzhPdFNjOTljSDZId3A3V2JmWm1td0g3MV9qTWFDM1hqTVpjbXJ5VHI1VTU4blF0a2RIUVFtcU5pa3JnREVYZnpDU3RmaVlFS1lKMGtuS002emZIcjcxS01fcjI5UUZ1bmlzVVo?oc=5",
+          "title": "HSE asks Oireachtas members to return leaked patient data - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RUNBMzNKMDY0ZXN3MFhKUlZ4WWdWNXF5NDliLTdENHR4R1c4c2hWSFRlVGV2bjJtYlZhTFp0SWVLaGpMZXhZcWstc1dVc1NJSTBWcVhFajFFRXB4RE4zYkJyd3dmNFlkcTJIdWZXTlF6ZERUNnJSZGVPekxWcGM?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-11T09:44:21+00:00"
+          "published_at": "2026-12-11T10:48:50+00:00"
         },
         {
-          "title": "Afghan polio vaccine drive at risk as new ban hits women",
-          "url": "https://www.rte.ie/news/world/2026/1211/1602562-afghan-women-polio/",
+          "title": "HIQA probe finds child drinking from toilet brush holder",
+          "url": "https://www.rte.ie/news/health/2026/1211/1602573-hiqa-inspection-midlands/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T09:30:32+00:00"
+          "published_at": "2026-12-11T10:40:44+00:00"
         },
         {
-          "title": "Iconic Meath pub rebuilt after New Year's Eve blaze",
-          "url": "https://www.rte.ie/news/ireland/2026/1211/1602557-fagans-pub-meath/",
+          "title": "PTSB to appeal High Court's refusal to sanction takeover",
+          "url": "https://www.rte.ie/news/business/2026/1211/1602576-ptsb-bawag-court/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T08:50:18+00:00"
+          "published_at": "2026-12-11T10:35:18+00:00"
         },
         {
-          "title": "RTÉ Archives | Environment | Muckross Traditional Farms - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNaHRhLW9uVGtBTWY1eEMxUEhVYUM5SVQ4Q0JITmFuT29Ba0lhdzJIeUxwLW9JYmtKZmw3VzRwTUNtUU80R1RPYnBVdWV0RXBUclg4LXJyMVAzYll5RVBEMUVwRzM4cUlLWmxmTGthS3ZmcTBkaUdDTDZnV1NYZw?oc=5",
+          "title": "Broadcaster Eamonn Holmes dies aged 67 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGpMVDgtVXdITDMwMTFWdzhxeXNCTmN4QnZ6d3J6ZHJJSVpoWFFzZW1nQ3hoY2dTTE1BU05NU0lodldpVlEtalBob1hrZTZNSjhlOG9XXzBBeVVDSWNDWVl2M2djRzRwSDVJVFRHd1ZCUWE4Q3VhOUlrVGRYTmVGR3RzczMtd21nUDljX2gtVzA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-11T08:26:14+00:00"
+          "published_at": "2026-12-11T10:32:43+00:00"
         }
       ]
     },
@@ -383,7 +383,7 @@
           "title": "The Baths at Clontarf reopens after storm damage - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkJPeU1nakRaYjJYMG5KaVNnbktHTHdXZDlVMjduUkppeXk5UXNHLThPWWoxa1F3WkhlMTd3ZmF0MDFQVjhhRHJUOUlkdFZEMzN0djdyblp3Wlpfb2xvejFoQ3F2V2ZOY1A5ZENpVWJEUHU2UzZTUFkwX2dtaVotUWVESDhCODI3d0t3OTVZbnFmOWJiUVN2YzdQS3Q3OEpK?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-11T06:03:02+00:00"
+          "published_at": "2026-12-11T09:26:05+00:00"
         },
         {
           "title": "Flooding and extreme cold impacting displaced Gazans",
@@ -505,6 +505,42 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:fea5422ce1f1255b8607aefa",
+          "title": "B0075, KILREA ROAD, KILLYGULLIB - Lane closure, B0075, DRUMAGARNER ROAD, KILLYGULLIB",
+          "summary": "B0075, KILREA ROAD, KILLYGULLIB Roadworks will operate from 09:30 on Fri 11th Dec 2026 to 16:30 on Fri 11th Dec 2026. Reason: Repairing damaged section of cable followed by splicing works to restore connection on the Fibrus Network - customers out of service - Urgent FLM work",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3dd0601b2e2940f0e0671d61",
+          "title": "A0029, MONEYMORE ROAD, DESERTMARTIN - Lane closure, A0029, MONEYMORE ROAD, DESERTMARTIN",
+          "summary": "Roadworks will operate as follows:- Works will take place between 9:30am and 4pm. The TM Company will provide remote manually controlled traffic management (stop and go) to help manage queuing – operator controlling the traffic management should be located away from the line of traffic Reason: Urgent - Full Service Water Connection (Contamination issues)",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9f423f0bd45a7c795675c794",
+          "title": "B0025, HILLTOWN ROAD, RATHFRILAND - Lane closure, B0025, HILLTOWN ROAD, RATHFRILAND",
+          "summary": "RATHFRILAND ROAD, HILLTOWN Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: OH & UG BT works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:09dbd71b09cbfac08b4692c6",
+          "title": "A0052, CRUMLIN ROAD, BELFAST - Lane closure, A0052, CRUMLIN ROAD, BELFAST",
+          "summary": "Location of works Roadworks will operate as follows:- 0930 to 1500 Reason: Rebuild FH Chamber (NIFRS)",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:462c96d9232f59598b57f1f2",
+          "title": "B0003, COOLMILLISH ROAD, MARKETHILL - Road closure, B0003, COOLMILLISH ROAD, MARKETHILL",
+          "summary": "Work Area Roadworks will operate from 09:30 on Tue 5th Jan 2027 to 16:30 on Tue 5th Jan 2027. Reason: Tree Works Diversion in place. Alternative Route Via: Diversion 1: B0003 COOLMILLISH ROAD, B0031 NEWTOWNHAMILTON ROAD, A0029 KEADY ROAD, A0003 IRISH STREET, A0003 SLIP ROAD NORTH, A0003 FRIARY ROAD, A0028 NEWRY ROAD, A0028 MARKETHILL ROAD, A0028 GOSFORD ROAD, B0078 CASTLEVIEW ROAD, B0078 MAIN STRE",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:dfa2afb319050bd7b91b1efb",
+          "title": "A0001, GREAT VICTORIA STREET, BELFAST - Lane closure, A0001, GREAT VICTORIA STREET, BELFAST",
+          "summary": "Location of works Roadworks will operate from Mon 11th Jan 2027 to Wed 20th Jan 2027. Continuously from first day / last day on following times:- 09:30 11-01-2027 - 16:30 20-01-2027 Reason: NIE works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:13a055629a999bd6611c9f79",
           "title": "U1408, VICTORIA STREET, LURGAN - Lane closure, U1408, VICTORIA STREET, LURGAN",
@@ -8977,13 +9013,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-11T09:48:26.067029+00:00",
+      "checked_at": "2026-12-11T11:32:31.493431+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-11T09:48:26.067029+00:00",
+      "checked_at": "2026-12-11T11:32:31.493431+00:00",
       "items": []
     }
   }
