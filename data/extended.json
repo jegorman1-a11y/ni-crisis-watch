@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-10T23:18:07.596975+00:00",
+  "generated_at": "2026-12-11T01:31:22.779613+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-10",
-          "max_c": 12.3,
-          "min_c": 6.4,
-          "rain_pct": 96,
-          "wind_kmh": 30.2,
-          "weather_code": 53
-        },
-        {
           "date": "2026-12-11",
           "max_c": 7.5,
-          "min_c": 4.8,
+          "min_c": 5.1,
           "rain_pct": 0,
           "wind_kmh": 12.6,
           "weather_code": 3
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-26",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-10T23:18:07.596975+00:00",
+      "checked_at": "2026-12-11T01:31:22.779613+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,19 +142,11 @@
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-10",
-          "max_c": 12.3,
-          "min_c": 10.5,
-          "rain_pct": 90,
-          "wind_kmh": 19.4,
-          "weather_code": 53
-        },
-        {
           "date": "2026-12-11",
-          "max_c": 10.5,
+          "max_c": 10.7,
           "min_c": 3.0,
           "rain_pct": 73,
-          "wind_kmh": 13.0,
+          "wind_kmh": 15.5,
           "weather_code": 51
         },
         {
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-26",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-10T23:18:07.596975+00:00",
+      "checked_at": "2026-12-11T01:31:22.779613+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
-          "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
-          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+          "title": "I was in excruciating pain for years but doctors asked if it was all in my head",
+          "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-10T21:08:33+00:00"
+          "published_at": "2026-12-11T01:21:52+00:00"
         },
         {
-          "title": "See if you can solve the GCHQ Christmas card challenge",
-          "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
+          "title": "Is a white Christmas forecast for the UK this year?",
+          "url": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-10T20:12:24+00:00"
+          "published_at": "2026-12-11T01:06:13+00:00"
         },
         {
-          "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+          "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+          "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-10T19:57:46+00:00"
+          "published_at": "2026-12-11T01:04:29+00:00"
         },
         {
-          "title": "Construction jobs shielded as visa rules tightened further",
-          "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+          "title": "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
+          "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-10T19:49:11+00:00"
+          "published_at": "2026-12-11T00:57:41+00:00"
         },
         {
-          "title": "New Forest not split in new councils' reorganisation plan",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyme8k8kmno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-10T18:44:51+00:00"
+          "title": "Professional footballers face 'double the risk' of motor neurone disease",
+          "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-11T00:18:04+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "A stressful experience but adoption 'about what's best for the children'",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4j98kdl2vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-11T00:01:13+00:00"
+        },
         {
           "title": "Man, 21, dies following single vehicle crash in Irvinestown",
           "url": "https://www.bbc.co.uk/news/articles/cxdd1l52jnvno?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c61wry3np9g3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-10T18:04:35+00:00"
-        },
-        {
-          "title": "'We'll work for best outcome' say Stormont leaders in budget talks",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3xgv20g6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-10T17:52:21+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Saudi crown prince pulls out of G20 summit - report",
+          "url": "https://www.rte.ie/news/2026/1211/1602539-saudi-g20/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-11T00:47:59+00:00"
+        },
+        {
+          "title": "Diverse faces from left to right in Eisenkot cabinet - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcXNhMXJoUDdvRDFwUEcwSmxVSG8xQ2l3YTBWSFB1cXpDUVVmTlpsWE5fVlZBUTg4b3VhbFVMMXRiNm12eVRteFAzN0JPUXJOY1RIS1BmRWxlU0U2aVlXMmhPTVBNa211SHBuRnNvMmtDY2d5V3pSbzdvTW56MnVnSTZ1WHc4ZFk3S0VCeGV3dnQwMTM2RDFLTWtVNA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-11T00:21:45+00:00"
+        },
+        {
+          "title": "Diverse faces from left to right in Eisenkot cabinet",
+          "url": "https://www.rte.ie/news/2026/1211/1602538-eisenkot-cabinet/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-11T00:21:25+00:00"
+        },
+        {
+          "title": "Ross O’Carroll-Kelly creator Paul Howard wins Irish Book of the Year 2026 - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDZZRE5HQk1MTWtrRGNLdVBQdkk3RFI5SGdTaHRkUUNRYzZ4VEQyaFNoM0ZoOW1JTEI1ZThkMDh5UUdPOEdnUWVJMDQtVUpTeHFVUVRZSVg4MXNpQjJhcU9TY0hYRTIwMkx5S3k4ZlFRTGsxS3NPV3RGR211a1NYb0kxekIxeElDMUpTZFN4X0puM2tCLVh6djNmMDZVM1NfbVYxUS1jc2gxSm1MM0VjMTA0N2MtQUZBUm8zNjRsbWFiUWM?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-10T23:17:23+00:00"
+        },
         {
           "title": "Paul Howard wins An Post Irish Book of the Year 2026",
           "url": "https://www.rte.ie/culture/2026/1210/1602524-paul-howard-wins-an-post-irish-book-of-the-year-2026/",
           "source": "RTÉ News",
           "published_at": "2026-12-10T23:15:00+00:00"
-        },
-        {
-          "title": "Bob Geldof, Samantha Power receive awards in Dublin - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VZWYzMm5nckpXSmRGSElEbTJHSlBKUlFDaldxT2l2dzZpNGNmdTBnU0hFMlhWSkt1TkYyeDVJbnBPZkJrSGZSMF9VZ0JxSEFQRjc1NGVtZVpQM2NBLW4tTFhoNTRCMGF5dU1UVDdWSUdqY2JuMFdRMjRn?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-10T22:41:15+00:00"
-        },
-        {
-          "title": "'Judge us by our actions', says new PM Eisenkot - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Bd08tS0tBTTloQXdwZHVlbFpTTnFXUUJzZWYyakJIZlpuM2VqWDdaSTJ2dTFxTGpVUmJ2QjByVDZKRnRxbEpSNldNT0ZHMWNfbGxIZHBsazl0dm0zOF9zd2hvR0NUMlZrN3FGSHR5MFotWHd2cHlvejFn?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-10T22:23:44+00:00"
-        },
-        {
-          "title": "The challenges awaiting Israel's new PM",
-          "url": "https://www.rte.ie/news/middle-east/2026/1210/1602534-explainer-eisenkot-new-government/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-10T22:19:30+00:00"
-        },
-        {
-          "title": "HSE asks Oireachtas members to return leaked patient data - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zN3Y3eEkxazhoUHlNclJwWm9udUR1N2VmcC1vRFhVSXFldm9VeFhoWFdva0JsVUNHSHVoZjJYY3FhRV9GaFBza2ZzMU14MnhfbnZacGo1RUVrYy1sRGFRTVpRQVNTZzR4ek5odVZ3S3JnM0lv?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-10T22:06:02+00:00"
         }
       ]
     },
@@ -397,12 +397,6 @@
           "url": "https://www.rte.ie/news/world/2026/1210/1602450-gaza-flooding/",
           "source": "RTÉ News",
           "published_at": "2026-12-10T11:18:42+00:00"
-        },
-        {
-          "title": "Outbreak of bird flu on Co Cavan poultry farm",
-          "url": "https://www.rte.ie/news/ulster/2026/1209/1602344-bird-flu/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-09T16:10:01+00:00"
         }
       ]
     },
@@ -411,19 +405,19 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 28
+          "count": 35
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 39
+          "count": 38
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 38
+          "count": 39
         },
         {
           "source": "BBC NI Politics",
@@ -456,7 +450,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 14,
+      "age_days": 15,
       "change": null
     },
     "petrol": {
@@ -465,7 +459,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 14,
+      "age_days": 15,
       "change": null
     },
     "diesel": {
@@ -474,7 +468,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 14,
+      "age_days": 15,
       "change": null
     },
     "status": "ok"
@@ -1161,12 +1155,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:07589aed9fc339f9997927fe",
-          "title": "B0524, LONE MOOR ROAD, LONDONDERRY - Lane closure, B0524, LETTERKENNY ROAD, LONDONDERRY",
-          "summary": "3-Way Traffic Lights Roadworks will operate as follows:- Works will take place between 9:30am and 1pm. 3-Way lights will be in operation with TM operative on site at all times to avoid tailbacks. Reason: Emergency - Replace Manhole Cover and Frame",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:91374a9a9fec4a5d56db0bd9",
           "title": "U9106, BELFAST ROAD, COMBER - Lane closure, U9106, BELFAST ROAD, COMBER",
           "summary": "Knockdown column to replace Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: Knockdown column to replace",
@@ -1542,12 +1530,6 @@
           "id": "roadworks:8a149943b89379f1579af7d7",
           "title": "A0024, ORMEAU ROAD, BELFAST - Lane closure, A0024, ORMEAU ROAD, BELFAST",
           "summary": "Location of works Roadworks will operate as follows:- Sunday 07:00 - 12:00 Reason: Replace or Relevel SV AV FH Box",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:25a80182763db3c6f8be60d4",
-          "title": "A0006, GLENSHANE ROAD, DRUMAHOE - Lane closure, A0006, GLENSHANE ROAD, DRUMAHOE",
-          "summary": "Glenshane Road Manhole Roadworks will operate as follows:- 8pm to 1am Reason: Civil Engineering Works Associated with SSW2",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -3669,12 +3651,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:56d588fd8fc77df33da17dcc",
-          "title": "C0440, STATION ROAD, LETTERBREEN - Lane closure, C0440, STATION ROAD, LETTERBREEN",
-          "summary": "Stastion Road, Letterbreen Roadworks will operate as follows:- 09:30 to 12:30 Reason: New cabling works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:5e49fdc445245a6232a528f1",
           "title": "U0410, COLLINWARD GROVE, GLENGORMLEY - Lane closure, U0410, COLLINWARD GROVE, GLENGORMLEY",
           "summary": "Lane Closure Roadworks will operate from 09:30 on Wed 16th Dec 2026 to 16:30 on Wed 16th Dec 2026. Reason: Defective apparatus",
@@ -3852,12 +3828,6 @@
           "id": "roadworks:2f882ab904e8aab400ea73e4",
           "title": "U0905, ALTMORE ROAD, POMEROY - Road closure, U0905, ALTMORE ROAD, POMEROY",
           "summary": "ALTMORE ROAD, POMEROY Roadworks will operate from 08:00 on Mon 21st Dec 2026 to 18:00 on Mon 21st Dec 2026. Reason: installation of NIE duct Diversion in place. Alternative Route Via: Diversion 1: U0903 LURGYLEA ROAD, U0907 LURGYLEA ROAD, C0634 INISHATIVE ROAD, C0633 WHITEBRIDGE ROAD, B0046 TIROONY ROAD, B0004 TERMON ROAD Diversion 2:",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:70297cd1d909cb3605746a07",
-          "title": "U6066, BARNMEEN ROAD - Road closure, U6066, BARNMEEN ROAD",
-          "summary": "Roadworks will operate from Mon 7th Dec 2026 to Thu 10th Dec 2026. Continuously from first day / last day on following times:- Work on Site 8:00am - 5:00pm Reason: Patching Diversion in place. Alternative Route Via: Diversion 1: A0025 NEWRY ROAD, U6065 BARNMEEN ROAD, U6066 BARNMEEN ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7635,12 +7605,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:0f1d66afd76cd4041dde3dbb",
-          "title": "U0633, MOYARD PARK, BELFAST - Lane closure, U0633, MOYARD PARK, BELFAST",
-          "summary": "Roadworks will operate as follows:- 0930-1500 Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:1e3e6897c69ee173049da027",
           "title": "U1369, FESTIVAL ROAD, PORTADOWN - Lane closure, U1369, FESTIVAL ROAD, PORTADOWN",
           "summary": "Roadworks will operate from Tue 15th Dec 2026 to Tue 22nd Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 72 festival road as per chapter 8",
@@ -8265,12 +8229,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:4ce59aa9b35dc85fee41f730",
-          "title": "U1368, BROOK CLOSE, PORTADOWN - Lane closure, U1368, BROOK CLOSE, PORTADOWN",
-          "summary": "Roadworks will operate from Thu 3rd Dec 2026 to Thu 10th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 16 brook close as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:4365f02dececf49a4d894777",
           "title": "U0631, CUPAR WAY, BELFAST - Road closure, U0631, CUPAR WAY, BELFAST",
           "summary": "Road closure Roadworks will operate as follows:- 0700 to 1200 Reason: NIW works - Sewer Repair Diversion in place. Alternative Route Via: Diversion 1: U0631 LANARK WAY, B0038 SPRINGFIELD ROAD, A0501 FALLS ROAD, U0631 NORTH HOWARD STREET",
@@ -8448,12 +8406,6 @@
           "id": "roadworks:0fb5547aef18cbcb4394920d",
           "title": "A0026, BALLYMONEY ROAD, BALLYMENA - Lane closure, A0026, BALLYMONEY ROAD, BALLYMENA",
           "summary": "Lane Closure Roadworks will operate as follows:- Overnight from 7pm on 09.12 to 6am on 10.12 and 7pm on 10.12 to 6am on 11.12 Reason: Installation of CIPP Liner",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:b13ba05f84a5d6e030c4ffa4",
-          "title": "A0523, QUEEN STREET, BALLYMENA - Lane closure, A0523, TOOME ROAD, BALLYMENA",
-          "summary": "Lane Closures Roadworks will operate as follows:- Overnight from 7pm on 8/12 to 6am on 9/12 & 7pm on 9/12 to 6am on 10/12 Reason: Installation of CIPP Liner",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -9080,13 +9032,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-10T23:18:07.596975+00:00",
+      "checked_at": "2026-12-11T01:31:22.779613+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-10T23:18:07.596975+00:00",
+      "checked_at": "2026-12-11T01:31:22.779613+00:00",
       "items": []
     }
   }

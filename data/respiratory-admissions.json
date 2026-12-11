@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-10T01:34:28.909705+00:00",
-  "checked_day": "2026-12-10",
+  "checked_at": "2026-12-11T01:31:27.618488+00:00",
+  "checked_day": "2026-12-11",
   "rows": [
     {
       "area": "Northern Ireland",
@@ -13,17 +13,17 @@
       "definition": "Community-acquired emergency admissions",
       "source": "PHA bulletin",
       "url": "https://www.publichealth.hscni.net/sites/default/files/reports/2026-12/Respiratory-Surveillance-Report_w48_2026.html",
-      "status": "ok"
+      "status": "saved"
     },
     {
       "area": "Republic of Ireland",
-      "period_end": "2026-11-29",
-      "influenza": 162,
-      "rsv": 38,
-      "covid": 95,
+      "period_end": "2026-12-06",
+      "influenza": 155,
+      "rsv": 54,
+      "covid": 107,
       "definition": "Hospitalisations notified that week",
       "source": "HPSC bulletin",
-      "url": "https://file.hpsc.ie/uploads/acuterespiratoryinfection/surveillancereports/1796304591.html",
+      "url": "https://file.hpsc.ie/uploads/acuterespiratoryinfection/surveillancereports/1796901839.html",
       "status": "ok"
     }
   ]

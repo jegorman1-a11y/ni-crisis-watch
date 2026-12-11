@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-10T01:34:27.934912+00:00",
-  "checked_day": "2026-12-10",
+  "checked_at": "2026-12-11T01:31:26.619720+00:00",
+  "checked_day": "2026-12-11",
   "rows": [
     {
       "area": "Northern Ireland",
@@ -34,10 +34,10 @@
     },
     {
       "area": "Scotland",
-      "period_end": "2026-11-29",
-      "period": "Week ending 29 November 2026",
-      "registered": 1321,
-      "expected": 1230,
+      "period_end": "2026-12-06",
+      "period": "Week ending 6 December 2026",
+      "registered": 1350,
+      "expected": 1243,
       "source": "National Records of Scotland",
       "url": "https://www.nrscotland.gov.uk/publications/deaths-registered-weekly-in-scotland/",
       "status": "ok"
