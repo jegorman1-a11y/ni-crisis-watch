@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:36:16.261296+00:00",
+  "generated_at": "2026-12-11T07:45:31.811608+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -54,75 +54,75 @@
         },
         {
           "date": "2026-12-17",
-          "max_c": 9.8,
-          "min_c": 3.7,
+          "max_c": 8.5,
+          "min_c": 2.0,
           "rain_pct": 56,
-          "wind_kmh": 34.5,
-          "weather_code": 80
+          "wind_kmh": 21.7,
+          "weather_code": 61
         },
         {
           "date": "2026-12-18",
-          "max_c": 7.1,
-          "min_c": 2.5,
+          "max_c": 9.7,
+          "min_c": 2.9,
           "rain_pct": 60,
-          "wind_kmh": 45.2,
-          "weather_code": 85
+          "wind_kmh": 39.6,
+          "weather_code": 53
         },
         {
           "date": "2026-12-19",
-          "max_c": 6.3,
-          "min_c": 3.2,
+          "max_c": 6.2,
+          "min_c": 2.8,
           "rain_pct": 39,
-          "wind_kmh": 46.0,
-          "weather_code": 85
+          "wind_kmh": 41.3,
+          "weather_code": 51
         },
         {
           "date": "2026-12-20",
-          "max_c": 4.9,
-          "min_c": 1.4,
+          "max_c": 5.3,
+          "min_c": 2.8,
           "rain_pct": 18,
-          "wind_kmh": 23.4,
-          "weather_code": 3
+          "wind_kmh": 30.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-21",
-          "max_c": 2.9,
-          "min_c": 0.2,
+          "max_c": 5.6,
+          "min_c": 0.8,
           "rain_pct": 22,
-          "wind_kmh": 15.5,
+          "wind_kmh": 31.7,
           "weather_code": 3
         },
         {
           "date": "2026-12-22",
-          "max_c": 3.1,
-          "min_c": -0.3,
+          "max_c": 6.0,
+          "min_c": 0.7,
           "rain_pct": 24,
-          "wind_kmh": 19.4,
-          "weather_code": 0
+          "wind_kmh": 20.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-23",
-          "max_c": 2.2,
-          "min_c": -1.2,
+          "max_c": 5.5,
+          "min_c": 0.1,
           "rain_pct": 24,
-          "wind_kmh": 15.2,
-          "weather_code": 45
+          "wind_kmh": 19.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 3.5,
-          "min_c": 0.8,
+          "max_c": 7.9,
+          "min_c": 3.2,
           "rain_pct": 23,
-          "wind_kmh": 26.4,
-          "weather_code": 45
+          "wind_kmh": 35.4,
+          "weather_code": 61
         },
         {
           "date": "2026-12-25",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 11.7,
+          "min_c": 5.5,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 39.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T05:36:16.261296+00:00",
+      "checked_at": "2026-12-11T07:45:31.811608+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -191,75 +191,75 @@
         },
         {
           "date": "2026-12-17",
-          "max_c": 10.6,
-          "min_c": 5.5,
+          "max_c": 8.1,
+          "min_c": 3.1,
           "rain_pct": 46,
-          "wind_kmh": 26.0,
-          "weather_code": 80
+          "wind_kmh": 16.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-18",
-          "max_c": 11.2,
-          "min_c": 5.2,
+          "max_c": 11.4,
+          "min_c": 2.2,
           "rain_pct": 45,
-          "wind_kmh": 28.5,
-          "weather_code": 80
+          "wind_kmh": 26.0,
+          "weather_code": 53
         },
         {
           "date": "2026-12-19",
-          "max_c": 6.9,
-          "min_c": 4.1,
+          "max_c": 10.4,
+          "min_c": 4.4,
           "rain_pct": 32,
-          "wind_kmh": 28.7,
+          "wind_kmh": 21.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-20",
-          "max_c": 5.3,
-          "min_c": 1.8,
+          "max_c": 7.4,
+          "min_c": 2.8,
           "rain_pct": 19,
-          "wind_kmh": 17.8,
-          "weather_code": 0
-        },
-        {
-          "date": "2026-12-21",
-          "max_c": 5.2,
-          "min_c": 0.8,
-          "rain_pct": 21,
-          "wind_kmh": 13.2,
+          "wind_kmh": 19.0,
           "weather_code": 51
         },
         {
+          "date": "2026-12-21",
+          "max_c": 6.5,
+          "min_c": 1.8,
+          "rain_pct": 21,
+          "wind_kmh": 13.4,
+          "weather_code": 1
+        },
+        {
           "date": "2026-12-22",
-          "max_c": 4.1,
-          "min_c": -1.3,
+          "max_c": 9.3,
+          "min_c": 0.1,
           "rain_pct": 24,
-          "wind_kmh": 9.8,
-          "weather_code": 3
+          "wind_kmh": 12.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-23",
-          "max_c": 3.8,
-          "min_c": -0.6,
+          "max_c": 10.9,
+          "min_c": 4.9,
           "rain_pct": 30,
-          "wind_kmh": 13.8,
+          "wind_kmh": 17.3,
           "weather_code": 53
         },
         {
           "date": "2026-12-24",
-          "max_c": 10.2,
-          "min_c": 2.0,
+          "max_c": 12.5,
+          "min_c": 4.2,
           "rain_pct": 24,
-          "wind_kmh": 31.1,
-          "weather_code": 53
+          "wind_kmh": 27.2,
+          "weather_code": 55
         },
         {
           "date": "2026-12-25",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 12.4,
+          "min_c": 6.1,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 18.6,
+          "weather_code": 3
         },
         {
           "date": "2026-12-26",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T05:36:16.261296+00:00",
+      "checked_at": "2026-12-11T07:45:31.811608+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
-          "title": "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
-          "url": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-11T04:52:26+00:00"
-        },
-        {
-          "title": "Chris Mason: Five big moments for PM before Christmas break",
-          "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
+          "title": "UK economy stalls in October but overall growth robust, says ONS",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
-          "published_at": "2026-12-11T01:53:50+00:00"
+          "published_at": "2026-12-11T07:41:25+00:00"
         },
         {
-          "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T01:34:21+00:00"
+          "published_at": "2026-12-11T06:46:28+00:00"
         },
         {
-          "title": "I was in excruciating pain for years but doctors asked if it was all in my head",
-          "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss",
+          "title": "All-night trains and extra police as city prepares for Fury v Joshua superfight",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T01:21:52+00:00"
+          "published_at": "2026-12-11T06:15:38+00:00"
         },
         {
-          "title": "Is a white Christmas forecast for the UK this year?",
-          "url": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss",
+          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T01:06:13+00:00"
+          "published_at": "2026-12-11T06:02:24+00:00"
+        },
+        {
+          "title": "'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-11T06:00:48+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Cruise ship to set sail for Miami after multi-million pound refit",
+          "url": "https://www.bbc.co.uk/news/articles/c9dr14k00k45o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-11T06:34:09+00:00"
+        },
+        {
+          "title": "A year of big moves ahead as Sinn Féin aims to strengthen - north and south",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4erwvmd43o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-11T06:29:01+00:00"
+        },
         {
           "title": "A stressful experience but adoption 'about what's best for the children'",
           "url": "https://www.bbc.co.uk/news/articles/c5y4j98kdl2vo?at_medium=RSS&at_campaign=rss",
@@ -324,68 +336,55 @@
           "published_at": "2026-12-10T22:17:24+00:00"
         },
         {
-          "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+          "title": "Tributes continue to pour in for TV presenter Eamonn Holmes after he dies aged 67",
           "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-10T21:08:33+00:00"
-        },
-        {
-          "title": "Former top civil servant claims he was subjected to 'sectarian harassment' by Paul Givan",
-          "url": "https://www.bbc.co.uk/news/articles/cxnv4974dp8eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-10T18:13:14+00:00"
-        },
-        {
-          "title": "Man accused of murdering Chloe Mitchell tried to blame UDA, trial hears",
-          "url": "https://www.bbc.co.uk/news/articles/c61wry3np9g3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-10T18:04:35+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Anthropic raises catastrophic AI risk assessment",
-          "url": "https://www.rte.ie/news/2026/1211/1602542-anthropic-ai/",
+          "title": "Lengthy queue for Christmas vouchers at Dublin charity",
+          "url": "https://www.rte.ie/news/dublin/2026/1211/1602549-capuchin-christmas-vouchers/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T04:31:15+00:00"
+          "published_at": "2026-12-11T07:24:12+00:00"
         },
         {
-          "title": "Saudi crown prince pulls out of G20 summit - report",
-          "url": "https://www.rte.ie/news/2026/1211/1602539-saudi-g20/",
+          "title": "Markle pleads not guilty in child sex abuse images case",
+          "url": "https://www.rte.ie/news/2026/1211/1602543-markle-trial/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T00:47:59+00:00"
+          "published_at": "2026-12-11T07:19:47+00:00"
         },
         {
-          "title": "Diverse faces from left to right in Eisenkot cabinet - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcXNhMXJoUDdvRDFwUEcwSmxVSG8xQ2l3YTBWSFB1cXpDUVVmTlpsWE5fVlZBUTg4b3VhbFVMMXRiNm12eVRteFAzN0JPUXJOY1RIS1BmRWxlU0U2aVlXMmhPTVBNa211SHBuRnNvMmtDY2d5V3pSbzdvTW56MnVnSTZ1WHc4ZFk3S0VCeGV3dnQwMTM2RDFLTWtVNA?oc=5",
+          "title": "Eisenkot vows to 'strengthen cooperation' in Trump call",
+          "url": "https://www.rte.ie/news/2026/1211/1602546-israel-eisenkot/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-11T06:42:38+00:00"
+        },
+        {
+          "title": "HSE asks Oireachtas members to return leaked patient data - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RUNBMzNKMDY0ZXN3MFhKUlZ4WWdWNXF5NDliLTdENHR4R1c4c2hWSFRlVGV2bjJtYlZhTFp0SWVLaGpMZXhZcWstc1dVc1NJSTBWcVhFajFFRXB4RE4zYkJyd3dmNFlkcTJIdWZXTlF6ZERUNnJSZGVPekxWcGM?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-11T00:21:45+00:00"
+          "published_at": "2026-12-11T06:37:21+00:00"
         },
         {
-          "title": "Diverse faces from left to right in Eisenkot cabinet",
-          "url": "https://www.rte.ie/news/2026/1211/1602538-eisenkot-cabinet/",
+          "title": "HSE asks Oireachtas members to return leaked patient data",
+          "url": "https://www.rte.ie/news/ireland/2026/1211/1602545-hse-patient-information/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T00:21:25+00:00"
-        },
-        {
-          "title": "Ross O’Carroll-Kelly creator Paul Howard wins Irish Book of the Year 2026 - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDZZRE5HQk1MTWtrRGNLdVBQdkk3RFI5SGdTaHRkUUNRYzZ4VEQyaFNoM0ZoOW1JTEI1ZThkMDh5UUdPOEdnUWVJMDQtVUpTeHFVUVRZSVg4MXNpQjJhcU9TY0hYRTIwMkx5S3k4ZlFRTGsxS3NPV3RGR211a1NYb0kxekIxeElDMUpTZFN4X0puM2tCLVh6djNmMDZVM1NfbVYxUS1jc2gxSm1MM0VjMTA0N2MtQUZBUm8zNjRsbWFiUWM?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-10T23:19:42+00:00"
+          "published_at": "2026-12-11T06:35:37+00:00"
         }
       ]
     },
     "priority": {
-      "UK": [
-        {
-          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-10T13:26:22+00:00"
-        }
-      ],
+      "UK": [],
       "Northern Ireland": [],
       "Republic of Ireland": [
+        {
+          "title": "The Baths at Clontarf reopens after storm damage - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkJPeU1nakRaYjJYMG5KaVNnbktHTHdXZDlVMjduUkppeXk5UXNHLThPWWoxa1F3WkhlMTd3ZmF0MDFQVjhhRHJUOUlkdFZEMzN0djdyblp3Wlpfb2xvejFoQ3F2V2ZOY1A5ZENpVWJEUHU2UzZTUFkwX2dtaVotUWVESDhCODI3d0t3OTVZbnFmOWJiUVN2YzdQS3Q3OEpK?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-11T06:03:02+00:00"
+        },
         {
           "title": "Flooding and extreme cold impacting displaced Gazans",
           "url": "https://www.rte.ie/news/world/2026/1210/1602450-gaza-flooding/",
@@ -399,7 +398,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 36
+          "count": 25
         },
         {
           "source": "BBC Politics",
@@ -411,7 +410,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 39
+          "count": 41
         },
         {
           "source": "BBC NI Politics",
@@ -1176,18 +1175,6 @@
           "id": "roadworks:434f2ef84ff69d837f446e81",
           "title": "U0801, HORN DRIVE, BELFAST - Lane closure, U0801, HORN DRIVE, BELFAST",
           "summary": "69 Horn Drive Roadworks will operate from 08:00 on Wed 20th Jan 2027 to 18:00 on Wed 20th Jan 2027. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:b05f03129cf9bad1fc6d1728",
-          "title": "M0002, M2 MOTORWAY (SOUTH BOUND), MALLUSK - Lane closure, M0002, M2 MOTORWAY (SOUTH BOUND), MALLUSK",
-          "summary": "M2 SB J5-J4 Lane 2 Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: CAT 1 Barrier Repairs",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:d22a4e783c901bf143b7701b",
-          "title": "M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK - Lane closure, M0002, M2 MOTORWAY (NORTH BOUND), TEMPLEPATRICK",
-          "summary": "M2 J4-J5 Lane 2 Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: CAT 1 Barrier Repairs",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -1977,12 +1964,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:ba9e09033ee50e836ef76b6f",
-          "title": "M0002, M2 SANDYKNOWES RBT ON-SLIP ROAD (SOUTH BOUND), NEWTOWNABBEY - Road closure, M0002, M2 SANDYKNOWES RBT ON-SLIP ROAD (SOUTH BOUND), NEWTOWNABBEY",
-          "summary": "M2 SB J4 ONS FC Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: A0006 ANTRIM ROAD, A0006 BALLYCLARE ROAD, B0090 BALLYHENRY ROAD, A0008 BALLYCLARE ROAD, B0090 MANSE ROAD, C0032 PRINCE CHARLES WAY, B0513 O'NEILL ROAD, B0059 DOAGH ROAD, B0513 STATION ROAD, A0002 SHORE ROAD, ",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:7dda76bd3a5157f0beb0bb8b",
           "title": "C0284, BALLYHOSSET ROAD, ARDGLASS - Road closure, C0284, BALLYHOSSET ROAD, ARDGLASS",
           "summary": "BALLYHOSSET ROAD, ARDGLASS Roadworks will operate from 08:00 on Fri 18th Dec 2026 to 18:00 on Fri 18th Dec 2026. Reason: renewal of BT pole Diversion in place. Alternative Route Via: Diversion 1: U0232 BALLYBRANNAGH ROAD, C0283 CREW ROAD, C0284 BALLYHOSSET ROAD",
@@ -2418,12 +2399,6 @@
           "id": "roadworks:8809736486e310bc2826a71d",
           "title": "B0002, DERRYTRASNA ROAD, DERRYTRASNA - Lane closure, B0002, DERRYTRASNA ROAD, DERRYTRASNA",
           "summary": "Work Location Roadworks will operate from 09:30 on Tue 29th Dec 2026 to 16:30 on Tue 29th Dec 2026. Reason: Fibre install to Customer",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:c8c4dafae012589b4e1c104a",
-          "title": "A1, Banbridge, - Road Closure, A1, Banbridge",
-          "summary": "Road closure required to facilitate Bridge Joint Maintenance ﻿ Closure to operate: overnight only Diversion/Traffic control to operate, delays expected. Alternative Route Via : Dublin Road N/B off Slip, Main Street and Banbridge Road to A1 Northbound",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -3513,12 +3488,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:dca1423a187789a2242d8082",
-          "title": "U0301, KING'S BRIDGE, BELFAST - Road closure, U0301, KING'S BRIDGE, BELFAST",
-          "summary": "Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: DFI Bridge Investigation works - Trial Holes required. Diversion in place. Alternative Route Via: Diversion 1: U0301 STRANMILLIS EMBANKMENT, A0024 ORMEAU ROAD, U0302 ANNADALE EMBANKMENT, U0301 GOVERNOR'S BRIDGE Diversion 2:",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:5ebb01f1c57aee98163e08ce",
           "title": "C0077, BALLYPOLLARD ROAD, LARNE - Lane closure, C0077, BALLYPOLLARD ROAD, LARNE",
           "summary": "C0077, BALLYPOLLARD ROAD, LARNE Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Testing, Rodding and Roping with possible minor excavation on the Fibrus Network",
@@ -3792,12 +3761,6 @@
           "id": "roadworks:db63fd54ea67ce4924b6eaf0",
           "title": "C0051, BALLYMATOSKERTY ROAD, MONEYGLASS - Road closure, C0051, BALLYMATOSKERTY ROAD, MONEYGLASS",
           "summary": "Roadworks will operate from 09:30 on Fri 11th Dec 2026 to 16:30 on Fri 11th Dec 2026. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: C0051 BALLYMATOSKERTY ROAD, C0051 CHURCH ROAD, B0052 PORTGLENONE ROAD, B0018 ROGUERY ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:d9708c39c97be8259350d597",
-          "title": "A0001, A1 NEWRY ROAD DUAL CARRIAGEWAY (NORTH BOUND), BANBRIDGE - Road closure, A0001, A1 DUBLIN ROAD DUAL CARRIAGEWAY (NORTH BOUND), BANBRIDGE",
-          "summary": "A1 NB Loughbrickland P & R offslip to Banbridge Rd Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: Year 20 Major Maintenance Bridge Joints Diversion in place. Alternative Route Via: Diversion 1: B0003 A1 DUBLIN ROAD OFF-SLIP ROAD (NORTH BOUND), B0003 DUBLIN ROAD, B0003 MAIN STREET, B0003 BANBRIDGE ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -4482,18 +4445,6 @@
           "id": "roadworks:e6076d0f36c4a9297cf62a64",
           "title": "U0154, GLEN ROAD, LISBURN - Road closure, U0154, GLEN ROAD, LISBURN",
           "summary": "Location of works Roadworks will operate from 08:00 on Mon 21st Dec 2026 to 18:00 on Mon 21st Dec 2026. Reason: NIW - Rebuild SV AV FH Chamber Diversion in place. Alternative Route Via: Diversion 1: B0023 HILLHALL ROAD, C0298 DRUMBO ROAD, C0298 TULLYARD ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:0db6f9ce67a3322dafd2f860",
-          "title": "M0002, M2 FORTWILLIAM RBT ON-SLIP ROAD (SOUTH BOUND), BELFAST - Road closure, M0002, M2 FORTWILLIAM RBT ON-SLIP ROAD (SOUTH BOUND), BELFAST",
-          "summary": "Jct 1 onslip Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: U0619 DARGAN ROAD, U0603 FORTWILLIAM OFFSLIP, A0002 SHORE ROAD, A0002 YORK ROAD, A0002 YORK STREET, A0002 DOCK STREET, A0002 NELSON STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:e017e79de105f85e79594689",
-          "title": "M0002, M2 MOTORWAY (SOUTH BOUND), BELFAST - Lane closure with Diversionary Measures, M0002, M2 MOTORWAY (SOUTH BOUND), BELFAST",
-          "summary": "M2 Southbound L1,2,3 Roadworks will operate from 23:00 on Thu 10th Dec 2026 to 06:00 on Fri 11th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: M0003 M3 MOTORWAY (SOUTH BOUND), M0003 M3, M0003 M3 MOTORWAY (EAST BOUND), M0003 M3 MIDDLEPATH STREET OFF-SLIP ROAD (EAST BOUND), U0824 SYDENHAM ROAD ACCESS ROAD, UNASSIGNED SYDENHAM ROAD, U0824 SYDENHAM",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -9026,13 +8977,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-11T05:36:16.261296+00:00",
+      "checked_at": "2026-12-11T07:45:31.811608+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-11T05:36:16.261296+00:00",
+      "checked_at": "2026-12-11T07:45:31.811608+00:00",
       "items": []
     }
   }
