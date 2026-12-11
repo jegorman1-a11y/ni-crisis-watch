@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:31:23.112314+00:00",
+  "generated_at": "2026-12-11T15:33:52.431712+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,24 +7,24 @@
         {
           "date": "2026-12-11",
           "max_c": 7.5,
-          "min_c": 3.4,
+          "min_c": 4.1,
           "rain_pct": 6,
           "wind_kmh": 14.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-12",
-          "max_c": 12.2,
+          "max_c": 12.5,
           "min_c": 6.2,
-          "rain_pct": 98,
-          "wind_kmh": 24.1,
-          "weather_code": 61
+          "rain_pct": 100,
+          "wind_kmh": 22.7,
+          "weather_code": 63
         },
         {
           "date": "2026-12-13",
-          "max_c": 9.3,
-          "min_c": 5.8,
-          "rain_pct": 33,
+          "max_c": 9.2,
+          "min_c": 5.7,
+          "rain_pct": 31,
           "wind_kmh": 21.6,
           "weather_code": 51
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-14",
           "max_c": 13.9,
           "min_c": 8.7,
-          "rain_pct": 58,
+          "rain_pct": 57,
           "wind_kmh": 22.0,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-15",
           "max_c": 9.8,
           "min_c": 7.1,
-          "rain_pct": 45,
+          "rain_pct": 53,
           "wind_kmh": 16.2,
           "weather_code": 55
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T13:31:23.112314+00:00",
+      "checked_at": "2026-12-11T15:33:52.431712+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,32 +144,32 @@
         {
           "date": "2026-12-11",
           "max_c": 10.2,
-          "min_c": 3.1,
+          "min_c": 2.4,
           "rain_pct": 88,
           "wind_kmh": 13.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-12",
-          "max_c": 10.5,
+          "max_c": 10.4,
           "min_c": 1.7,
-          "rain_pct": 77,
-          "wind_kmh": 13.7,
+          "rain_pct": 68,
+          "wind_kmh": 12.2,
           "weather_code": 61
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.8,
+          "max_c": 10.5,
           "min_c": 6.8,
-          "rain_pct": 84,
-          "wind_kmh": 14.4,
+          "rain_pct": 75,
+          "wind_kmh": 14.0,
           "weather_code": 55
         },
         {
           "date": "2026-12-14",
           "max_c": 12.0,
           "min_c": 7.1,
-          "rain_pct": 12,
+          "rain_pct": 7,
           "wind_kmh": 17.6,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-15",
           "max_c": 13.9,
           "min_c": 11.7,
-          "rain_pct": 18,
+          "rain_pct": 16,
           "wind_kmh": 17.3,
           "weather_code": 3
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-16",
           "max_c": 12.0,
           "min_c": 9.3,
-          "rain_pct": 39,
+          "rain_pct": 50,
           "wind_kmh": 19.4,
           "weather_code": 51
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-17",
           "max_c": 9.6,
           "min_c": 4.8,
-          "rain_pct": 45,
+          "rain_pct": 51,
           "wind_kmh": 16.6,
           "weather_code": 53
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-11T13:31:23.112314+00:00",
+      "checked_at": "2026-12-11T15:33:52.431712+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
-          "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
-          "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-11T13:20:13+00:00"
-        },
-        {
-          "title": "Councillor quits Restore a day after backing party",
-          "url": "https://www.bbc.co.uk/news/articles/cmeq4d39l9ddo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-11T13:09:53+00:00"
-        },
-        {
-          "title": "Hundreds of head-injury claims thrown out of landmark rugby case",
-          "url": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-11T12:58:42+00:00"
-        },
-        {
           "title": "Harry and Meghan surprise Invictus UK team",
           "url": "https://www.bbc.co.uk/news/articles/cm15eywp4yx8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T12:53:25+00:00"
+          "published_at": "2026-12-11T15:32:07+00:00"
         },
         {
-          "title": "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
+          "title": "Fury v Joshua superfight sees atmosphere build in Cardiff as crowds arrive",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-11T12:51:53+00:00"
+          "published_at": "2026-12-11T14:54:20+00:00"
+        },
+        {
+          "title": "Reform UK council would fight 'tooth and nail' against 'BBC tax'",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xvz6yzp6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-11T14:44:36+00:00"
+        },
+        {
+          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-11T13:53:36+00:00"
+        },
+        {
+          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+          "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-11T13:47:05+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Investigation after two men found dead at property in County Sligo",
+          "url": "https://www.bbc.co.uk/news/articles/c62l5y41k197o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-11T15:14:07+00:00"
+        },
+        {
+          "title": "Death of young girl and woman in crash is 'nothing short of devastating'",
+          "url": "https://www.bbc.co.uk/news/articles/cmd9153zee2lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-11T14:01:17+00:00"
+        },
         {
           "title": "BBC Newsline signed summary",
           "url": "https://www.bbc.co.uk/news/videos/ckdd22kyq81o?at_medium=RSS&at_campaign=rss",
@@ -328,71 +340,52 @@
           "url": "https://www.bbc.co.uk/news/articles/cr0jxy0871zyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-11T12:35:24+00:00"
-        },
-        {
-          "title": "Young girl and woman die following crash",
-          "url": "https://www.bbc.co.uk/news/articles/cmd9153zee2lo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-11T12:30:20+00:00"
-        },
-        {
-          "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
-          "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-11T12:14:48+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Sharp rise is welfare concerns for donkeys, report shows",
-          "url": "https://www.rte.ie/news/ireland/2026/1211/1602600-donkey-welfare-ireland/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-11T13:03:52+00:00"
+          "title": "Has drawn-out HSE controversy damaged Coalition relations? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkV6ZU03cWZFNzBDbnBadElDUDFOTnU0N0tDcEN6Z0VCa3BsZWJLcUFOTVJfci1TMkdTdllTVllMUXlGWjVZTk5fSnhBZlRSYkJYQVM5dmtROUU3b285SkpXZUJVRTZfMnBOLXVFTnY4QVlyRmdhaXZMTGhVbGFLZElmd3duMmljclo5bUtCcnZhcXV1cnFtaExQaTdreHpDd1c1Z0Y5UGJnY1JnbUlF?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-11T15:15:58+00:00"
         },
         {
-          "title": "Detailed Aughinish reports expected as part of sanctions",
-          "url": "https://www.rte.ie/news/ireland/2026/1211/1602602-aughinish-alumina/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-11T12:58:49+00:00"
+          "title": "Confidence vote and triple lock make for a busy week in Irish politics - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNWVYQzhaNzhOTkwwQ2JfX0xyVW14MmgyandUSEhoY2RqVllYTjNXd0M2dFFpZVItVTJUT2NRZWdqSHNjZWRURWNkYjV0QjlqQjFOMzJvUlppNjV0b2RGVHN3dHQydGJ4Yy1UemdRMFpJcGJzVnRSNUVxYUJEdmRSYldrSXBOMmNJMWw3QndEdEZZNW9vV3hpaXhaZ0hRc3pJQk9jVndiYzlZRE9pYUUxNnpab3JuRVJaQXc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-11T15:11:29+00:00"
         },
         {
-          "title": "Woman and girl killed in four-car crash in Co Down",
-          "url": "https://www.rte.ie/news/ireland/2026/1211/1602601-northern-ireland-road-crash/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-11T12:49:10+00:00"
+          "title": "‘Anything is possible’: The AfD victory that set off political alarms in Germany - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQamRqYXdJR3lMckw4ZlR6VWxNYURJOVBjOG5ZaG5KVnNoMF9kV1g5WG92Qmo2c2tfbDRlUnhKUFNteTJNSGVtUGlwYVZsenVmSDNvWkxXZVdFUjIxNW9CaVphSW9Lb05PZG94LU13eWxOQTQtdmtmUHMtWXBJSHZGRjFBWUIxLXJ5XzVHdkpiY0xuUk1zX3pfeHdoU0JSZ2FZdmZxbU1hWVBLZ0dPbmpSalZ4MVJuNzh4VFdBdkZRM2JZSVdWM2FKLQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-11T15:09:10+00:00"
         },
         {
-          "title": "Over 1 million patients on hospital waiting lists - NTPF",
-          "url": "https://www.rte.ie/news/health/2026/1211/1602594-hospital-waiting-list/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-11T12:21:57+00:00"
+          "title": "‘A new low’: Jack Chambers urges TDs to engage with HSE inquiry into alleged data breach - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWUJTOGhmSk1RWXRDYjRrNWljd3FaZ1dnZTlPZXlJb1FEN2dVZlotQ0didEpUN2xqc2FkVUtKYldLeHBYYW92OWhCa0JRRGJTTWZfbU8zR3ZkaGVubTZxalBHSmhFOWNUSWVHV1FlWFZjRHBsZmFkMzBMeW9vTTlPeWpHbXhkdHRaUVZTWUttS3lhT0Jac2JMZTc1NUxPZlFhRFhzT2pELWJRbTVhcGZUb0hpdzROVFlfbTFuVEZMdDdJdXVWc2JnX3E2QU1sZw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-11T14:57:43+00:00"
         },
         {
-          "title": "Seizures of e-scooters, scramblers and quads rise by 244%",
-          "url": "https://www.rte.ie/news/ireland/2026/1211/1602591-gardai-escooters-scramblers/",
+          "title": "Russian AI drone attacks put civilians at risk - experts",
+          "url": "https://www.rte.ie/news/ukraine/2026/1211/1602619-russia-ai-drones/",
           "source": "RTÉ News",
-          "published_at": "2026-12-11T12:03:34+00:00"
+          "published_at": "2026-12-11T14:56:12+00:00"
         }
       ]
     },
     "priority": {
       "UK": [],
       "Northern Ireland": [],
-      "Republic of Ireland": [
-        {
-          "title": "The Baths at Clontarf reopens after storm damage - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkJPeU1nakRaYjJYMG5KaVNnbktHTHdXZDlVMjduUkppeXk5UXNHLThPWWoxa1F3WkhlMTd3ZmF0MDFQVjhhRHJUOUlkdFZEMzN0djdyblp3Wlpfb2xvejFoQ3F2V2ZOY1A5ZENpVWJEUHU2UzZTUFkwX2dtaVotUWVESDhCODI3d0t3OTVZbnFmOWJiUVN2YzdQS3Q3OEpK?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-11T09:26:05+00:00"
-        }
-      ]
+      "Republic of Ireland": []
     },
     "sources": {
       "UK": [
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 27
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -404,7 +397,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 38
+          "count": 40
         },
         {
           "source": "BBC NI Politics",
@@ -465,6 +458,12 @@
       "status": "ok",
       "items": [
         {
+          "id": "incidents:24bcdb50ad24e4a256d39d55",
+          "title": "A101 Magherageery Road , Lisburn",
+          "summary": "Lisburn - Road users are advised there has been an RTC on the Magherageery Rd which links M1 J8 Blaris to Sprucefield shopping centre. The road has been closed in both directions. (Incident Remains ongoing 13.45)",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
           "id": "incidents:5b89fa8c1f8ca572cae34ce9",
           "title": "Derry/L'derry - Security alert Moyola Dr, Shantallow 9 Dec, Moyola Drive, Londonderry",
           "summary": "Police in Derry/Londonderry are at the scene of a security alert in the area of Moyola Drive in Shantallow this morning, 9 December. Cordons are in place, and a number of homes have been evacuated. Shantallow Community Centre is open for use as a rest centre. (08.03)",
@@ -499,6 +498,126 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:b3bd980ae643aa6b58a27830",
+          "title": "A0026, CRANKILL ROAD, BALLYMENA - Lane closure, A0026, CRANKILL ROAD, BALLYMENA",
+          "summary": "Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Hedge Cutting & Footpath Works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:14a10324d876a12e22592381",
+          "title": "A0026, CRANKILL ROAD, BALLYMENA - Lane closure, A0026, CRANKILL ROAD, BALLYMENA",
+          "summary": "Roadworks will operate from 09:30 on Fri 8th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Fibrus Fibre Connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3828d0da737a330cae11cc58",
+          "title": "A0029, STRAND ROAD, COLERAINE - Lane closure, A0029, STRAND ROAD, COLERAINE",
+          "summary": "Roadworks will operate as follows:- 09:30 - 15:00 Reason: Lane 1 Closure for VRS Repair Works on Roundabout",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:eabdba3ba1679363486caa51",
+          "title": "C0067, HAZELBANK ROAD, BROUGHSHANE - Road closure, C0067, HAZELBANK ROAD, BROUGHSHANE",
+          "summary": "Roadworks will operate from 09:30 on Fri 22nd Jan 2027 to 16:30 on Fri 22nd Jan 2027. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: C0067 HAZELBANK ROAD, C0067 BUCKNA ROAD, B0094 RATHKEEL ROAD, A0042 MAIN STREET, A0042 CARNLOUGH ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:23795399e0ac9305fe5daaae",
+          "title": "U4106, LEITRIM ROAD, BALLYMONEY - 15 min Obstruction, U4106, LEITRIM ROAD, BALLYMONEY",
+          "summary": "Roadworks will operate from 09:00 on Fri 22nd Jan 2027 to 17:00 on Fri 22nd Jan 2027. Reason: NIE Networks - Restringing",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:cf5dcb26536c6e2ef809c862",
+          "title": "U4115, CULRAMONEY ROAD, BALLYMONEY - 15 min Obstruction, U4115, CULRAMONEY ROAD, BALLYMONEY",
+          "summary": "Roadworks will operate from 09:00 on Fri 22nd Jan 2027 to 17:00 on Fri 22nd Jan 2027. Reason: NIE Networks - Restringing",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e3b75dea07bb01ec56d820b3",
+          "title": "B0067, BENVARDIN ROAD, PORTRUSH - Lane closure, B0067, BALLYBOGEY ROAD, PORTRUSH",
+          "summary": "4-Way Lights Roadworks will operate as follows:- Works will take place between 9:30am and 1pm. 4-Way lights will be in operation and TM operative will be on site at all times if we need to switch mode to manual to keep tailback to a minimum. Job will only take up to 1 hour to complete. Reason: Replace Manhole Cover and Frame (Manhole Lid Low and Noisy)",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:692d7a88371ae6a0cc1b3293",
+          "title": "U3507, KINGS ROAD, COLERAINE - Lane closure, U3507, KINGS ROAD, COLERAINE",
+          "summary": "OS 9 KINGS ROAD Roadworks will operate from Sun 13th Dec 2026 to Sun 13th Dec 2026. Continuously from first day / last day on following times:- 9:30am to 3:30pm Reason: New gas Installation OS 9 Kings Road as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:5a28ea29c8cf2484cab9c7de",
+          "title": "B0064, MAGHERA STREET, KILREA - Road closure, B0064, MAGHERA STREET, KILREA",
+          "summary": "road closure Roadworks will operate from 08:00 on Sun 13th Dec 2026 to 18:00 on Sun 13th Dec 2026. Reason: BT POLING WORKS Diversion in place. Alternative Route Via: Diversion 1: B0075 NEW ROW, B0075 DRUMAGARNER ROAD, A0054 CHURCH STREET, A0054 CHURCH ST ROUNDABOUT, B0075 KILREA ROAD, A0029 MONEYSHARVAN ROAD, U5029 BALLYMACILCURR ROAD, C0549 BALLYMACILCURR ROAD, C0549 MAIN STREET, C0549 DRUMBOLG R",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:8d36b66bd1c30cd27f1925fd",
+          "title": "U3542, GLENMANUS VILLAGE, PORTRUSH - Lane closure, U3542, GLENMANUS VILLAGE, PORTRUSH",
+          "summary": "Roadworks will operate from 09:30 on Tue 15th Dec 2026 to 16:30 on Tue 15th Dec 2026. Reason: NIE Overhead Line Works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:a4e5fffe76b66ca4a3401ca9",
+          "title": "B0002, BALLYNAHINCH ROAD, DROMORE - Lane closure, B0002, BALLYNAHINCH ROAD, DROMORE",
+          "summary": "Roadworks will operate from 09:30 on Fri 11th Dec 2026 to 16:30 on Fri 11th Dec 2026. Reason: Driveway Surfacing TTM - 2-way Temporary traffic signals",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:50e8c173632178a661ff367d",
+          "title": "A0003, LISBURN ROAD, MOIRA - Lane closure, A0003, LISBURN ROAD, MOIRA",
+          "summary": "15 Lisburn Road - Moira Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Mon 14th Dec 2026. Reason: Urgent CW Chamber repair",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:311b2c83e88d25f9ec3a4013",
+          "title": "U7008, MULLACREEVIE PARK, ARMAGH - Lane closure, U7008, MULLACREEVIE PARK, ARMAGH",
+          "summary": "Roadworks will operate from Tue 19th Jan 2027 to Tue 26th Jan 2027. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 333 mullacreevie park as per chapter 8",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:790766f0dcf198efe56448ae",
+          "title": "U8271, KILLYFADDY EAST ROAD, ARMAGH - Road closure, U8271, KILLYFADDY EAST ROAD, ARMAGH",
+          "summary": "KILLYFADDY EAST ROAD, ARMAGH Roadworks will operate from 08:00 on Mon 4th Jan 2027 to 18:00 on Wed 6th Jan 2027. Reason: installation of NIE duct and cable Diversion in place. Alternative Route Via: Diversion 1: B0031 NEWTOWNHAMILTON ROAD, B0003 TASSAGH ROAD, C0202 KILLYFADDY ROAD Diversion 2:",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:49cb19e194b9cddd6593f3e7",
+          "title": "U8620, CARRICKADUFF ROAD, CARNAGH - Road closure, U8620, CARRICKADUFF ROAD, CARNAGH",
+          "summary": "CARRICKADUFF ROAD, CARNAGH Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Mon 4th Jan 2027. Reason: installation of BT duct Diversion in place. Alternative Route Via: Diversion 1: U8620 CARRICKADUFF ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:b587ea8070998188a87cacb8",
+          "title": "B0032, CASTLEBLAYNEY ROAD, CARNAGH - Lane closure, B0032, CASTLEBLAYNEY ROAD, CARNAGH",
+          "summary": "CASTLEBLAYNEY ROAD, CARNAGH Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Mon 4th Jan 2027. Reason: installation of BT duct",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:176db5ebcaa531b7cede472b",
+          "title": "B0147, KIRK ROAD, BALLYMONEY - Lane closure, B0147, KIRK ROAD, BALLYMONEY",
+          "summary": "Roadworks will operate from 09:30 on Fri 8th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: NIE Overhead Line Work",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4b329266c26d42c76f00b415",
+          "title": "C0067, HAZELBANK ROAD, BUCKNA - Road closure, C0067, HAZELBANK ROAD, BUCKNA",
+          "summary": "Roadworks will operate from 09:30 on Tue 12th Jan 2027 to 16:30 on Tue 12th Jan 2027. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: C0067 HAZELBANK ROAD, C0067 BUCKNA ROAD, B0094 RATHKEEL ROAD, A0042 MAIN STREET, A0042 CARNLOUGH ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4333481db994e9b7735f0d03",
+          "title": "B0062, BALLYMONEY - Road closure, B0062, BALLYMONEY",
+          "summary": "Roadworks will operate from 09:00 on Mon 11th Jan 2027 to 17:00 on Mon 11th Jan 2027. Reason: NIE Networks - Pole Replacement & Restringing Diversion in place. Alternative Route Via: Diversion 1: U4139 null, B0062 FINVOY ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:02ef3bede4b42fa59a511823",
+          "title": "B0147, KIRK ROAD, BALLYMONEY - Lane closure, B0147, KIRK ROAD, BALLYMONEY",
+          "summary": "Roadworks will operate from 09:30 on Fri 8th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: NIE Networks - Pole Replacement & Restringing",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:6eed76a075d120bc0212671d",
           "title": "U6102, LORD MOIRA PARK, BALLYNAHINCH - Lane closure, U6102, LORD MOIRA PARK, BALLYNAHINCH",
@@ -9199,13 +9318,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-11T13:31:23.112314+00:00",
+      "checked_at": "2026-12-11T15:33:52.431712+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-11T13:31:23.112314+00:00",
+      "checked_at": "2026-12-11T15:33:52.431712+00:00",
       "items": []
     }
   }
