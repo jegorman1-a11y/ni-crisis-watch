@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-12T15:01:49.583996+00:00",
+  "generated_at": "2026-12-12T17:04:54.439114+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-12",
-          "max_c": 11.6,
+          "max_c": 11.8,
           "min_c": 3.6,
           "rain_pct": 93,
-          "wind_kmh": 22.7,
+          "wind_kmh": 20.5,
           "weather_code": 55
         },
         {
           "date": "2026-12-13",
           "max_c": 9.9,
-          "min_c": 6.1,
+          "min_c": 5.7,
           "rain_pct": 77,
-          "wind_kmh": 20.2,
-          "weather_code": 51
+          "wind_kmh": 19.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-14",
           "max_c": 13.6,
-          "min_c": 9.8,
+          "min_c": 9.9,
           "rain_pct": 78,
-          "wind_kmh": 24.5,
+          "wind_kmh": 25.9,
           "weather_code": 51
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T15:01:49.583996+00:00",
+      "checked_at": "2026-12-12T17:04:54.439114+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,24 +143,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "max_c": 10.5,
+          "max_c": 10.7,
           "min_c": -0.0,
           "rain_pct": 72,
-          "wind_kmh": 11.9,
-          "weather_code": 53
+          "wind_kmh": 13.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.7,
-          "min_c": 6.4,
+          "max_c": 10.8,
+          "min_c": 6.6,
           "rain_pct": 92,
-          "wind_kmh": 13.3,
+          "wind_kmh": 15.8,
           "weather_code": 61
         },
         {
           "date": "2026-12-14",
-          "max_c": 11.9,
-          "min_c": 6.3,
+          "max_c": 12.3,
+          "min_c": 6.4,
           "rain_pct": 6,
           "wind_kmh": 16.9,
           "weather_code": 3
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T15:01:49.583996+00:00",
+      "checked_at": "2026-12-12T17:04:54.439114+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,24 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Arrest made over Strictly Come Dancing lewd noises",
+          "url": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T16:45:54+00:00"
+        },
+        {
+          "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+          "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T16:06:32+00:00"
+        },
+        {
+          "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T15:14:14+00:00"
+        },
         {
           "title": "Rare baby rhino makes first public appearance",
           "url": "https://www.bbc.co.uk/news/articles/cx7v2g1y22meo?at_medium=RSS&at_campaign=rss",
@@ -290,27 +308,15 @@
           "url": "https://www.bbc.co.uk/news/articles/c81dvyl5w21qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-12T14:05:00+00:00"
-        },
-        {
-          "title": "Gavin and Stacey star Rob Brydon 'touched' to receive honorary degree",
-          "url": "https://www.bbc.co.uk/news/articles/c6d915lnlwlko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T12:46:57+00:00"
-        },
-        {
-          "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
-          "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T12:37:23+00:00"
-        },
-        {
-          "title": "Man arrested over Streatham attempted kidnapping",
-          "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T12:29:00+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Ulster beat Bayonne for first home win of season",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwnv4ne2v3l5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-12T15:06:56+00:00"
+        },
         {
           "title": "Unionist leaders call on Bryant to revisit Stormont Brake decision",
           "url": "https://www.bbc.co.uk/news/articles/ck9d780yl215o?at_medium=RSS&at_campaign=rss",
@@ -334,15 +340,27 @@
           "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-11T17:07:37+00:00"
-        },
-        {
-          "title": "No evidence of 'sectarian motivation' in minister's conduct to civil servant, says Brady",
-          "url": "https://www.bbc.co.uk/news/articles/cr0jxy0871zyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC NI Politics",
-          "published_at": "2026-12-11T15:58:09+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Northern Secretary calls on DUP MLA to apologise for ‘denigration of fellow politician’ - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNmwwM0JsalFPNG0tWHlNbjYtWmhGS0V6bTNHeVJ4QUhjZDBkRThRWDRnUGNKamM0N3BVeHhsdjBFVkQ4cDkwVzRiZDlBRnAtamhOend3bnF4aGN0UDUwbmYtWkZFVHZWdkZWVS02QkpBbW5ENER0TWtDZ25YcHFIX3RLcmY2WFhjLXIxdTdSUlhocnI0WkxPUTI1YjdKTzhsRUhvUEdmQzhadEZtQXZTSVQzZlhkT0k4T0NMMEZwYVQxY01FYjlGb0tydU83Zw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-12T16:13:30+00:00"
+        },
+        {
+          "title": "TDs not 'decision makers' when contacting HSE - minister - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43TEFyM0luT2VEZDA1Ym5PZkRsS0h4ZUYzZVRXRTNJR2tfUC1ENXNXZ2JGanhXQVRBUTF5NEdnVUp4M1p4eWx4V1R5NmVsZnFmWl9ZSE1JLWJwZ0pUUTVBczVjSEhOczE4RGFzNDlPZ3VnRng5UDVUdDVaVQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-12T15:44:19+00:00"
+        },
+        {
+          "title": "TDs not 'decision makers' when contacting HSE - minister",
+          "url": "https://www.rte.ie/news/2026/1212/1602699-hse-representations-patients/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-12T15:40:03+00:00"
+        },
         {
           "title": "Baby delivered in Gaza after Israeli strike kills mother",
           "url": "https://www.rte.ie/news/middle-east/2026/1212/1602696-gaza-mother-infant/",
@@ -354,24 +372,6 @@
           "url": "https://www.rte.ie/news/ireland/2026/1212/1602691-humpback-whales-study/",
           "source": "RTÉ News",
           "published_at": "2026-12-12T13:48:12+00:00"
-        },
-        {
-          "title": "Gotye sues Doechii over Somebody That I Used To Know",
-          "url": "https://www.rte.ie/entertainment/2026/1212/1602689-gotye-sues-doechii-over-somebody-that-i-used-to-know/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-12T13:27:55+00:00"
-        },
-        {
-          "title": "Hospitals urged to prepare for peak in flu admissions",
-          "url": "https://www.rte.ie/news/health/2026/1212/1602690-flu-ireland/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-12T13:08:41+00:00"
-        },
-        {
-          "title": "O'Donnell sells home in Ireland and moves back to US",
-          "url": "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-12T12:48:30+00:00"
         }
       ]
     },
@@ -379,6 +379,12 @@
       "UK": [],
       "Northern Ireland": [],
       "Republic of Ireland": [
+        {
+          "title": "The Baths at Clontarf reopens after storm damage - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkJPeU1nakRaYjJYMG5KaVNnbktHTHdXZDlVMjduUkppeXk5UXNHLThPWWoxa1F3WkhlMTd3ZmF0MDFQVjhhRHJUOUlkdFZEMzN0djdyblp3Wlpfb2xvejFoQ3F2V2ZOY1A5ZENpVWJEUHU2UzZTUFkwX2dtaVotUWVESDhCODI3d0t3OTVZbnFmOWJiUVN2YzdQS3Q3OEpK?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-12T01:51:00+00:00"
+        },
         {
           "title": "Boots Online Doctor data compromised in cyber incident",
           "url": "https://www.rte.ie/news/2026/1211/1602656-boots-cyber-incident/",
@@ -397,19 +403,19 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 38
+          "count": 37
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 30
+          "count": 31
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 6
+          "count": 5
         }
       ],
       "Republic of Ireland": [
@@ -420,8 +426,8 @@
         },
         {
           "source": "Google News / Ireland",
-          "status": "unavailable",
-          "reason": "HTTP Error 429: Too Many Requests"
+          "status": "ok",
+          "count": 100
         }
       ]
     },
@@ -2522,12 +2528,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:8a7b4b93a6ef6845a41a7d68",
-          "title": "B0048, GORTIN ROAD, OMAGH - Lane closure, B0048, GORTIN ROAD, OMAGH",
-          "summary": "Roadworks will operate from 09:30 on Tue 8th Dec 2026 to 16:30 on Sat 12th Dec 2026. Reason: PMCL Drainage works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:3303a0f3a3ad9082cd3a2e10",
           "title": "U1539, RAILWAY TERRACE, OMAGH - Road closure, U1539, RAILWAY TERRACE, OMAGH",
           "summary": "Roadworks will operate from Thu 10th Dec 2026 to Wed 23rd Dec 2026. Continuously from first day / last day on following times:- Access for residents and deliveries only. Car parking will be limited Reason: Installation of new gas mains Diversion in place. Alternative Route Via: Diversion 1: U1539 TAMLAGHT ROAD",
@@ -3815,12 +3815,6 @@
           "id": "roadworks:96bf16b297d9249094ed9bfd",
           "title": "B0098, CARNCOME ROAD, CONNOR - Lane closure, B0098, CARNCOME ROAD, CONNOR",
           "summary": "lane closure Roadworks will operate from 08:00 on Tue 22nd Dec 2026 to 18:00 on Tue 22nd Dec 2026. Reason: cabling works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:2633a19c134dfadcfb85cea9",
-          "title": "U9017, MEADOW PARK, NEWTOWNARDS - Lane closure, U9017, MEADOW PARK, NEWTOWNARDS",
-          "summary": "Lane Closure Roadworks will operate from 09:30 on Sat 12th Dec 2026 to 16:30 on Sat 12th Dec 2026. Reason: Defective apparatus",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8509,13 +8503,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-12T15:01:49.583996+00:00",
+      "checked_at": "2026-12-12T17:04:54.439114+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-12T15:01:49.583996+00:00",
+      "checked_at": "2026-12-12T17:04:54.439114+00:00",
       "items": []
     }
   }
