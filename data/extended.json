@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T05:21:48.653509+00:00",
+  "generated_at": "2026-12-12T07:29:14.419612+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-12",
-          "max_c": 11.9,
+          "max_c": 12.0,
           "min_c": 3.6,
           "rain_pct": 86,
-          "wind_kmh": 24.8,
-          "weather_code": 61
+          "wind_kmh": 22.0,
+          "weather_code": 55
         },
         {
           "date": "2026-12-13",
@@ -54,75 +54,75 @@
         },
         {
           "date": "2026-12-18",
-          "max_c": 10.9,
-          "min_c": 5.7,
+          "max_c": 8.9,
+          "min_c": 3.4,
           "rain_pct": 50,
-          "wind_kmh": 35.0,
+          "wind_kmh": 31.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-19",
-          "max_c": 5.7,
-          "min_c": 3.3,
+          "max_c": 7.3,
+          "min_c": 3.8,
           "rain_pct": 41,
-          "wind_kmh": 41.5,
-          "weather_code": 85
+          "wind_kmh": 33.1,
+          "weather_code": 51
         },
         {
           "date": "2026-12-20",
-          "max_c": 6.7,
-          "min_c": 4.4,
+          "max_c": 5.8,
+          "min_c": 3.1,
           "rain_pct": 39,
-          "wind_kmh": 41.6,
+          "wind_kmh": 19.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-21",
-          "max_c": 6.0,
-          "min_c": 2.0,
+          "max_c": 6.9,
+          "min_c": 1.0,
           "rain_pct": 25,
-          "wind_kmh": 29.0,
-          "weather_code": 1
+          "wind_kmh": 20.1,
+          "weather_code": 51
         },
         {
           "date": "2026-12-22",
-          "max_c": 5.3,
-          "min_c": 1.8,
+          "max_c": 5.8,
+          "min_c": 1.0,
           "rain_pct": 34,
-          "wind_kmh": 20.0,
-          "weather_code": 3
+          "wind_kmh": 8.6,
+          "weather_code": 45
         },
         {
           "date": "2026-12-23",
-          "max_c": 5.4,
-          "min_c": 1.8,
+          "max_c": 5.6,
+          "min_c": 1.6,
           "rain_pct": 33,
-          "wind_kmh": 22.4,
+          "wind_kmh": 16.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-24",
-          "max_c": 5.9,
-          "min_c": 1.5,
+          "max_c": 6.1,
+          "min_c": 2.2,
           "rain_pct": 26,
-          "wind_kmh": 23.4,
+          "wind_kmh": 17.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 8.6,
-          "min_c": 1.5,
+          "max_c": 8.7,
+          "min_c": 2.0,
           "rain_pct": 33,
-          "wind_kmh": 38.5,
-          "weather_code": 51
+          "wind_kmh": 29.5,
+          "weather_code": 45
         },
         {
           "date": "2026-12-26",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 9.3,
+          "min_c": 8.0,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 35.5,
+          "weather_code": 81
         },
         {
           "date": "2026-12-27",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T05:21:48.653509+00:00",
+      "checked_at": "2026-12-12T07:29:14.419612+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-12",
           "max_c": 10.4,
-          "min_c": 0.6,
+          "min_c": 0.2,
           "rain_pct": 60,
           "wind_kmh": 12.6,
           "weather_code": 51
@@ -191,75 +191,75 @@
         },
         {
           "date": "2026-12-18",
-          "max_c": 11.1,
-          "min_c": 5.3,
+          "max_c": 9.5,
+          "min_c": 1.3,
           "rain_pct": 44,
-          "wind_kmh": 24.4,
+          "wind_kmh": 21.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-19",
-          "max_c": 11.3,
-          "min_c": 5.3,
+          "max_c": 9.0,
+          "min_c": 1.3,
           "rain_pct": 57,
-          "wind_kmh": 22.0,
+          "wind_kmh": 20.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-20",
-          "max_c": 7.4,
-          "min_c": 4.6,
+          "max_c": 7.6,
+          "min_c": 3.3,
           "rain_pct": 25,
-          "wind_kmh": 18.6,
-          "weather_code": 51
+          "wind_kmh": 9.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-21",
-          "max_c": 7.7,
-          "min_c": 2.6,
+          "max_c": 8.2,
+          "min_c": 4.2,
           "rain_pct": 16,
-          "wind_kmh": 15.4,
-          "weather_code": 51
+          "wind_kmh": 18.4,
+          "weather_code": 45
         },
         {
           "date": "2026-12-22",
-          "max_c": 5.7,
-          "min_c": 0.8,
+          "max_c": 7.9,
+          "min_c": 6.3,
           "rain_pct": 29,
-          "wind_kmh": 10.8,
-          "weather_code": 2
+          "wind_kmh": 16.9,
+          "weather_code": 3
         },
         {
           "date": "2026-12-23",
-          "max_c": 3.5,
-          "min_c": -1.1,
+          "max_c": 6.3,
+          "min_c": 5.0,
           "rain_pct": 25,
           "wind_kmh": 10.2,
-          "weather_code": 2
+          "weather_code": 3
         },
         {
           "date": "2026-12-24",
-          "max_c": 4.5,
-          "min_c": 1.2,
+          "max_c": 5.5,
+          "min_c": 3.6,
           "rain_pct": 24,
-          "wind_kmh": 10.4,
+          "wind_kmh": 9.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 5.0,
-          "min_c": 2.4,
+          "max_c": 3.6,
+          "min_c": 1.4,
           "rain_pct": 25,
-          "wind_kmh": 10.1,
-          "weather_code": 3
+          "wind_kmh": 6.8,
+          "weather_code": 45
         },
         {
           "date": "2026-12-26",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 8.0,
+          "min_c": 2.1,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 15.7,
+          "weather_code": 45
         },
         {
           "date": "2026-12-27",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T05:21:48.653509+00:00",
+      "checked_at": "2026-12-12T07:29:14.419612+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,22 @@
     "stories": {
       "UK": [
         {
-          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-12T03:07:50+00:00"
+          "published_at": "2026-12-12T06:00:06+00:00"
         },
         {
           "title": "The Papers:  'Slippery Burnham at 54 events' and 'Princesses return'",
           "url": "https://www.bbc.co.uk/news/articles/cqp86x7ddnddo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-12T02:03:57+00:00"
+          "published_at": "2026-12-12T05:51:15+00:00"
+        },
+        {
+          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T03:07:50+00:00"
         },
         {
           "title": "Ministers urged to 'get a grip' on wellness industry",
@@ -302,20 +308,26 @@
           "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-12T01:03:27+00:00"
-        },
-        {
-          "title": "We said goodbye to our brothers and never saw them alive again",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T00:11:54+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Ryanair reports data breach, affecting half a million passengers",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
           "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-12T00:28:04+00:00"
+          "published_at": "2026-12-12T07:26:40+00:00"
+        },
+        {
+          "title": "New mural celebrates 'bittersweet' Hope Street movie",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5gjg18dzro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-12T07:17:45+00:00"
+        },
+        {
+          "title": "Ireland's fashion scene has the world's attention - so what next?",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29111z7zjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-12T07:09:19+00:00"
         },
         {
           "title": "Crossbow found at rural property where father and son found dead",
@@ -324,54 +336,42 @@
           "published_at": "2026-12-11T20:05:51+00:00"
         },
         {
-          "title": "Stephen McCullagh loses bid to have  jail term reduced for the murder of Natalie McNally",
-          "url": "https://www.bbc.co.uk/news/articles/cm0l35876zyjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-11T17:57:34+00:00"
-        },
-        {
           "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
           "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-11T17:07:37+00:00"
-        },
-        {
-          "title": "No evidence of 'sectarian motivation' in minister's conduct to civil servant, says Brady",
-          "url": "https://www.bbc.co.uk/news/articles/cr0jxy0871zyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-11T15:58:09+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "US Congress passes funding bill to avert shutdown",
-          "url": "https://www.rte.ie/news/2026/1212/1602667-congress-bill/",
+          "title": "Post-mortems to take place on bodies of father and son",
+          "url": "https://www.rte.ie/news/ireland/2026/1212/1602669-sligo-father-son/",
           "source": "RTÉ News",
-          "published_at": "2026-12-12T05:15:06+00:00"
+          "published_at": "2026-12-12T07:24:46+00:00"
         },
         {
-          "title": "The best Irish-language books of 2026: from sparkling prose to sport and politics - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkhVWHAyUnhYUlNuLThaaVl3Wng0dzVDcDFlZlQzdlQ3YlFrazRGdmN1Qjc4d3NkbFVoNzkyR1loeVV6bEVrYTV3U01LUVNsbjFaMVNBeWYzUVMxMXpwRWMwSERKU2toc3NUdFlBNUJXY1lkOThnZzF3WmdXQWJMeGExNXZlcGE1clZEMFc4bW1yTEVNSzF4TkJ1MWRqWE9RejI5R3VfaFcxQnZBN1NGcGhGNmVjYjF2bUFxWWVxN3lwVllWeUprOWUyMV8tcjNQdWktaUNyTQ?oc=5",
+          "title": "Bryant told to 'urgently review' Stormont Brake decision - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85SWd4OG5Ud19EX1JOWjBGd1hxYURvWTBRSVlhYjdETnV6MWlRbTFMUi11V241M1RzQ2hISmVlWXRQNjZJN2NMMFJZUW5uc0xtUlF4Zkd5azZiZ3dJQ0MzSTB3elpMbHZSSHJycVlSdUN6eV9H?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-12T04:56:14+00:00"
+          "published_at": "2026-12-12T07:07:30+00:00"
         },
         {
-          "title": "Boston Marathon bomber loses death sentence appeal",
-          "url": "https://www.rte.ie/news/2026/1212/1602666-bomber-appeal/",
+          "title": "How AI is helping to power Irish economic growth",
+          "url": "https://www.rte.ie/news/business/2026/1212/1602629-economy-data-ai/",
           "source": "RTÉ News",
-          "published_at": "2026-12-12T01:57:09+00:00"
+          "published_at": "2026-12-12T07:00:00+00:00"
         },
         {
-          "title": "Spain calls on EU to postpone lift on Venezuela sanctions",
-          "url": "https://www.rte.ie/news/2026/1212/1602665-spain-venezuela/",
+          "title": "President's Jordan trip highlights human impact of war",
+          "url": "https://www.rte.ie/news/ireland/2026/1212/1602636-president-jordan-visit/",
           "source": "RTÉ News",
-          "published_at": "2026-12-12T00:40:20+00:00"
+          "published_at": "2026-12-12T07:00:00+00:00"
         },
         {
-          "title": "Bryant told to 'urgently review' Stormont Brake decision",
-          "url": "https://www.rte.ie/news/2026/1212/1602664-stormont-brake/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-12T00:23:47+00:00"
+          "title": "President Connolly and the king of Jordon got on well, with a shared interest in Palestine - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVVra1pudjlxdFBiTVZ1c0YzQjNpOGo4V3J0aElCT1E1VE9HRXdieWlKZjdYTjl3VnNzZ2tKMjBwVmpsUERsZW5PY2w0ZmdVSk93bi1sdF8xdTBxRXUzNW9tME8tRGV0RDU5NUc4SWtxd3RCVkE1SWRtNHNITzNsRnBjXzNLVEFEZ2hJWE5YTXNQSVQ2VldIQUhlczdDRkQxeDJNc2xQRDVWMjltS2FCc1BYNFlKVUxrS1Nvb3NuWTVIRFJLNmllQmlIUGpmYzAtZkhN?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-12T06:04:06+00:00"
         }
       ]
     },
@@ -397,7 +397,7 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 38
+          "count": 37
         }
       ],
       "Northern Ireland": [
@@ -5984,12 +5984,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:7b4689aab03ebe46e11291bc",
-          "title": "A0005, GREAT NORTHERN ROAD, OMAGH - Road closure, A0005, GREAT NORTHERN ROAD, OMAGH",
-          "summary": "Work location Roadworks will operate from 23:00 on Fri 11th Dec 2026 to 06:00 on Sat 12th Dec 2026. Reason: Tree cutting works Diversion in place. Alternative Route Via: Diversion 1: A0005 GREAT NORTHERN ROAD, B0048 DERRY ROAD, B0048 null, B0048 ABBEY STREET, U3000 ABBEY STREET, U3000 CASTLE STREET, U3000 CHURCH STREET, U3000 JAMES STREET, U3005 JAMES STREET, A0032 RAILWAY LAKE ROAD, A0032 JAMES S",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:0356d6aa5f65258d5579b4ef",
           "title": "B0165, LISKEY ROAD, VICTORIA BRIDGE - Lane closure, B0165, LISKEY ROAD, VICTORIA BRIDGE",
           "summary": "Roadworks will operate from 09:00 on Tue 15th Dec 2026 to 17:00 on Tue 15th Dec 2026. Reason: Install new valve on behalf of Northern Ireland Water",
@@ -7388,12 +7382,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:292e4d76fbb0c9832a254f4d",
-          "title": "M0001, M1 MOTORWAY (EAST BOUND), LISBURN - Lane closure, M0001, M1 MOTORWAY (EAST BOUND), LISBURN",
-          "summary": "M1 EB Lane 2 Roadworks will operate from 23:00 on Mon 7th Dec 2026 to 06:00 on Sat 12th Dec 2026. Reason: VRS Works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:43ee7627d8a852b48bdb48b4",
           "title": "C0251, COOTEHALL ROAD, CRAWFORDSBURN - Road closure, C0251, COOTEHALL ROAD, CRAWFORDSBURN",
           "summary": "Road closure Roadworks will operate as follows:- 0700 to 1200 Reason: NIW works - water connection Diversion in place. Alternative Route Via: Diversion 1: B0020 MAIN STREET, B0020 BALLYROBERT ROAD, A0002 BELFAST ROAD",
@@ -8521,13 +8509,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-12T05:21:48.653509+00:00",
+      "checked_at": "2026-12-12T07:29:14.419612+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-12T05:21:48.653509+00:00",
+      "checked_at": "2026-12-12T07:29:14.419612+00:00",
       "items": []
     }
   }
