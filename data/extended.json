@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-12T07:29:14.419612+00:00",
+  "generated_at": "2026-12-12T09:21:45.351053+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-12",
-          "max_c": 12.0,
+          "max_c": 11.9,
           "min_c": 3.6,
           "rain_pct": 86,
-          "wind_kmh": 22.0,
-          "weather_code": 55
+          "wind_kmh": 20.2,
+          "weather_code": 61
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.4,
-          "min_c": 5.8,
+          "max_c": 10.3,
+          "min_c": 6.0,
           "rain_pct": 35,
-          "wind_kmh": 22.0,
-          "weather_code": 53
+          "wind_kmh": 22.7,
+          "weather_code": 61
         },
         {
           "date": "2026-12-14",
           "max_c": 13.5,
           "min_c": 10.2,
           "rain_pct": 69,
-          "wind_kmh": 22.3,
-          "weather_code": 51
+          "wind_kmh": 29.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-15",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T07:29:14.419612+00:00",
+      "checked_at": "2026-12-12T09:21:45.351053+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,24 +143,24 @@
       "days": [
         {
           "date": "2026-12-12",
-          "max_c": 10.4,
-          "min_c": 0.2,
+          "max_c": 10.6,
+          "min_c": 0.0,
           "rain_pct": 60,
-          "wind_kmh": 12.6,
+          "wind_kmh": 13.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-13",
-          "max_c": 10.7,
-          "min_c": 7.0,
+          "max_c": 10.8,
+          "min_c": 6.6,
           "rain_pct": 78,
-          "wind_kmh": 17.3,
-          "weather_code": 61
+          "wind_kmh": 15.5,
+          "weather_code": 55
         },
         {
           "date": "2026-12-14",
           "max_c": 11.7,
-          "min_c": 7.2,
+          "min_c": 6.7,
           "rain_pct": 4,
           "wind_kmh": 17.3,
           "weather_code": 51
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T07:29:14.419612+00:00",
+      "checked_at": "2026-12-12T09:21:45.351053+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,24 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T08:06:20+00:00"
+        },
+        {
+          "title": "Busy schedule exposes Liverpool squad - will they act in January?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T07:33:23+00:00"
+        },
+        {
+          "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T06:21:30+00:00"
+        },
         {
           "title": "Burnham insists 10-year-plan will show he can face up to decisions",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
@@ -290,24 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cqp86x7ddnddo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-12T05:51:15+00:00"
-        },
-        {
-          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T03:07:50+00:00"
-        },
-        {
-          "title": "Ministers urged to 'get a grip' on wellness industry",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T01:24:32+00:00"
-        },
-        {
-          "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
-          "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T01:03:27+00:00"
         }
       ],
       "Northern Ireland": [
@@ -315,7 +315,7 @@
           "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
           "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-12T07:26:40+00:00"
+          "published_at": "2026-12-12T07:37:42+00:00"
         },
         {
           "title": "New mural celebrates 'bittersweet' Hope Street movie",
@@ -344,6 +344,12 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Explosion at Serbian defence facility leaves 700 injured",
+          "url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-12T08:06:46+00:00"
+        },
+        {
           "title": "Post-mortems to take place on bodies of father and son",
           "url": "https://www.rte.ie/news/ireland/2026/1212/1602669-sligo-father-son/",
           "source": "RTÉ News",
@@ -353,7 +359,7 @@
           "title": "Bryant told to 'urgently review' Stormont Brake decision - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85SWd4OG5Ud19EX1JOWjBGd1hxYURvWTBRSVlhYjdETnV6MWlRbTFMUi11V241M1RzQ2hISmVlWXRQNjZJN2NMMFJZUW5uc0xtUlF4Zkd5azZiZ3dJQ0MzSTB3elpMbHZSSHJycVlSdUN6eV9H?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-12T07:07:30+00:00"
+          "published_at": "2026-12-12T07:12:36+00:00"
         },
         {
           "title": "How AI is helping to power Irish economic growth",
@@ -366,12 +372,6 @@
           "url": "https://www.rte.ie/news/ireland/2026/1212/1602636-president-jordan-visit/",
           "source": "RTÉ News",
           "published_at": "2026-12-12T07:00:00+00:00"
-        },
-        {
-          "title": "President Connolly and the king of Jordon got on well, with a shared interest in Palestine - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVVra1pudjlxdFBiTVZ1c0YzQjNpOGo4V3J0aElCT1E1VE9HRXdieWlKZjdYTjl3VnNzZ2tKMjBwVmpsUERsZW5PY2w0ZmdVSk93bi1sdF8xdTBxRXUzNW9tME8tRGV0RDU5NUc4SWtxd3RCVkE1SWRtNHNITzNsRnBjXzNLVEFEZ2hJWE5YTXNQSVQ2VldIQUhlczdDRkQxeDJNc2xQRDVWMjltS2FCc1BYNFlKVUxrS1Nvb3NuWTVIRFJLNmllQmlIUGpmYzAtZkhN?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-12T06:04:06+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 38
+          "count": 23
         },
         {
           "source": "BBC Politics",
@@ -8509,13 +8509,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-12T07:29:14.419612+00:00",
+      "checked_at": "2026-12-12T09:21:45.351053+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-12T07:29:14.419612+00:00",
+      "checked_at": "2026-12-12T09:21:45.351053+00:00",
       "items": []
     }
   }
