@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-12T13:13:26.845259+00:00",
+  "generated_at": "2026-12-12T15:01:49.583996+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-12",
-          "max_c": 11.7,
+          "max_c": 11.6,
           "min_c": 3.6,
-          "rain_pct": 96,
+          "rain_pct": 93,
           "wind_kmh": 22.7,
-          "weather_code": 53
-        },
-        {
-          "date": "2026-12-13",
-          "max_c": 10.4,
-          "min_c": 6.1,
-          "rain_pct": 80,
-          "wind_kmh": 23.8,
           "weather_code": 55
         },
         {
+          "date": "2026-12-13",
+          "max_c": 9.9,
+          "min_c": 6.1,
+          "rain_pct": 77,
+          "wind_kmh": 20.2,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-14",
-          "max_c": 13.0,
-          "min_c": 10.4,
-          "rain_pct": 71,
-          "wind_kmh": 30.6,
+          "max_c": 13.6,
+          "min_c": 9.8,
+          "rain_pct": 78,
+          "wind_kmh": 24.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-15",
           "max_c": 11.3,
           "min_c": 8.9,
-          "rain_pct": 58,
+          "rain_pct": 66,
           "wind_kmh": 19.1,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-16",
           "max_c": 9.3,
           "min_c": 3.7,
-          "rain_pct": 67,
+          "rain_pct": 75,
           "wind_kmh": 15.5,
           "weather_code": 53
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-17",
           "max_c": 8.2,
           "min_c": 2.6,
-          "rain_pct": 43,
+          "rain_pct": 49,
           "wind_kmh": 41.8,
           "weather_code": 63
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T13:13:26.845259+00:00",
+      "checked_at": "2026-12-12T15:01:49.583996+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,33 +143,33 @@
       "days": [
         {
           "date": "2026-12-12",
-          "max_c": 10.7,
+          "max_c": 10.5,
           "min_c": -0.0,
-          "rain_pct": 75,
-          "wind_kmh": 13.0,
-          "weather_code": 51
+          "rain_pct": 72,
+          "wind_kmh": 11.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-13",
           "max_c": 10.7,
-          "min_c": 6.7,
-          "rain_pct": 94,
-          "wind_kmh": 15.8,
-          "weather_code": 55
+          "min_c": 6.4,
+          "rain_pct": 92,
+          "wind_kmh": 13.3,
+          "weather_code": 61
         },
         {
           "date": "2026-12-14",
-          "max_c": 11.6,
-          "min_c": 6.7,
-          "rain_pct": 4,
-          "wind_kmh": 17.3,
-          "weather_code": 51
+          "max_c": 11.9,
+          "min_c": 6.3,
+          "rain_pct": 6,
+          "wind_kmh": 16.9,
+          "weather_code": 3
         },
         {
           "date": "2026-12-15",
           "max_c": 13.3,
           "min_c": 11.6,
-          "rain_pct": 18,
+          "rain_pct": 4,
           "wind_kmh": 17.6,
           "weather_code": 51
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-16",
           "max_c": 11.7,
           "min_c": 9.0,
-          "rain_pct": 38,
+          "rain_pct": 59,
           "wind_kmh": 20.2,
           "weather_code": 51
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-17",
           "max_c": 9.7,
           "min_c": 6.5,
-          "rain_pct": 43,
+          "rain_pct": 45,
           "wind_kmh": 17.3,
           "weather_code": 51
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-18",
           "max_c": 10.2,
           "min_c": 3.0,
-          "rain_pct": 41,
+          "rain_pct": 45,
           "wind_kmh": 31.3,
           "weather_code": 61
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T13:13:26.845259+00:00",
+      "checked_at": "2026-12-12T15:01:49.583996+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,9 +280,27 @@
     "stories": {
       "UK": [
         {
+          "title": "Rare baby rhino makes first public appearance",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2g1y22meo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T14:07:29+00:00"
+        },
+        {
+          "title": "Parents want answers over death of baby sent home from hospital twice",
+          "url": "https://www.bbc.co.uk/news/articles/c81dvyl5w21qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T14:05:00+00:00"
+        },
+        {
+          "title": "Gavin and Stacey star Rob Brydon 'touched' to receive honorary degree",
+          "url": "https://www.bbc.co.uk/news/articles/c6d915lnlwlko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T12:46:57+00:00"
+        },
+        {
           "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
           "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
+          "source": "BBC UK",
           "published_at": "2026-12-12T12:37:23+00:00"
         },
         {
@@ -290,24 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-12T12:29:00+00:00"
-        },
-        {
-          "title": "Tributes to world's oldest person after death at 117",
-          "url": "https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T09:34:07+00:00"
-        },
-        {
-          "title": "I've led the fight against a large data centre - it's like David vs Goliath",
-          "url": "https://www.bbc.co.uk/news/articles/cmze79r9r741o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T09:16:07+00:00"
-        },
-        {
-          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-          "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T08:06:20+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Baby delivered in Gaza after Israeli strike kills mother",
+          "url": "https://www.rte.ie/news/middle-east/2026/1212/1602696-gaza-mother-infant/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-12T14:28:14+00:00"
+        },
+        {
+          "title": "Irish scientist pioneers novel method to gather whale DNA",
+          "url": "https://www.rte.ie/news/ireland/2026/1212/1602691-humpback-whales-study/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-12T13:48:12+00:00"
+        },
+        {
+          "title": "Gotye sues Doechii over Somebody That I Used To Know",
+          "url": "https://www.rte.ie/entertainment/2026/1212/1602689-gotye-sues-doechii-over-somebody-that-i-used-to-know/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-12T13:27:55+00:00"
+        },
+        {
           "title": "Hospitals urged to prepare for peak in flu admissions",
           "url": "https://www.rte.ie/news/health/2026/1212/1602690-flu-ireland/",
           "source": "RTÉ News",
           "published_at": "2026-12-12T13:08:41+00:00"
         },
         {
-          "title": "Helen McEntee congratulates new Israeli foreign minister, with Ireland ready to ‘engage’ - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEVXbTZHclZUQUstN09GQ1psWDJKTjNRQWRmNjl5VlBnMzJ4WU1GSzlsNzE4RWhzZXNHUVVoTnd3V1l1X3RUSVgwSkZGUXV0Qi1lSEluS1BDaFZQcW9lTEdTaEJGb3FXbU1sQ1F3Ql9LTW1ya3htakl2bmcwNDc0RExIUFVQdzMtdFdsdHVMQlFabW5OS05SaDdTdERiOVllczYwbkloeVdqLVd3LTVpNmZhT2FiUWhRRFZFNFEwZmxzYW9ZcloyaEZRaUVoUQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-12T12:50:44+00:00"
-        },
-        {
           "title": "O'Donnell sells home in Ireland and moves back to US",
           "url": "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/",
           "source": "RTÉ News",
           "published_at": "2026-12-12T12:48:30+00:00"
-        },
-        {
-          "title": "Serbia factory explosion: What do we know?",
-          "url": "https://www.rte.ie/news/2026/1212/1602688-serbia-factory-explosion/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-12T12:46:38+00:00"
-        },
-        {
-          "title": "Watch: Destruction in wake of massive explosion in Serbia",
-          "url": "https://www.rte.ie/news/world/2026/1212/1602683-aftermath-serbia/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-12T11:17:15+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 25
+          "count": 24
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 31
+          "count": 30
         },
         {
           "source": "BBC NI Politics",
@@ -420,8 +420,8 @@
         },
         {
           "source": "Google News / Ireland",
-          "status": "ok",
-          "count": 100
+          "status": "unavailable",
+          "reason": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -8509,13 +8509,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-12T13:13:26.845259+00:00",
+      "checked_at": "2026-12-12T15:01:49.583996+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-12T13:13:26.845259+00:00",
+      "checked_at": "2026-12-12T15:01:49.583996+00:00",
       "items": []
     }
   }
