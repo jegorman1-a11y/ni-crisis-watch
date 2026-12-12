@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-12T11:01:40.427441+00:00",
+  "generated_at": "2026-12-12T13:13:26.845259+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-12",
-          "max_c": 11.8,
+          "max_c": 11.7,
           "min_c": 3.6,
           "rain_pct": 96,
-          "wind_kmh": 22.3,
-          "weather_code": 55
+          "wind_kmh": 22.7,
+          "weather_code": 53
         },
         {
           "date": "2026-12-13",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T11:01:40.427441+00:00",
+      "checked_at": "2026-12-12T13:13:26.845259+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-12T11:01:40.427441+00:00",
+      "checked_at": "2026-12-12T13:13:26.845259+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,13 +280,25 @@
     "stories": {
       "UK": [
         {
+          "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-12T12:37:23+00:00"
+        },
+        {
+          "title": "Man arrested over Streatham attempted kidnapping",
+          "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-12T12:29:00+00:00"
+        },
+        {
           "title": "Tributes to world's oldest person after death at 117",
           "url": "https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-12T09:34:07+00:00"
         },
         {
-          "title": "'I've led the fight against a large data centre - it's like David vs Goliath'",
+          "title": "I've led the fight against a large data centre - it's like David vs Goliath",
           "url": "https://www.bbc.co.uk/news/articles/cmze79r9r741o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-12T09:16:07+00:00"
@@ -296,18 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-12T08:06:20+00:00"
-        },
-        {
-          "title": "'For me, Golborne Road is the coolest street in the world'",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80d0md50jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T07:51:25+00:00"
-        },
-        {
-          "title": "Busy schedule exposes Liverpool squad - will they act in January?",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-12T07:33:23+00:00"
         }
       ],
       "Northern Ireland": [
@@ -330,48 +330,48 @@
           "published_at": "2026-12-12T07:09:19+00:00"
         },
         {
-          "title": "Crossbow found at rural property where father and son found dead",
-          "url": "https://www.bbc.co.uk/news/articles/c62l5y41k197o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-11T20:05:51+00:00"
-        },
-        {
           "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
           "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-11T17:07:37+00:00"
+        },
+        {
+          "title": "No evidence of 'sectarian motivation' in minister's conduct to civil servant, says Brady",
+          "url": "https://www.bbc.co.uk/news/articles/cr0jxy0871zyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC NI Politics",
+          "published_at": "2026-12-11T15:58:09+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "US prosecutors calling for life sentence for Mangione",
-          "url": "https://www.rte.ie/news/us/2026/1212/1602679-luigi-mangione-court/",
+          "title": "Hospitals urged to prepare for peak in flu admissions",
+          "url": "https://www.rte.ie/news/health/2026/1212/1602690-flu-ireland/",
           "source": "RTÉ News",
-          "published_at": "2026-12-12T10:27:44+00:00"
+          "published_at": "2026-12-12T13:08:41+00:00"
         },
         {
-          "title": "Trump invited to Ukraine to 'see what they really think'",
-          "url": "https://www.rte.ie/news/2026/1212/1602680-trump-invited-to-ukraine-to-see-what-they-really-think/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-12T10:20:59+00:00"
+          "title": "Helen McEntee congratulates new Israeli foreign minister, with Ireland ready to ‘engage’ - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEVXbTZHclZUQUstN09GQ1psWDJKTjNRQWRmNjl5VlBnMzJ4WU1GSzlsNzE4RWhzZXNHUVVoTnd3V1l1X3RUSVgwSkZGUXV0Qi1lSEluS1BDaFZQcW9lTEdTaEJGb3FXbU1sQ1F3Ql9LTW1ya3htakl2bmcwNDc0RExIUFVQdzMtdFdsdHVMQlFabW5OS05SaDdTdERiOVllczYwbkloeVdqLVd3LTVpNmZhT2FiUWhRRFZFNFEwZmxzYW9ZcloyaEZRaUVoUQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-12T12:50:44+00:00"
         },
         {
-          "title": "Separatist Puigdemont returns to Spain after exile",
-          "url": "https://www.rte.ie/news/europe/2026/1212/1602676-puigdemont-spain/",
+          "title": "O'Donnell sells home in Ireland and moves back to US",
+          "url": "https://www.rte.ie/entertainment/2026/1212/1602685-odonnell-sells-home-in-ireland-and-moves-back-to-us/",
           "source": "RTÉ News",
-          "published_at": "2026-12-12T09:24:54+00:00"
+          "published_at": "2026-12-12T12:48:30+00:00"
         },
         {
-          "title": "Deaths, 700 injured in blast at Serbia explosives factory",
-          "url": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/",
+          "title": "Serbia factory explosion: What do we know?",
+          "url": "https://www.rte.ie/news/2026/1212/1602688-serbia-factory-explosion/",
           "source": "RTÉ News",
-          "published_at": "2026-12-12T08:06:46+00:00"
+          "published_at": "2026-12-12T12:46:38+00:00"
         },
         {
-          "title": "Post-mortems to take place on bodies of Sligo father, son",
-          "url": "https://www.rte.ie/news/ireland/2026/1212/1602669-sligo-father-son/",
+          "title": "Watch: Destruction in wake of massive explosion in Serbia",
+          "url": "https://www.rte.ie/news/world/2026/1212/1602683-aftermath-serbia/",
           "source": "RTÉ News",
-          "published_at": "2026-12-12T07:24:46+00:00"
+          "published_at": "2026-12-12T11:17:15+00:00"
         }
       ]
     },
@@ -397,14 +397,14 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 37
+          "count": 38
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 32
+          "count": 31
         },
         {
           "source": "BBC NI Politics",
@@ -8509,13 +8509,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-12T11:01:40.427441+00:00",
+      "checked_at": "2026-12-12T13:13:26.845259+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-12T11:01:40.427441+00:00",
+      "checked_at": "2026-12-12T13:13:26.845259+00:00",
       "items": []
     }
   }
