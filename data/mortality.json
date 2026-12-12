@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-11T01:31:26.619720+00:00",
-  "checked_day": "2026-12-11",
+  "checked_at": "2026-12-12T01:29:03.516253+00:00",
+  "checked_day": "2026-12-12",
   "rows": [
     {
       "area": "Northern Ireland",
-      "period_end": "2026-11-27",
-      "period": "Week ending 27 November 2026",
-      "registered": 362,
-      "expected": 377,
+      "period_end": "2026-12-04",
+      "period": "Week ending 4 December 2026",
+      "registered": 366,
+      "expected": 379,
       "source": "NISRA",
-      "url": "https://www.nisra.gov.uk/news/weekly-registered-deaths-362-week-ending-27-november-2026",
+      "url": "https://www.nisra.gov.uk/news/weekly-registered-deaths-366-week-ending-4-december-2026",
       "status": "ok"
     },
     {
