@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-13T15:04:01.921891+00:00",
+  "generated_at": "2026-12-13T17:04:57.949067+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-13",
-          "max_c": 10.1,
+          "max_c": 9.9,
           "min_c": 6.9,
           "rain_pct": 94,
-          "wind_kmh": 19.1,
-          "weather_code": 53
+          "wind_kmh": 20.5,
+          "weather_code": 55
         },
         {
           "date": "2026-12-14",
           "max_c": 12.3,
-          "min_c": 10.1,
+          "min_c": 9.8,
           "rain_pct": 98,
-          "wind_kmh": 23.8,
+          "wind_kmh": 24.5,
           "weather_code": 51
         },
         {
@@ -25,8 +25,8 @@
           "max_c": 11.8,
           "min_c": 8.2,
           "rain_pct": 73,
-          "wind_kmh": 23.4,
-          "weather_code": 55
+          "wind_kmh": 23.0,
+          "weather_code": 61
         },
         {
           "date": "2026-12-16",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-13T15:04:01.921891+00:00",
+      "checked_at": "2026-12-13T17:04:57.949067+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,22 +144,22 @@
         {
           "date": "2026-12-13",
           "max_c": 11.0,
-          "min_c": 7.4,
+          "min_c": 7.5,
           "rain_pct": 100,
           "wind_kmh": 14.0,
           "weather_code": 61
         },
         {
           "date": "2026-12-14",
-          "max_c": 12.2,
-          "min_c": 7.5,
+          "max_c": 12.0,
+          "min_c": 7.8,
           "rain_pct": 4,
-          "wind_kmh": 15.5,
+          "wind_kmh": 14.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-15",
-          "max_c": 13.6,
+          "max_c": 13.8,
           "min_c": 11.1,
           "rain_pct": 4,
           "wind_kmh": 17.6,
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-13T15:04:01.921891+00:00",
+      "checked_at": "2026-12-13T17:04:57.949067+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,48 +280,48 @@
     "stories": {
       "UK": [
         {
-          "title": "Merit in BBC being funded by everyone, director general says",
+          "title": "Merit in BBC being funded by everyone but council tax idea 'not great', director general says",
           "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-13T14:41:42+00:00"
+          "published_at": "2026-12-13T17:02:46+00:00"
         },
         {
-          "title": "Warning after lorry gets stuck on Peak District pass",
-          "url": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&at_campaign=rss",
+          "title": "Two found dead in static caravan which caught fire at holiday park",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5vwed3dlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-13T13:58:06+00:00"
+          "published_at": "2026-12-13T16:44:15+00:00"
         },
         {
-          "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
-          "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-13T12:13:30+00:00"
-        },
-        {
-          "title": "The Chase star in hospital after falling ill before panto",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss",
+          "title": "Lacey Turner quit Strictly with suspected broken rib",
+          "url": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-13T11:21:12+00:00"
+          "published_at": "2026-12-13T16:28:26+00:00"
         },
         {
-          "title": "'Delayed post in my rural area led to £1,000 fine for missing jury service'",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e1e5g7rxo?at_medium=RSS&at_campaign=rss",
+          "title": "Archbishop of Westminster Richard Moth to become Cardinal",
+          "url": "https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-13T11:16:27+00:00"
+          "published_at": "2026-12-13T16:14:56+00:00"
+        },
+        {
+          "title": "Ten-year plan will repair 'social vandalism' of austerity, says PM",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-13T15:10:36+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Village's Christmas tree stolen overnight, police believe",
+          "url": "https://www.bbc.co.uk/news/articles/c920xvmy3xd7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-13T15:11:22+00:00"
+        },
         {
           "title": "Homes evacuated in security alert in Coleraine",
           "url": "https://www.bbc.co.uk/news/articles/c65y1mr4y0xmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-13T14:52:32+00:00"
-        },
-        {
-          "title": "Village's Christmas tree stolen overnight, police believe",
-          "url": "https://www.bbc.co.uk/news/articles/c920xvmy3xd7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-13T13:50:11+00:00"
         },
         {
           "title": "'Delayed post in my rural area led to £1,000 fine for missing jury service'",
@@ -344,6 +344,18 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "A friend of 20 years or nine months? Call for Carroll MacNeill to correct Dáil record - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFZiU2JISWhuN2VMcm5xMUZlZXBwZjVNTVcwYUw5S0hoWHNzcm1IVkt5TFVWQ2tLdl80NFpuYVZMS1FsaXJJY1NpcU45amRaOWFKN2ZUMVpFLTV3WElzMGlWbF9IN0wwOU44dDNWcl9OS2pKSlYwbE5JNjRyY0MxQzRBbHFqbHd3X3VmVFcwOTR2Qlc1cHhkbEZCVXB4Zlc3aDNyTXgtNUpTeXVuRlAzRFpvTEJzZnlsWGhsdlhHVVBzQUFEMmd1TWdOYTE?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-13T15:57:59+00:00"
+        },
+        {
+          "title": "Hansen inspires Connacht to long awaited win in England",
+          "url": "https://www.rte.ie/sport/rugby/2026/1213/1602740-hansen-inspires-connacht-to-long-awaited-win-in-england/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-13T15:28:53+00:00"
+        },
+        {
           "title": "Thalidomide survivors to meet Govt leaders in January",
           "url": "https://www.rte.ie/news/ireland/2026/1213/1602758-thalidomide-survivors/",
           "source": "RTÉ News",
@@ -356,22 +368,10 @@
           "published_at": "2026-12-13T14:23:56+00:00"
         },
         {
-          "title": "Tóibín calls on Health Minister to correct Dáil record",
-          "url": "https://www.rte.ie/news/politics/2026/1213/1602757-minister-health-record/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-13T14:19:40+00:00"
-        },
-        {
-          "title": "Helen McEntee welcomes plan to reopen Israeli embassy in Dublin - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaTVwRUhGUXVNQWF5Qks3S255RV8wUFB2S3VMR3lYLTE1ZHR3VDg0UThRM1owRWdGXzdDQzlaWGpqNncxd0xEVFZEdkhVQ2lpZzZXYnd3cnQwRU04QVpPMlphMDRXOVMtTG5hZzNxZFhMSGZPb0dIYTVmVlNMOWlsZll2b0FWRHFZWnBHSW8wRzdrN05BU3BmQ1FkMUtJc3dJUmxKY0pkMGVKR19TOWUwU0NJWS1kaGJJVTJCWmx2NG5kUQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-13T14:04:41+00:00"
-        },
-        {
           "title": "No decision on Lebanon peacekeeping mission's future - UN - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hTHpwUEtYbVBUb0ZSSld2LXVuelhXcmtERW4yNmpOOVpkdVgwckJ5NlRvZ1pNemlVLUpZbGhubXRVbDJvRWxXUjNwYnBnblVrbFMzbVB2ZHZpdy1fLWdORlRpWlJhT3Bp?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-13T13:37:31+00:00"
+          "published_at": "2026-12-13T14:22:35+00:00"
         }
       ]
     },
@@ -398,7 +398,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 25
+          "count": 24
         },
         {
           "source": "BBC Politics",
@@ -6230,18 +6230,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:778ad41e3984c075ca055ba7",
-          "title": "A0029, KEADY ROAD, ARMAGH - Lane closure, A0029, KEADY ROAD, ARMAGH",
-          "summary": "lane closure Roadworks will operate from 09:30 on Sun 13th Dec 2026 to 16:30 on Sun 13th Dec 2026. Reason: ug & og cabling works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:b2096ef74d4edd1889d95b3a",
-          "title": "A0003, FRIARY ROAD, ARMAGH - Lane closure, A0003, FRIARY ROAD, ARMAGH",
-          "summary": "lane closure Roadworks will operate from 09:30 on Sun 13th Dec 2026 to 16:30 on Sun 13th Dec 2026. Reason: oh & ug cabling works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:49546732ed9d9332be7b24d3",
           "title": "B0040, GLENEDRA ROAD, FEENY - Lane closure, B0040, GLENEDRA ROAD, FEENY",
           "summary": "B0040, GLENEDRA ROAD, FEENY Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Wed 16th Dec 2026. Reason: Splicing on the Fibrus Network",
@@ -8431,13 +8419,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-13T15:04:01.921891+00:00",
+      "checked_at": "2026-12-13T17:04:57.949067+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-13T15:04:01.921891+00:00",
+      "checked_at": "2026-12-13T17:04:57.949067+00:00",
       "items": []
     }
   }
