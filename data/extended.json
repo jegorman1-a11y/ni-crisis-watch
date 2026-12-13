@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:18:13.095814+00:00",
+  "generated_at": "2026-12-13T13:15:04.464053+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-13",
           "max_c": 9.8,
-          "min_c": 6.7,
+          "min_c": 6.8,
           "rain_pct": 73,
           "wind_kmh": 21.2,
           "weather_code": 53
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-13T11:18:13.095814+00:00",
+      "checked_at": "2026-12-13T13:15:04.464053+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-13",
           "max_c": 11.0,
-          "min_c": 7.8,
+          "min_c": 7.6,
           "rain_pct": 100,
           "wind_kmh": 14.0,
           "weather_code": 61
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-13T11:18:13.095814+00:00",
+      "checked_at": "2026-12-13T13:15:04.464053+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-13T12:13:30+00:00"
+        },
+        {
+          "title": "The Chase star in hospital after falling ill before panto",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-13T11:21:12+00:00"
+        },
         {
           "title": "'Delayed post in my rural area led to £1,000 fine for missing jury service'",
           "url": "https://www.bbc.co.uk/news/articles/cwx2e1e5g7rxo?at_medium=RSS&at_campaign=rss",
@@ -296,18 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-13T08:38:41+00:00"
-        },
-        {
-          "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
-          "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-13T07:13:08+00:00"
-        },
-        {
-          "title": "Adding folic acid to bread flour could 'save lives,' says dad of boy with spina bifida",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-13T06:27:44+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,10 +344,22 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "US did not back UNIFIL continuation because of Israel, says Taoiseach - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DWHczODdISGpmYlNMdEtmMzViYTBQVzVCTWxFV2JlQ2dMbXpCWXU5OTlZQ3NRMWhnNVFlUllFSUR5dE1YWHlBVTdvcjhLcjNZNkZNN3N2NHJwdHNMc2JtQkRxSnBvZjNBUUhMRW85cGNJX213ZFE?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-13T11:10:22+00:00"
+          "title": "Israel plans to reopen Dublin embassy - foreign minister",
+          "url": "https://www.rte.ie/news/ireland/2026/1213/1602750-israel-dublin-embassy/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-13T12:21:28+00:00"
+        },
+        {
+          "title": "What to expect from this week's G20 summit",
+          "url": "https://www.rte.ie/news/2026/1213/1602748-g20-summit-what-to-expect/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-13T11:47:29+00:00"
+        },
+        {
+          "title": "G20 must remember Russia is the 'aggressor' - Zelensky",
+          "url": "https://www.rte.ie/news/world/2026/1213/1602747-g20-ukraine-russia/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-13T11:30:10+00:00"
         },
         {
           "title": "US did not back UNIFIL because of Israel, says Taoiseach",
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/news/2026/1213/1602744-trump-golf-course/",
           "source": "RTÉ News",
           "published_at": "2026-12-13T10:12:49+00:00"
-        },
-        {
-          "title": "F-bombs and the female anatomy: when Irish parliamentary language turns vulgar - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmF6bU1wdVFCOFAzdzN3M0JENmpYdC1NQlNQT2k2SWVmQVBSMl92OGpvU2N5R3ktVF83NG1TTHc0S21jUTNzc2V1TlI3V1hYdmVieUFTX0Yzam1xYzhXMnpNMzVXUm1jamRRU0wxX2RBVUYxeHZnQzFUSjFZQnd6a1dqeW5CSi0tLVBuUGtRYl8zdHQ1eW5mZlFUc0JuWXJrT0d3LWhlOFNuZjNfWGNzbTlQYy1VTlNSaHRqcEFRMHlqTU45ZnFv?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-13T09:51:29+00:00"
-        },
-        {
-          "title": "Message from the Editor: Ireland’s asylum lottery - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZG5xNEVPME5TZ0pzX0dyeUtFcDlURklUM2pid2kwVGRibWM5bFQ3ZWw0T1E0TWZWRDdwdzViZzVCNU1WUDA4Z0cyNmNLWEZaTGpZMmFYRlNQenViRml5WFUzb3ZSbXFPd1QyMVcxelpxUzRsdk5DNWcyQW9ZOW9uLV9TdEVrbnhSbV9xeUxuSFVaNER4OFBr?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-13T08:43:29+00:00"
         }
       ]
     },
@@ -379,12 +379,6 @@
       "UK": [],
       "Northern Ireland": [],
       "Republic of Ireland": [
-        {
-          "title": "The Baths at Clontarf reopens after storm damage - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkJPeU1nakRaYjJYMG5KaVNnbktHTHdXZDlVMjduUkppeXk5UXNHLThPWWoxa1F3WkhlMTd3ZmF0MDFQVjhhRHJUOUlkdFZEMzN0djdyblp3Wlpfb2xvejFoQ3F2V2ZOY1A5ZENpVWJEUHU2UzZTUFkwX2dtaVotUWVESDhCODI3d0t3OTVZbnFmOWJiUVN2YzdQS3Q3OEpK?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-12T01:51:00+00:00"
-        },
         {
           "title": "Boots Online Doctor data compromised in cyber incident",
           "url": "https://www.rte.ie/news/2026/1211/1602656-boots-cyber-incident/",
@@ -398,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 23
+          "count": 25
         },
         {
           "source": "BBC Politics",
@@ -426,8 +420,8 @@
         },
         {
           "source": "Google News / Ireland",
-          "status": "ok",
-          "count": 100
+          "status": "unavailable",
+          "reason": "HTTP Error 503: Service Unavailable"
         }
       ]
     },
@@ -8431,13 +8425,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-13T11:18:13.095814+00:00",
+      "checked_at": "2026-12-13T13:15:04.464053+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-13T11:18:13.095814+00:00",
+      "checked_at": "2026-12-13T13:15:04.464053+00:00",
       "items": []
     }
   }
