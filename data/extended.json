@@ -1,36 +1,28 @@
 {
-  "generated_at": "2026-12-13T23:02:01.488871+00:00",
+  "generated_at": "2026-12-14T01:33:01.013057+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-13",
-          "max_c": 9.6,
-          "min_c": 6.9,
-          "rain_pct": 94,
-          "wind_kmh": 22.7,
-          "weather_code": 55
-        },
-        {
           "date": "2026-12-14",
           "max_c": 12.3,
-          "min_c": 9.6,
+          "min_c": 9.7,
           "rain_pct": 93,
-          "wind_kmh": 24.8,
+          "wind_kmh": 22.7,
           "weather_code": 51
         },
         {
           "date": "2026-12-15",
           "max_c": 10.5,
-          "min_c": 7.2,
+          "min_c": 6.8,
           "rain_pct": 88,
           "wind_kmh": 20.5,
           "weather_code": 61
         },
         {
           "date": "2026-12-16",
-          "max_c": 7.0,
+          "max_c": 6.9,
           "min_c": 4.5,
           "rain_pct": 63,
           "wind_kmh": 18.7,
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-29",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-13T23:02:01.488871+00:00",
+      "checked_at": "2026-12-14T01:33:01.013057+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -141,14 +141,6 @@
     "London": {
       "status": "ok",
       "days": [
-        {
-          "date": "2026-12-13",
-          "max_c": 11.0,
-          "min_c": 7.9,
-          "rain_pct": 100,
-          "wind_kmh": 14.0,
-          "weather_code": 61
-        },
         {
           "date": "2026-12-14",
           "max_c": 12.5,
@@ -162,7 +154,7 @@
           "max_c": 13.9,
           "min_c": 11.0,
           "rain_pct": 12,
-          "wind_kmh": 16.3,
+          "wind_kmh": 16.9,
           "weather_code": 51
         },
         {
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-29",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-13T23:02:01.488871+00:00",
+      "checked_at": "2026-12-14T01:33:01.013057+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,24 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T01:18:38+00:00"
+        },
+        {
+          "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+          "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T01:09:17+00:00"
+        },
+        {
+          "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T00:01:45+00:00"
+        },
         {
           "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
           "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
@@ -290,32 +308,20 @@
           "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-13T21:58:44+00:00"
-        },
-        {
-          "title": "Burnham will stay and call out Putin if he joins G20 via video",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-13T21:36:18+00:00"
-        },
-        {
-          "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
-          "url": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-13T21:00:24+00:00"
-        },
-        {
-          "title": "A plea that moved the PM - Goodburn wins Helen Rollason award",
-          "url": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-13T20:18:05+00:00"
         }
       ],
       "Northern Ireland": [
         {
+          "title": "Is a new greenway set to hit a hard border?",
+          "url": "https://www.bbc.co.uk/news/articles/cm879qnq4eqlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-14T00:00:09+00:00"
+        },
+        {
           "title": "Driver 'unaware' viable device attached to van windscreen",
           "url": "https://www.bbc.co.uk/news/articles/c65y1mr4y0xmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-13T22:41:13+00:00"
+          "published_at": "2026-12-13T23:31:10+00:00"
         },
         {
           "title": "Alliance deputy leader welcomes apology call over DUP social media post",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c9e85ed3z18yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-13T17:31:55+00:00"
-        },
-        {
-          "title": "Ireland welcomes Israel's plan to reopen embassy",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5vx2v3070o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-13T17:21:25+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Update on Irish Thalidomide Association seeking apology from Government | This Week - RTÉ Radio 1 - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXMyaUVQVk05OU9UTVNkTkNTVTBnZlB1TU1saVRZdE5DS0lCTmJERXdwaDNVdTB6cDgzNWpzSVZlU3M2WmhEaVJMVkxWVm01R29WMkN3V19HazVoS1FSVFhlY0w0OXFmMlU2TVIxRTM5VWU4a0daQno4TTM2V01YbQ?oc=5",
+          "title": "Taoiseach to hold meetings with leaders during G20 summit - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tV3RoQWN0RFZIQ0hUZHFkQzNaTmp0bkhnTXAzbUdCdTgySHc4XzAzdjdQTW1TTWFRUDJ3ZWRkN1NqdjR2dTkwTlVkQ1BoaUk4TkhNeGJIdnJUek5ZeG9hLXJKVkIwZ25tMzNzTHFGak10dlpqT3BXLXJ1OA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-13T21:55:59+00:00"
+          "published_at": "2026-12-14T00:39:57+00:00"
         },
         {
-          "title": "Tóibín calls on Health Minister to correct Dáil record - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zNWlvdTdnMjlEaVZWZzQxVjNYWGlrSm5xZVNHTDlEcUxZVVJYdHhsQVJFR1I1bWE0aFh3TzZ6UVRvLTJ2Xy1VLVE1YWNFU2Y5bW9SZER4cEh5WWFWMVY3Rk4zNUpYbWxDdHhmUUVkb21YRGNoRTJYSU1IQ1FpM2s?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-13T21:43:03+00:00"
+          "title": "Taoiseach to hold meetings with leaders during G20 summit",
+          "url": "https://www.rte.ie/news/ireland/2026/1214/1602789-taoiseach-g20-summit/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-14T00:39:40+00:00"
         },
         {
-          "title": "Israel reopening Dublin embassy to address ‘outright lies’ on Gaza, its foreign minister says - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaTVwRUhGUXVNQWF5Qks3S255RV8wUFB2S3VMR3lYLTE1ZHR3VDg0UThRM1owRWdGXzdDQzlaWGpqNncxd0xEVFZEdkhVQ2lpZzZXYnd3cnQwRU04QVpPMlphMDRXOVMtTG5hZzNxZFhMSGZPb0dIYTVmVlNMOWlsZll2b0FWRHFZWnBHSW8wRzdrN05BU3BmQ1FkMUtJc3dJUmxKY0pkMGVKR19TOWUwU0NJWS1kaGJJVTJCWmx2NG5kUQ?oc=5",
+          "title": "Fish quota negotiations set to get underway in Brussels - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWjNVWkR1Q2NoUEh2LTJtbXY4SHRHWk53YTU4X1lSYTIxM3lOXzM5UjFScmFBTkY5REVxdzQ4Y19rS1hQR1JfX2FERE0tNHdxOEhQQTZWRkc1bndwNE9wNGJvSmxvWWl1elgyMDNvME1IR1ZJTHR1OG5jRWdaYVFRUFY5bHBJdw?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-13T21:30:14+00:00"
+          "published_at": "2026-12-14T00:06:25+00:00"
         },
         {
-          "title": "Government welcomes Israel's plan to reopen Irish embassy - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0MU51R0lVNnZpV1lOb1ZFZzdHeGdFU0V4Tk1VWUtNdVNIVzNqR1BWNlV1anRKM2NfQm41STRtLWJEeVEzWEpkOUprR3RxamFBa1RzZ3J6clRTMG9HY2F2REN2dnZkdXVOWHR2Q0kxSE95T2ZydndtcVh1RHI?oc=5",
+          "title": "Government's citizenship changes 'reckless' - MRCI - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15NjUyWHJleDJIbG5aQnJEN01fT3NIZEZaYXlaRTc1eVQ3cU9XQjQ4ZlV4OUNlX0I1NFJQdHk5RFpRZmcyWlNnYW1iVDNPU0N2MDg3WEhrR3c2OXk1NGw0Y1NHRzdubVpUbnJZYzEzbW5PcGVHc21PRg?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-13T21:27:59+00:00"
+          "published_at": "2026-12-14T00:01:35+00:00"
         },
         {
-          "title": "Taoiseach warns against 'Brexit type vote' on Irish unity - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxaFZkVjZETkk1NmpJemxRY2l3UHFoak96bWxvN2xjWjY4RU1Rcy1tdGNiOG1FaGxhdzUzNWNpR1NFQ2FlRHhwTjRKeC1pVjNnbVBNRXRrelRhX3dmU2t1cm9uM05ILVY0QkE?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-13T19:09:05+00:00"
+          "title": "Government's citizenship changes 'reckless' - MRCI",
+          "url": "https://www.rte.ie/news/2026/1214/1602780-migrant-citizenship-survey/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-14T00:01:15+00:00"
         }
       ]
     },
@@ -384,12 +384,6 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkJPeU1nakRaYjJYMG5KaVNnbktHTHdXZDlVMjduUkppeXk5UXNHLThPWWoxa1F3WkhlMTd3ZmF0MDFQVjhhRHJUOUlkdFZEMzN0djdyblp3Wlpfb2xvejFoQ3F2V2ZOY1A5ZENpVWJEUHU2UzZTUFkwX2dtaVotUWVESDhCODI3d0t3OTVZbnFmOWJiUVN2YzdQS3Q3OEpK?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-12T01:51:00+00:00"
-        },
-        {
-          "title": "Boots Online Doctor data compromised in cyber incident",
-          "url": "https://www.rte.ie/news/2026/1211/1602656-boots-cyber-incident/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-11T20:42:29+00:00"
         }
       ]
     },
@@ -443,7 +437,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 17,
+      "age_days": 18,
       "change": null
     },
     "petrol": {
@@ -452,7 +446,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 17,
+      "age_days": 18,
       "change": null
     },
     "diesel": {
@@ -461,7 +455,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 17,
+      "age_days": 18,
       "change": null
     },
     "status": "ok"
@@ -593,12 +587,6 @@
           "id": "roadworks:cf5dcb26536c6e2ef809c862",
           "title": "U4115, CULRAMONEY ROAD, BALLYMONEY - 15 min Obstruction, U4115, CULRAMONEY ROAD, BALLYMONEY",
           "summary": "Roadworks will operate from 09:00 on Fri 22nd Jan 2027 to 17:00 on Fri 22nd Jan 2027. Reason: NIE Networks - Restringing",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:692d7a88371ae6a0cc1b3293",
-          "title": "U3507, KINGS ROAD, COLERAINE - Lane closure, U3507, KINGS ROAD, COLERAINE",
-          "summary": "OS 9 KINGS ROAD Roadworks will operate from Sun 13th Dec 2026 to Sun 13th Dec 2026. Continuously from first day / last day on following times:- 9:30am to 3:30pm Reason: New gas Installation OS 9 Kings Road as per chapter 8",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -1028,12 +1016,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:cb8b4a495957a8eacb90f8cb",
-          "title": "A0026, DUNSILLY ROUNDABOUT, ANTRIM - Lane closure, A0026, DUNSILLY ROUNDABOUT, ANTRIM",
-          "summary": "Lane closure Roadworks will operate as follows:- 05.00 - 11.00 Reason: Removal of traffic signal poles and redundant traffic signal controller",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:217dbf6258345762f283ddb5",
           "title": "C0305, HILLSBOROUGH OLD ROAD, LISBURN - Lane closure, C0305, HILLSBOROUGH OLD ROAD, LISBURN",
           "summary": "location of works Roadworks will operate from 09:30 on Fri 15th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: NIW - Replace or Inst Boundary Box or S Cock",
@@ -1097,12 +1079,6 @@
           "id": "roadworks:f41a80d6a18e61340e716051",
           "title": "U4009, BALLYNARIS HILL, DROMORE CO DOWN - Road closure, U4009, BALLYNARIS HILL, DROMORE CO DOWN",
           "summary": "Work Area Roadworks will operate from 09:30 on Tue 12th Jan 2027 to 16:30 on Tue 12th Jan 2027. Reason: Fiber works Diversion in place. Alternative Route Via: Diversion 1: B0002 LURGAN ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:8cd84e445412677f4525b417",
-          "title": "M0022, M22 DUNSILLY RBT OFF-SLIP ROAD (NORTH BOUND), ANTRIM - Lane closure, M0022, M22 DUNSILLY RBT OFF-SLIP ROAD (NORTH BOUND), ANTRIM",
-          "summary": "Lane closure Roadworks will operate as follows:- 05.00 - 11.00 Reason: Removal of traffic signal poles and redundant traffic signal controller",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -2354,12 +2330,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:009929447499855c412b2d48",
-          "title": "B0059, DOAGH ROAD, NEWTOWNABBEY - Lane closure, B0059, DOAGH ROAD, NEWTOWNABBEY",
-          "summary": "Lane Closure Roadworks will operate as follows:- 07:00-13:00 Reason: Defective apparatus",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:ed5e648bc3daff44876aa0b6",
           "title": "U0604, WAVENEY HEIGHTS, BELFAST - Lane closure, U0604, WAVENEY HEIGHTS, BELFAST",
           "summary": "13 Waveney Heights Roadworks will operate from 08:00 on Tue 19th Jan 2027 to 18:00 on Tue 19th Jan 2027. Reason: new gas connection",
@@ -2903,12 +2873,6 @@
           "id": "roadworks:190b60aa711d134ea466a7f6",
           "title": "B0039, SEVEN MILE STRAIGHT, ANTRIM - Lane closure, B0039, SEVEN MILE STRAIGHT, ANTRIM",
           "summary": "Works Location Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Mon 14th Dec 2026. Reason: Fibre install to customers house, 26 Seven Mile Straight",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:ca7d12581bfcac21e6180cd2",
-          "title": "U0421, OLD MANSE ROAD, NEWTOWNABBEY - Road closure, U0421, OLD MANSE ROAD, NEWTOWNABBEY",
-          "summary": "Location of works Roadworks will operate as follows:- 0700 to 1200 Reason: NIW- Leak on supply Diversion in place. Alternative Route Via: Diversion 1: U0421 OLD MANSE ROAD, U0421 CIRCULAR ROAD, U0421 SHORE ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -6044,18 +6008,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:d8846fdefea32402b4e2c6af",
-          "title": "A0006, ANTRIM ROAD, NEWTOWNABBEY - Lane closure, A0006, ANTRIM ROAD, NEWTOWNABBEY",
-          "summary": "Roadworks will operate as follows:- 05.12 19:00 - 06.12 12:30 12.12 19:00 - 13.12 12:30 Reason: DFI Roads - Surfacing",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:afb80648815da1d2a921ca59",
-          "title": "U0406, COLLINWARD PARK, NEWTOWNABBEY - Road closure, U0406, GLENGORMLEY PARK, NEWTOWNABBEY",
-          "summary": "Roadworks will operate as follows:- 05.12 19:00 - 06.12 12:30 12.12 19:00 - 13.12 12:30 Reason: DFI Roads - Surfacing Works Diversion in place. Alternative Route Via: Diversion 1: A0006 ANTRIM ROAD, U0406 MORELAND AVENUE, U0406 GLENGORMLEY PARK, U0400 COLLINBRIDGE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:801bd8b243e88aa2014d3e2c",
           "title": "U7008, CALLAN BRIDGE PARK, ARMAGH - Lane closure, U7008, CALLAN BRIDGE PARK, ARMAGH",
           "summary": "Roadworks will operate from Tue 15th Dec 2026 to Tue 22nd Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 46 callan bridge park as per chapter 8",
@@ -7040,12 +6992,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:38f00791c820d307a5461430",
-          "title": "A0002, MAIN STREET, BANGOR - Lane closure, A0002, MAIN STREET, BANGOR",
-          "summary": "Roadworks will operate as follows:- 06:00 - 12:00 Reason: DFI Roads - Carriageway Patching",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:917df35f23207695550139bc",
           "title": "U8023, WINDMILL ROAD, BANGOR - One Way closure, U8023, WINDMILL ROAD, BANGOR",
           "summary": "location of works Roadworks will operate from 08:00 on Tue 15th Dec 2026 to 18:00 on Tue 15th Dec 2026. Reason: NIW - burst service Diversion in place. Alternative Route Via: Diversion 1: U8023 WINDMILL ROAD, B0511 GROOMSPORT ROAD, B0021 DONAGHADEE ROAD",
@@ -7193,12 +7139,6 @@
           "id": "roadworks:b8fcb227d0ba7e50e7ae0190",
           "title": "U0024, ESTATE ROAD, NEWTOWNARDS - Lane closure, U0024, ESTATE ROAD, NEWTOWNARDS",
           "summary": "Location of works Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: Meter Works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:7393834d92da9db3474276e6",
-          "title": "B0095, HIGHTOWN ROAD, GLENGORMLEY - Lane closure, B0095, HIGHTOWN ROAD, GLENGORMLEY",
-          "summary": "Location of works Roadworks will operate as follows:- Sunday 07:00 - 12:00 Reason: Replace or Inst Boundary Box or S Cock",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7436,12 +7376,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:58d96f14598502b6ae8f2197",
-          "title": "A0002, SHORE ROAD, GREENISLAND - One Way closure, A0002, SHORE ROAD, GREENISLAND",
-          "summary": "Road Closure Roadworks will operate as follows:- Sunday 07:00 - 12:00 Closure Type : Lane closure Road Number : B0100 Road Name : BALLYRICKARD ROAD Town : LARNE Location From : between Castletown Road Location To : Crosshill Road Date Start : Wed 09 Dec 2026 Date End : Wed 09 Dec 2026 Do restrictions permit access to emergency vehicles? : Yes Are existing traffic signals affected? : No Period Rest",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:3f7dc8f38e36d340a4185094",
           "title": "U9013, ISLANDHILL DRIVE, NEWTOWNARDS - Lane closure, U9013, ISLANDHILL DRIVE, NEWTOWNARDS",
           "summary": "Lane Closure Roadworks will operate from 09:30 on Tue 15th Dec 2026 to 16:30 on Tue 15th Dec 2026. Reason: Defective apparatus",
@@ -7568,12 +7502,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:13189aa640b111020ebebd53",
-          "title": "U8016, CENTRAL AVENUE, BANGOR - Road closure, U8016, CENTRAL AVENUE, BANGOR",
-          "summary": "Roadworks will operate as follows:- 06:00 - 12:00 Reason: DFI Roads - Carriageway patching Diversion in place. Alternative Route Via: Diversion 1: A0002 MAIN STREET, B0020 QUEEN'S PARADE, B0020 GRAY'S HILL, B0020 PRINCETOWN ROAD, U8004 DUFFERIN AVENUE, U8016 CENTRAL AVENUE",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:a232d0da9868e3426b0d9415",
           "title": "U0307, BOUCHER ROAD, BELFAST - Lane closure, U0307, BOUCHER ROAD, BELFAST",
           "summary": "Location of works Roadworks will operate as follows:- Sunday 07:00 - 12:00 Reason: Replace Manhole Cover and Frame",
@@ -7631,12 +7559,6 @@
           "id": "roadworks:6c606e988510999f706c3764",
           "title": "A0055, KNOCK ROAD, BELFAST - Lane closure, A0055, KNOCK ROAD, BELFAST",
           "summary": "location of works Roadworks will operate as follows:- 09:30 - 14:00 Reason: NIW - Replace Manhole Cover and Frame",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:435e2304c48380d7cc86e185",
-          "title": "U0119, MONTGOMERY ROAD, BELFAST - Lane closure, U0119, MONTGOMERY ROAD, BELFAST",
-          "summary": "Location of works Roadworks will operate as follows:- Sunday 07:00 - 12:00 Reason: Replace or Relevel SV AV FH Box",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7781,12 +7703,6 @@
           "id": "roadworks:5218fd327dbaf894773ad0df",
           "title": "U9008, TULLYNAGARDY AVENUE, NEWTOWNARDS - Lane closure, U9008, TULLYNAGARDY LANE, NEWTOWNARDS",
           "summary": "location of works Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: NIW - New PMA Pressure Monitor",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:4365f02dececf49a4d894777",
-          "title": "U0631, CUPAR WAY, BELFAST - Road closure, U0631, CUPAR WAY, BELFAST",
-          "summary": "Road closure Roadworks will operate as follows:- 0700 to 1200 Reason: NIW works - Sewer Repair Diversion in place. Alternative Route Via: Diversion 1: U0631 LANARK WAY, B0038 SPRINGFIELD ROAD, A0501 FALLS ROAD, U0631 NORTH HOWARD STREET",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8389,13 +8305,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-13T23:02:01.488871+00:00",
+      "checked_at": "2026-12-14T01:33:01.013057+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-13T23:02:01.488871+00:00",
+      "checked_at": "2026-12-14T01:33:01.013057+00:00",
       "items": []
     }
   }
