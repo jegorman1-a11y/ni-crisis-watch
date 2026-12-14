@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T08:15:51.705297Z",
+  "generated_at": "2026-12-14T11:54:54.058651Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-14T08:15:51.705297Z",
+      "checked_at": "2026-12-14T11:54:54.058651Z",
       "status": "ok",
-      "last_success": "2026-12-14T08:15:51.705297Z",
+      "last_success": "2026-12-14T11:54:54.058651Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-14T08:15:51.705297Z",
+      "checked_at": "2026-12-14T11:54:54.058651Z",
       "status": "ok",
-      "last_success": "2026-12-14T08:15:51.705297Z",
+      "last_success": "2026-12-14T11:54:54.058651Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-14T08:15:51.705297Z",
+      "checked_at": "2026-12-14T11:54:54.058651Z",
       "status": "ok",
-      "last_success": "2026-12-14T08:15:51.705297Z",
+      "last_success": "2026-12-14T11:54:54.058651Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,49 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-14T08:15:51.705297Z",
+      "checked_at": "2026-12-14T11:54:54.058651Z",
       "status": "ok",
-      "last_success": "2026-12-14T08:15:51.705297Z",
+      "last_success": "2026-12-14T11:54:54.058651Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Official Statistics: Seasonal flu vaccine uptake in GP patients: 1 September 2026 to 30 November 2026",
+      "summary": "Cumulative data showing the number of GP-registered patients in England having the seasonal influenza vaccine.",
+      "published": "2026-12-14T10:27:00Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/seasonal-flu-vaccine-uptake-in-gp-patients-1-september-2026-to-30-november-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Seasonal flu vaccine uptake in children of school age: 1 September 2026 to 30 November 2026",
+      "summary": "Cumulative vaccine uptake data for the childhood seasonal influenza programme in England.",
+      "published": "2026-12-14T10:26:11Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/seasonal-flu-vaccine-uptake-in-children-of-school-age-1-september-2026-to-30-november-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Seasonal flu vaccine uptake in frontline healthcare workers: 1 September 2026 to 30 November 2026",
+      "summary": "Provisional data showing the number and proportion of frontline healthcare workers in England having the seasonal influenza vaccines.",
+      "published": "2026-12-14T10:24:32Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/seasonal-flu-and-covid-19-vaccine-uptake-in-frontline-healthcare-workers-1-september-2026-to-30-november-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: National flu and COVID-19 surveillance report, week 51 report: data to week 50 (data up to 13 December 2026)",
+      "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+      "published": "2026-12-14T10:08:37Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-51-report-data-to-week-50-data-up-to-13-december-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Official Statistics: HIV: annual data",
       "summary": "HIV surveillance data in the UK by demographic characteristics and geographical region.",
@@ -185,42 +221,6 @@
       "summary": "Number of laboratory-confirmed cases of measles by age group, region and upper tier local authority from 1 January 2026 onwards.",
       "published": "2026-12-10T09:30:13Z",
       "url": "https://www.gov.uk/government/publications/measles-epidemiology-2023-to-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: National norovirus and rotavirus surveillance reports: 2026 to 2027 season",
-      "summary": "Reports of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in hospital settings in England during the 2026 to 2027 season.",
-      "published": "2026-12-10T09:30:11Z",
-      "url": "https://www.gov.uk/government/statistics/national-norovirus-and-rotavirus-surveillance-reports-2026-to-2027-season",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Mpox clade Ib and clade IIb outbreak: epidemiological overview",
-      "summary": "The latest information on mpox clade Ib and clade IIb cases in the UK and mpox vaccine administration in England.",
-      "published": "2026-12-10T09:30:10Z",
-      "url": "https://www.gov.uk/government/publications/monkeypox-outbreak-epidemiological-overview",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: Legionellosis in residents of England and Wales: 2024",
-      "summary": "Reported cases of legionellosis in residents of England and Wales with onset of symptoms in 2024.",
-      "published": "2026-12-10T09:30:09Z",
-      "url": "https://www.gov.uk/government/statistics/legionellosis-in-residents-of-england-and-wales-2024",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Surgical site infections (SSI) surveillance: NHS hospitals in England",
-      "summary": "This annual report covers surgical site infection (SSI) data collected by NHS hospitals and independent sector NHS treatment centres.",
-      "published": "2026-12-10T09:30:09Z",
-      "url": "https://www.gov.uk/government/publications/surgical-site-infections-ssi-surveillance-nhs-hospitals-in-england",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"

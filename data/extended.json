@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-14T08:15:54.369729+00:00",
+  "generated_at": "2026-12-14T11:54:55.487681+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-14",
-          "max_c": 12.5,
-          "min_c": 9.8,
-          "rain_pct": 92,
-          "wind_kmh": 25.6,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-15",
-          "max_c": 10.5,
-          "min_c": 7.1,
-          "rain_pct": 76,
-          "wind_kmh": 20.9,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-16",
-          "max_c": 7.1,
-          "min_c": 4.5,
-          "rain_pct": 67,
-          "wind_kmh": 18.7,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-17",
-          "max_c": 10.1,
-          "min_c": 4.8,
-          "rain_pct": 82,
-          "wind_kmh": 47.5,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-18",
-          "max_c": 8.3,
-          "min_c": 3.8,
-          "rain_pct": 58,
-          "wind_kmh": 20.5,
+          "max_c": 12.0,
+          "min_c": 9.2,
+          "rain_pct": 97,
+          "wind_kmh": 24.5,
           "weather_code": 53
         },
         {
+          "date": "2026-12-15",
+          "max_c": 10.8,
+          "min_c": 8.0,
+          "rain_pct": 52,
+          "wind_kmh": 22.0,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-16",
+          "max_c": 8.0,
+          "min_c": 4.6,
+          "rain_pct": 49,
+          "wind_kmh": 17.3,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-17",
+          "max_c": 9.7,
+          "min_c": 4.8,
+          "rain_pct": 85,
+          "wind_kmh": 39.2,
+          "weather_code": 55
+        },
+        {
+          "date": "2026-12-18",
+          "max_c": 10.0,
+          "min_c": 3.8,
+          "rain_pct": 70,
+          "wind_kmh": 39.2,
+          "weather_code": 55
+        },
+        {
           "date": "2026-12-19",
-          "max_c": 4.8,
-          "min_c": -1.3,
-          "rain_pct": 63,
-          "wind_kmh": 28.4,
-          "weather_code": 3
+          "max_c": 7.7,
+          "min_c": 3.8,
+          "rain_pct": 79,
+          "wind_kmh": 15.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-20",
-          "max_c": 7.8,
-          "min_c": 4.3,
-          "rain_pct": 43,
-          "wind_kmh": 29.5,
-          "weather_code": 3
+          "max_c": 7.7,
+          "min_c": 4.8,
+          "rain_pct": 38,
+          "wind_kmh": 20.9,
+          "weather_code": 51
         },
         {
           "date": "2026-12-21",
           "max_c": 6.3,
           "min_c": 2.2,
-          "rain_pct": 27,
-          "wind_kmh": 23.9,
+          "rain_pct": 39,
+          "wind_kmh": 22.0,
           "weather_code": 55
         },
         {
           "date": "2026-12-22",
           "max_c": 6.1,
           "min_c": 2.6,
-          "rain_pct": 29,
+          "rain_pct": 27,
           "wind_kmh": 24.6,
           "weather_code": 3
         },
@@ -80,7 +80,7 @@
           "date": "2026-12-23",
           "max_c": 9.8,
           "min_c": 4.3,
-          "rain_pct": 24,
+          "rain_pct": 20,
           "wind_kmh": 18.0,
           "weather_code": 51
         },
@@ -88,7 +88,7 @@
           "date": "2026-12-24",
           "max_c": 8.9,
           "min_c": 5.1,
-          "rain_pct": 25,
+          "rain_pct": 22,
           "wind_kmh": 15.5,
           "weather_code": 3
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-25",
           "max_c": 11.2,
           "min_c": 3.5,
-          "rain_pct": 36,
+          "rain_pct": 30,
           "wind_kmh": 20.3,
           "weather_code": 45
         },
@@ -112,7 +112,7 @@
           "date": "2026-12-27",
           "max_c": 8.4,
           "min_c": 5.7,
-          "rain_pct": 39,
+          "rain_pct": 37,
           "wind_kmh": 23.5,
           "weather_code": 3
         },
@@ -120,7 +120,7 @@
           "date": "2026-12-28",
           "max_c": 9.5,
           "min_c": 5.4,
-          "rain_pct": null,
+          "rain_pct": 31,
           "wind_kmh": 19.5,
           "weather_code": 3
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-14T08:15:54.369729+00:00",
+      "checked_at": "2026-12-14T11:54:55.487681+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,73 +143,73 @@
       "days": [
         {
           "date": "2026-12-14",
-          "max_c": 12.4,
+          "max_c": 12.5,
           "min_c": 7.8,
           "rain_pct": 4,
-          "wind_kmh": 15.5,
+          "wind_kmh": 15.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-15",
-          "max_c": 13.7,
-          "min_c": 11.4,
-          "rain_pct": 10,
-          "wind_kmh": 17.3,
-          "weather_code": 51
+          "max_c": 13.6,
+          "min_c": 11.5,
+          "rain_pct": 8,
+          "wind_kmh": 18.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-16",
-          "max_c": 12.0,
-          "min_c": 6.9,
-          "rain_pct": 65,
-          "wind_kmh": 26.3,
-          "weather_code": 53
+          "max_c": 12.2,
+          "min_c": 7.8,
+          "rain_pct": 60,
+          "wind_kmh": 24.1,
+          "weather_code": 61
         },
         {
           "date": "2026-12-17",
-          "max_c": 10.1,
-          "min_c": 6.0,
-          "rain_pct": 52,
-          "wind_kmh": 24.5,
+          "max_c": 9.5,
+          "min_c": 6.7,
+          "rain_pct": 59,
+          "wind_kmh": 19.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-18",
-          "max_c": 10.2,
-          "min_c": 5.8,
-          "rain_pct": 67,
-          "wind_kmh": 25.6,
-          "weather_code": 61
+          "max_c": 9.4,
+          "min_c": 6.4,
+          "rain_pct": 73,
+          "wind_kmh": 20.9,
+          "weather_code": 51
         },
         {
           "date": "2026-12-19",
-          "max_c": 7.0,
-          "min_c": 4.7,
-          "rain_pct": 80,
-          "wind_kmh": 21.2,
-          "weather_code": 61
+          "max_c": 9.0,
+          "min_c": 6.3,
+          "rain_pct": 82,
+          "wind_kmh": 13.3,
+          "weather_code": 51
         },
         {
           "date": "2026-12-20",
-          "max_c": 8.1,
-          "min_c": 5.4,
-          "rain_pct": 47,
-          "wind_kmh": 23.0,
+          "max_c": 7.7,
+          "min_c": 5.1,
+          "rain_pct": 37,
+          "wind_kmh": 13.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-21",
           "max_c": 6.9,
           "min_c": 4.0,
-          "rain_pct": 31,
-          "wind_kmh": 15.2,
+          "rain_pct": 37,
+          "wind_kmh": 14.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-22",
           "max_c": 6.4,
           "min_c": 1.9,
-          "rain_pct": 24,
+          "rain_pct": 37,
           "wind_kmh": 15.3,
           "weather_code": 53
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-23",
           "max_c": 6.1,
           "min_c": 0.4,
-          "rain_pct": 20,
+          "rain_pct": 18,
           "wind_kmh": 6.8,
           "weather_code": 3
         },
@@ -225,7 +225,7 @@
           "date": "2026-12-24",
           "max_c": 9.7,
           "min_c": 5.5,
-          "rain_pct": 16,
+          "rain_pct": 14,
           "wind_kmh": 10.1,
           "weather_code": 51
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-25",
           "max_c": 9.6,
           "min_c": 7.4,
-          "rain_pct": 23,
+          "rain_pct": 16,
           "wind_kmh": 9.4,
           "weather_code": 51
         },
@@ -249,7 +249,7 @@
           "date": "2026-12-27",
           "max_c": 11.7,
           "min_c": 4.3,
-          "rain_pct": 29,
+          "rain_pct": 25,
           "wind_kmh": 16.4,
           "weather_code": 3
         },
@@ -257,7 +257,7 @@
           "date": "2026-12-28",
           "max_c": 7.0,
           "min_c": 2.2,
-          "rain_pct": null,
+          "rain_pct": 22,
           "wind_kmh": 8.2,
           "weather_code": 3
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-14T08:15:54.369729+00:00",
+      "checked_at": "2026-12-14T11:54:55.487681+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,55 @@
     "stories": {
       "UK": [
         {
-          "title": "Burnham will call out Putin if he joins G20 via video",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "title": "Eamonn Holmes funeral taking place in Belfast",
+          "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-14T08:13:56+00:00"
+          "published_at": "2026-12-14T11:24:24+00:00"
+        },
+        {
+          "title": "Two found dead in static caravan which caught fire at holiday park",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5vwed3dlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T11:21:29+00:00"
         },
         {
           "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
           "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-14T07:54:31+00:00"
+          "published_at": "2026-12-14T11:13:21+00:00"
         },
         {
-          "title": "The Papers: 'I will call out Putin' and 'Kane hits target'",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T06:30:51+00:00"
+          "title": "Burnham in Miami: the PM's strategy with Russia",
+          "url": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-14T10:25:59+00:00"
         },
         {
-          "title": "We have no money to keep national theatre going, says Michael Sheen",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
+          "title": "Burnham says he will call out Putin if he joins G20 via video",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-14T06:11:01+00:00"
-        },
-        {
-          "title": "I paid £19,000 for a new garden office but all I've got is screws in the ground",
-          "url": "https://www.bbc.co.uk/news/articles/c60mdpy3w939o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T06:09:15+00:00"
+          "published_at": "2026-12-14T09:15:49+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Eamonn Holmes funeral taking place in Belfast",
+          "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-14T11:24:24+00:00"
+        },
+        {
+          "title": "Stolen village christmas tree found badly damaged 17 miles away",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y14d3v7mmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-14T10:59:05+00:00"
+        },
+        {
+          "title": "DUP's Forsythe 'condemns' gay slur against Alliance deputy leader",
+          "url": "https://www.bbc.co.uk/news/articles/c6qx5vy90ppjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-14T10:15:27+00:00"
+        },
         {
           "title": "Is a new greenway set to hit a hard border?",
           "url": "https://www.bbc.co.uk/news/articles/cm879qnq4eqlo?at_medium=RSS&at_campaign=rss",
@@ -322,77 +340,52 @@
           "url": "https://www.bbc.co.uk/news/articles/c65y1mr4y0xmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-13T23:31:10+00:00"
-        },
-        {
-          "title": "Alliance deputy leader welcomes apology call over DUP social media post",
-          "url": "https://www.bbc.co.uk/news/articles/c61k9xmjev7mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-13T19:04:37+00:00"
-        },
-        {
-          "title": "Taylor honoured with Lifetime Achievement award",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-13T18:56:38+00:00"
-        },
-        {
-          "title": "Sarsfields beat McAllister-inspired Dunloy in All-Ireland final",
-          "url": "https://www.bbc.co.uk/sport/articles/c6eq48x0vdg8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-13T17:51:38+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "EU foreign ministers to meet after new govt in Israel - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQUHFrQnMyQU15Rmtkb1pPNmVucUd1Y2pyaEJnMHd2bTJjczlzVVBYWGpvRXpkbG94ZVVCUXdKa3l1UHY5cjZiYXRoLUVKU0taYTIyT1llZXFFYUJZcFFVLUdGSE1uZjFaVzlxdEhiYy1Gemw5cEE4RG0wQkM?oc=5",
+          "title": "Micheál Martin touches down in Miami for G20 amid unsettled weather - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWVJqOWs4VW5OLUxwN2x6MXp1dVl0Q2ZZMWFDUjdTNl8wdVZnSndFZi03MHI0a3otSWpKV1hqYW1NcHBjWFhQVXVldU44NERkeVlxa0dKdUxVUWNYUDFjVWVtU3ZRTnpaYnFjdGFRZ25rNFdnZ1NFVmpCc25ETlRzN2l0U3o5TEVBQm5JRGVsQnd1aEc2dnhESkFGalpEdXRnM0xFWUtxNFFFQ2VxQmE2elFoN3RGQ3ZFQm0wZEdNVDhZNkxlQURn?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-14T08:10:39+00:00"
+          "published_at": "2026-12-14T11:51:30+00:00"
         },
         {
-          "title": "What next for health minister after three weeks of drama? - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcnNGcksyRm0yeEdYMjRCUWJmb3BaQm9majkzUTNRTGhwUElVb3lOVmo3Z19PckdsdlpNUWV6dkNmQlNyejZsSXRyMFFaVE9pSThyNXdzN2cyVTd3S0toX3RNVXpkQ1dzUFhKemM4ZGZUc3ZLUnBfemJWVUpRTWxQX1Z4U1VVeG5mV3FMNmFodWd4Sk0?oc=5",
+          "title": "Ireland West Airport to add Paris flights - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ydEFPOEd4Xzl1bUg1N1dlMm5rbm9yTWlGZk5QeWJpdTMwNDZNcTZBczJPZl9scGZiTjUtZ1VqZGVmSDBKd3Q3aVFTZVl5ZTlBMDhMbktxajZpUVhCbFp1ZUhRUUhRZ2g0VG5yWFhQanExSWdvMlMwTVM3NWpfdw?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-14T08:02:24+00:00"
+          "published_at": "2026-12-14T11:44:13+00:00"
         },
         {
-          "title": "€60m to be added to land fund to ramp up house building - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RMXNHamxmV3UzaFVMRmwtMWpFTW5sSVBUdklHSXVpTEE0dzJIT1lUcXhRaFFjenJwcHFMejdxUGJfbnc2WXE2ODJEZ0NSODEwcDBZdF9TdUtCS3ZEUFdnVlRQX0JLUlFoSFJ0MUxIdm9NZw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-14T07:50:51+00:00"
-        },
-        {
-          "title": "EU foreign ministers to meet after new govt in Israel",
-          "url": "https://www.rte.ie/news/2026/1214/1602798-eu-foreign-ministers-brussels/",
+          "title": "Ireland West Airport to add Paris flights",
+          "url": "https://www.rte.ie/news/2026/1214/1602837-air-france-ireland-west-routes/",
           "source": "RTÉ News",
-          "published_at": "2026-12-14T07:33:19+00:00"
+          "published_at": "2026-12-14T11:43:54+00:00"
         },
         {
-          "title": "Fish quota negotiations set to get under way in Brussels - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRWRCRjQ0LW5XSHRzXzhKMzZNVWFuMDVoUm9DWUdianBVd2I2cUNKVjFSR1FxcWFaRmdrcVA4d0g0ZXVhU0xuNi1fLVhlcnlFOS0zWmcwODdtVC1mM3YzUGJGd1gwMjZBTzNRRDhiUU91SlJkeWEyTGpDSTdfX2ZjMzlVdDg?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-14T07:26:46+00:00"
+          "title": "Serbia seeks answers after devastating factory blasts",
+          "url": "https://www.rte.ie/news/world/2026/1214/1602833-serbia-blasts-recovery/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-14T11:23:47+00:00"
+        },
+        {
+          "title": "'Rich' experience as blind performers take to stage",
+          "url": "https://www.rte.ie/news/2026/1214/1602812-dance-theatre-blind/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-14T11:17:48+00:00"
         }
       ]
     },
     "priority": {
       "UK": [],
       "Northern Ireland": [],
-      "Republic of Ireland": [
-        {
-          "title": "The Baths at Clontarf reopens after storm damage - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkJPeU1nakRaYjJYMG5KaVNnbktHTHdXZDlVMjduUkppeXk5UXNHLThPWWoxa1F3WkhlMTd3ZmF0MDFQVjhhRHJUOUlkdFZEMzN0djdyblp3Wlpfb2xvejFoQ3F2V2ZOY1A5ZENpVWJEUHU2UzZTUFkwX2dtaVotUWVESDhCODI3d0t3OTVZbnFmOWJiUVN2YzdQS3Q3OEpK?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-12T01:51:00+00:00"
-        }
-      ]
+      "Republic of Ireland": []
     },
     "sources": {
       "UK": [
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 31
+          "count": 34
         },
         {
           "source": "BBC Politics",
@@ -404,7 +397,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 26
+          "count": 28
         },
         {
           "source": "BBC NI Politics",
@@ -511,6 +504,126 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:cb58b28c730b1538eb72dd1d",
+          "title": "B0006, SAINTFIELD ROAD, LISBURN - One Way closure, B0006, SAINTFIELD ROAD, LISBURN",
+          "summary": "One way closure Roadworks will operate as follows:- One way closure Westbound Start 8pm Finish 6am Reason: White Lining Diversion in place. Alternative Route Via: Diversion 1: B0178 COMBER ROAD, A0049 OLD BALLYNAHINCH ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:94467bc83e9795996ba76df1",
+          "title": "U7160, EDENAVEYS ROAD, ARMAGH - Lane closure, U7160, EDENAVEYS ROAD, ARMAGH",
+          "summary": "Roadworks will operate from 09:00 on Wed 20th Jan 2027 to 17:00 on Thu 21st Jan 2027. Reason: Install new water main to industrial estate on behalf of Northern Ireland Water",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:89f2a23bed743d794b893a3f",
+          "title": "U0839, HADDINGTON GARDENS, BELFAST - Road closure, U0839, HADDINGTON GARDENS, BELFAST",
+          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:29e586f4327f36e828ab83f0",
+          "title": "U0839, ONSLOW GARDENS, BELFAST - Road closure, U0839, ONSLOW GARDENS, BELFAST",
+          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick Off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:5e65e6ac15a96fcccb37ea4c",
+          "title": "U0817, ONSLOW PARADE, BELFAST - Road closure, U0817, ONSLOW PARADE, BELFAST",
+          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick Off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:50a257cae7fac9be09424c01",
+          "title": "U0501, HUGHES COURT, BELFAST - Road closure, U0501, HUGHES COURT, BELFAST",
+          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0701 MOUNT MERRION AVENUE",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ae672883a3efc7fec1a71037",
+          "title": "U0501, MOUNT MERRION AVENUE, BELFAST - Road closure, U0501, MOUNT MERRION AVENUE, BELFAST",
+          "summary": "Roadworks will operate as follows:- 12:00-22;00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: U0501 NORTH BANK, U0501 BURREN WAY",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9beba9b1258535e6a8dcd0e8",
+          "title": "C0701, MOUNT MERRION AVENUE, BELFAST - Road closure, C0701, MOUNT MERRION AVENUE, BELFAST",
+          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, A0055 UPPER KNOCKBREDA PARK, A0055 UPPER KNOCKBREDA ROAD, U0501 ROSETTA ROAD, C0701 KNOCKBREDA ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:bf371d7f3a07eaa6f9e041a0",
+          "title": "B0115, BATTLEFORD ROAD, ARMAGH - Lane closure, B0115, BATTLEFORD ROAD, ARMAGH",
+          "summary": "Work Area Roadworks will operate from 09:30 on Wed 13th Jan 2027 to 16:30 on Wed 13th Jan 2027. Reason: Fiber Install for customer",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:547fd78a8e5c167033e10b55",
+          "title": "A0020, MAY STREET, BELFAST - Lane closure, A0020, MAY STREET, BELFAST",
+          "summary": "Roadworks will operate from 08:00 on Sun 10th Jan 2027 to 18:00 on Sun 10th Jan 2027. Reason: NIE Substation Maintenance in Footway",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9836cd930603a8fd528f792d",
+          "title": "B0006, SAINTFIELD ROAD, TEMPLE - Lane closure, B0006, SAINTFIELD ROAD, TEMPLE",
+          "summary": "Lisburn Road bridge location Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Fri 18th Dec 2026. Reason: Repairs to masonry parapets",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:a9699c770ea5e9db066e6a82",
+          "title": "A0001, DUBLIN ROAD, BELFAST - Lane closure, A0001, DUBLIN ROAD, BELFAST",
+          "summary": "location of works Roadworks will operate as follows:- 0700 to 1200 Reason: NIW - Replace Manhole Cover and Frame",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:77c35eaf49e54a8de2905966",
+          "title": "A0006, GLENSHANE ROAD, DUNGIVEN - Lane closure, A0006, GLENSHANE ROAD, DUNGIVEN",
+          "summary": "A0006, GLENSHANE ROAD, DUNGIVEN Roadworks will operate from 09:30 on Mon 1st Feb 2027 to 16:30 on Fri 5th Feb 2027. Reason: Test, Rod & Roping with Cabling & possible minor excavation om the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:abd0b918fd16e068d261520f",
+          "title": "B0090, UPPER ROAD, GREENISLAND - Lane closure, B0090, UPPER ROAD, GREENISLAND",
+          "summary": "4 Upper Road Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3b2ff19ecc9a3d2b04b32a25",
+          "title": "A0027, SCARVA ROAD, TANDRAGEE - Road closure, A0027, TANDRAGEE ROAD, TANDRAGEE",
+          "summary": "Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Fri 29th Jan 2027. Reason: Continuation of surfacing works - after Christmas holidays Diversion in place. Alternative Route Via: Diversion 1: A0027 TANDRAGEE ROAD, A0027 CHAPEL STREET, A0027 CHURCH STREET, A0027 NEWRY ROAD, A0028 ARMAGH ROAD, A0028 GOSFORD ROAD, B0003 TANDRAGEE ROAD, B0003 MARKETHILL ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9389eba2da388f553bdc512a",
+          "title": "U0206, DONEGALL PARK AVENUE, BELFAST - Road closure, U0206, DONEGALL PARK AVENUE, BELFAST",
+          "summary": "Location of works Roadworks will operate as follows:- 07:00 - 12:00 Reason: NIW - Replace Manhole Cover and Frame Diversion in place. Alternative Route Via: Diversion 1: U0206 DONEGALL PARK AVENUE, A0006 ANTRIM ROAD, U0604 LANSDOWNE ROAD, U0205 FORTWILLIAM PARK, A0002 SHORE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:037a7cce8ae7d4dd58f366b7",
+          "title": "U0812, WELLINGTON PARK, BELFAST - Road closure, U0812, WELLINGTON PARK, BELFAST",
+          "summary": "Road Closure Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: Full Service Water Connection Diversion in place. Alternative Route Via: Diversion 1: U0812 WELLINGTON PARK, A0001 LISBURN ROAD, U0812 EGLANTINE AVENUE, B0023 MALONE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:6f2def81f6cd9075371f6a0f",
+          "title": "U0820, ORMONDE GARDENS, BELFAST - Road closure, U0820, ORMONDE GARDENS, BELFAST",
+          "summary": "Road Closure Roadworks will operate from 08:00 on Mon 4th Jan 2027 to 18:00 on Mon 4th Jan 2027. Reason: Separation of Supply Diversion in place. Alternative Route Via: Diversion 1: U0820 ORMONDE CRESCENT, A0023 CASTLEREAGH ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:add8448679cf34c8553fb240",
+          "title": "U0840, HILLFOOT STREET, BELFAST - Road closure, U0840, HILLFOOT STREET, BELFAST",
+          "summary": "Road Closure Roadworks will operate from 08:00 on Mon 4th Jan 2027 to 18:00 on Mon 4th Jan 2027. Reason: Separation of Supply Diversion in place. Alternative Route Via: Diversion 1: U0840 PIMS AVENUE, U0304 CONNSBROOK AVENUE, U0304 PARK AVENUE",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:16a37c249dfd9adb22cb97b1",
+          "title": "B0067, BALLYRASHANE ROAD, PORTRUSH - Lane closure, B0067, BALLYBOGEY ROAD, PORTRUSH",
+          "summary": "3-Way Lights Roadworks will operate from Mon 14th Dec 2026 to Fri 18th Dec 2026. Continuously from first day / last day on following times:- Traffic Control will need to remain up continuously due to depth of excavation. Works planned to start 8am Monday and completed by 3pm Friday. Job should take up to 3 days to complete. Reason: Foul Sewer Connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:ac6a5663c07583ce822dc53e",
           "title": "U7008, THOMAS STREET, ARMAGH - Lane closure, U7008, THOMAS STREET, ARMAGH",
@@ -8305,13 +8418,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-14T08:15:54.369729+00:00",
+      "checked_at": "2026-12-14T11:54:55.487681+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-14T08:15:54.369729+00:00",
+      "checked_at": "2026-12-14T11:54:55.487681+00:00",
       "items": []
     }
   }
