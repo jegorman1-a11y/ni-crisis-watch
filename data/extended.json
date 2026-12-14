@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-14T19:24:48.855814+00:00",
+  "generated_at": "2026-12-14T21:13:46.767096+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-14",
-          "max_c": 13.0,
-          "min_c": 9.0,
+          "max_c": 13.1,
+          "min_c": 9.2,
           "rain_pct": 97,
           "wind_kmh": 24.5,
           "weather_code": 53
         },
         {
           "date": "2026-12-15",
-          "max_c": 10.6,
-          "min_c": 7.3,
+          "max_c": 10.5,
+          "min_c": 6.6,
           "rain_pct": 73,
-          "wind_kmh": 18.0,
-          "weather_code": 55
+          "wind_kmh": 21.6,
+          "weather_code": 53
         },
         {
           "date": "2026-12-16",
-          "max_c": 7.6,
-          "min_c": 4.6,
+          "max_c": 7.8,
+          "min_c": 5.3,
           "rain_pct": 45,
-          "wind_kmh": 19.4,
+          "wind_kmh": 19.8,
           "weather_code": 53
         },
         {
           "date": "2026-12-17",
-          "max_c": 9.7,
-          "min_c": 4.8,
+          "max_c": 9.9,
+          "min_c": 5.2,
           "rain_pct": 84,
-          "wind_kmh": 39.2,
-          "weather_code": 55
+          "wind_kmh": 43.9,
+          "weather_code": 61
         },
         {
           "date": "2026-12-18",
-          "max_c": 10.0,
-          "min_c": 3.8,
+          "max_c": 7.3,
+          "min_c": 3.3,
           "rain_pct": 57,
-          "wind_kmh": 39.2,
-          "weather_code": 55
+          "wind_kmh": 23.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-19",
-          "max_c": 7.7,
-          "min_c": 3.8,
+          "max_c": 8.3,
+          "min_c": 4.5,
           "rain_pct": 78,
-          "wind_kmh": 15.8,
-          "weather_code": 53
+          "wind_kmh": 26.6,
+          "weather_code": 61
         },
         {
           "date": "2026-12-20",
-          "max_c": 7.7,
-          "min_c": 6.2,
+          "max_c": 6.9,
+          "min_c": 4.3,
           "rain_pct": 45,
-          "wind_kmh": 20.9,
-          "weather_code": 51
+          "wind_kmh": 32.0,
+          "weather_code": 53
         },
         {
           "date": "2026-12-21",
           "max_c": 8.1,
-          "min_c": 5.0,
+          "min_c": 3.3,
           "rain_pct": 39,
-          "wind_kmh": 26.8,
+          "wind_kmh": 21.9,
           "weather_code": 51
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-14T19:24:48.855814+00:00",
+      "checked_at": "2026-12-14T21:13:46.767096+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -146,63 +146,63 @@
           "max_c": 12.4,
           "min_c": 7.8,
           "rain_pct": 6,
-          "wind_kmh": 15.8,
+          "wind_kmh": 15.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-15",
-          "max_c": 14.2,
-          "min_c": 11.7,
+          "max_c": 14.1,
+          "min_c": 11.6,
           "rain_pct": 16,
+          "wind_kmh": 17.3,
+          "weather_code": 3
+        },
+        {
+          "date": "2026-12-16",
+          "max_c": 12.6,
+          "min_c": 7.4,
+          "rain_pct": 66,
+          "wind_kmh": 26.3,
+          "weather_code": 61
+        },
+        {
+          "date": "2026-12-17",
+          "max_c": 9.8,
+          "min_c": 6.9,
+          "rain_pct": 59,
           "wind_kmh": 18.4,
           "weather_code": 51
         },
         {
-          "date": "2026-12-16",
-          "max_c": 12.2,
-          "min_c": 7.8,
-          "rain_pct": 66,
-          "wind_kmh": 24.8,
-          "weather_code": 55
-        },
-        {
-          "date": "2026-12-17",
-          "max_c": 9.5,
-          "min_c": 6.7,
-          "rain_pct": 59,
-          "wind_kmh": 19.1,
-          "weather_code": 51
-        },
-        {
           "date": "2026-12-18",
-          "max_c": 9.4,
-          "min_c": 6.4,
+          "max_c": 10.0,
+          "min_c": 5.4,
           "rain_pct": 67,
+          "wind_kmh": 20.9,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-19",
+          "max_c": 9.6,
+          "min_c": 5.5,
+          "rain_pct": 86,
           "wind_kmh": 20.9,
           "weather_code": 51
         },
         {
-          "date": "2026-12-19",
-          "max_c": 9.0,
-          "min_c": 6.3,
-          "rain_pct": 86,
-          "wind_kmh": 13.3,
-          "weather_code": 51
-        },
-        {
           "date": "2026-12-20",
-          "max_c": 7.2,
-          "min_c": 5.1,
+          "max_c": 7.5,
+          "min_c": 5.4,
           "rain_pct": 53,
-          "wind_kmh": 11.5,
-          "weather_code": 51
+          "wind_kmh": 15.1,
+          "weather_code": 53
         },
         {
           "date": "2026-12-21",
           "max_c": 8.3,
           "min_c": 5.5,
           "rain_pct": 37,
-          "wind_kmh": 10.0,
+          "wind_kmh": 16.6,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-14T19:24:48.855814+00:00",
+      "checked_at": "2026-12-14T21:13:46.767096+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
+          "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
+          "url": "https://www.bbc.co.uk/news/articles/c50md74w09eno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T20:21:18+00:00"
+        },
+        {
+          "title": "Ex-MP's face 'turned evil' before alleged groping",
+          "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-14T19:46:27+00:00"
+        },
+        {
+          "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T19:37:42+00:00"
+        },
+        {
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-14T19:35:45+00:00"
+        },
+        {
           "title": "A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter",
           "url": "https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-14T18:00:56+00:00"
-        },
-        {
-          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T17:52:09+00:00"
-        },
-        {
-          "title": "Men guilty of killing girl stabbed by love rival",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T17:36:59+00:00"
-        },
-        {
-          "title": "Burnham says he would never ditch the pound in future EU reset",
-          "url": "https://www.bbc.co.uk/news/articles/cmn80ep4eyx5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-14T17:07:51+00:00"
-        },
-        {
-          "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
-          "url": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T16:49:10+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Carved elephant ivory tusks seized at Irish port",
+          "url": "https://www.bbc.co.uk/news/articles/cmy86zzv59p5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-14T21:11:57+00:00"
+        },
+        {
+          "title": "Education committee holds special sitting about Givan's row with former top civil servant",
+          "url": "https://www.bbc.co.uk/news/articles/cx62pmdmr5ndo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-14T20:40:17+00:00"
+        },
         {
           "title": "NI Secretary hopes agreement on budget can get 'over the line this week'",
           "url": "https://www.bbc.co.uk/news/articles/c3174jypgd10o?at_medium=RSS&at_campaign=rss",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c6qx5vy90ppjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-14T17:13:23+00:00"
-        },
-        {
-          "title": "Education committee holds special sitting about Givan's row with former top civil servant",
-          "url": "https://www.bbc.co.uk/news/articles/cx62pmdmr5ndo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T16:46:14+00:00"
-        },
-        {
-          "title": "Murder accused 'subjected woman to sustained, brutal attack', court told",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk71g3r5vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T16:19:45+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Fianna Fáil TD denies involvement in Kerry road incident - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckJ2Tld6Mm1LZHpJWG95Zks2QzM0cmxtU3BmWmJRNElhV2hRLW9ZYlZSRVVjcmFWQjRNUUI3UVozc3h4N2xHZFF1cF9mTk84aHdaWVNobHJVbGZJb3NLR2Fkb1UwT2lSSEx0X2VBOVd3LUthenZORktjeHEyUE9sdExscHZsZkk?oc=5",
+          "title": "What next for health minister after three weeks of drama? - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcnNGcksyRm0yeEdYMjRCUWJmb3BaQm9majkzUTNRTGhwUElVb3lOVmo3Z19PckdsdlpNUWV6dkNmQlNyejZsSXRyMFFaVE9pSThyNXdzN2cyVTd3S0toX3RNVXpkQ1dzUFhKemM4ZGZUc3ZLUnBfemJWVUpRTWxQX1Z4U1VVeG5mV3FMNmFodWd4Sk0?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-14T19:14:57+00:00"
+          "published_at": "2026-12-14T21:09:06+00:00"
         },
         {
-          "title": "Fianna Fáil TD denies involvement in Kerry road incident",
-          "url": "https://www.rte.ie/news/ireland/2026/1214/1602902-michael-cahill-kerry-incident/",
+          "title": "Elephant ivory tusks seized at Rosslare Europort",
+          "url": "https://www.rte.ie/news/2026/1214/1602911-elephant-tusks/",
           "source": "RTÉ News",
-          "published_at": "2026-12-14T19:13:50+00:00"
+          "published_at": "2026-12-14T20:55:55+00:00"
         },
         {
-          "title": "Taoiseach urges united European stance on Russian aggression - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaEhYWUZFRjlVMzlDMUVEU3I3LXpNMmI4ckRyWVZpbW52b0oySG0zdVhmNzdPSGxhNE1mOGtGLU85OGlMVTRxSlJ1X096Q2UwVXZtZzdmRlhDY0RGQzJCMGlMZWp6T2VfUU9TYkZ5NFRQLUJiY1p3ZmdsTDA0MUlIbVdZRng5aTR4VTNvMzl5U3RicndBT25WSEVmaUw4SEVIMWNOQk5ySnJoX0Fh?oc=5",
+          "title": "EU trade ban with Israeli settlements needed - McEntee - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQUHFrQnMyQU15Rmtkb1pPNmVucUd1Y2pyaEJnMHd2bTJjczlzVVBYWGpvRXpkbG94ZVVCUXdKa3l1UHY5cjZiYXRoLUVKU0taYTIyT1llZXFFYUJZcFFVLUdGSE1uZjFaVzlxdEhiYy1Gemw5cEE4RG0wQkM?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-14T18:47:37+00:00"
+          "published_at": "2026-12-14T20:08:45+00:00"
         },
         {
-          "title": "Man jailed over hotel fire that caused €6.7m in damage",
-          "url": "https://www.rte.ie/news/courts/2026/1214/1602899-man-jailed-over-hotel-fire-that-caused-6-7m-in-damage/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-14T18:45:25+00:00"
-        },
-        {
-          "title": "Lack of enforcement on horse microchipping laws, says Sinn Féin TD - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOXctNEtlNV9jSFFOY3JMM0hiSkdfODV0YUtTbWdVNzJoNV8wMVYzdmVuaS1QbjRFekVmVnBXWTZNTGJkanhfZ0dOaFdaWk5iRTlHZTI0SXVDQ2ZQUS1GSFhUVHdnVWhxenNsRmRrWUZub1VRajYzbUZwMVpEd29LWXNqT0o5MzRMTWRDdERJYnJkd0JYaW5JendmVGlVc0h6VkZqSWFuX3JOWmU5U2xCS2lURQ?oc=5",
+          "title": "The Irish Times view on the citizenship bill: a cause for some concern - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbE9oa0U0UEpBYTBZWnFkd3hDYUlWYlhENHpvOVJkdUhJa1M2OWRXZUItOTlaWVhYM0hNeTNoNHVkaWVWN3dmdnM1OEMyaVlaQUlBTUZUNWNQVjFMMTV5OXpBSlpuSFBkRUt5YkxVZW05RWo0VWNXX281WEFvck1GN2RUeW9MenhVMVR3b0ZwNXRBcV9TVHZHX3N5Qkg1TUlvS0swZGxSTEZBOW5zY2pDZTZncjdwdUtiWkxtV3BsRFZxRlN0TVE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-14T18:30:54+00:00"
+          "published_at": "2026-12-14T20:01:54+00:00"
+        },
+        {
+          "title": "Taoiseach calls for end to Ukraine war in G20 speech - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLWkdEcUM1bkRuTkJFNjY3Z2w3WWNueFlpYjZkMncxU1RTTF9JdVpORlgzMThYMG1ZbnBSeWw4VGV0b2wzUm82eU5RZ1hRQW5mX0cydkJaTllIeDRpNXR1dlZ3ajMyM29IcVU5SmY4TQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-14T19:23:40+00:00"
         }
       ]
     },
@@ -399,7 +399,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 25
+          "count": 26
         },
         {
           "source": "BBC Politics",
@@ -411,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 29
+          "count": 30
         },
         {
           "source": "BBC NI Politics",
@@ -8504,13 +8504,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-14T19:24:48.855814+00:00",
+      "checked_at": "2026-12-14T21:13:46.767096+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-14T19:24:48.855814+00:00",
+      "checked_at": "2026-12-14T21:13:46.767096+00:00",
       "items": []
     }
   }

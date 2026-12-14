@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T19:24:42.327005Z",
+  "generated_at": "2026-12-14T21:13:44.918309Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-14T19:24:42.327005Z",
+      "checked_at": "2026-12-14T21:13:44.918309Z",
       "status": "ok",
-      "last_success": "2026-12-14T19:24:42.327005Z",
+      "last_success": "2026-12-14T21:13:44.918309Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-14T19:24:42.327005Z",
+      "checked_at": "2026-12-14T21:13:44.918309Z",
       "status": "ok",
-      "last_success": "2026-12-14T19:24:42.327005Z",
+      "last_success": "2026-12-14T21:13:44.918309Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-14T19:24:42.327005Z",
+      "checked_at": "2026-12-14T21:13:44.918309Z",
       "status": "ok",
-      "last_success": "2026-12-14T19:24:42.327005Z",
+      "last_success": "2026-12-14T21:13:44.918309Z",
       "item_count": 30
     },
     {
@@ -38,9 +38,9 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-14T19:24:42.327005Z",
+      "checked_at": "2026-12-14T21:13:44.918309Z",
       "status": "ok",
-      "last_success": "2026-12-14T19:24:42.327005Z",
+      "last_success": "2026-12-14T21:13:44.918309Z",
       "item_count": 30
     }
   ],
@@ -226,6 +226,24 @@
       "category": "news"
     },
     {
+      "title": "Minister Butler welcomes publication of Fire and Rescue Framework",
+      "summary": "Health Minister Robbie Butler has welcomed the publication of the inaugural Fire and Rescue Framework for Northern Ireland, which sets out the priorities, expectations and strategic direction that will guide the Northern Ireland Fire & Resc",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/minister-butler-welcomes-publication-fire-and-rescue-framework",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
+      "category": "news"
+    },
+    {
+      "title": "Minister Butler urges parents to use online symptom checker as flu and RSV rise among children",
+      "summary": "Health Minister Robbie Butler is encouraging parents to choose the right service for their children this Winter.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/minister-butler-urges-parents-use-online-symptom-checker-flu-and-rsv-rise-among-children",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
+      "category": "news"
+    },
+    {
       "title": "Young Persons Behaviour & Attitudes Survey 2025: Substance Use (Smoking, Alcohol & Drugs)",
       "summary": "The Department of Health today published the Young Persons Behaviour & Attitudes Survey 2025: Substance Use (Smoking, Alcohol & Drugs) bulletin.",
       "published": null,
@@ -338,24 +356,6 @@
       "summary": "Belfast hosted the second All-Island Medication Safety Conference in the Belfast Metropolitan College on Friday.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/all-island-medication-safety-conference-comes-belfast-first-time",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Appointment of a member to the Safeguarding Board for Northern Ireland",
-      "summary": "Health Minister, Robbie Butler, has announced the appointment of a Member to the Safeguarding Board for Northern Ireland (SBNI).",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/appointment-member-safeguarding-board-northern-ireland",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Health Minister launches NI Framework for Psychological Professions",
-      "summary": "Health Minister Robbie Butler has launched a new framework aimed at ensuring the knowledge and expertise of the psychological professions are embedded more effectively across policy and service delivery.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/health-minister-launches-ni-framework-psychological-professions",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"
