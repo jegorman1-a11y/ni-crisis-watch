@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:36:43.520767+00:00",
+  "generated_at": "2026-12-14T05:47:17.072901+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,20 +9,20 @@
           "max_c": 12.5,
           "min_c": 9.8,
           "rain_pct": 92,
-          "wind_kmh": 26.3,
-          "weather_code": 51
+          "wind_kmh": 25.6,
+          "weather_code": 53
         },
         {
           "date": "2026-12-15",
-          "max_c": 10.6,
-          "min_c": 7.0,
+          "max_c": 10.5,
+          "min_c": 7.1,
           "rain_pct": 76,
-          "wind_kmh": 21.2,
+          "wind_kmh": 20.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-16",
-          "max_c": 6.9,
+          "max_c": 7.1,
           "min_c": 4.5,
           "rain_pct": 67,
           "wind_kmh": 18.7,
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-14T03:36:43.520767+00:00",
+      "checked_at": "2026-12-14T05:47:17.072901+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,23 +143,23 @@
       "days": [
         {
           "date": "2026-12-14",
-          "max_c": 12.7,
+          "max_c": 12.4,
           "min_c": 7.8,
           "rain_pct": 4,
-          "wind_kmh": 14.8,
-          "weather_code": 53
+          "wind_kmh": 15.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-15",
-          "max_c": 13.6,
-          "min_c": 10.8,
+          "max_c": 13.7,
+          "min_c": 11.4,
           "rain_pct": 10,
-          "wind_kmh": 18.0,
-          "weather_code": 53
+          "wind_kmh": 17.3,
+          "weather_code": 51
         },
         {
           "date": "2026-12-16",
-          "max_c": 11.7,
+          "max_c": 12.0,
           "min_c": 6.9,
           "rain_pct": 65,
           "wind_kmh": 26.3,
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-14T03:36:43.520767+00:00",
+      "checked_at": "2026-12-14T05:47:17.072901+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T03:42:45+00:00"
+        },
         {
           "title": "The Papers: 'I will call out Putin' and 'Kane hits target'",
           "url": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&at_campaign=rss",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-14T01:31:57+00:00"
-        },
-        {
-          "title": "Burnham will call out Putin if he joins G20 via video",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T01:18:38+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,18 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "John FitzGerald: A united Ireland is a long way off, with work needed to build North’s economy - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMndsUkQ2WFRJY2Z0dmNPYnVtNTdmMVZoSW94ME50cXBEOHk4VDc2LUpza2F0b1d1djVHSDR5OEk1Q0wyLXEzMU5HMmppYUw4TzVUVnE5X3I5aHRtNUFVZnVGZnVLZW1Ua0VPZ1E2NkxWOUo2VGxvVmVVTHJKQ0dCZm1pRHVWMzZQZWNUS2JTU2IzcG9qRV9oMVJPazhCaEw0a0E3QzJtempKQmR3N0NyellDZFh3dnRVNFNfOE1XYl95TXdoWTdiNXZNQQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-14T05:28:59+00:00"
+        },
+        {
+          "title": "At least 61 killed, over 100 injured in China earthquake",
+          "url": "https://www.rte.ie/news/world/2026/1214/1602793-china-earthquake/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-14T04:44:56+00:00"
+        },
+        {
           "title": "Australia marks anniversary of Bondi Beach mass shooting",
           "url": "https://www.rte.ie/news/world/2026/1214/1602791-australia-bondi-beach-shooting-anniversary/",
           "source": "RTÉ News",
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/news/ireland/2026/1214/1602790-housing-fund/",
           "source": "RTÉ News",
           "published_at": "2026-12-14T02:00:19+00:00"
-        },
-        {
-          "title": "Taoiseach to hold meetings with leaders during G20 summit - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tV3RoQWN0RFZIQ0hUZHFkQzNaTmp0bkhnTXAzbUdCdTgySHc4XzAzdjdQTW1TTWFRUDJ3ZWRkN1NqdjR2dTkwTlVkQ1BoaUk4TkhNeGJIdnJUek5ZeG9hLXJKVkIwZ25tMzNzTHFGak10dlpqT3BXLXJ1OA?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-14T00:39:57+00:00"
-        },
-        {
-          "title": "Taoiseach to hold meetings with leaders during G20 summit",
-          "url": "https://www.rte.ie/news/ireland/2026/1214/1602789-taoiseach-g20-summit/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-14T00:39:40+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 30
+          "count": 31
         },
         {
           "source": "BBC Politics",
@@ -8305,13 +8305,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-14T03:36:43.520767+00:00",
+      "checked_at": "2026-12-14T05:47:17.072901+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-14T03:36:43.520767+00:00",
+      "checked_at": "2026-12-14T05:47:17.072901+00:00",
       "items": []
     }
   }
