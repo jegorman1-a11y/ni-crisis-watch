@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-14T13:52:35.332642+00:00",
+  "generated_at": "2026-12-14T15:54:58.098266+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-14",
-          "max_c": 12.7,
+          "max_c": 12.6,
           "min_c": 9.2,
           "rain_pct": 97,
-          "wind_kmh": 24.5,
+          "wind_kmh": 24.8,
           "weather_code": 53
         },
         {
           "date": "2026-12-15",
           "max_c": 10.6,
           "min_c": 7.0,
-          "rain_pct": 52,
+          "rain_pct": 73,
           "wind_kmh": 20.9,
           "weather_code": 53
         },
@@ -24,7 +24,7 @@
           "date": "2026-12-16",
           "max_c": 7.5,
           "min_c": 4.6,
-          "rain_pct": 49,
+          "rain_pct": 45,
           "wind_kmh": 17.6,
           "weather_code": 51
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-17",
           "max_c": 9.7,
           "min_c": 4.8,
-          "rain_pct": 85,
+          "rain_pct": 84,
           "wind_kmh": 39.2,
           "weather_code": 55
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-18",
           "max_c": 10.0,
           "min_c": 3.8,
-          "rain_pct": 70,
+          "rain_pct": 57,
           "wind_kmh": 39.2,
           "weather_code": 55
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-19",
           "max_c": 7.7,
           "min_c": 3.8,
-          "rain_pct": 79,
+          "rain_pct": 78,
           "wind_kmh": 15.8,
           "weather_code": 53
         },
@@ -56,7 +56,7 @@
           "date": "2026-12-20",
           "max_c": 7.7,
           "min_c": 4.8,
-          "rain_pct": 38,
+          "rain_pct": 45,
           "wind_kmh": 20.9,
           "weather_code": 51
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-14T13:52:35.332642+00:00",
+      "checked_at": "2026-12-14T15:54:58.098266+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,17 +143,17 @@
       "days": [
         {
           "date": "2026-12-14",
-          "max_c": 12.8,
+          "max_c": 12.6,
           "min_c": 7.8,
-          "rain_pct": 4,
-          "wind_kmh": 15.8,
+          "rain_pct": 6,
+          "wind_kmh": 16.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-15",
           "max_c": 14.1,
           "min_c": 11.5,
-          "rain_pct": 8,
+          "rain_pct": 16,
           "wind_kmh": 18.0,
           "weather_code": 51
         },
@@ -161,7 +161,7 @@
           "date": "2026-12-16",
           "max_c": 12.0,
           "min_c": 7.8,
-          "rain_pct": 60,
+          "rain_pct": 66,
           "wind_kmh": 24.8,
           "weather_code": 55
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-18",
           "max_c": 9.4,
           "min_c": 6.4,
-          "rain_pct": 73,
+          "rain_pct": 67,
           "wind_kmh": 20.9,
           "weather_code": 51
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-19",
           "max_c": 9.0,
           "min_c": 6.3,
-          "rain_pct": 82,
+          "rain_pct": 86,
           "wind_kmh": 13.3,
           "weather_code": 51
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-20",
           "max_c": 7.7,
           "min_c": 5.1,
-          "rain_pct": 37,
+          "rain_pct": 53,
           "wind_kmh": 13.1,
           "weather_code": 51
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-14T13:52:35.332642+00:00",
+      "checked_at": "2026-12-14T15:54:58.098266+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,103 +280,110 @@
     "stories": {
       "UK": [
         {
-          "title": "Grooming gangs inquiry will confront 'heinous crimes', says chairwoman as hearings begin",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-14T13:12:11+00:00"
+          "title": "Men guilty of killing girl in row over boyfriend",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T15:49:29+00:00"
         },
         {
-          "title": "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
+          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T15:40:30+00:00"
+        },
+        {
+          "title": "Ukrainian man jailed for Islamophobic attacks on east London mosques",
+          "url": "https://www.bbc.co.uk/news/articles/c63egqxd358no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T15:28:58+00:00"
+        },
+        {
+          "title": "No court action over Ann Widdecombe death comments",
+          "url": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T15:27:14+00:00"
+        },
+        {
+          "title": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
           "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-14T13:02:35+00:00"
-        },
-        {
-          "title": "Tommy Robinson denies failing to give phone Pin code to police",
-          "url": "https://www.bbc.co.uk/news/articles/c6742k7n0483o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T12:53:39+00:00"
-        },
-        {
-          "title": "Man City lawyer Pannick 'confident' as appeal begins",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T12:46:18+00:00"
-        },
-        {
-          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T12:36:25+00:00"
+          "published_at": "2026-12-14T15:08:00+00:00"
         }
       ],
       "Northern Ireland": [
         {
+          "title": "Paedophile priest jailed for more than 100 sex offences",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg23kzd1p9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-14T15:44:01+00:00"
+        },
+        {
           "title": "Village's stolen Christmas tree found badly damaged 17 miles away",
           "url": "https://www.bbc.co.uk/news/articles/cq5y14d3v7mmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T13:12:31+00:00"
+          "published_at": "2026-12-14T15:29:37+00:00"
         },
         {
-          "title": "DUP's Forsythe condemns gay slur against Alliance deputy leader",
-          "url": "https://www.bbc.co.uk/news/articles/c6qx5vy90ppjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T13:09:26+00:00"
-        },
-        {
-          "title": "BBC Newsline signed summary",
-          "url": "https://www.bbc.co.uk/news/videos/ckdd22kyq81o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T13:08:31+00:00"
-        },
-        {
-          "title": "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
+          "title": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
           "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T13:02:35+00:00"
+          "published_at": "2026-12-14T15:08:00+00:00"
         },
         {
-          "title": "Is a new greenway set to hit a hard border?",
-          "url": "https://www.bbc.co.uk/news/articles/cm879qnq4eqlo?at_medium=RSS&at_campaign=rss",
+          "title": "Man who died in three-car crash was gospel singer",
+          "url": "https://www.bbc.co.uk/news/articles/cqly4kr07z6yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T00:00:09+00:00"
+          "published_at": "2026-12-14T14:58:06+00:00"
+        },
+        {
+          "title": "Murder accused 'subjected woman to sustained, brutal attack', court told",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk71g3r5vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-14T14:03:26+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "After three weeks of political drama, what next for health minister? - RTE.ie",
+          "title": "Priest jailed over attempted sexual contact with children",
+          "url": "https://www.rte.ie/news/courts/2026/1214/1602871-priest-attempted-sexual-communication/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-14T15:36:31+00:00"
+        },
+        {
+          "title": "What next for health minister after three weeks of drama? - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcnNGcksyRm0yeEdYMjRCUWJmb3BaQm9majkzUTNRTGhwUElVb3lOVmo3Z19PckdsdlpNUWV6dkNmQlNyejZsSXRyMFFaVE9pSThyNXdzN2cyVTd3S0toX3RNVXpkQ1dzUFhKemM4ZGZUc3ZLUnBfemJWVUpRTWxQX1Z4U1VVeG5mV3FMNmFodWd4Sk0?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-14T13:39:06+00:00"
+          "published_at": "2026-12-14T15:09:06+00:00"
         },
         {
-          "title": "Breakthrough expectations low ahead of G20 summit in Miami - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLWkdEcUM1bkRuTkJFNjY3Z2w3WWNueFlpYjZkMncxU1RTTF9JdVpORlgzMThYMG1ZbnBSeWw4VGV0b2wzUm82eU5RZ1hRQW5mX0cydkJaTllIeDRpNXR1dlZ3ajMyM29IcVU5SmY4TQ?oc=5",
+          "title": "Chief Rabbi welcomes Israeli plan to reopen Irish embassy - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zblhXSGxtcVNfT2k3NFFDWmVudnN4TGdQY21GQldZazU3eG9JMnV1QXIyclNXbkxfSUE5XzVRMldyNzY1OUotUFREZ3RBUUdCUjUtTWR4Z2JSaU4zYUhYYmVYb1V1RklkeG5zTEROeTRuVE0?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-14T13:24:55+00:00"
+          "published_at": "2026-12-14T14:48:45+00:00"
         },
         {
-          "title": "EU looks to ‘reset’ relations with new Eisenkot government in Israel - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQakVoS1lqNnJZVG85TXFfa0NmRnFRbHQ2cE13RXRUOEc1QjFWVGYyWTN4LW80YUlLaGJBMUU4dFNhYjhFYmpEbnlBVlVkbzB3clRXeml0RUFkQWpxdlhJeU1GQl96LURMYUxkaTJBakpSLUhDaHlKQURIQWVTajlPUFhsdk12azdya2prWmFBNWZsRkprWFJaYTJ5ZHlBRThMbUk4Y1BObk51ZkY3RGpHNElQRExuMUFXelE?oc=5",
+          "title": "Prosecution makes closing speech in Chloe Mitchell trial",
+          "url": "https://www.rte.ie/news/ireland/2026/1214/1602863-chloe-mitchell-accused-jury-told/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-14T14:48:22+00:00"
+        },
+        {
+          "title": "EU trade ban with Israeli settlements needed - McEntee - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQUHFrQnMyQU15Rmtkb1pPNmVucUd1Y2pyaEJnMHd2bTJjczlzVVBYWGpvRXpkbG94ZVVCUXdKa3l1UHY5cjZiYXRoLUVKU0taYTIyT1llZXFFYUJZcFFVLUdGSE1uZjFaVzlxdEhiYy1Gemw5cEE4RG0wQkM?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-14T13:08:50+00:00"
-        },
-        {
-          "title": "Driving test and NCT retest fees to rise from January",
-          "url": "https://www.rte.ie/news/ireland/2026/1214/1602848-driving-test-nct-retest-fees-rise/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-14T13:02:01+00:00"
-        },
-        {
-          "title": "Plans for 140 new, enhanced bus, train and tram services",
-          "url": "https://www.rte.ie/news/ireland/2026/1214/1602845-transport-plans/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-14T12:43:27+00:00"
+          "published_at": "2026-12-14T14:44:31+00:00"
         }
       ]
     },
     "priority": {
-      "UK": [],
+      "UK": [
+        {
+          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-14T15:40:30+00:00"
+        }
+      ],
       "Northern Ireland": [],
       "Republic of Ireland": [
         {
@@ -404,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 28
+          "count": 27
         },
         {
           "source": "BBC NI Politics",
@@ -511,6 +518,120 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:dbf273f61bd0ccb9c8144e32",
+          "title": "A0028, KILLYLEA - Lane closure, A0028, KILLYLEA",
+          "summary": "works area Roadworks will operate from 09:30 on Mon 18th Jan 2027 to 16:30 on Mon 18th Jan 2027. Reason: Laying duct for fibre in grass verge",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:5ddaffec364a8ec7359182ad",
+          "title": "A0042, MAIN STREET, PORTGLENONE - Road closure, A0042, MAIN STREET, PORTGLENONE",
+          "summary": "Roadworks will operate from 23:00 on Mon 14th Dec 2026 to 06:00 on Tue 15th Dec 2026. Reason: Inspection of bridge required after findings of inspection works from the river side Diversion in place. Alternative Route Via: Diversion 1: A0042 CLADY ROAD, A0054 KILREA ROAD, A0054 MONEYGRAN ROAD, A0054 CHURCH ST ROUNDABOUT, A0054 CHURCH STREET, B0064 BRIDGE STREET, B0064 BANN ROAD, U4146 PORTNA ROAD, ",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ecdcabf207b7220b378116f1",
+          "title": "U4062, CONOGHER ROAD, BALLYBOGEY - Road closure, U4062, CONOGHER ROAD, BALLYBOGEY",
+          "summary": "Roadworks will operate from 09:00 on Fri 8th Jan 2027 to 17:00 on Fri 8th Jan 2027. Reason: NIE Networks - Pole Replacement & Restringing Diversion in place. Alternative Route Via: Diversion 1: B0147 KIRK ROAD, A0026 FROSSES ROAD, B0066 KNOCK ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:19051a7bfedf62c20327486d",
+          "title": "U0829, QUARRY ROAD, BELFAST - Road closure, U0829, QUARRY ROAD, BELFAST",
+          "summary": "Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Thu 7th Jan 2027. Reason: NEW BUILD CONNECTION Diversion in place. Alternative Route Via: Diversion 1: U0829 GLENMACHAN ROAD, C0303 OLD HOLYWOOD ROAD, U0829 QUARRY ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d76f7601f36cd2cf3a1e1a75",
+          "title": "U0818, BENDIGO STREET, BELFAST - Lane closure, U0818, BENDIGO STREET, BELFAST",
+          "summary": "41 Bendigo Street Roadworks will operate from 08:00 on Fri 22nd Jan 2027 to 18:00 on Fri 22nd Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4bca929f31d436a8a3ae1eff",
+          "title": "A0002, SYDENHAM BY-PASS, BELFAST - Road closure, A0002, SYDENHAM BY-PASS, BELFAST",
+          "summary": "Roadworks will operate from 23:00 on Mon 14th Dec 2026 to 06:00 on Wed 16th Dec 2026. Reason: repairs to gantry Diversion in place. Alternative Route Via: Diversion 1: A0055 HOLYWOOD ROAD, B0505 HOLYWOOD ROAD, A0020 NEWTOWNARDS ROAD, A0002 BRIDGE END, U0824 BRIDGE END",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9fcdcee1e366a0e80e507ebb",
+          "title": "U0526, BEECHGROVE AVENUE, BELFAST - Lane closure, U0526, BEECHGROVE AVENUE, BELFAST",
+          "summary": "118 Beechgrove Avenue Roadworks will operate from 08:00 on Fri 22nd Jan 2027 to 18:00 on Fri 22nd Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:6f39b162fbdbb59027d1d9a5",
+          "title": "U7618, MULLANASILLA ROAD, RICHHILL - Road closure, U7618, MULLANASILLA ROAD, RICHHILL",
+          "summary": "Roadworks will operate from 09:00 on Tue 19th Jan 2027 to 17:00 on Tue 19th Jan 2027. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: U7617 MULLANASILLA ROAD, A0003 PORTADOWN ROAD, U7616 MULLANASILLA ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:649e1d013edddeffc7a9e6c0",
+          "title": "U0836, WOODCOT AVENUE, BELFAST - Lane closure, U0836, WOODCOT AVENUE, BELFAST",
+          "summary": "31 Woodcot Avenue Roadworks will operate from 08:00 on Thu 21st Jan 2027 to 18:00 on Thu 21st Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:959d007a1af5a486de9e23fb",
+          "title": "U0506, NORTH SPERRIN, BELFAST - Lane closure, U0506, NORTH SPERRIN, BELFAST",
+          "summary": "16 North Sperrin Roadworks will operate from 08:00 on Thu 21st Jan 2027 to 18:00 on Thu 21st Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1c9c64c4bfe480ddfb644e69",
+          "title": "U0840, VICTORIA DRIVE, BELFAST - Lane closure, U0840, VICTORIA DRIVE, BELFAST",
+          "summary": "48 Victoria Drive Roadworks will operate from 08:00 on Thu 21st Jan 2027 to 18:00 on Thu 21st Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1cc8a51c3ddc9a6ecdec3858",
+          "title": "U0827, BATHGATE DRIVE, BELFAST - Lane closure, U0827, BATHGATE DRIVE, BELFAST",
+          "summary": "23 Bathgate Drive Roadworks will operate from 08:00 on Thu 21st Jan 2027 to 18:00 on Thu 21st Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e5fbd04b96ca90e69404540e",
+          "title": "U0840, STRANDBURN GARDENS, BELFAST - Lane closure, U0840, STRANDBURN GARDENS, BELFAST",
+          "summary": "4 Strandburn Gardens Roadworks will operate from 08:00 on Thu 21st Jan 2027 to 18:00 on Thu 21st Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:842518b034db12b981e52726",
+          "title": "U0826, IRWIN DRIVE, BELFAST - Lane closure, U0826, IRWIN DRIVE, BELFAST",
+          "summary": "23 Irwin Drive Roadworks will operate from 08:00 on Thu 21st Jan 2027 to 18:00 on Thu 21st Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:6991499972bdb17c35071add",
+          "title": "U0813, LOCKVIEW ROAD, BELFAST - Lane closure, U0813, LOCKVIEW ROAD, BELFAST",
+          "summary": "location of works Roadworks will operate from Sat 12th Dec 2026 to Mon 14th Dec 2026. Continuously from first day / last day on following times:- Continuous from end of permit 84577 - 16:30 11-12-2026 - 16:30 14-12-2026 Reason: NIW - NEW SEWER CONNECTION",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:49a79e9e117cfded35fb7e9a",
+          "title": "C0056, FENAGHY ROAD, GALGORM - Road closure, C0056, FENAGHY ROAD, GALGORM",
+          "summary": "Roadworks will operate as follows:- 9.30pm to 6.00am Nightly Changes as discussed. Advance Notice Boards to be put in place. Local Access Maintained up to point of Hard Closure. Translink to be notified. Reason: Mastic Ironwork Repair for failed lids Diversion in place. Alternative Route Via: Diversion 1: U2027 SAND ROAD, B0062 BALLYMENA ROAD, C0056 FENAGHY ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:a735c0fdad4688f1cca7d38a",
+          "title": "U0839, SHELBOURNE ROAD, BELFAST - Road closure, U0839, SHELBOURNE ROAD, BELFAST",
+          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:c154dc8e18993f687786d070",
+          "title": "U0839, ARDENLEE PARADE, BELFAST - Road closure, U0839, ARDENLEE PARADE, BELFAST",
+          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:50088f45c26d66b08daa9ada",
+          "title": "A0055, BALMORAL AVENUE, BELFAST - Lane closure, A0055, BALMORAL AVENUE, BELFAST",
+          "summary": "location of works Roadworks will operate as follows:- 08:00 - 16:00 Reason: NIE works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:7faa734e9b8566530da669fa",
           "title": "B0002, PRINCES STREET, DROMORE CO DOWN - Lane closure, B0002, PRINCES STREET, DROMORE CO DOWN",
@@ -8521,13 +8642,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-14T13:52:35.332642+00:00",
+      "checked_at": "2026-12-14T15:54:58.098266+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-14T13:52:35.332642+00:00",
+      "checked_at": "2026-12-14T15:54:58.098266+00:00",
       "items": []
     }
   }
