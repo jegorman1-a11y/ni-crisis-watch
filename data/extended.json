@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:19:24.324367+00:00",
+  "generated_at": "2026-12-15T21:06:49.783836+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-15T19:19:24.324367+00:00",
+      "checked_at": "2026-12-15T21:06:49.783836+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-15T19:19:24.324367+00:00",
+      "checked_at": "2026-12-15T21:06:49.783836+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,7 +283,19 @@
           "title": "Pre-Christmas Tube strikes called off after talks",
           "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-15T19:15:25+00:00"
+          "published_at": "2026-12-15T20:44:32+00:00"
+        },
+        {
+          "title": "Mother and children's arson deaths probably preventable, says coroner",
+          "url": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-15T20:22:00+00:00"
+        },
+        {
+          "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+          "url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-15T19:11:15+00:00"
         },
         {
           "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
@@ -296,32 +308,26 @@
           "url": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "published_at": "2026-12-15T18:48:41+00:00"
-        },
-        {
-          "title": "Men accused of high-value Pokemon theft plead guilty",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvj0kkjvjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T18:38:40+00:00"
-        },
-        {
-          "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T18:31:57+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Aer Lingus staff strike planned for 23 December",
+          "url": "https://www.bbc.co.uk/news/articles/c32l54klrxrqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-15T20:09:49+00:00"
+        },
+        {
+          "title": "Royal Mail relocation out of city centre green-lit by council",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kvy9jendo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-15T20:08:22+00:00"
+        },
         {
           "title": "Fatal collision involved car driving on wrong side of road, police say",
           "url": "https://www.bbc.co.uk/news/articles/cwlym3zr7my7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-15T18:12:58+00:00"
-        },
-        {
-          "title": "Aer Lingus staff strike planned for 23 December",
-          "url": "https://www.bbc.co.uk/news/articles/c32l54klrxrqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T17:34:46+00:00"
         },
         {
           "title": "Lockhart proposes law to sanction ministers in wake of Drumcree",
@@ -334,32 +340,26 @@
           "url": "https://www.bbc.co.uk/news/articles/cm9w9z87v10vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-15T17:04:31+00:00"
-        },
-        {
-          "title": "Proposals to give Irish a 'greater presence' in public realm published",
-          "url": "https://www.bbc.co.uk/news/articles/cme396v54g5ro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T16:54:42+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Bid for support for separated children entering adulthood",
+          "url": "https://www.rte.ie/news/politics/2026/1215/1603044-children-care-ireland/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-15T20:52:48+00:00"
+        },
+        {
+          "title": "Ireland set to be blocked from securing extra fish quotas",
+          "url": "https://www.rte.ie/news/2026/1215/1603043-fish-quotes-eu/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-15T20:41:08+00:00"
+        },
         {
           "title": "President Connolly awards Gaisce Gold to 86 young people",
           "url": "https://www.rte.ie/news/2026/1215/1603038-president-connolly-gaisce-gold/",
           "source": "RTÉ News",
           "published_at": "2026-12-15T18:46:23+00:00"
-        },
-        {
-          "title": "Live: Those seeking citizenship should be 'self-sufficient' - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNekhLZXFiQVR1R2ZjczJ6V2JRTVZfUnkyUWhyVEpEYXU2UFpIV0dVUy1IZ1M1TmJJTC02TTZOeDJ1UHIySFlHMkhrYXpjRkp2anFENVNRM2NoSzViVTdWcU43UmZ3SWdLR0NIS3VvTFA4ZXJ0dmM4cFVDYTlSREptV3Q3TkRhQUptalBF?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-15T18:39:55+00:00"
-        },
-        {
-          "title": "Israel’s new government promises crackdown on violent settlers in bid to reset EU relations - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcFJmSDc2VlJBU2l4eXRIOHRtRDJjNUViVUdxS2RsOVlRUWZxc29yU2t5cnkwT3Q0N1p6TlpwdFBpUzZMaEFVZnM2ZTJjNUU1UlVkMFhkVlh2WDE4MTNXbDM1ek1OMENzR3FscmZFU3FuQUh5N2YtS0Q3cURVb0lmUEM3SmVHOHMtYVQ0bWRCNE5TWExONWEzRTdONkNhb0o2TUhhNjN6V243dS02ZW9BYTFXVkpZNk1tNlB2ZmJXSkVHWnJpSVZQbVZoWU9JSC1lLWJLMDFNcnp3MkhfRGNGNg?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-15T18:36:28+00:00"
         },
         {
           "title": "No completion date set for NCH as 376 rooms unfinished",
@@ -368,10 +368,10 @@
           "published_at": "2026-12-15T18:34:28+00:00"
         },
         {
-          "title": "Does Ireland have a vibecession? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTktGODNBOXUxTHVuVWx4VWRFZGVjSm1OcGVQS1VxamYtaHN3aDBVWEFnTlowZ0gtYTlvOG80N2ppRWtzWnNWcmtKTzg5eDE3RTRNcDZkZTN5T3ZGTnN5YkZ1bm9OaVRLYkxEd0ViVDgyaHAwTkZyallHZUlJcmtlZmVRaHl3VlpTeVVQUw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-15T18:03:43+00:00"
+          "title": "Woman describes 'horror' of coercive control as ex jailed",
+          "url": "https://www.rte.ie/news/2026/1215/1603034-coercive-control-galway/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-15T17:59:27+00:00"
         }
       ]
     },
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 25
+          "count": 24
         },
         {
           "source": "BBC Politics",
@@ -413,8 +413,8 @@
         },
         {
           "source": "Google News / Ireland",
-          "status": "ok",
-          "count": 100
+          "status": "unavailable",
+          "reason": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -8406,13 +8406,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-15T19:19:24.324367+00:00",
+      "checked_at": "2026-12-15T21:06:49.783836+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-15T19:19:24.324367+00:00",
+      "checked_at": "2026-12-15T21:06:49.783836+00:00",
       "items": []
     }
   }
