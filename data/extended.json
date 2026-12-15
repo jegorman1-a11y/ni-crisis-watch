@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:40:25.817007+00:00",
+  "generated_at": "2026-12-15T07:51:52.427211+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,7 +9,7 @@
           "max_c": 10.7,
           "min_c": 7.3,
           "rain_pct": 67,
-          "wind_kmh": 22.0,
+          "wind_kmh": 20.2,
           "weather_code": 51
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-15T05:40:25.817007+00:00",
+      "checked_at": "2026-12-15T07:51:52.427211+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-15",
-          "max_c": 14.5,
+          "max_c": 14.6,
           "min_c": 12.0,
           "rain_pct": 18,
           "wind_kmh": 19.4,
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-15T05:40:25.817007+00:00",
+      "checked_at": "2026-12-15T07:51:52.427211+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,55 @@
     "stories": {
       "UK": [
         {
-          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-15T00:57:29+00:00"
-        },
-        {
-          "title": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T00:47:19+00:00"
-        },
-        {
           "title": "Social care failings in England enough to make blood boil, says government review",
           "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-15T00:41:44+00:00"
+          "published_at": "2026-12-15T07:03:36+00:00"
         },
         {
-          "title": "UK electric vehicle sales target to be cut by government",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T22:02:39+00:00"
+          "title": "Stories of social care failings enough to make blood boil, says government review",
+          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-15T07:03:36+00:00"
         },
         {
-          "title": "Killer whales spotted off Welsh coast 'truly remarkable'",
-          "url": "https://www.bbc.co.uk/news/articles/c50md74w09eno?at_medium=RSS&at_campaign=rss",
+          "title": "New press-up world record goes to 98-year-old man",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gn74288r0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-14T20:21:18+00:00"
+          "published_at": "2026-12-15T06:57:18+00:00"
+        },
+        {
+          "title": "Warning against 'quick fix' segregated approach to homelessness crisis",
+          "url": "https://www.bbc.co.uk/news/articles/c65y17znk7l7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-15T06:34:33+00:00"
+        },
+        {
+          "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-15T06:21:58+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "'Our house is silent' after our son's death on the road",
+          "url": "https://www.bbc.co.uk/news/articles/c3grevkjnddno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-15T06:34:09+00:00"
+        },
+        {
+          "title": "'No mobile signal can leave you feeling like you're not connected'",
+          "url": "https://www.bbc.co.uk/news/articles/cvze797262lko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-15T06:20:47+00:00"
+        },
+        {
+          "title": "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+          "url": "https://www.bbc.co.uk/news/articles/cm9q8rv8g051o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-15T01:04:21+00:00"
+        },
         {
           "title": "Evidence from 'paedophile hunter' groups linked to almost 60 convictions in five years",
           "url": "https://www.bbc.co.uk/news/articles/cm5y10zdz4l2o?at_medium=RSS&at_campaign=rss",
@@ -322,56 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmy86zzv59p5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-14T21:11:57+00:00"
-        },
-        {
-          "title": "Education committee holds special sitting about Givan's row with former top civil servant",
-          "url": "https://www.bbc.co.uk/news/articles/cx62pmdmr5ndo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T20:40:17+00:00"
-        },
-        {
-          "title": "NI Secretary hopes agreement on budget can get 'over the line this week'",
-          "url": "https://www.bbc.co.uk/news/articles/c3174jypgd10o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T17:25:26+00:00"
-        },
-        {
-          "title": "Village's stolen Christmas tree found badly damaged 17 miles away",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y14d3v7mmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-14T17:22:35+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "Where are Ireland’s initiatives for peace? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOE80YWJXVGNEcXpnQkxUTVU5Y3hOQXhWbU1uT3o2eTlkVlVBZ0RObTNoazVveTVGOHNOQXNORWItMlN2dEt5cWpJY3BvU0x5SHc5ek9jLVduRERIaGp3aW1KaGNvRnB0YzhUMklzSnYyVXdDMzJkRjVsV0xJQ0dhaENCMy11N084MmxZS29ZOGNvazkxSTRDYVRjZw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-15T07:41:15+00:00"
+        },
+        {
           "title": "What next for health minister after three weeks of drama? - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcnNGcksyRm0yeEdYMjRCUWJmb3BaQm9majkzUTNRTGhwUElVb3lOVmo3Z19PckdsdlpNUWV6dkNmQlNyejZsSXRyMFFaVE9pSThyNXdzN2cyVTd3S0toX3RNVXpkQ1dzUFhKemM4ZGZUc3ZLUnBfemJWVUpRTWxQX1Z4U1VVeG5mV3FMNmFodWd4Sk0?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-15T05:11:54+00:00"
+          "published_at": "2026-12-15T07:39:06+00:00"
         },
         {
-          "title": "Taoiseach meets leaders ahead of day two of G20",
-          "url": "https://www.rte.ie/news/world/2026/1215/1602929-taoiseach-g20-us/",
+          "title": "Russia and Ukraine to begin latest prisoner exchange",
+          "url": "https://www.rte.ie/news/2026/1215/1602937-russia-ukraine/",
           "source": "RTÉ News",
-          "published_at": "2026-12-15T05:04:26+00:00"
+          "published_at": "2026-12-15T07:23:12+00:00"
         },
         {
-          "title": "Europe to allocate first funds for own space programme",
-          "url": "https://www.rte.ie/news/world/2026/1215/1602928-eu-space-programme/",
+          "title": "Outrage as Australian far-right leader gives deer a pint",
+          "url": "https://www.rte.ie/news/2026/1215/1602932-australia-raindeer-pint/",
           "source": "RTÉ News",
-          "published_at": "2026-12-15T03:32:11+00:00"
+          "published_at": "2026-12-15T07:15:41+00:00"
         },
         {
-          "title": "Brazil mourns Amazon activist Raoni Metuktire",
-          "url": "https://www.rte.ie/news/world/2026/1215/1602927-death-raoni-amazon/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-15T02:27:05+00:00"
-        },
-        {
-          "title": "Teen pleads not guilty to murder in NY subway attack",
-          "url": "https://www.rte.ie/news/world/2026/1215/1602926-teen-charged-chef/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-15T01:45:15+00:00"
+          "title": "Taoiseach meets leaders ahead of G20 final day - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGNWxnZzVNMGRNSWtySUNZRU1pRzhuVVh6bXFvZ3EyN0NJSHdaU09RMHV4VmNHWGc1clZqbUtKeHoteHdTdFN5RS1Ga1pHN2piNkJScFgzQVo0azBldEU1YlZQOG51NHlpM0Z3RUVPZWtxdw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-15T06:35:08+00:00"
         }
       ]
     },
@@ -399,7 +399,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 30
+          "count": 31
         },
         {
           "source": "BBC Politics",
@@ -411,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 31
+          "count": 34
         },
         {
           "source": "BBC NI Politics",
@@ -518,6 +518,18 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:0d8f8d6a672a86eedd6e290c",
+          "title": "A0043, CUSHENDALL ROAD, BALLYMENA - Road closure, A0043, CUSHENDALL ROAD, BALLYMENA",
+          "summary": "Roadworks will operate from Sat 19th Dec 2026 to Mon 21st Dec 2026. Continuously from first day / last day on following times:- Works planned to start 7am Saturday 19th December and fully completed by 3pm Monday 21st December. Local Access Maintained up to point of Hard Closure. Advance Notice Boards to be put in place. Translink and Educational Authority to be notified. Reason: Urgent - Replace B",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:45c74e06166f907e31c8735b",
+          "title": "U2080, KELLSWATER ROAD, RANDALSTOWN - Road closure, U2080, KELLSWATER ROAD, RANDALSTOWN",
+          "summary": "Roadworks will operate as follows:- Overnight Closure 22:30 - 05:00 Local access maintained up to point of hard closure Advanced notice boards to be put up Translink and EA to be notified Reason: Road Closure for essential NIR tree maintenance works Diversion in place. Alternative Route Via: Diversion 1: U2080 KELLSWATER ROAD, C0048 MAGHERALANE ROAD, U2081 KELLSWATER ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:9c449a13d1a75f97c71d08df",
           "title": "U3004, LIBERTY ROAD, CARRICKFERGUS - Lane closure, U3004, LIBERTY ROAD, CARRICKFERGUS",
@@ -792,12 +804,6 @@
           "id": "roadworks:dbf273f61bd0ccb9c8144e32",
           "title": "A0028, KILLYLEA - Lane closure, A0028, KILLYLEA",
           "summary": "works area Roadworks will operate from 09:30 on Mon 18th Jan 2027 to 16:30 on Mon 18th Jan 2027. Reason: Laying duct for fibre in grass verge",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:5ddaffec364a8ec7359182ad",
-          "title": "A0042, MAIN STREET, PORTGLENONE - Road closure, A0042, MAIN STREET, PORTGLENONE",
-          "summary": "Roadworks will operate from 23:00 on Mon 14th Dec 2026 to 06:00 on Tue 15th Dec 2026. Reason: Inspection of bridge required after findings of inspection works from the river side Diversion in place. Alternative Route Via: Diversion 1: A0042 CLADY ROAD, A0054 KILREA ROAD, A0054 MONEYGRAN ROAD, A0054 CHURCH ST ROUNDABOUT, A0054 CHURCH STREET, B0064 BRIDGE STREET, B0064 BANN ROAD, U4146 PORTNA ROAD, ",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8450,13 +8456,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-15T05:40:25.817007+00:00",
+      "checked_at": "2026-12-15T07:51:52.427211+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-15T05:40:25.817007+00:00",
+      "checked_at": "2026-12-15T07:51:52.427211+00:00",
       "items": []
     }
   }
