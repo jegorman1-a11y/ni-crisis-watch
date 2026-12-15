@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T11:37:47.270974Z",
+  "generated_at": "2026-12-15T13:34:51.797098Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-15T11:37:47.270974Z",
+      "checked_at": "2026-12-15T13:34:51.797098Z",
       "status": "ok",
-      "last_success": "2026-12-15T11:37:47.270974Z",
+      "last_success": "2026-12-15T13:34:51.797098Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-15T11:37:47.270974Z",
+      "checked_at": "2026-12-15T13:34:51.797098Z",
       "status": "ok",
-      "last_success": "2026-12-15T11:37:47.270974Z",
+      "last_success": "2026-12-15T13:34:51.797098Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-15T11:37:47.270974Z",
+      "checked_at": "2026-12-15T13:34:51.797098Z",
       "status": "ok",
-      "last_success": "2026-12-15T11:37:47.270974Z",
+      "last_success": "2026-12-15T13:34:51.797098Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,31 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-15T11:37:47.270974Z",
+      "checked_at": "2026-12-15T13:34:51.797098Z",
       "status": "ok",
-      "last_success": "2026-12-15T11:37:47.270974Z",
+      "last_success": "2026-12-15T13:34:51.797098Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Official Statistics: National norovirus and rotavirus report, week 51 report: data to week 50 (data up to 13 December 2026)",
+      "summary": "Summary of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in England during the 2026 to 2027 season.",
+      "published": "2026-12-15T12:21:37Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/national-norovirus-and-rotavirus-report-week-51-report-data-to-week-50-data-up-to-13-december-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Corporate report: UKHSA annual report and accounts: 2025 to 2026",
+      "summary": "UK Health Security Agency (UKHSA) annual report and accounts for the financial year 2024 to 2025, laid before Parliament on 16 December 2026.",
+      "published": "2026-12-15T12:00:03Z",
+      "url": "https://www.gov.uk/government/publications/ukhsa-annual-report-and-accounts-2025-to-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Official Statistics: Weekly all-cause mortality surveillance: week ending 10 January 2027 (week 3)",
       "summary": "How the actual number of deaths in England compare with expected numbers for each week.",
@@ -203,24 +221,6 @@
       "summary": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
       "published": "2026-12-10T15:30:09Z",
       "url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Outbreaks under monitoring in 2026",
-      "summary": "Latest information on global disease events under monitoring.",
-      "published": "2026-12-10T15:30:09Z",
-      "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Pre-print: Early influenza virus characterisation and vaccine effectiveness in England in autumn 2026",
-      "summary": "New data on early influenza virus characterisation and vaccine effectiveness in England in a period dominated by influenza A(H1N1)pdm09 subclades E.1 and E.3",
-      "published": "2026-12-10T14:00:04Z",
-      "url": "https://www.gov.uk/government/publications/pre-print-early-influenza-virus-characterisation-and-vaccine-effectiveness-in-england-in-autumn-2026",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
