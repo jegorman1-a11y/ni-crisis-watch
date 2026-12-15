@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-15T13:34:51.797098Z",
+  "generated_at": "2026-12-15T15:37:26.278795Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-15T13:34:51.797098Z",
+      "checked_at": "2026-12-15T15:37:26.278795Z",
       "status": "ok",
-      "last_success": "2026-12-15T13:34:51.797098Z",
+      "last_success": "2026-12-15T15:37:26.278795Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-15T13:34:51.797098Z",
+      "checked_at": "2026-12-15T15:37:26.278795Z",
       "status": "ok",
-      "last_success": "2026-12-15T13:34:51.797098Z",
+      "last_success": "2026-12-15T15:37:26.278795Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-15T13:34:51.797098Z",
+      "checked_at": "2026-12-15T15:37:26.278795Z",
       "status": "ok",
-      "last_success": "2026-12-15T13:34:51.797098Z",
+      "last_success": "2026-12-15T15:37:26.278795Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,22 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-15T13:34:51.797098Z",
+      "checked_at": "2026-12-15T15:37:26.278795Z",
       "status": "ok",
-      "last_success": "2026-12-15T13:34:51.797098Z",
+      "last_success": "2026-12-15T15:37:26.278795Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Official Statistics: Weekly all-cause mortality surveillance: week ending 13 December 2026",
+      "summary": "How the actual number of deaths in England compare with expected numbers for each week.",
+      "published": "2026-12-15T14:14:51Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/weekly-all-cause-mortality-surveillance-week-ending-20-december-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Official Statistics: National norovirus and rotavirus report, week 51 report: data to week 50 (data up to 13 December 2026)",
       "summary": "Summary of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in England during the 2026 to 2027 season.",
@@ -56,8 +65,8 @@
     },
     {
       "title": "Corporate report: UKHSA annual report and accounts: 2025 to 2026",
-      "summary": "UK Health Security Agency (UKHSA) annual report and accounts for the financial year 2024 to 2025, laid before Parliament on 16 December 2026.",
-      "published": "2026-12-15T12:00:03Z",
+      "summary": "UK Health Security Agency (UKHSA) annual report and accounts for the financial year 2024 to 2025, laid before Parliament on 15 December 2026.",
+      "published": "2026-12-15T12:00:00Z",
       "url": "https://www.gov.uk/government/publications/ukhsa-annual-report-and-accounts-2025-to-2026",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
@@ -212,15 +221,6 @@
       "summary": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
       "published": "2026-12-10T16:10:29Z",
       "url": "https://www.gov.uk/government/publications/environmental-monitoring-following-the-grenfell-tower-fire",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
-      "summary": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
-      "published": "2026-12-10T15:30:09Z",
-      "url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"

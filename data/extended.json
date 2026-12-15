@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T13:34:54.978799+00:00",
+  "generated_at": "2026-12-15T15:37:31.978566+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-15",
-          "max_c": 10.6,
+          "max_c": 10.5,
           "min_c": 7.3,
-          "rain_pct": 63,
+          "rain_pct": 92,
           "wind_kmh": 19.1,
           "weather_code": 51
         },
@@ -16,23 +16,23 @@
           "date": "2026-12-16",
           "max_c": 8.0,
           "min_c": 5.9,
-          "rain_pct": 73,
+          "rain_pct": 55,
           "wind_kmh": 16.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-17",
-          "max_c": 10.1,
+          "max_c": 9.9,
           "min_c": 5.9,
-          "rain_pct": 97,
-          "wind_kmh": 44.6,
-          "weather_code": 55
+          "rain_pct": 100,
+          "wind_kmh": 41.4,
+          "weather_code": 61
         },
         {
           "date": "2026-12-18",
           "max_c": 8.2,
           "min_c": 4.6,
-          "rain_pct": 60,
+          "rain_pct": 51,
           "wind_kmh": 19.1,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-19",
           "max_c": 8.0,
           "min_c": 6.5,
-          "rain_pct": 80,
+          "rain_pct": 75,
           "wind_kmh": 29.2,
           "weather_code": 55
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-20",
           "max_c": 8.0,
           "min_c": 2.7,
-          "rain_pct": 55,
+          "rain_pct": 37,
           "wind_kmh": 22.0,
           "weather_code": 53
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-15T13:34:54.978799+00:00",
+      "checked_at": "2026-12-15T15:37:31.978566+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,16 +144,16 @@
         {
           "date": "2026-12-15",
           "max_c": 13.9,
-          "min_c": 11.9,
-          "rain_pct": 14,
+          "min_c": 11.6,
+          "rain_pct": 29,
           "wind_kmh": 19.4,
-          "weather_code": 51
+          "weather_code": 55
         },
         {
           "date": "2026-12-16",
           "max_c": 12.5,
           "min_c": 6.5,
-          "rain_pct": 82,
+          "rain_pct": 92,
           "wind_kmh": 24.5,
           "weather_code": 61
         },
@@ -161,7 +161,7 @@
           "date": "2026-12-17",
           "max_c": 9.9,
           "min_c": 5.7,
-          "rain_pct": 41,
+          "rain_pct": 27,
           "wind_kmh": 20.5,
           "weather_code": 51
         },
@@ -169,7 +169,7 @@
           "date": "2026-12-18",
           "max_c": 10.5,
           "min_c": 6.1,
-          "rain_pct": 72,
+          "rain_pct": 71,
           "wind_kmh": 21.6,
           "weather_code": 51
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-19",
           "max_c": 9.7,
           "min_c": 6.1,
-          "rain_pct": 88,
+          "rain_pct": 91,
           "wind_kmh": 20.9,
           "weather_code": 51
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-15T13:34:54.978799+00:00",
+      "checked_at": "2026-12-15T15:37:31.978566+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,110 +280,103 @@
     "stories": {
       "UK": [
         {
+          "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-15T15:29:40+00:00"
+        },
+        {
+          "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+          "url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-15T15:23:55+00:00"
+        },
+        {
+          "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+          "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-15T15:14:24+00:00"
+        },
+        {
+          "title": "Car finance compensation scheme axed - how does it affect you?",
+          "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-15T14:30:22+00:00"
+        },
+        {
           "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
           "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-15T13:32:22+00:00"
-        },
-        {
-          "title": "UK electric vehicle sales target to be cut by government",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T13:31:51+00:00"
-        },
-        {
-          "title": "Dangerous AI incident could be weeks away, warns PM",
-          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T13:21:46+00:00"
-        },
-        {
-          "title": "Man found guilty of murdering friend whose body was found in freezer",
-          "url": "https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T13:13:52+00:00"
-        },
-        {
-          "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T13:07:23+00:00"
+          "published_at": "2026-12-15T13:58:14+00:00"
         }
       ],
       "Northern Ireland": [
         {
+          "title": "Ireland's two largest milk processors considering merger",
+          "url": "https://www.bbc.co.uk/news/articles/c623jd02y5edo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-15T15:22:47+00:00"
+        },
+        {
+          "title": "Men convicted of kidnap and assault of Kevin Lunney have sentences reduced",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9z87v10vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-15T14:53:04+00:00"
+        },
+        {
+          "title": "'Our house is silent' after our son's death on the road",
+          "url": "https://www.bbc.co.uk/news/articles/c3grevkjnddno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-15T14:21:02+00:00"
+        },
+        {
           "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
           "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T13:32:22+00:00"
+          "published_at": "2026-12-15T13:58:14+00:00"
         },
         {
           "title": "BBC Newsline signed summary",
           "url": "https://www.bbc.co.uk/news/videos/ckdd22kyq81o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-15T13:15:00+00:00"
-        },
-        {
-          "title": "Feeney confirmed as new Portadown boss",
-          "url": "https://www.bbc.co.uk/sport/articles/cm702pe1ln4zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T13:07:17+00:00"
-        },
-        {
-          "title": "'Paedophile hunters' evidence linked to almost 60 convictions",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10zdz4l2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T11:26:32+00:00"
-        },
-        {
-          "title": "Public sector jobs reached 'record high' in September",
-          "url": "https://www.bbc.co.uk/news/articles/cwm254v08d9go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T10:06:34+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Cyclist dies following road collision in Dublin",
-          "url": "https://www.rte.ie/news/2026/1215/1603001-kimmage-dublin-rtc/",
+          "title": "Three men who abducted Lunney have sentences reduced",
+          "url": "https://www.rte.ie/news/courts/2026/1215/1603017-kevin-lunney-court/",
           "source": "RTÉ News",
-          "published_at": "2026-12-15T13:21:54+00:00"
+          "published_at": "2026-12-15T15:32:35+00:00"
         },
         {
-          "title": "Cork drug gang leader sentenced to 22 years in prison",
-          "url": "https://www.rte.ie/news/ireland/2026/1215/1603000-pranas-motriuk-sentencing/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-15T13:15:56+00:00"
-        },
-        {
-          "title": "Public reminded to send festive post before deadline",
-          "url": "https://www.rte.ie/news/ireland/2026/1215/1602996-posting-deadline-christmas/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-15T12:56:56+00:00"
-        },
-        {
-          "title": "Live: Politics - impact of AI on jobs and citizenship bill - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNekhLZXFiQVR1R2ZjczJ6V2JRTVZfUnkyUWhyVEpEYXU2UFpIV0dVUy1IZ1M1TmJJTC02TTZOeDJ1UHIySFlHMkhrYXpjRkp2anFENVNRM2NoSzViVTdWcU43UmZ3SWdLR0NIS3VvTFA4ZXJ0dmM4cFVDYTlSREptV3Q3TkRhQUptalBF?oc=5",
+          "title": "Creative industries face ‘tsunami’ of job losses due to AI, Oireachtas told - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0JGckF0VkhhcUhabXdtU1pmRl91ZEpqU1NDZXRZZjNfV3dLZDhCME9wbWlqdHc0TFMyOGdYWFRBZURLZU9kRkVkMTluN3lIMDQ2QXpRWlVZQjlOaVg4UmZPWThRTVhSWXNKYVhjUFRHQ2gzRkJYWDNhb0M5eGFZNTYzYWNoMXlUY3ktWjlKSHZWZTlyR1hEazZlVExzLWZWX2x4d21RUmdBcndsSDYyUkczZll3ckFQaEFtRQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-15T12:39:35+00:00"
+          "published_at": "2026-12-15T15:17:54+00:00"
         },
         {
-          "title": "AI a threat to artists and musicians, cttee to hear - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DeEFxRHFiSzdQaDU1WVkyc0thSXZDa2w5bUVEMFJodFB1QUlLdkhjRzRZajduUHJTblp1bU13bnFtbUtXOHVYNXFsa05IaVlsWlFnU1dHSFUyRnJxeVBYcWRSMzdyM0dlQ0FoTnNpQmtLcjFjcGhMVlNuWVhwcmM?oc=5",
+          "title": "Man found guilty a second time of murder of 18-year-old",
+          "url": "https://www.rte.ie/news/2026/1215/1603011-aaron-connolly/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-15T14:53:35+00:00"
+        },
+        {
+          "title": "Florida takes centre stage as US hosts world leaders - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYVpMRmNJUld1cmJBVzVnaExwUUJDNm1jWVpoSldJX2xTbE5nRE1xdXM0Z0JlcUhKQ3Z1REdGYTRndWw3UWpNU2Q2N0J4T08taEJKR1ZkekY5T1cyOGlZdzEwMGdoS1BMNUFrQ1p2SnNzcHBWd2JEcmFWRlhMRjloWkd6NEl2Sjhob3c?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-15T12:33:45+00:00"
+          "published_at": "2026-12-15T14:43:36+00:00"
+        },
+        {
+          "title": "Samaritans encourage people to seek help during Christmas",
+          "url": "https://www.rte.ie/news/ireland/2026/1215/1603004-samaritans-ireland-christmas/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-15T14:37:54+00:00"
         }
       ]
     },
     "priority": {
-      "UK": [
-        {
-          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-14T17:52:09+00:00"
-        }
-      ],
+      "UK": [],
       "Northern Ireland": [],
       "Republic of Ireland": [
         {
@@ -399,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 33
+          "count": 25
         },
         {
           "source": "BBC Politics",
@@ -411,12 +404,12 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 32
+          "count": 33
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 5
+          "count": 4
         }
       ],
       "Republic of Ireland": [
@@ -518,6 +511,60 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:6324d136595f474c16b7554c",
+          "title": "A0025, CAMLOUGH ROAD, NEWRY - Lane closure, A0025, CAMLOUGH ROAD, NEWRY",
+          "summary": "Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Upgrade to Pedestrian Crossing",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:29f1955116f2d232913e7677",
+          "title": "U0418, WAVERLEY AVENUE, NEWTOWNABBEY - Lane closure, U0418, WAVERLEY AVENUE, NEWTOWNABBEY",
+          "summary": "27 Waverley Avenue Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:605a50d9e08373c866a807b3",
+          "title": "U0453, MERVILLE MEWS, NEWTOWNABBEY - Lane closure, U0453, MERVILLE MEWS, NEWTOWNABBEY",
+          "summary": "2 Merville Mews Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4b07aa8ca4abad620e5fc3a3",
+          "title": "B0128, BLACKWATERTOWN ROAD, BLACKWATERTOWN - Lane closure, B0128, BLACKWATERTOWN ROAD, BLACKWATERTOWN",
+          "summary": "lane closure Roadworks will operate from 09:30 on Wed 16th Dec 2026 to 16:30 on Thu 17th Dec 2026. Reason: OH & UG CABLING WORK",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:cfa991b52418062698f76735",
+          "title": "U7436, ANNAHAGH LANE, ARMAGH - Road closure, U7436, ANNAHAGH LANE, ARMAGH",
+          "summary": "road closure Roadworks will operate from 08:00 on Wed 16th Dec 2026 to 18:00 on Thu 17th Dec 2026. Reason: OH & CABLING WORKS Diversion in place. Alternative Route Via: Diversion 1: B0128 BLACKWATERTOWN ROAD, A0029 MOY ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:665ac710cf4b4787ad46c6ce",
+          "title": "C0210, MULLALELISH ROAD, RICHHILL - Road closure, C0210, MULLALELISH ROAD, RICHHILL",
+          "summary": "Work Area Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: Fiber Install for customer Diversion in place. Alternative Route Via: Diversion 1: C0210 MULLALELISH ROAD, B0131 MULLALELISH ROAD, U7581 BALLYLENY ROAD, B0131 LEGACORRY ROAD, U7591 MULLADRY ROAD, C0210 DERRYHALE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:0c7836e2d3f7a80b4fc4f8f9",
+          "title": "U4025, BALLYBOLEY ROAD, LARNE - Road closure, U4025, BALLYBOLEY ROAD, LARNE",
+          "summary": "Realigning upgrading Works to Ballyboley Roadworks will operate from Mon 14th Dec 2026 to Wed 31st Mar 2027. Continuously from first day / last day on following times:- Mon 14 Dec 2026 - 6am Date End Wed 31 Mar 2027 - 6pm. Additional Information : Permit Extension. Does restrictions permit access for emergency vehicles? : No Period Restriction will apply : Continuous. Diversion Route : U4028 BALLY",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:8960644ffe19bece09b282ca",
+          "title": "U0421, CLOYNE CRESCENT, NEWTOWNABBEY - Lane closure, U0421, CLOYNE CRESCENT, NEWTOWNABBEY",
+          "summary": "location of works Roadworks will operate from 09:30 on Fri 8th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: NIW - Replace Manhole Cover and Frame",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e91228858fea38c7d3c3b03c",
+          "title": "U0420, FERNAGH AVENUE, NEWTOWNABBEY - Lane closure, U0420, FERNAGH AVENUE, NEWTOWNABBEY",
+          "summary": "7 Fernagh Avenue Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:76257919b374626e88e8c75e",
           "title": "U7633, ANNAREAGH ROAD, RICHHILL - Road closure, U7633, ANNAREAGH ROAD, RICHHILL",
@@ -8582,13 +8629,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-15T13:34:54.978799+00:00",
+      "checked_at": "2026-12-15T15:37:31.978566+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-15T13:34:54.978799+00:00",
+      "checked_at": "2026-12-15T15:37:31.978566+00:00",
       "items": []
     }
   }
