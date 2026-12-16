@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-16T01:07:27.849573+00:00",
+  "generated_at": "2026-12-16T02:42:21.072422+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-16",
-          "max_c": 8.2,
-          "min_c": 4.3,
+          "max_c": 8.4,
+          "min_c": 4.8,
           "rain_pct": 53,
-          "wind_kmh": 14.8,
-          "weather_code": 3
+          "wind_kmh": 15.1,
+          "weather_code": 51
         },
         {
           "date": "2026-12-17",
-          "max_c": 10.4,
-          "min_c": 5.0,
+          "max_c": 10.9,
+          "min_c": 5.2,
           "rain_pct": 100,
-          "wind_kmh": 45.0,
-          "weather_code": 61
+          "wind_kmh": 47.9,
+          "weather_code": 63
         },
         {
           "date": "2026-12-18",
-          "max_c": 8.0,
+          "max_c": 8.6,
           "min_c": 5.1,
           "rain_pct": 83,
           "wind_kmh": 27.4,
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T01:07:27.849573+00:00",
+      "checked_at": "2026-12-16T02:42:21.072422+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,18 +144,18 @@
         {
           "date": "2026-12-16",
           "max_c": 12.8,
-          "min_c": 7.6,
+          "min_c": 7.7,
           "rain_pct": 95,
-          "wind_kmh": 24.5,
-          "weather_code": 55
+          "wind_kmh": 22.3,
+          "weather_code": 61
         },
         {
           "date": "2026-12-17",
-          "max_c": 9.9,
-          "min_c": 5.6,
+          "max_c": 10.1,
+          "min_c": 6.1,
           "rain_pct": 31,
-          "wind_kmh": 19.8,
-          "weather_code": 55
+          "wind_kmh": 18.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-18",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T01:07:27.849573+00:00",
+      "checked_at": "2026-12-16T02:42:21.072422+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,6 +344,18 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Banks, insurers urged to help defective block homeowners",
+          "url": "https://www.rte.ie/news/ireland/2026/1216/1603056-banks-insurers-urged-to-help-defective-block-homeowners/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-16T01:53:16+00:00"
+        },
+        {
+          "title": "Florida takes centre stage as US hosts world leaders - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYVpMRmNJUld1cmJBVzVnaExwUUJDNm1jWVpoSldJX2xTbE5nRE1xdXM0Z0JlcUhKQ3Z1REdGYTRndWw3UWpNU2Q2N0J4T08taEJKR1ZkekY5T1cyOGlZdzEwMGdoS1BMNUFrQ1p2SnNzcHBWd2JEcmFWRlhMRjloWkd6NEl2Sjhob3c?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-16T01:13:38+00:00"
+        },
+        {
           "title": "Cabinet to discuss €600m loan application for defence - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPTWpxS1BGYXNqcTYxYnh0b2otTW1uNlJ1anBBN1JadDNWaGVhTjAzNzk2a1FXWE5ETmZINkgxWTJhZlNjR3poZGpOcWdfNm1tYmpLanlzV0pDTlB4dEh4dkRjWThZVmxseGNEX2lBRHpMdTcxQW0weHpmUzg?oc=5",
           "source": "Google News / Ireland",
@@ -359,19 +371,7 @@
           "title": "Cabinet to discuss plan for critical care wing at Rotunda - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEJyRC05SUJGUVRZcnJxbXlUZnlId0YwSGY3cmtHclVxbEJ0S3cxZ3FjMnlVaGI5aXpHVUgzWTkzeXBkc3NqbmdFMVpsUGo3Y2xXQW1fWXZzN2NGQk9lcjZ3TGZ3RUFtVzlFbVhSY29GUGZSbVVBOUo1UDZYTzREcExn?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T00:01:31+00:00"
-        },
-        {
-          "title": "€15m tax relief scheme to support smaller pubs - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uS3ByRXRCUmRxc2VsZGNiWk80RHVpbHhwRVJMb2kyOC1Bdjl1R1N3VGFBZmZkRFdmeC1rV3RQbTZQV3o3Q1RwaW1rcGNyV0dERjN3b0oycGFuR0JKWkVtRW5oRkdYRGlJbW95clJB?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-16T00:01:25+00:00"
-        },
-        {
-          "title": "Efforts to take place in bid to avert Aer Lingus strike",
-          "url": "https://www.rte.ie/news/ireland/2026/1216/1603047-aer-lingus-forsa/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-16T00:01:01+00:00"
+          "published_at": "2026-12-16T00:05:10+00:00"
         }
       ]
     },
@@ -8370,13 +8370,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-16T01:07:27.849573+00:00",
+      "checked_at": "2026-12-16T02:42:21.072422+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-16T01:07:27.849573+00:00",
+      "checked_at": "2026-12-16T02:42:21.072422+00:00",
       "items": []
     }
   }
