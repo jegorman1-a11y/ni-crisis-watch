@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:42:47.271395+00:00",
+  "generated_at": "2026-12-16T06:51:50.241442+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -10,7 +10,7 @@
           "min_c": 4.9,
           "rain_pct": 51,
           "wind_kmh": 13.7,
-          "weather_code": 3
+          "weather_code": 51
         },
         {
           "date": "2026-12-17",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T04:42:47.271395+00:00",
+      "checked_at": "2026-12-16T06:51:50.241442+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,10 +143,10 @@
       "days": [
         {
           "date": "2026-12-16",
-          "max_c": 12.8,
+          "max_c": 12.6,
           "min_c": 7.5,
           "rain_pct": 96,
-          "wind_kmh": 22.7,
+          "wind_kmh": 23.8,
           "weather_code": 63
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T04:42:47.271395+00:00",
+      "checked_at": "2026-12-16T06:51:50.241442+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
+          "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+          "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T06:21:05+00:00"
+        },
+        {
+          "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+          "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T06:05:32+00:00"
+        },
+        {
+          "title": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
+          "url": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T05:56:05+00:00"
+        },
+        {
+          "title": "'Feathers fly at G20' and 'Plan to save the BBC'",
+          "url": "https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T05:36:03+00:00"
+        },
+        {
           "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
           "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-15T22:17:57+00:00"
-        },
-        {
-          "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
-          "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T22:01:19+00:00"
-        },
-        {
-          "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-          "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T22:00:03+00:00"
-        },
-        {
-          "title": "Pre-Christmas Tube strikes called off after talks",
-          "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T20:44:32+00:00"
-        },
-        {
-          "title": "Mother and children's arson deaths probably preventable, says coroner",
-          "url": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T20:22:00+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+          "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-16T06:42:32+00:00"
+        },
+        {
+          "title": "What happens to a village when it loses its pub",
+          "url": "https://www.bbc.co.uk/news/articles/cmn90rv24xl5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-16T06:23:23+00:00"
+        },
         {
           "title": "Linfield and Reds reach BetMcLean Cup semi-finals",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwkgmjd37nmxo?at_medium=RSS&at_campaign=rss",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cwz0kvy9jendo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-15T20:08:22+00:00"
-        },
-        {
-          "title": "Fatal collision involved car driving on wrong side of road, police say",
-          "url": "https://www.bbc.co.uk/news/articles/cwlym3zr7my7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T18:12:58+00:00"
-        },
-        {
-          "title": "Lockhart proposes law to sanction ministers in wake of Drumcree",
-          "url": "https://www.bbc.co.uk/news/articles/c3qj5n781kdeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T17:11:37+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "World leaders plot their own course at Trump's G20",
-          "url": "https://www.rte.ie/news/2026/1216/1603058-g20-trump-summit/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-16T04:05:52+00:00"
-        },
-        {
-          "title": "Florida takes centre stage as US hosts world leaders - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYVpMRmNJUld1cmJBVzVnaExwUUJDNm1jWVpoSldJX2xTbE5nRE1xdXM0Z0JlcUhKQ3Z1REdGYTRndWw3UWpNU2Q2N0J4T08taEJKR1ZkekY5T1cyOGlZdzEwMGdoS1BMNUFrQ1p2SnNzcHBWd2JEcmFWRlhMRjloWkd6NEl2Sjhob3c?oc=5",
+          "title": "RTÉ Archives | Arts and Culture | Kilkenny Design - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJb1pSeEhTQ1NYb3ZqUGtqZlk4aWdqM3J0d0VHNUVMdmhxQUVwTVE5bW85WDY0dmVXbGpyaU5qSko4VFVfMmVZSHYtbDA4a3hUdEJtenBlX3RVR1RqMks5RVItc1g3UlhIX0p2X0d6WQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T02:43:38+00:00"
+          "published_at": "2026-12-16T06:37:32+00:00"
         },
         {
-          "title": "Banks and insurers urged to help defective block homeowners - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1FzbEh2UkFXWUdhZWVQQVcybnVCY0JtRmdhSzdoeTlteW8zNUwzc3F2Q1dSMDB3OHNXRlBScjB1QXI3cWN4VHVON29HYUwycHAyY1NDNm1qcTMxZ055elgzYkg5bTJZNzVmMDR1Zmt5MV9saGxRY2M3Tzg3S1VRX3p2R20yRGt0bjNKOWZlWkVER2JLOFl2OFdaZ3E4RnUtamwyZ0VNRUhBQQ?oc=5",
+          "title": "Cabinet to consider fast-tracking new critical care wing at Rotunda - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEJyRC05SUJGUVRZcnJxbXlUZnlId0YwSGY3cmtHclVxbEJ0S3cxZ3FjMnlVaGI5aXpHVUgzWTkzeXBkc3NqbmdFMVpsUGo3Y2xXQW1fWXZzN2NGQk9lcjZ3TGZ3RUFtVzlFbVhSY29GUGZSbVVBOUo1UDZYTzREcExn?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T01:55:00+00:00"
+          "published_at": "2026-12-16T06:33:45+00:00"
         },
         {
-          "title": "Banks, insurers urged to help defective block homeowners",
-          "url": "https://www.rte.ie/news/ireland/2026/1216/1603056-banks-insurers-urged-to-help-defective-block-homeowners/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-16T01:53:16+00:00"
-        },
-        {
-          "title": "Cabinet to discuss €600m loan application for defence - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPTWpxS1BGYXNqcTYxYnh0b2otTW1uNlJ1anBBN1JadDNWaGVhTjAzNzk2a1FXWE5ETmZINkgxWTJhZlNjR3poZGpOcWdfNm1tYmpLanlzV0pDTlB4dEh4dkRjWThZVmxseGNEX2lBRHpMdTcxQW0weHpmUzg?oc=5",
+          "title": "No one is calling for changes to citizenship law, so why fix a non-existent problem? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQalNfUkRkQ1FXNTRmM0M0R0I0UXhDNjdNbk1UWWtxZHlhNnd5UnRPeWpyeENSVkVrN0xKSGpvMFM0U1Z6TXlmLW10N1pZMDVSU2wyWWZHbWFRbmQyUnhZVS0xLUNJbXljQ3FVMXl0WFowbVJ6U1FMQm1xSUVqUlVGQi1pbnppSlVlNXdaV1hTQTNaaWpreG0zVkw0RzZva3VaNnhkUGp0QlAzSlp4ekppYTRlX2l1cWgzU3p4TXVOTXJDTl9aVTNJWkhwNzJ2dmJycDM0?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T00:42:31+00:00"
+          "published_at": "2026-12-16T06:08:31+00:00"
+        },
+        {
+          "title": "Eamon Scanlon’s shares in family auctioneering business belatedly declared to Dáil register - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFdyUDZ4X2tqbVJMMDZsczhnYkdpM3VmekZWU0Y0UmlOVVRCVVlIN0ozSHRMbTMyeDY1WU1CaWQ3QzV0S2VNLTlVaWU2aFcycUlrM0huZWhrc2VxYTBicUQtWG42YTJSbWxQV1FYZ2U2bmdxZ1ExT0pqYS1teXJFVFlCNjdYMTFaSjdHamVVVnpTN2xUNnM4VnhwUWRZWHhONDNnMHAtbDZMVmRwRG4xV1JneXg0THhBWG1nUWMyQm1peGwzT1NYUA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-16T06:03:33+00:00"
+        },
+        {
+          "title": "Could Dublin 1 soon be the ‘coolest neighbourhood’ in the city? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzNhcTdyNnJubmItSXR0dFRuck13TTZVYWJaeGcwalVJSTEwYjVkclZLU3VsNE9JTG1YZy1xTnZnTVNwMlIwOHVWSnlHaWY0NXJVTkFRSnVuWllHVDhFTURWMnVGYkNwZ1liNGl2bDctVXNnR3VpVmNhd3M1UnpGaldnX3N2VS1Uc0ZlRWRKNXpJblFiWlEzNnRjQVZqWVExUkVkZnBiRDdCVzF6bVY3S2dUSQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-16T06:03:25+00:00"
         }
       ]
     },
@@ -397,7 +397,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 36
+          "count": 38
         },
         {
           "source": "BBC NI Politics",
@@ -1051,18 +1051,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:dab7fb551545038d182067c2",
-          "title": "M0003, M3 MOTORWAY (WEST BOUND), BELFAST - Lane closure with Diversionary Measures, M0003, M3 MOTORWAY (WEST BOUND), BELFAST",
-          "summary": "M3 Lanes 3 and 4 Roadworks will operate from 23:00 on Mon 14th Dec 2026 to 06:00 on Wed 16th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: M0003 M3 NELSON STREET OFF-SLIP ROAD (WEST BOUND), M0003 M3, A0002 GREAT GEORGES STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:9781e6d71afd965fee7b0333",
-          "title": "M0003, M3 MOTORWAY (WEST BOUND), BELFAST - Road closure, M0003, M3 MOTORWAY (WEST BOUND), BELFAST",
-          "summary": "M3 WB FC Roadworks will operate from 23:00 on Mon 14th Dec 2026 to 06:00 on Wed 16th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: A0002 SYDENHAM BY-PASS OFF-SLIP, A0002 BRIDGE END FLYOVER, A0002 BRIDGE END, A0002 ANN STREET, A0002 VICTORIA STREET, A0002 DUNBAR LINK, A0002 GREAT PATRICK STREET, A0002 YORK STREET",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:96e2d70e3a2acc76ffbc3bbc",
           "title": "C0633, WHITEBRIDGE ROAD, BALLYGAWLEY - Lane closure, C0633, WHITEBRIDGE ROAD, BALLYGAWLEY",
           "summary": "Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Thu 7th Jan 2027. Reason: Fibrus Fibre Connection",
@@ -1138,12 +1126,6 @@
           "id": "roadworks:d76f7601f36cd2cf3a1e1a75",
           "title": "U0818, BENDIGO STREET, BELFAST - Lane closure, U0818, BENDIGO STREET, BELFAST",
           "summary": "41 Bendigo Street Roadworks will operate from 08:00 on Fri 22nd Jan 2027 to 18:00 on Fri 22nd Jan 2027. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:4bca929f31d436a8a3ae1eff",
-          "title": "A0002, SYDENHAM BY-PASS, BELFAST - Road closure, A0002, SYDENHAM BY-PASS, BELFAST",
-          "summary": "Roadworks will operate from 23:00 on Mon 14th Dec 2026 to 06:00 on Wed 16th Dec 2026. Reason: repairs to gantry Diversion in place. Alternative Route Via: Diversion 1: A0055 HOLYWOOD ROAD, B0505 HOLYWOOD ROAD, A0020 NEWTOWNARDS ROAD, A0002 BRIDGE END, U0824 BRIDGE END",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8370,13 +8352,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-16T04:42:47.271395+00:00",
+      "checked_at": "2026-12-16T06:51:50.241442+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-16T04:42:47.271395+00:00",
+      "checked_at": "2026-12-16T06:51:50.241442+00:00",
       "items": []
     }
   }
