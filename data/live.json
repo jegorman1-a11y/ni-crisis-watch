@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T08:54:19.505741Z",
+  "generated_at": "2026-12-16T10:48:23.145085Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-16T08:54:19.505741Z",
+      "checked_at": "2026-12-16T10:48:23.145085Z",
       "status": "ok",
-      "last_success": "2026-12-16T08:54:19.505741Z",
+      "last_success": "2026-12-16T10:48:23.145085Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-16T08:54:19.505741Z",
+      "checked_at": "2026-12-16T10:48:23.145085Z",
       "status": "ok",
-      "last_success": "2026-12-16T08:54:19.505741Z",
+      "last_success": "2026-12-16T10:48:23.145085Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-16T08:54:19.505741Z",
+      "checked_at": "2026-12-16T10:48:23.145085Z",
       "status": "ok",
-      "last_success": "2026-12-16T08:54:19.505741Z",
+      "last_success": "2026-12-16T10:48:23.145085Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,31 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-16T08:54:19.505741Z",
+      "checked_at": "2026-12-16T10:48:23.145085Z",
       "status": "ok",
-      "last_success": "2026-12-16T08:54:19.505741Z",
+      "last_success": "2026-12-16T10:48:23.145085Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Research: Inequalities in vaccine coverage: annual report 2025 to 2026",
+      "summary": "This report details annual vaccine coverage by inequalities dimensions for 2025 to 2026.",
+      "published": "2026-12-16T09:30:05Z",
+      "url": "https://www.gov.uk/government/publications/inequalities-in-vaccine-coverage-annual-report-2025-to-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Corporate report: UKHSA equality objectives 2026 to 2029",
+      "summary": "UKHSA equality objectives under Public Sector Equality Duty (PSED) 2026 to 2029.",
+      "published": "2026-12-16T09:30:02Z",
+      "url": "https://www.gov.uk/government/publications/ukhsa-equality-objectives-2026-to-2029",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Official Statistics: Weekly all-cause mortality surveillance: week ending 13 December 2026",
       "summary": "How the actual number of deaths in England compare with expected numbers for each week.",
@@ -203,24 +221,6 @@
       "summary": "HIV surveillance data in the UK by demographic characteristics and geographical region.",
       "published": "2026-12-11T12:00:00Z",
       "url": "https://www.gov.uk/government/statistics/hiv-annual-data",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Survey into the radiological impact of the routine transport of radiopharmaceuticals in the UK",
-      "summary": "This report builds on 3 decades of UKHSA research into the radiological impact of transporting radioactive materials, focusing on the medical sector.",
-      "published": "2026-12-11T08:53:11Z",
-      "url": "https://www.gov.uk/government/publications/survey-into-the-radiological-impact-of-the-routine-transport-of-radiopharmaceuticals-in-the-uk",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Environmental monitoring following the Grenfell Tower fire",
-      "summary": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
-      "published": "2026-12-10T16:10:29Z",
-      "url": "https://www.gov.uk/government/publications/environmental-monitoring-following-the-grenfell-tower-fire",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
