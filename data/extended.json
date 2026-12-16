@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:51:50.241442+00:00",
+  "generated_at": "2026-12-16T08:54:21.076919+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -54,75 +54,75 @@
         },
         {
           "date": "2026-12-22",
-          "max_c": 6.0,
-          "min_c": 3.0,
+          "max_c": 5.8,
+          "min_c": 2.2,
           "rain_pct": 20,
           "wind_kmh": 31.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-23",
-          "max_c": 10.6,
-          "min_c": 5.7,
+          "max_c": 9.2,
+          "min_c": 2.5,
           "rain_pct": 24,
-          "wind_kmh": 20.6,
-          "weather_code": 3
+          "wind_kmh": 24.9,
+          "weather_code": 45
         },
         {
           "date": "2026-12-24",
-          "max_c": 12.8,
-          "min_c": 8.9,
+          "max_c": 11.2,
+          "min_c": 7.1,
           "rain_pct": 23,
-          "wind_kmh": 22.4,
-          "weather_code": 3
+          "wind_kmh": 26.9,
+          "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 11.9,
-          "min_c": 7.3,
+          "max_c": 11.1,
+          "min_c": 5.7,
           "rain_pct": 39,
-          "wind_kmh": 22.9,
-          "weather_code": 53
+          "wind_kmh": 39.9,
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
-          "max_c": 7.3,
-          "min_c": 2.4,
+          "max_c": 9.1,
+          "min_c": 5.6,
           "rain_pct": 45,
-          "wind_kmh": 24.9,
+          "wind_kmh": 40.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-27",
-          "max_c": 9.6,
-          "min_c": 2.8,
+          "max_c": 11.4,
+          "min_c": 6.7,
           "rain_pct": 39,
-          "wind_kmh": 30.7,
+          "wind_kmh": 26.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.0,
-          "min_c": 8.7,
+          "max_c": 12.2,
+          "min_c": 10.8,
           "rain_pct": 37,
-          "wind_kmh": 30.5,
-          "weather_code": 51
+          "wind_kmh": 27.6,
+          "weather_code": 3
         },
         {
           "date": "2026-12-29",
-          "max_c": 11.3,
-          "min_c": 8.7,
+          "max_c": 11.5,
+          "min_c": 8.3,
           "rain_pct": 27,
-          "wind_kmh": 37.4,
+          "wind_kmh": 31.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-30",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 8.3,
+          "min_c": 1.9,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 17.8,
+          "weather_code": 55
         },
         {
           "date": "2026-12-31",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T06:51:50.241442+00:00",
+      "checked_at": "2026-12-16T08:54:21.076919+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -192,57 +192,57 @@
         {
           "date": "2026-12-22",
           "max_c": 9.7,
-          "min_c": 2.0,
+          "min_c": 2.6,
           "rain_pct": 57,
           "wind_kmh": 24.1,
           "weather_code": 61
         },
         {
           "date": "2026-12-23",
-          "max_c": 9.4,
+          "max_c": 5.3,
           "min_c": 1.2,
           "rain_pct": 18,
-          "wind_kmh": 7.9,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-24",
-          "max_c": 11.6,
-          "min_c": 6.6,
-          "rain_pct": 12,
-          "wind_kmh": 9.4,
+          "wind_kmh": 9.2,
           "weather_code": 45
         },
         {
+          "date": "2026-12-24",
+          "max_c": 8.4,
+          "min_c": 5.3,
+          "rain_pct": 12,
+          "wind_kmh": 13.6,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-25",
-          "max_c": 12.1,
-          "min_c": 11.2,
+          "max_c": 11.6,
+          "min_c": 5.5,
           "rain_pct": 16,
-          "wind_kmh": 15.9,
-          "weather_code": 3
+          "wind_kmh": 21.8,
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
-          "max_c": 11.2,
-          "min_c": 3.5,
+          "max_c": 9.1,
+          "min_c": 5.5,
           "rain_pct": 29,
-          "wind_kmh": 20.6,
-          "weather_code": 55
+          "wind_kmh": 17.7,
+          "weather_code": 51
         },
         {
           "date": "2026-12-27",
-          "max_c": 6.5,
-          "min_c": 1.8,
+          "max_c": 9.7,
+          "min_c": 5.5,
           "rain_pct": 24,
-          "wind_kmh": 12.2,
+          "wind_kmh": 12.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 9.8,
-          "min_c": 5.4,
+          "max_c": 12.3,
+          "min_c": 7.2,
           "rain_pct": 25,
-          "wind_kmh": 13.3,
+          "wind_kmh": 13.8,
           "weather_code": 3
         },
         {
@@ -250,16 +250,16 @@
           "max_c": 10.9,
           "min_c": 8.5,
           "rain_pct": 24,
-          "wind_kmh": 23.8,
-          "weather_code": 51
+          "wind_kmh": 15.8,
+          "weather_code": 3
         },
         {
           "date": "2026-12-30",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 10.9,
+          "min_c": 9.1,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 16.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-31",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T06:51:50.241442+00:00",
+      "checked_at": "2026-12-16T08:54:21.076919+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,98 +280,98 @@
     "stories": {
       "UK": [
         {
+          "title": "BBC plan 'going to be incredibly unpopular', says former culture secretary",
+          "url": "https://www.bbc.co.uk/news/videos/ckedq3p61x5wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-16T08:52:31+00:00"
+        },
+        {
+          "title": "Government to propose £150 fee on all households to fund BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-16T07:59:26+00:00"
+        },
+        {
+          "title": "Collectible Harry Potter coins to be released with 'magic' abilities",
+          "url": "https://www.bbc.co.uk/news/articles/cr0jx0nd63y2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T06:32:19+00:00"
+        },
+        {
           "title": "'Deepfake' among 100 new AI terms developed for BSL users",
           "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-16T06:21:05+00:00"
         },
         {
-          "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
-          "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+          "title": "How a routine benefits welfare check unmasked a murderer",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kejj4kkko?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-16T06:05:32+00:00"
-        },
-        {
-          "title": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
-          "url": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T05:56:05+00:00"
-        },
-        {
-          "title": "'Feathers fly at G20' and 'Plan to save the BBC'",
-          "url": "https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T05:36:03+00:00"
-        },
-        {
-          "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-15T22:17:57+00:00"
+          "published_at": "2026-12-16T06:15:13+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "'December is our harvest' - the traders making hay at the busiest time of year",
-          "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+          "title": "Government to propose £150 fee on all households to fund BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-16T06:42:32+00:00"
+          "published_at": "2026-12-16T07:59:26+00:00"
+        },
+        {
+          "title": "Cacace and his 'dream team' a match made in heaven",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-16T07:51:25+00:00"
         },
         {
           "title": "What happens to a village when it loses its pub",
           "url": "https://www.bbc.co.uk/news/articles/cmn90rv24xl5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-16T06:23:23+00:00"
+          "published_at": "2026-12-16T07:48:34+00:00"
+        },
+        {
+          "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+          "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-16T07:41:22+00:00"
         },
         {
           "title": "Linfield and Reds reach BetMcLean Cup semi-finals",
           "url": "https://www.bbc.co.uk/sport/football/articles/cwkgmjd37nmxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-15T21:49:45+00:00"
-        },
-        {
-          "title": "Aer Lingus staff strike planned for 23 December",
-          "url": "https://www.bbc.co.uk/news/articles/c32l54klrxrqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T20:09:49+00:00"
-        },
-        {
-          "title": "Royal Mail relocation out of city centre green-lit by council",
-          "url": "https://www.bbc.co.uk/news/articles/cwz0kvy9jendo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-15T20:08:22+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "RTÉ Archives | Arts and Culture | Kilkenny Design - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJb1pSeEhTQ1NYb3ZqUGtqZlk4aWdqM3J0d0VHNUVMdmhxQUVwTVE5bW85WDY0dmVXbGpyaU5qSko4VFVfMmVZSHYtbDA4a3hUdEJtenBlX3RVR1RqMks5RVItc1g3UlhIX0p2X0d6WQ?oc=5",
+          "title": "Aer Lingus strike threat will bring usual calls for action and intervention - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2k4TXo5QnY1VkxkLTJ3Z2xrbnhkUktZVmFwNEJVX19tUXJKaDhqcFRnRUlxMWVhTml5ekxTWHoteDdXU1dGZGphejl1cVppTTNNSmVDRExtaGx0NkJVWVREbF9hQmxQLW5ITjJ6c3UxbFpjcmdES1Y4THVSUFZKcmxhR21rdkNteHNST2IwVmhXQi03ckZtYXlWSUNhOUhjZDZ3Z3NNckc3ek54TnA4SVM4dWV3MkpxU2FYdkdwTGI?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T06:37:32+00:00"
+          "published_at": "2026-12-16T08:25:53+00:00"
         },
         {
-          "title": "Cabinet to consider fast-tracking new critical care wing at Rotunda - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEJyRC05SUJGUVRZcnJxbXlUZnlId0YwSGY3cmtHclVxbEJ0S3cxZ3FjMnlVaGI5aXpHVUgzWTkzeXBkc3NqbmdFMVpsUGo3Y2xXQW1fWXZzN2NGQk9lcjZ3TGZ3RUFtVzlFbVhSY29GUGZSbVVBOUo1UDZYTzREcExn?oc=5",
+          "title": "Tánaiste pays tribute to ex-Fine Gael MEP Tom Raftery, who helped found Fota Wildlife Park - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZjY3VmJKUjlweExWVnNLdkVuenFHcU9uYTF1NkhCaENNay1BU3JsUWxYSV9ZUkNZMUpXWmFRMzhCQm9WMjlyN2luQS1Lb3hGSjlwdTdLSE1ONHJodXBoRklXT2JMY3E1ZmhPS3dEVWVVRkphYzR6aTlNSnNMLW5RV1l1Y2doV084RGxXZk1uTmN6NlpLSEdrN3RBS1h5U3ZqUGxnU0xXRnU1NnNsc3NZRHFEdFpNQUdWUWpRcVcxc2hvb0tBcFlhcTVDRDczR3VzbU5z?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T06:33:45+00:00"
+          "published_at": "2026-12-16T08:14:42+00:00"
         },
         {
-          "title": "No one is calling for changes to citizenship law, so why fix a non-existent problem? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQalNfUkRkQ1FXNTRmM0M0R0I0UXhDNjdNbk1UWWtxZHlhNnd5UnRPeWpyeENSVkVrN0xKSGpvMFM0U1Z6TXlmLW10N1pZMDVSU2wyWWZHbWFRbmQyUnhZVS0xLUNJbXljQ3FVMXl0WFowbVJ6U1FMQm1xSUVqUlVGQi1pbnppSlVlNXdaV1hTQTNaaWpreG0zVkw0RzZva3VaNnhkUGp0QlAzSlp4ekppYTRlX2l1cWgzU3p4TXVOTXJDTl9aVTNJWkhwNzJ2dmJycDM0?oc=5",
+          "title": "How the road to Irish citizenship is getting longer - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSTFXbE1hbVM2U1VyakxIMzUtaGJ4V0lDQWs1NkotOFp5TzZqbjBLeGpyZWxtVXBwN0VKVGFMY0JYQjQzVG55RGtvMEU2QXUzN0ZJbXhVOVVPTWFadm40b2U1Ml95T3NwWEtVc2t5bHUyOFlhc0YzVkNvMUVmT2wtZVZPUUxXbk5GbW5fQkZfblIxQ2NKdUFaVWZGVk9sTnBhQXc?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T06:08:31+00:00"
+          "published_at": "2026-12-16T08:08:23+00:00"
         },
         {
-          "title": "Eamon Scanlon’s shares in family auctioneering business belatedly declared to Dáil register - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFdyUDZ4X2tqbVJMMDZsczhnYkdpM3VmekZWU0Y0UmlOVVRCVVlIN0ozSHRMbTMyeDY1WU1CaWQ3QzV0S2VNLTlVaWU2aFcycUlrM0huZWhrc2VxYTBicUQtWG42YTJSbWxQV1FYZ2U2bmdxZ1ExT0pqYS1teXJFVFlCNjdYMTFaSjdHamVVVnpTN2xUNnM4VnhwUWRZWHhONDNnMHAtbDZMVmRwRG4xV1JneXg0THhBWG1nUWMyQm1peGwzT1NYUA?oc=5",
+          "title": "Minister accuses EU partners of 'betrayal' as Ireland blocked from securing extra fishing quotas - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCa2QxaGdMeU1FakJuay1QU2VSY3ZvT0JFN1gwTEpiUkQ1Q21mSzI1SllEOWxoZGk1YXZXazNyaFJaT3ZuM0p5N09VcXZ5QTRkRGFwSjVCa1RFak9NaUN5dkJuTkxUSV9zVFJuajl2d3JmZWc?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T06:03:33+00:00"
+          "published_at": "2026-12-16T07:42:44+00:00"
         },
         {
-          "title": "Could Dublin 1 soon be the ‘coolest neighbourhood’ in the city? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzNhcTdyNnJubmItSXR0dFRuck13TTZVYWJaeGcwalVJSTEwYjVkclZLU3VsNE9JTG1YZy1xTnZnTVNwMlIwOHVWSnlHaWY0NXJVTkFRSnVuWllHVDhFTURWMnVGYkNwZ1liNGl2bDctVXNnR3VpVmNhd3M1UnpGaldnX3N2VS1Uc0ZlRWRKNXpJblFiWlEzNnRjQVZqWVExUkVkZnBiRDdCVzF6bVY3S2dUSQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-16T06:03:25+00:00"
+          "title": "UK to replace TV licence fee with levy on all households",
+          "url": "https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-16T07:34:07+00:00"
         }
       ]
     },
@@ -385,19 +385,19 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 26
+          "count": 28
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 39
+          "count": 37
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 38
+          "count": 40
         },
         {
           "source": "BBC NI Politics",
@@ -504,6 +504,42 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:bbcfa58dce9b5db7081b937b",
+          "title": "C0076, TROOPERSLANE ROAD, CARRICKFERGUS - Lane closure, C0076, TROOPERSLANE ROAD, CARRICKFERGUS",
+          "summary": "Lane Closure Roadworks will operate as follows:- 09:30- 12:30 Stop/Go as agreed. Closure Type : Lane closure Road Number : C0076 Road Name : TROOPERSLANE ROAD Town : GREENISLAND Location From : Dunmore Park Location To : Trooperslane Station Park & Ride Date Start : Fri 18 Dec 2026 Date End : Fri 18 Dec 2026 Do restrictions permit access to emergency vehicles? : Yes Are existing traffic signals af",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:adfa73c387cf1d827f447018",
+          "title": "U4090, WATERLOO GARDENS, LARNE - Lane closure, U4090, WATERLOO GARDENS, LARNE",
+          "summary": "135 Waterloo Gardens Roadworks will operate from 08:00 on Mon 25th Jan 2027 to 18:00 on Mon 25th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1de1e2c293ba57d3ab05467c",
+          "title": "U0409, DERRYCOOLE WAY, NEWTOWNABBEY - Lane closure, U0409, DERRYCOOLE WAY, NEWTOWNABBEY",
+          "summary": "12 Derrycoole Way Roadworks will operate from 09:30 on Tue 12th Jan 2027 to 16:30 on Tue 12th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d3ce9f6bd46d3a9cf210216e",
+          "title": "B0052, PORTGLENONE ROAD, GRANGE - Road closure, B0052, PORTGLENONE ROAD, GRANGE",
+          "summary": "Roadworks will operate from 09:00 on Tue 12th Jan 2027 to 17:00 on Tue 12th Jan 2027. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: B0052 PORTGLENONE ROAD, B0018 WHITESIDES ROAD, B0093 GLEBE ROAD, A0042 BALLYNAFIE ROAD, B0052 LARGY ROAD, B0052 null Diversion 2:",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:cca495d92aa721fb01838f7f",
+          "title": "U2055, CROSSKEYS ROAD, MONEYGLASS - Road closure, U2055, CROSSKEYS ROAD, MONEYGLASS",
+          "summary": "Roadworks will operate from 09:00 on Thu 14th Jan 2027 to 17:00 on Thu 14th Jan 2027. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: U2055 CROSSKEYS ROAD, C0053 TAYLORSTOWN ROAD, U2054 GRANGE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:6c54d12c0fe90e8873a6b0da",
+          "title": "B0052, LARGY ROAD, AHOGHILL - Road closure, B0052, LARGY ROAD, AHOGHILL",
+          "summary": "Roadworks will operate from 09:00 on Wed 13th Jan 2027 to 17:00 on Wed 13th Jan 2027. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: B0052 LARGY ROAD, B0052 PORTGLENONE ROAD, B0018 WHITESIDES ROAD, B0093 GLEBE ROAD, A0042 BALLYNAFIE ROAD, B0052 null",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:ebb9abd0f5d78443157efd9f",
           "title": "U3302, ROSELICK ROAD, PORTSTEWART - Lane closure, U3302, ROSELICK ROAD, PORTSTEWART",
@@ -8352,13 +8388,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-16T06:51:50.241442+00:00",
+      "checked_at": "2026-12-16T08:54:21.076919+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-16T06:51:50.241442+00:00",
+      "checked_at": "2026-12-16T08:54:21.076919+00:00",
       "items": []
     }
   }
