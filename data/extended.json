@@ -1,20 +1,12 @@
 {
-  "generated_at": "2026-12-15T23:14:36.903479+00:00",
+  "generated_at": "2026-12-16T01:07:27.849573+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-15",
-          "max_c": 10.4,
-          "min_c": 7.8,
-          "rain_pct": 100,
-          "wind_kmh": 19.1,
-          "weather_code": 53
-        },
-        {
           "date": "2026-12-16",
-          "max_c": 7.8,
+          "max_c": 8.2,
           "min_c": 4.3,
           "rain_pct": 53,
           "wind_kmh": 14.8,
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-31",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-15T23:14:36.903479+00:00",
+      "checked_at": "2026-12-16T01:07:27.849573+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -141,14 +141,6 @@
     "London": {
       "status": "ok",
       "days": [
-        {
-          "date": "2026-12-15",
-          "max_c": 14.2,
-          "min_c": 11.8,
-          "rain_pct": 55,
-          "wind_kmh": 20.5,
-          "weather_code": 51
-        },
         {
           "date": "2026-12-16",
           "max_c": 12.8,
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2026-12-31",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-15T23:14:36.903479+00:00",
+      "checked_at": "2026-12-16T01:07:27.849573+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "US Congress members urge Northern Secretary to set out border poll path - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHNTa09xRTZ4U2l3Y01xajc1TW1rY1dJZjFmbE1PajZzbndkZHF5UURKOG52ZXBHQU9aMEt2OF96M3J0NjYwSU1WUFY0NkMxaWoySHJXc0FVZkNpZWtzZnhwamhYZ1BrYVdlZEtfRlJGUXh3aDlKenhmNXNpOUIyN2tFak5QY21aal9FQnJmV1ZfLWZwV180LTIwSDRLNFpMcWR0Q0hOMTBMYVBid1g0LTM0cnRHb19fQmJv?oc=5",
+          "title": "Cabinet to discuss €600m loan application for defence - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPTWpxS1BGYXNqcTYxYnh0b2otTW1uNlJ1anBBN1JadDNWaGVhTjAzNzk2a1FXWE5ETmZINkgxWTJhZlNjR3poZGpOcWdfNm1tYmpLanlzV0pDTlB4dEh4dkRjWThZVmxseGNEX2lBRHpMdTcxQW0weHpmUzg?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-15T22:52:51+00:00"
+          "published_at": "2026-12-16T00:42:31+00:00"
         },
         {
-          "title": "Brophy denies policy change amid rise in student visa refusals",
-          "url": "https://www.rte.ie/news/primetime/2026/1215/1603050-junior-minister-denies-change-in-student-visa-polic/",
+          "title": "Cabinet to discuss €600m loan application for defence",
+          "url": "https://www.rte.ie/news/ireland/2026/1216/1603055-cabinet-crime-climate/",
           "source": "RTÉ News",
-          "published_at": "2026-12-15T22:37:32+00:00"
+          "published_at": "2026-12-16T00:40:07+00:00"
         },
         {
-          "title": "US immigration agent charged with murder of Alex Pretti",
-          "url": "https://www.rte.ie/news/us/2026/1215/1603049-alex-pretti-us/",
+          "title": "Cabinet to discuss plan for critical care wing at Rotunda - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEJyRC05SUJGUVRZcnJxbXlUZnlId0YwSGY3cmtHclVxbEJ0S3cxZ3FjMnlVaGI5aXpHVUgzWTkzeXBkc3NqbmdFMVpsUGo3Y2xXQW1fWXZzN2NGQk9lcjZ3TGZ3RUFtVzlFbVhSY29GUGZSbVVBOUo1UDZYTzREcExn?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-16T00:01:31+00:00"
+        },
+        {
+          "title": "€15m tax relief scheme to support smaller pubs - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uS3ByRXRCUmRxc2VsZGNiWk80RHVpbHhwRVJMb2kyOC1Bdjl1R1N3VGFBZmZkRFdmeC1rV3RQbTZQV3o3Q1RwaW1rcGNyV0dERjN3b0oycGFuR0JKWkVtRW5oRkdYRGlJbW95clJB?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-16T00:01:25+00:00"
+        },
+        {
+          "title": "Efforts to take place in bid to avert Aer Lingus strike",
+          "url": "https://www.rte.ie/news/ireland/2026/1216/1603047-aer-lingus-forsa/",
           "source": "RTÉ News",
-          "published_at": "2026-12-15T22:00:08+00:00"
-        },
-        {
-          "title": "‘Unacceptable’: Jim O’Callaghan bid to move committee stage of citizenship Bill to Dáil is criticised - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWNMS1lEa2FwVHJxYzVlR0RLc2FHTGxXekZDZWJGQkNwNWZGQkZuVk5fN2JreWFjWmI2YUtFWTlZckpUTzc3TjNNODN4VG5tMjkxaF9nekVvWXF1cDFZQVhnRlhVbklBNjhHMHk1ZmZGUF84WWdGbk5Xd0JmTzJfVGxIMFM5ZU1GV1NkeTdSS3lSZ25VQ1JCc0JsNC1iZDhwQTFQYmd1MURfTjNHUmRz?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-15T21:26:30+00:00"
-        },
-        {
-          "title": "Woman to have Christmas in own home after homelessness - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQW1TR2dqQm0tQUhzQVpTdWp6S0x5OG9xZTh0WEtvNnRhRUFoamlOYzUzUGF0UDU4bUtaT3c3NktIMnJHbkVLcExKU3FxamcxUGwyeVNEWGJYZmhPeW1ZWUVnSnhBazlkOVNCRXoyY0lBbEY0aXFvVTFBTmxXZkZnQl9n?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-15T21:11:57+00:00"
+          "published_at": "2026-12-16T00:01:01+00:00"
         }
       ]
     },
@@ -430,7 +430,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 19,
+      "age_days": 20,
       "change": null
     },
     "petrol": {
@@ -439,7 +439,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 19,
+      "age_days": 20,
       "change": null
     },
     "diesel": {
@@ -448,7 +448,7 @@
       "observed_date": "26 November 2026",
       "saved": true,
       "stale": true,
-      "age_days": 19,
+      "age_days": 20,
       "change": null
     },
     "status": "ok"
@@ -880,12 +880,6 @@
           "id": "roadworks:d0827391f8f6237f5ea696db",
           "title": "C0160, ARDMORE ROAD, CRUMLIN - Road closure, C0160, ARDMORE ROAD, CRUMLIN",
           "summary": "Roadworks will operate from Wed 16th Dec 2026 to Fri 18th Dec 2026. Continuously from first day / last day on following times:- 16.12 8am start Reason: DFI Roads - Urgent Culvert Repairs Diversion in place. Alternative Route Via: Diversion 1: C0160 ARDMORE ROAD, C0160 DERRYTRASNA LANE, B0002 DERRYTRASNA ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:f6d56ffb1cff68ec670e69c3",
-          "title": "A0002, SHORE ROAD, GREENISLAND - Lane closure, A0002, SHORE ROAD, GREENISLAND",
-          "summary": "Roadworks will operate as follows:- Overnight from 23:00-00:00 Closure Type : Lane closure Road Number : A0002 Road Name : SHORE ROAD Town : GREENISLAND Location From : 200m South of junction with Station Road Location To : Junction with Station road Date Start : Tue 15 Dec 2026 Date End : Tue 15 Dec 2026 Do restrictions permit access to emergency vehicles? : Yes Are existing traffic signals affec",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -5353,12 +5347,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:b05b916fc69d17ebde931218",
-          "title": "U0611, BROOKHILL AVENUE, BELFAST - Lane closure, U0611, BROOKHILL AVENUE, BELFAST",
-          "summary": "Lane Closure Roadworks will operate as follows:- 09:30-15:00 Reason: Defective apparatus",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:cae589b0014be5c0d689ebf8",
           "title": "U0844, EBOR STREET, BELFAST - Lane closure, U0844, EBOR STREET, BELFAST",
           "summary": "109 Ebor Street Roadworks will operate from 08:00 on Thu 7th Jan 2027 to 18:00 on Thu 7th Jan 2027. Reason: new gas connection",
@@ -7381,12 +7369,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:a41ede1a70a2531733845b46",
-          "title": "U1357, HUNTINGDALE LODGE, PORTADOWN - Lane closure, U1357, HUNTINGDALE LODGE, PORTADOWN",
-          "summary": "Roadworks will operate from Tue 8th Dec 2026 to Tue 15th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 11 huntingdale lodge as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:6812b0e1148580451ca5673e",
           "title": "U1370, PORTADOWN - Lane closure, U1370, PORTADOWN",
           "summary": "Roadworks will operate from Wed 9th Dec 2026 to Wed 16th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 2 Drumclogher park as per chapter 8",
@@ -7432,12 +7414,6 @@
           "id": "roadworks:79424a7e832e62da32727477",
           "title": "C0006, MONEYBROOM ROAD, LISBURN - Road closure, C0006, MONEYBROOM ROAD, LISBURN",
           "summary": "Road Closure Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: New PMA Pressure Monitor Diversion in place. Alternative Route Via: Diversion 1: C0006 MONEYBROOM ROAD, B0104 BALLINDERRY ROAD, A0520 KNOCKMORE ROAD, A0519 PRINCE WILLIAM ROAD, A0030 BALLYMACASH ROAD, A0030 GLENAVY ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:157b3cc9b3567195c0cff52c",
-          "title": "U0840, PIMS AVENUE, BELFAST - Road closure, U0840, PIMS AVENUE, BELFAST",
-          "summary": "location of works Roadworks will operate from Thu 3rd Dec 2026 to Tue 15th Dec 2026. Continuously from first day / last day on following times:- 08:00 03-12-2026 - 18:00 15-12-2026 Reason: NIE works Diversion in place. Alternative Route Via: Diversion 1: B0505 HOLYWOOD ROAD, U0304 PARK AVENUE, U0304 CONNSBROOK AVENUE, U0840 PIMS AVENUE Diversion 2: B0505 HOLYWOOD ROAD, U0304 CONNSBROOK AVENUE",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7768,18 +7744,6 @@
           "id": "roadworks:0fefc3872168cd3b424ef810",
           "title": "U1390, GARRYMORE, CRAIGAVON - Lane closure, U1390, GARRYMORE, CRAIGAVON",
           "summary": "Roadworks will operate from Wed 9th Dec 2026 to Wed 16th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 327 Garrymore as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:f79ac3b59a38780939a140b1",
-          "title": "U1368, ORCHARD PARK, PORTADOWN - Lane closure, U1368, ORCHARD PARK, PORTADOWN",
-          "summary": "Roadworks will operate from Tue 8th Dec 2026 to Tue 15th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 9 orchard park as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:174cecf5159258804c3324a0",
-          "title": "U1353, CORCRAIN DRIVE, PORTADOWN - Lane closure, U1353, CORCRAIN DRIVE, PORTADOWN",
-          "summary": "Roadworks will operate from Tue 8th Dec 2026 to Tue 15th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 65 Corcrain drive as per chapter 8",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8406,13 +8370,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-15T23:14:36.903479+00:00",
+      "checked_at": "2026-12-16T01:07:27.849573+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-15T23:14:36.903479+00:00",
+      "checked_at": "2026-12-16T01:07:27.849573+00:00",
       "items": []
     }
   }
