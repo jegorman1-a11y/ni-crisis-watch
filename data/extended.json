@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:38:29.055020+00:00",
+  "generated_at": "2026-12-16T22:32:59.995508+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,55 +7,55 @@
         {
           "date": "2026-12-16",
           "max_c": 8.3,
-          "min_c": 4.6,
+          "min_c": 4.1,
           "rain_pct": 71,
-          "wind_kmh": 13.7,
+          "wind_kmh": 15.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-17",
           "max_c": 10.4,
-          "min_c": 5.3,
+          "min_c": 5.1,
           "rain_pct": 100,
-          "wind_kmh": 44.3,
-          "weather_code": 61
+          "wind_kmh": 44.6,
+          "weather_code": 63
         },
         {
           "date": "2026-12-18",
-          "max_c": 7.9,
-          "min_c": 6.3,
+          "max_c": 8.2,
+          "min_c": 6.7,
           "rain_pct": 100,
-          "wind_kmh": 35.6,
+          "wind_kmh": 29.5,
           "weather_code": 61
         },
         {
           "date": "2026-12-19",
-          "max_c": 9.1,
-          "min_c": 2.1,
+          "max_c": 10.0,
+          "min_c": 4.7,
           "rain_pct": 100,
-          "wind_kmh": 35.3,
+          "wind_kmh": 29.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-20",
-          "max_c": 6.7,
-          "min_c": 1.8,
+          "max_c": 7.8,
+          "min_c": 1.7,
           "rain_pct": 69,
-          "wind_kmh": 40.0,
-          "weather_code": 55
+          "wind_kmh": 32.0,
+          "weather_code": 61
         },
         {
           "date": "2026-12-21",
-          "max_c": 7.7,
-          "min_c": 1.9,
+          "max_c": 7.6,
+          "min_c": 1.5,
           "rain_pct": 53,
-          "wind_kmh": 25.6,
+          "wind_kmh": 26.3,
           "weather_code": 53
         },
         {
           "date": "2026-12-22",
-          "max_c": 6.3,
-          "min_c": 3.9,
+          "max_c": 7.8,
+          "min_c": 3.4,
           "rain_pct": 16,
           "wind_kmh": 24.1,
           "weather_code": 3
@@ -63,9 +63,9 @@
         {
           "date": "2026-12-23",
           "max_c": 10.3,
-          "min_c": 2.9,
+          "min_c": 3.9,
           "rain_pct": 17,
-          "wind_kmh": 19.1,
+          "wind_kmh": 24.1,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T20:38:29.055020+00:00",
+      "checked_at": "2026-12-16T22:32:59.995508+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,65 +144,65 @@
         {
           "date": "2026-12-16",
           "max_c": 12.7,
-          "min_c": 7.6,
+          "min_c": 7.2,
           "rain_pct": 100,
           "wind_kmh": 21.2,
           "weather_code": 63
         },
         {
           "date": "2026-12-17",
-          "max_c": 10.1,
-          "min_c": 6.3,
+          "max_c": 10.4,
+          "min_c": 6.2,
           "rain_pct": 61,
-          "wind_kmh": 20.5,
-          "weather_code": 51
+          "wind_kmh": 19.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-18",
-          "max_c": 10.4,
+          "max_c": 10.0,
           "min_c": 7.4,
           "rain_pct": 96,
-          "wind_kmh": 23.8,
+          "wind_kmh": 20.2,
           "weather_code": 63
         },
         {
           "date": "2026-12-19",
-          "max_c": 11.0,
-          "min_c": 6.5,
+          "max_c": 10.1,
+          "min_c": 7.9,
           "rain_pct": 100,
-          "wind_kmh": 22.0,
-          "weather_code": 55
+          "wind_kmh": 22.3,
+          "weather_code": 53
         },
         {
           "date": "2026-12-20",
-          "max_c": 8.1,
-          "min_c": 4.9,
+          "max_c": 8.3,
+          "min_c": 5.2,
           "rain_pct": 65,
-          "wind_kmh": 20.2,
+          "wind_kmh": 15.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-21",
-          "max_c": 9.0,
-          "min_c": 2.9,
+          "max_c": 7.7,
+          "min_c": 3.3,
           "rain_pct": 63,
-          "wind_kmh": 22.7,
-          "weather_code": 55
+          "wind_kmh": 20.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.3,
-          "min_c": 5.2,
+          "max_c": 7.8,
+          "min_c": 5.4,
           "rain_pct": 45,
-          "wind_kmh": 22.7,
-          "weather_code": 3
+          "wind_kmh": 19.1,
+          "weather_code": 61
         },
         {
           "date": "2026-12-23",
           "max_c": 6.9,
           "min_c": 3.9,
           "rain_pct": 12,
-          "wind_kmh": 6.9,
+          "wind_kmh": 11.2,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T20:38:29.055020+00:00",
+      "checked_at": "2026-12-16T22:32:59.995508+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
+          "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+          "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T22:31:12+00:00"
+        },
+        {
           "title": "New BBC licence fee plan for every household set out by culture secretary",
           "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-16T20:13:46+00:00"
+          "published_at": "2026-12-16T21:27:42+00:00"
+        },
+        {
+          "title": "Police drop assault investigation into MP",
+          "url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-16T20:35:21+00:00"
+        },
+        {
+          "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
+          "url": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T20:24:22+00:00"
         },
         {
           "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
           "url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-16T19:41:08+00:00"
-        },
-        {
-          "title": "Man who plotted terror attacks jailed for 20 years",
-          "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T18:44:57+00:00"
-        },
-        {
-          "title": "'Tragic' deaths took place at NHS Grampian despite warnings, MSPs told",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pyx06pg1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T18:35:36+00:00"
-        },
-        {
-          "title": "How does the public feel about a universal fee for the BBC?",
-          "url": "https://www.bbc.co.uk/news/videos/cm36g9gdyd3jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T18:20:01+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Man arrested following 'suspicious death' of woman",
+          "url": "https://www.bbc.co.uk/news/articles/cwlymmnvgprvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-16T21:57:18+00:00"
+        },
         {
           "title": "Noah Donohoe's mother is devoted and loving, coroner says",
           "url": "https://www.bbc.co.uk/news/articles/cm782p0z92jno?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-16T17:53:35+00:00"
-        },
-        {
-          "title": "Calls for public inquiry over new maternity hospital delays",
-          "url": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-16T17:22:41+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "‘The language was wrong’: Minister apologises for artist income scheme rejection emails - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakMzOVNIeWZFY1NxejIxb3NzaGM1WmdWYlh1TURpQzZSekphbzBSbnY1VjI2d2dSaGNQR0xLM282Q0lqLURnUjh2X2pCTDlrMkdCRDd1Y20xc3pXYzJ1SlJkRXBJRW5OQV9sLURxa2xMaFlrbzNWUHZNTFdwbExwRzhxaC1PNlZuZGR1R2c4M2V1UWpzUGVzZU13SUZINUlCU1RpQWR6dTR0VTg2bjZoR2dvaE5hRnJEeURJUmt0RExDVmVObDR3c1Q4Y25JR0lGQWlFS2h5NlgzY2M?oc=5",
+          "title": "The Lights Above the Lake: This cheerily offbeat film makes me want to believe in UFOs - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLW9wT0ZsU1FtMnowd1p0VW1ZUGRZeWR4UGJOc201amhqRFBnVWhfYS1zWjgtNmVuNHRIaUtYQnR3TkFIbVdhWXVDemZRQ0d1NjM3WUtkMVlPZTFqanVwYXllTEZYb01uYnRFYWY2Z19oUmQxYXZrZklxY3dmRGZrazNQcmhvQ3Nram5kYUZudzBrTFUtRUJqUW1GYm5PbWNnQmVXbFJTaVhLY2ZjRHBVRTJNWWFEa3ZZX3lQaThPZl82WGtIdVlwZmJVSVRpaWlVemowYmo2aVA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T19:36:26+00:00"
+          "published_at": "2026-12-16T22:27:09+00:00"
         },
         {
-          "title": "No pubs, no nightclubs and fewer sweets irk TDs - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zYlIxSTZkZUl3ZUNJTURUNnVDaWFHb3h3R0dlelJwOFAteGk4RHpiNWpBOF9HZjN1SHAwMzhjLXpscThLbHRpVzZhNFpoUWctX0RkYnRKY21RX2lRWjJtcGFEUkYzNDFuOGZuUFNaNHR2RGFC?oc=5",
+          "title": "Govt publishes Climate Action Plan as NGOs express concerns - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XRnhBRXliSzR0S1ZxSkpyb1gydXFaX043RXd6NTY1SC0tOTZYVl9jd3VFY05VWFFUNExlQlZ4MC1tVXoxamU4RU5EeEZpejd3dDVvU2Y5Z3FIY0lhbnhlRnJvMXh5WUZIZURIMDlYQ3RrcEo0a1Y4dVd3?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T19:18:13+00:00"
+          "published_at": "2026-12-16T21:51:56+00:00"
         },
         {
-          "title": "Dept to clamp down on deliberate wrong-way driving - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbUxRVmZ6WFZDVUxmYi05a2R1STBCbEdzVTJjZG1yejVBbTlLYmlKYldlekRlUU81NnlSUmNkQjZFRVNJNEZ4aHRTdEpKMTRxaHZwS1RxSHZTWUtHbnM4bFNvYmg1c3RQSmFpcmI2QUVWVDQ2aGtxcy1lbWdsYlFHeg?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-16T19:14:05+00:00"
-        },
-        {
-          "title": "Fewer pubs, clubs and smaller chocolate boxes irk TDs",
-          "url": "https://www.rte.ie/news/politics/2026/1216/1603176-dail-christmas/",
+          "title": "Govt publishes Climate Action Plan, NGOs express concerns",
+          "url": "https://www.rte.ie/news/ireland/2026/1216/1603181-climate-action-plan/",
           "source": "RTÉ News",
-          "published_at": "2026-12-16T19:13:57+00:00"
+          "published_at": "2026-12-16T21:50:38+00:00"
         },
         {
-          "title": "Recidivist shoplifters to be barred from towns and cities - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0hLVzBkMnJWaGhmQmhDRUU0RWw1V2c5ZkhBVEU2elNzRWR5eXBrd2JBcEtvNnBhUC11TmJGaHJ4WHFkZzdhRVlCd0ZUVGNSWTdnTngtbGl3UmpiSFY0dWEwZDB1X1BGWk0zcFJOOVRaUVNXTk41WHdFeDJmODZyRHJ5RWcxQ0dqOTVLMFVhZUxOZFF6cmY4VDJJbGFHN2RvMnVmMjVJQ29FZw?oc=5",
+          "title": "Taoiseach denies plans to block ports over fishing quotas - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCa2QxaGdMeU1FakJuay1QU2VSY3ZvT0JFN1gwTEpiUkQ1Q21mSzI1SllEOWxoZGk1YXZXazNyaFJaT3ZuM0p5N09VcXZ5QTRkRGFwSjVCa1RFak9NaUN5dkJuTkxUSV9zVFJuajl2d3JmZWc?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T19:07:58+00:00"
+          "published_at": "2026-12-16T21:00:12+00:00"
+        },
+        {
+          "title": "First national retail crime strategy launched - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BbTVtbzhYeGZQUGxRSW1VVlBUMzVlT01xbmlSejRkMlY3Z3NBeDVvN2hzZHpuTDRSMEI3MExKQU5rbUl4bmJGSTE1ZkdXQTF3eEVleHpyb1RSbFY1blBPeXFWZW1PWVJkQ3FsbTJla0cydw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-16T20:48:19+00:00"
         }
       ]
     },
@@ -397,12 +397,12 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 42
+          "count": 41
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 6
+          "count": 5
         }
       ],
       "Republic of Ireland": [
@@ -8406,13 +8406,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-16T20:38:29.055020+00:00",
+      "checked_at": "2026-12-16T22:32:59.995508+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-16T20:38:29.055020+00:00",
+      "checked_at": "2026-12-16T22:32:59.995508+00:00",
       "items": []
     }
   }
