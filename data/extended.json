@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:50:44.670264+00:00",
+  "generated_at": "2026-12-16T14:49:24.983492+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,22 +7,22 @@
         {
           "date": "2026-12-16",
           "max_c": 8.3,
-          "min_c": 5.3,
+          "min_c": 4.2,
           "rain_pct": 71,
-          "wind_kmh": 12.2,
+          "wind_kmh": 13.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-17",
-          "max_c": 10.6,
-          "min_c": 4.7,
+          "max_c": 10.3,
+          "min_c": 5.2,
           "rain_pct": 99,
-          "wind_kmh": 42.1,
+          "wind_kmh": 43.6,
           "weather_code": 63
         },
         {
           "date": "2026-12-18",
-          "max_c": 8.6,
+          "max_c": 8.1,
           "min_c": 6.3,
           "rain_pct": 100,
           "wind_kmh": 35.6,
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T12:50:44.670264+00:00",
+      "checked_at": "2026-12-16T14:49:24.983492+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,25 +144,25 @@
         {
           "date": "2026-12-16",
           "max_c": 12.7,
-          "min_c": 8.2,
+          "min_c": 7.7,
           "rain_pct": 100,
           "wind_kmh": 22.7,
-          "weather_code": 53
+          "weather_code": 61
         },
         {
           "date": "2026-12-17",
-          "max_c": 10.1,
-          "min_c": 6.2,
+          "max_c": 10.2,
+          "min_c": 6.0,
           "rain_pct": 63,
-          "wind_kmh": 19.1,
+          "wind_kmh": 20.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-18",
-          "max_c": 10.3,
-          "min_c": 7.5,
+          "max_c": 10.4,
+          "min_c": 7.4,
           "rain_pct": 94,
-          "wind_kmh": 22.7,
+          "wind_kmh": 23.8,
           "weather_code": 61
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-16T12:50:44.670264+00:00",
+      "checked_at": "2026-12-16T14:49:24.983492+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,34 +283,52 @@
           "title": "Banksy unveils new artwork in Wales",
           "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-16T12:49:01+00:00"
+          "published_at": "2026-12-16T14:36:20+00:00"
+        },
+        {
+          "title": "Landlords who fail to fix properties face fast-track seizure",
+          "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T14:34:08+00:00"
+        },
+        {
+          "title": "Travelodge criticised for ending bookings for rough sleepers",
+          "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-16T14:12:01+00:00"
         },
         {
           "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
           "url": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-16T12:33:34+00:00"
+          "published_at": "2026-12-16T13:24:44+00:00"
         },
         {
-          "title": "What is happening to UK prices?",
-          "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+          "title": "'Tragic' deaths took place at NHS Grampian despite warnings, MSPs told",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pyx06pg1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-16T12:28:25+00:00"
-        },
-        {
-          "title": "Newcastle United announce plan to build new stadium",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T12:24:05+00:00"
-        },
-        {
-          "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-          "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T12:01:59+00:00"
+          "published_at": "2026-12-16T13:11:31+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Public to have their say as A5 road project moves to next stage",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9dge04evdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-16T14:00:12+00:00"
+        },
+        {
+          "title": "BBC Newsline signed summary",
+          "url": "https://www.bbc.co.uk/news/videos/ckdd22kyq81o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-16T13:33:48+00:00"
+        },
+        {
+          "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+          "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-16T12:59:23+00:00"
+        },
         {
           "title": "Stormont budget deal before Christmas remains uncertain, says O'Neill",
           "url": "https://www.bbc.co.uk/news/articles/ck1wrv1zd15vo?at_medium=RSS&at_campaign=rss",
@@ -322,56 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmewveqw9zzzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-16T12:24:23+00:00"
-        },
-        {
-          "title": "Aer Lingus staff strike planned for 23 December",
-          "url": "https://www.bbc.co.uk/news/articles/c32l54klrxrqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-16T11:41:33+00:00"
-        },
-        {
-          "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-16T09:11:30+00:00"
-        },
-        {
-          "title": "Cacace and his 'dream team' a match made in heaven",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cm62p10z2021o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-16T07:51:25+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Live: Flu cases expected to peak in coming weeks - HSE - RTE.ie",
+          "title": "Dáil hears woman who died by suicide 'failed' by system",
+          "url": "https://www.rte.ie/news/ireland/2026/1216/1603132-dail-sandra-flaherty/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-16T14:31:59+00:00"
+        },
+        {
+          "title": "Why Ireland sought to stop US airlines landing at Dublin Airport in the 1960s - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOXzF1VjBuekljZ09Md0l3MU45SUhUSnBCQ2VmVHhCOTZXbXJ6cTV5WHI0cDMwZkcwZ3k3OHJmc1FCOEdpOXNibzIwRmNFT24zcG5YOW1HTzFJZUdnZEJKNlR3VGJqaDhSNDNXNWp5aWFPYkRFSzZIR1NsRk1UQUFVMzJ2T3JkZkxHQjBacDNKdGExTjZSWXQzT1N4TDVVWGZHZ25RcDlFWEtqNWozSzdCUFFBNFk0SWwwUkh3N2p3?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-16T14:19:49+00:00"
+        },
+        {
+          "title": "Paramilitary groups increase risk of far-right radicalisation and racist violence, report warns - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYjRScThhSzRxUDR3Wld2WXV2SUQwd0pRT1FXaVA5NnQxck5zNnhCU09uc3JESGhVM1FHWkR2TFJfazNZS002RExxaWdVaENEM0prYTdNaHF1Tzg4S05aZDZESUNZbnlGRTNqRTFsaWNsSXpjQnhzVVlrcXI1bGtodGpLc0l0YkJOSk9Mbzl2Y3ZieTEtMmR1bkNVU2ktUldTblhXRzU3QXVpV2Z1aklnSnhTZnoySDBaMmt0T2NhRTg4cWtyRThVSjVLbEd6RElvV0Y1c2xTVlJPMjA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-16T13:50:17+00:00"
+        },
+        {
+          "title": "Live: Thalidomide survivors continuously let down, Dáil hears - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZldHU05XOTdqNWd6QXRXSVNjWWNtRk1VTmI3dDNPQnBRcU11bndOSGJycVhNMU9EZjlKelBMTDktUjZHR01tUFNjLTAxZWh1TmNyajgtTXJjR0UzWlNfdDlDUVhfZm81NHZ0di13TnRYZw?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T12:19:52+00:00"
+          "published_at": "2026-12-16T13:47:23+00:00"
         },
         {
-          "title": "Tommy Robinson given suspended sentence for harassment",
-          "url": "https://www.rte.ie/news/uk/2026/1216/1603093-tommy-robinson-court/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-16T12:07:03+00:00"
-        },
-        {
-          "title": "Youth still relatively sluggish voters in Latvia - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHVqRlB0ckRPM0RDSjBFcUlDSW82blFMZkF3WnFfOE5DODRrVGoxUjE0dXRHOERKSk4wbHBsQWJKOHdxUkJ0ajNBam9Xelh2LThickVYMUtjX0tFTG1yMWpCVTJaLUFFQ3ZMdmVabFpUMGFnS05VQ01IdUhGUzI3V2JHVGpJajVt?oc=5",
+          "title": "Protests, resignations and foul language in the Dáil; The political year in review - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOczlwQ3EyS3lndmhlSlV2RmFJX3ZpVVJqZmdFdkdWMHF3SkhyUTlqVDhNZktaYUFYSUpEQTBWbmRCR2F4YS1UVHVYLVJjNHpOeFM5OXZJVm1WTU00eEd0UUtNUHl2aENmNU4xNzlKdnJ1N3RtZ0t5ZWMxTmxmeTZCVl8yWXpWeUpjM01LYzZzcmNkYlJfWWxjbzJvTHZqY0lTci11MlBwSjc1NWxrX1ZSRGxKek9ONWRTbDZ5ejdzUXRYRlhaZ1UxY1lTdzlFUQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-16T11:53:23+00:00"
-        },
-        {
-          "title": "Property price inflation at slowest pace since 2023 - CSO",
-          "url": "https://www.rte.ie/news/business/2026/1216/1603106-cso-residential-property-figures/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-16T11:14:10+00:00"
-        },
-        {
-          "title": "Thalidomide survivors continuously let down, Dáil hears",
-          "url": "https://www.rte.ie/news/2026/1216/1603103-ireland-politics-blog/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-16T11:09:02+00:00"
+          "published_at": "2026-12-16T13:22:37+00:00"
         }
       ]
     },
@@ -397,7 +397,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 35
+          "count": 36
         },
         {
           "source": "BBC NI Politics",
@@ -8574,13 +8574,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-16T12:50:44.670264+00:00",
+      "checked_at": "2026-12-16T14:49:24.983492+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-16T12:50:44.670264+00:00",
+      "checked_at": "2026-12-16T14:49:24.983492+00:00",
       "items": []
     }
   }
