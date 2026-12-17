@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-17T08:49:16.309305+00:00",
+  "generated_at": "2026-12-17T10:41:21.049163+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-17",
-          "max_c": 10.6,
+          "max_c": 10.5,
           "min_c": 5.3,
           "rain_pct": 100,
-          "wind_kmh": 42.8,
-          "weather_code": 61
+          "wind_kmh": 41.0,
+          "weather_code": 63
         },
         {
           "date": "2026-12-18",
-          "max_c": 8.6,
-          "min_c": 5.9,
+          "max_c": 8.9,
+          "min_c": 6.2,
           "rain_pct": 100,
-          "wind_kmh": 30.6,
+          "wind_kmh": 31.3,
           "weather_code": 61
         },
         {
           "date": "2026-12-19",
-          "max_c": 9.7,
-          "min_c": 5.8,
+          "max_c": 10.0,
+          "min_c": 5.0,
           "rain_pct": 100,
-          "wind_kmh": 35.6,
+          "wind_kmh": 37.4,
           "weather_code": 63
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T08:49:16.309305+00:00",
+      "checked_at": "2026-12-17T10:41:21.049163+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,27 +143,27 @@
       "days": [
         {
           "date": "2026-12-17",
-          "max_c": 9.7,
-          "min_c": 4.8,
+          "max_c": 10.0,
+          "min_c": 4.7,
           "rain_pct": 31,
           "wind_kmh": 18.4,
-          "weather_code": 51
+          "weather_code": 53
         },
         {
           "date": "2026-12-18",
-          "max_c": 10.1,
-          "min_c": 8.0,
+          "max_c": 10.2,
+          "min_c": 8.3,
           "rain_pct": 100,
-          "wind_kmh": 20.5,
-          "weather_code": 63
+          "wind_kmh": 20.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-19",
           "max_c": 10.0,
           "min_c": 7.2,
           "rain_pct": 100,
-          "wind_kmh": 18.4,
-          "weather_code": 53
+          "wind_kmh": 19.1,
+          "weather_code": 55
         },
         {
           "date": "2026-12-20",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T08:49:16.309305+00:00",
+      "checked_at": "2026-12-17T10:41:21.049163+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,42 +280,42 @@
     "stories": {
       "UK": [
         {
-          "title": "Poundland saved in last-minute rescue deal",
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-17T08:26:10+00:00"
+          "published_at": "2026-12-17T10:33:46+00:00"
         },
         {
-          "title": "Allianz Stadium to stage more events to boost revenue",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-17T07:43:18+00:00"
+          "title": "At a glance: What's in Andy Burnham's 10 year plan?",
+          "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-17T09:57:32+00:00"
+        },
+        {
+          "title": "Burnham unveils 'plan to turn Britain around'",
+          "url": "https://www.bbc.co.uk/news/videos/cm0jxx77jv70o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-17T09:23:26+00:00"
         },
         {
           "title": "Free bus travel for 16 and 17-year-olds in England promised in PM's 10-year plan",
           "url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-17T07:22:57+00:00"
+          "published_at": "2026-12-17T09:13:02+00:00"
         },
         {
-          "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
-          "url": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
+          "title": "Why is Wigan known for its pies?",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y11ll8e9lo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-17T07:12:47+00:00"
-        },
-        {
-          "title": "What we know about Andy Burnham's 10-year plan",
-          "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-17T07:10:05+00:00"
+          "published_at": "2026-12-17T08:35:32+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Poundland saved in last-minute rescue deal",
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T08:26:10+00:00"
+          "published_at": "2026-12-17T10:33:46+00:00"
         },
         {
           "title": "A welcome cry - breeding waders take flight with extra support",
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Burnham pledges 'clear direction' with 10-year plan",
+          "url": "https://www.rte.ie/news/2026/1217/1603218-burnham-plan/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-17T10:01:38+00:00"
+        },
+        {
+          "title": "Strike on UN peacekeepers 'unacceptable' - Nepali PM",
+          "url": "https://www.rte.ie/news/world/2026/1217/1603214-nepal-un-israel-syria/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-17T09:28:30+00:00"
+        },
+        {
+          "title": "Toy Show star Leo Earley at Harry Potter premiere",
+          "url": "https://www.rte.ie/entertainment/2026/1217/1603212-toy-show-star-leo-earley-at-harry-potter-premiere/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-17T08:49:48+00:00"
+        },
+        {
           "title": "RTÉ Archives | Society | Run Around Ireland - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pQkVRbWlsT09Fa3ZBNjYwVVRoazNxZ2hTU1Y4cnhSc3VYeVJzenNyNzNja0l5czliY2dqckUzdkwyNGI4WjA2LVV5NzZXTlVHaDJuRGRvc05VblljU3g1cGNmdm9ySGd3ZHZ0OU1qVm1EQ1U?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-17T08:42:52+00:00"
+          "published_at": "2026-12-17T08:42:41+00:00"
         },
         {
           "title": "Man arrested in relation to suspicious death in Derry",
           "url": "https://www.rte.ie/news/2026/1217/1603211-derry-suspicious-death/",
           "source": "RTÉ News",
           "published_at": "2026-12-17T08:39:47+00:00"
-        },
-        {
-          "title": "Poundland/Dealz bought out of administration",
-          "url": "https://www.rte.ie/news/business/2026/1217/1603206-poundland-bought-out-of-administration/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T08:12:42+00:00"
-        },
-        {
-          "title": "Research ecosystem can help Ireland deal with pressing challenges - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXdTNTRwR05YRENXOTBVbl8zc0Q5TllxRGpiSHgxLWhPemtYY3lLcFA5MTI0RERreUlTM1BPNm5qV0t6eWxLU2dHZHBTVF9uSVZOUTl6VDR4eTBNbHF4Z01SeWpYU25IS3pOdUR5QmZwZFpLNnNrNHcwbmhNMTBWemtXNTdoSkp1cEs0N2ZfN18zX0dWZF9MM1RrMkp2ZGFINTJGdEVUUy1SQWRyLTlQYko5ZUc?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-17T07:47:02+00:00"
-        },
-        {
-          "title": "Time to get strategic with Ireland’s world leading life sciences sector - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNl9nWXFQanc3UTZnRk9UWnE0SjBNNlI0QUdrenpGZHAzQUpiZW1HVUNtV0JPeEgwdmpXRnZCTXFPVnBLN2dnX0xhRnlPMFl3NjI2bHZ0UlktMi1lc2hDVkZqN2Zlbjh1U29IRzJBa0V6bTVMRU5wdXVfVzFVVGZYS21qVGptUXVGRE5SMDBFVnp4V0w5QklUdTBRdHJfd3I3QmVJeVNkRVZCMnV2elJhZ3M5Q2d6S0MwUzRqVkdkVE55U3M?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-17T07:40:51+00:00"
         }
       ]
     },
@@ -399,12 +399,12 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 21
+          "count": 20
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 38
+          "count": 39
         }
       ],
       "Northern Ireland": [
@@ -518,6 +518,30 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:34c650adcee3821ecae8cd97",
+          "title": "C0221, CARRICKNAGAVNA ROAD, NEWRY - Road closure, C0221, CARRICKNAGAVNA ROAD, NEWRY",
+          "summary": "road closure Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: poling works Diversion in place. Alternative Route Via: Diversion 1: B0030 NEWRY ROAD, U5242 MULLAGHANS ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3d31024aabff3f7fa0a2be50",
+          "title": "U5477, DRUMBOY ROAD, CROSSMAGLEN - Road closure, U5477, DRUMBOY ROAD, CROSSMAGLEN",
+          "summary": "Location of works Roadworks will operate from 08:00 on Thu 7th Jan 2027 to 18:00 on Thu 7th Jan 2027. Reason: NIW -Full Service Water Connx Diversion in place. Alternative Route Via: Diversion 1: U5476 ANNAGHGAD ROAD, B0030 CORRASMOO ROAD, A0037 CONCESSION ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3ce42e3a0685e56603f5db69",
+          "title": "A0002, NEWRY STREET, WARRENPOINT - Lane closure, A0002, NEWRY STREET, WARRENPOINT",
+          "summary": "location of works Roadworks will operate as follows:- 07:00 - 12:00 Reason: NIW - Replace Manhole Cover and Frame",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e0d52d6bcb2b69b2f8c4f3ae",
+          "title": "B0112, CHURCH ROAD, BESSBROOK - Lane closure, B0112, CHURCH ROAD, BESSBROOK",
+          "summary": "Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Mon 4th Jan 2027. Reason: Works being completed to local business Lane closure required on main street for parking works vehicles",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:1df53d18f2ec564ae4cc6862",
           "title": "U3104, ELMWOOD PARK, CARRICKFERGUS - Lane closure, U3104, ELMWOOD PARK, CARRICKFERGUS",
@@ -8306,13 +8330,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-17T08:49:16.309305+00:00",
+      "checked_at": "2026-12-17T10:41:21.049163+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-17T08:49:16.309305+00:00",
+      "checked_at": "2026-12-17T10:41:21.049163+00:00",
       "items": []
     }
   }
