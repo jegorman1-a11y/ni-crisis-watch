@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-16T01:07:32.283477+00:00",
-  "checked_day": "2026-12-16",
+  "checked_at": "2026-12-17T00:53:41.423111+00:00",
+  "checked_day": "2026-12-17",
   "rows": [
     {
       "area": "Northern Ireland",
@@ -20,7 +20,7 @@
       "expected": null,
       "source": "ONS UK total",
       "url": "https://www.ons.gov.uk/visualisations/weeklydeathsdashboard/",
-      "status": "ok"
+      "status": "saved"
     },
     {
       "area": "England and Wales",
@@ -30,7 +30,7 @@
       "expected": 11365,
       "source": "ONS",
       "url": "https://www.ons.gov.uk/visualisations/weeklydeathsdashboard/",
-      "status": "ok"
+      "status": "saved"
     },
     {
       "area": "Scotland",
