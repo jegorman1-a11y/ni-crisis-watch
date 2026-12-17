@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-17T12:47:11.626410+00:00",
+  "generated_at": "2026-12-17T14:46:21.131784+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-17",
-          "max_c": 10.2,
+          "max_c": 10.5,
           "min_c": 5.3,
           "rain_pct": 100,
-          "wind_kmh": 43.2,
-          "weather_code": 61
+          "wind_kmh": 43.6,
+          "weather_code": 63
         },
         {
           "date": "2026-12-18",
-          "max_c": 8.9,
-          "min_c": 6.2,
+          "max_c": 9.1,
+          "min_c": 5.7,
           "rain_pct": 100,
           "wind_kmh": 31.3,
-          "weather_code": 61
+          "weather_code": 53
         },
         {
           "date": "2026-12-19",
-          "max_c": 10.0,
-          "min_c": 5.0,
+          "max_c": 10.3,
+          "min_c": 3.8,
           "rain_pct": 100,
-          "wind_kmh": 37.4,
+          "wind_kmh": 38.2,
           "weather_code": 63
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T12:47:11.626410+00:00",
+      "checked_at": "2026-12-17T14:46:21.131784+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,10 +143,10 @@
       "days": [
         {
           "date": "2026-12-17",
-          "max_c": 10.0,
+          "max_c": 9.8,
           "min_c": 4.7,
           "rain_pct": 31,
-          "wind_kmh": 18.4,
+          "wind_kmh": 17.6,
           "weather_code": 3
         },
         {
@@ -154,16 +154,16 @@
           "max_c": 10.2,
           "min_c": 8.3,
           "rain_pct": 100,
-          "wind_kmh": 20.9,
-          "weather_code": 53
+          "wind_kmh": 19.4,
+          "weather_code": 55
         },
         {
           "date": "2026-12-19",
-          "max_c": 10.0,
+          "max_c": 10.3,
           "min_c": 7.2,
           "rain_pct": 100,
-          "wind_kmh": 19.1,
-          "weather_code": 55
+          "wind_kmh": 20.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-20",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T12:47:11.626410+00:00",
+      "checked_at": "2026-12-17T14:46:21.131784+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,98 +280,98 @@
     "stories": {
       "UK": [
         {
+          "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
+          "url": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-17T14:33:15+00:00"
+        },
+        {
           "title": "At a glance: What's in Andy Burnham's 10-year plan?",
           "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
-          "published_at": "2026-12-17T12:38:34+00:00"
+          "published_at": "2026-12-17T14:24:29+00:00"
         },
         {
-          "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
-          "url": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss",
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-17T12:34:02+00:00"
+          "published_at": "2026-12-17T14:19:13+00:00"
         },
         {
-          "title": "PM promises free bus fares for some teens as part of 10-year plan",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-17T12:33:40+00:00"
-        },
-        {
-          "title": "'Council house building revolution': Burnham on new housing plan",
-          "url": "https://www.bbc.co.uk/news/videos/c60744d77jmdo?at_medium=RSS&at_campaign=rss",
+          "title": "Police drop assault investigation into MP",
+          "url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
-          "published_at": "2026-12-17T12:23:53+00:00"
+          "published_at": "2026-12-17T14:09:36+00:00"
         },
         {
           "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-17T12:08:21+00:00"
+          "published_at": "2026-12-17T14:04:59+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Daniel O'Donnell's Christmas nightmare - a snowman who steals his life... and wife",
-          "url": "https://www.bbc.co.uk/news/articles/cj93rr4rw0lgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T12:33:06+00:00"
-        },
-        {
-          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T12:08:21+00:00"
-        },
-        {
           "title": "Suspect device found in Royal Mail sorting office",
           "url": "https://www.bbc.co.uk/news/articles/c699ee4rd5vmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T11:50:07+00:00"
+          "published_at": "2026-12-17T14:23:08+00:00"
         },
         {
-          "title": "Enoch Burke interviewed by police over alleged assault on archbishop",
-          "url": "https://www.bbc.co.uk/news/articles/cwp833625p1eo?at_medium=RSS&at_campaign=rss",
+          "title": "Daniel O'Donnell's Christmas nightmare - a snowman who steals his life... and wife",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rr4rw0lgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T11:15:02+00:00"
+          "published_at": "2026-12-17T14:18:51+00:00"
         },
         {
-          "title": "McIlroy goes close to hole-in-one with putter",
-          "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
+          "title": "Man admits murdering woman found dead after fire in flat",
+          "url": "https://www.bbc.co.uk/news/articles/c6d711ylxdd9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T10:44:15+00:00"
+          "published_at": "2026-12-17T14:06:47+00:00"
+        },
+        {
+          "title": "Poundland rescue deal is 'Christmas miracle', say staff as jobs are saved",
+          "url": "https://www.bbc.co.uk/news/articles/cx9877lem5qmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-17T13:39:57+00:00"
+        },
+        {
+          "title": "BBC Newsline signed summary",
+          "url": "https://www.bbc.co.uk/news/videos/ckdd22kyq81o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-17T13:15:03+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Zelensky seeks Irish help to secure ceasefire in Ukraine",
-          "url": "https://www.rte.ie/news/europe/2026/1217/1603254-eu-summit/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T12:46:15+00:00"
-        },
-        {
-          "title": "NCH updates like 'Groundhog Day', committee hears",
-          "url": "https://www.rte.ie/news/2026/1217/1603250-nch-pac/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T12:41:35+00:00"
-        },
-        {
-          "title": "How did Ireland do during its EU presidency? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHp2MGZUdmhQTHRycWZqNl9oc0pKQ2g0RzBqdGtXaW5OMEdqTVRyNnk1VFZ2OFV2LWl2a0ticE90T1dlZnRrZVAwMmtnOG5nVUEtYWJrTGVFMkR3MzRrNTVDMkMyTzdUTTRnV0hSY25PWW1GSjBzbnZXSE5BalBpOEdmRGNqSEdsbW83SVZrWVRjREs4ZkE?oc=5",
+          "title": "No rural wastewater facilities built under new initiative - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWnFMaFlGZFZkYk5zaDNoSXZfcGE1ZHgyaUtrS3JSejEwUVhGNTBGUk9vb3lRSVRLUldPcExMbThJV0EwTGFoeE93elA1blpIWDN5TXlEamttWlFiNG9YYUt0aDlWYng4aFZ2RkVFQ2hqbGhwcWhrMmo1SzlBRUxXSTNB?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-17T12:18:55+00:00"
+          "published_at": "2026-12-17T14:42:36+00:00"
         },
         {
-          "title": "UK PM's 10-year Plan and winning elections",
-          "url": "https://www.rte.ie/news/2026/1217/1603245-burnham-10-year-plan-analysis/",
+          "title": "Significant rise in number of cybersecurity hacks - NCSC",
+          "url": "https://www.rte.ie/news/2026/1217/1603268-pac-cybersecurity/",
           "source": "RTÉ News",
-          "published_at": "2026-12-17T12:09:08+00:00"
+          "published_at": "2026-12-17T14:33:53+00:00"
         },
         {
-          "title": "Bill passed that removes need to display motor tax disc",
-          "url": "https://www.rte.ie/news/2026/1217/1603231-tax-disc/",
+          "title": "Govt won't commit to SF call for targeted energy credits - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9McjZUSl91djV6OHNKQkV1RkluSlZnLTJ0b183Z2E0U3pKMXdCX1hncHVGWnNWMmJnN1Q0UG5mSlZJTjUxZ0tYc1FHbVAxYno3REFvN1JQWFdwUEtxM1MxNDhKSEtGenJLQ3RjbXNOT2hQdw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-17T14:13:06+00:00"
+        },
+        {
+          "title": "Man jailed for 14 years for attempted murder in Dublin",
+          "url": "https://www.rte.ie/news/2026/1217/1603265-gabriel-valladares/",
           "source": "RTÉ News",
-          "published_at": "2026-12-17T11:25:32+00:00"
+          "published_at": "2026-12-17T14:09:50+00:00"
+        },
+        {
+          "title": "Households left exposed to energy price gouging - SF - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WZjRPbTkyVU1HMjFDRWdQdzZISDBNMTlqczBFRmVoRVNKUjMzcVA0UXJJOXlJS1A4bXR2YnRkekpHQ3Y2U2J4VkxoQmNWZjBDLXR5WmY0bU51OWtPY1NGUlpDVmt2cWlRR2hQRHNjQm1UUzg?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-17T13:42:47+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 24
+          "count": 29
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 30
+          "count": 27
         },
         {
           "source": "BBC NI Politics",
@@ -512,6 +512,294 @@
       "status": "ok",
       "items": [
         {
+          "id": "roadworks:8837725627abbd7cdec93165",
+          "title": "C0217, CHAPEL ROAD, CAMLOUGH - Road closure, C0217, CHAPEL ROAD, CAMLOUGH",
+          "summary": "Roadworks will operate from 08:00 on Mon 11th Jan 2027 to 18:00 on Fri 15th Jan 2027. Reason: Patching Works Diversion in place. Alternative Route Via: Diversion 1: U5150 CARROWBANE ROAD, U5152 KESH ROAD, A0025 NEWTOWN ROAD, A0025 OLD ROAD, U5651 MCCRINKS LANE, C0217 CHAPEL ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:778103d7a4e8ee6bfa2f1eb2",
+          "title": "U5151, LISSARAW ROAD, BESSBROOK - Road closure, U5151, LISSARAW ROAD, BESSBROOK",
+          "summary": "Roadworks will operate from 08:00 on Wed 6th Jan 2027 to 18:00 on Fri 8th Jan 2027. Reason: Patching Works Diversion in place. Alternative Route Via: Diversion 1: C0217 CHAPEL ROAD, U5150 CARROWBANE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1c5709b78a4d78cb6fc562e5",
+          "title": "C0157, CLANROLLA ROAD, CRAIGAVON - Road closure, C0157, CLANROLLA ROAD, CRAIGAVON",
+          "summary": "road closure Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: OH & UG CABLING WORKS Diversion in place. Alternative Route Via: Diversion 1: C0157 KNOCKMENAGH ROAD, B0002 MOYRAVERTY WEST ROAD, B0002 DRUMGOR WEST ROAD, B0002 BROWNLOW ROAD, B0002 BLUESTONE ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:aad86d4524606f97ece97845",
+          "title": "U1248, BALLYGARGAN ROAD, BLEARY - Road closure, U1248, BALLYGARGAN ROAD, BLEARY",
+          "summary": "road closure Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: OH & UG CABLING WORKS Diversion in place. Alternative Route Via: Diversion 1: U1247 CRANNY ROAD, C0154 SUGAR ISLAND ROAD, U1250 BLEARY ROAD, C0155 BLEARY ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:06e00b78d87bf0724e58106e",
+          "title": "C0151, OLD LURGAN ROAD, PORTADOWN - Lane closure, C0151, OLD LURGAN ROAD, PORTADOWN",
+          "summary": "lane closure Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: oh & ug cabling works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:68f591fefa6213305a1da6f4",
+          "title": "U9014, CRONSTOWN ROAD, NEWTOWNARDS - Lane closure, U9014, CRONSTOWN ROAD, NEWTOWNARDS",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Fri 22nd Jan 2027 to 16:30 on Fri 22nd Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:21cead84df2b788b0677b6f6",
+          "title": "C0367, MOSS ROAD, BALLYGOWAN - Lane closure, C0367, MOSS ROAD, BALLYGOWAN",
+          "summary": "MOSS ROAD, BALLYGOWAN Roadworks will operate from 09:30 on Tue 22nd Dec 2026 to 16:30 on Tue 22nd Dec 2026. Reason: complete BT cable jointing",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9e36b8c1dc35c617d08232c4",
+          "title": "U9013, HOLLYMOUNT PARK, NEWTOWNARDS - Lane closure, U9013, HOLLYMOUNT PARK, NEWTOWNARDS",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Fri 15th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:09ec755a4d4e8ae02c25a24b",
+          "title": "U0134, BALLOO ROAD, BANGOR - Lane closure, U0134, BALLOO ROAD, BANGOR",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Thu 14th Jan 2027 to 16:30 on Thu 14th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d9cb1090eb7a0c4667cf4cf9",
+          "title": "U9014, ABBEYDALE AVENUE, NEWTOWNARDS - Lane closure, U9014, ABBEYDALE AVENUE, NEWTOWNARDS",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Fri 15th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:eecbe30adc341b5e676a6f67",
+          "title": "U0126, OLD SHORE ROAD, NEWTOWNARDS - Lane closure, U0126, OLD SHORE ROAD, NEWTOWNARDS",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Fri 15th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:824b83e140f4a5546ed97594",
+          "title": "U9013, TARA CRESCENT, NEWTOWNARDS - Lane closure, U9013, TARA CRESCENT, NEWTOWNARDS",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Fri 15th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:63af310deac5011af5194fe6",
+          "title": "U8018, GODFREY AVENUE, BANGOR - Lane closure, U8018, GODFREY AVENUE, BANGOR",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Fri 15th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:042451e443588cb3301af5b1",
+          "title": "U8016, CENTRAL STREET, BANGOR - Lane closure, U8016, CENTRAL STREET, BANGOR",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4bac401d739fbe07d5c4d339",
+          "title": "U9014, REGENCY PARK, NEWTOWNARDS - Lane closure, U9014, REGENCY PARK, NEWTOWNARDS",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Wed 13th Jan 2027 to 16:30 on Wed 13th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:23e0fa0f11890de0e7a4961b",
+          "title": "U8002, SILVERSTREAM AVENUE, BANGOR - Lane closure, U8002, SILVERSTREAM AVENUE, BANGOR",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:24c103697ec6a6b92c8a0e84",
+          "title": "C0270, GLEN ROAD, COMBER - Lane closure, C0270, GLEN ROAD, COMBER",
+          "summary": "location of works Roadworks will operate from 09:30 on Wed 20th Jan 2027 to 16:30 on Wed 20th Jan 2027. Reason: NIW - Replace or Inst Boundary Box or S Cock",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:00aafa9b3c3b4e3bebcaef13",
+          "title": "B0062, FINVOY ROAD, BALLYMONEY - Lane closure, B0062, FINVOY ROAD, BALLYMONEY",
+          "summary": "Roadworks will operate from 09:30 on Mon 21st Dec 2026 to 16:30 on Tue 22nd Dec 2026. Reason: The closure is to assist with the installation of new NIE underground mains cables.",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ba9b06fcf3cac309dc5fe0ac",
+          "title": "C0252, CASTLE STREET, BANGOR - Lane closure, C0252, CASTLE STREET, BANGOR",
+          "summary": "location of works Roadworks will operate from Tue 5th Jan 2027 to Thu 7th Jan 2027. Continuously from first day / last day on following times:- 09:30 05-1-2027 - 16:30 07-01-2027 Reason: NIW - Replacement PRV and New Meter",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:8d150029cafdf2119baf969d",
+          "title": "B0066, CASTLECAT ROAD, BUSHMILLS - Lane closure, B0066, CASTLECAT ROAD, BUSHMILLS",
+          "summary": "B0066, CASTLECAT ROAD, BUSHMILLS Roadworks will operate from 09:30 on Mon 18th Jan 2027 to 16:30 on Fri 22nd Jan 2027. Reason: Civils, Poling and overhead cabling on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d86c929f4f77c2eeb6b4cfe6",
+          "title": "B0015, WHITEPARK ROAD, BALLINTOY - Lane closure, B0015, WHITEPARK ROAD, BALLINTOY",
+          "summary": "B0015, WHITEPARK ROAD, BALLINTOY Roadworks will operate from 09:30 on Mon 18th Jan 2027 to 16:30 on Tue 19th Jan 2027. Reason: Civils and Test, Rod and Roping on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:bbe613855ff739a6dbcfcb60",
+          "title": "U5154, CARRICKCLOGHAN ROAD, CAMLOUGH - Road closure, U5154, CARRICKCLOGHAN ROAD, CAMLOUGH",
+          "summary": "Roadworks will operate from 08:00 on Mon 4th Jan 2027 to 18:00 on Thu 7th Jan 2027. Reason: Patching Works Diversion in place. Alternative Route Via: Diversion 1: C0217 CHAPEL ROAD, U5651 MCCRINKS LANE, A0025 NEWTOWN ROAD, A0025 OLD ROAD, U5155 OLD ROAD, U5153 CARRICKCLOGHAN HILL",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e1f56100cc1419cd026a4d26",
+          "title": "U5153, CARRICKCLOGHAN HILL, CAMLOUGH - Road closure, U5153, CARRICKCLOGHAN HILL, CAMLOUGH",
+          "summary": "Roadworks will operate from 08:00 on Mon 4th Jan 2027 to 18:00 on Wed 6th Jan 2027. Reason: Patching Work Diversion in place. Alternative Route Via: Diversion 1: U5155 OLD ROAD, A0025 OLD ROAD, A0025 NEWTOWN ROAD, U5651 MCCRINKS LANE, C0217 CHAPEL ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:2759d796d65b07371128c834",
+          "title": "U0361, LISTOODER ROAD, SAINTFIELD - Road closure, U0361, LISTOODER ROAD, SAINTFIELD",
+          "summary": "LISTOODER ROAD, SAINTFIELD Roadworks will operate from 08:00 on Wed 13th Jan 2027 to 18:00 on Wed 13th Jan 2027. Reason: replacement of BT poles Diversion in place. Alternative Route Via: Diversion 1: C0279 JUNCTION ROAD, A0007 CROSSGAR ROAD, U0125 OLD GRAND JURY ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:a27fe962556f00016b15d0d0",
+          "title": "A0001, A1 CHANCELLORS ROAD ON-SLIP ROAD (NORTH BOUND), NEWRY - Road closure, A0001, A1 CHANCELLORS ROAD ON-SLIP ROAD (NORTH BOUND), NEWRY",
+          "summary": "A1 Chancellor's Road Northbound On-slip Roadworks will operate from 23:00 on Thu 17th Dec 2026 to 06:00 on Fri 18th Dec 2026. Reason: Category 1 Barrier Repair Diversion in place. Alternative Route Via: Diversion 1: A0001 A1 CHANCELLORS ROAD ON-SLIP ROAD (NORTH BOUND), A0001 A1 NEWRY BY-PASS SLIP ROAD (SOUTH BOUND), A0001 A1 NEWRY BY-PASS ON-SLIP ROAD (SOUTH BOUND), A0001 A1 NEWRY BY-PASS DUAL CAR",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:b0fc0fafe154fc2dd3c1b1d5",
+          "title": "B0023, BALLYLESSON ROAD, BELFAST - Lane closure, B0023, BALLYLESSON ROAD, BELFAST",
+          "summary": "works area Roadworks will operate from 09:30 on Thu 14th Jan 2027 to 16:30 on Thu 14th Jan 2027. Reason: Fibre Install",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ecde3c6fd7acf6cd7525bfba",
+          "title": "U0932, FOYGH ROAD, DUNGANNON - Road closure, U0932, FOYGH ROAD, DUNGANNON",
+          "summary": "Roadworks will operate from 09:00 on Wed 20th Jan 2027 to 17:00 on Wed 20th Jan 2027. Reason: NIE Overhead Line Works Diversion in place. Alternative Route Via: Diversion 1: U0932 FOYGH ROAD, C0636 CASTLECAULFIELD ROAD, B0043 MAIN STREET, B0043 POMEROY ROAD, C0634 GORTNAGOLA ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d1deecbd194e8a9f6d670307",
+          "title": "B0178, COMBER ROAD, HILLSBOROUGH - Lane closure, B0178, COMBER ROAD, HILLSBOROUGH",
+          "summary": "location of works Roadworks will operate from 09:30 on Wed 20th Jan 2027 to 16:30 on Wed 20th Jan 2027. Reason: NIW - Replace or Rebuild Chamber (SV AV FH)",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:a113f1d33b0b33d7ba4cf186",
+          "title": "U1103, CHURCH ROAD, HOLYWOOD - Lane closure, U1103, CHURCH ROAD, HOLYWOOD",
+          "summary": "148 Church Road Roadworks will operate from 09:30 on Tue 26th Jan 2027 to 16:30 on Tue 26th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:57103f289f71ff352fc97414",
+          "title": "U9201, THE ANCHORAGE, DONAGHADEE - Lane closure, U9201, THE ANCHORAGE, DONAGHADEE",
+          "summary": "10 The Anchorage Roadworks will operate from 08:00 on Mon 25th Jan 2027 to 18:00 on Mon 25th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3b5d3e0a8fe20e082cfcf3e4",
+          "title": "U9201, COPELAND SQUARE, DONAGHADEE - Lane closure, U9201, COPELAND SQUARE, DONAGHADEE",
+          "summary": "10 Copeland Square Roadworks will operate from 08:00 on Mon 25th Jan 2027 to 18:00 on Mon 25th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:76e33f6339c19df15e59c4ac",
+          "title": "C0272, CARRICKMANNON ROAD, SAINTFIELD - Lane closure, C0272, CARRICKMANNON ROAD, SAINTFIELD",
+          "summary": "lane closure Roadworks will operate from 08:00 on Mon 21st Dec 2026 to 18:00 on Tue 22nd Dec 2026. Reason: OH & UG CABLING WORKS",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:b47f76aa4afb9f2acba625ba",
+          "title": "U2132, KILLYLANE ROAD, GREYSTEEL - Lane closure, U2132, KILLYLANE ROAD, GREYSTEEL",
+          "summary": "Roadworks will operate from 09:30 on Tue 19th Jan 2027 to 16:30 on Tue 19th Jan 2027. Reason: NIE Overhead Line Work",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e7358cb0bcc1484252bb3e66",
+          "title": "C0253, KILLAUGHEY ROAD, DONAGHADEE - Lane closure, C0253, KILLAUGHEY ROAD, DONAGHADEE",
+          "summary": "C0253, KILLAUGHEY ROAD, DONAGHADEE Roadworks will operate from 09:30 on Thu 21st Jan 2027 to 16:30 on Wed 27th Jan 2027. Reason: Splicing & Testing on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:03f557fd67b75ca48cacb899",
+          "title": "C0368, GREEN ROAD, BANGOR - Lane closure, C0368, GREEN ROAD, BANGOR",
+          "summary": "C0368, GREEN ROAD, BANGOR Roadworks will operate from 09:30 on Thu 21st Jan 2027 to 16:30 on Wed 27th Jan 2027. Reason: Splicing & Testing on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d74101d0bb394b47065e494d",
+          "title": "C0251, CRAWFORDSBURN ROAD, NEWTOWNARDS - Lane closure, C0251, CRAWFORDSBURN ROAD, NEWTOWNARDS",
+          "summary": "Roadworks will operate from 09:30 on Tue 2nd Feb 2027 to 16:30 on Tue 2nd Feb 2027. Reason: Tree Cutting Works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d4c745305d2bc972a3e24316",
+          "title": "U0127, GREENLEA CRESCENT, NEWTOWNARDS - Road closure, U0127, GREENLEA CRESCENT, NEWTOWNARDS",
+          "summary": "Work Area Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: Fiber Install for customer Diversion in place. Alternative Route Via: Diversion 1: U0127 BALLYREAGH ROAD, B0172 MOVILLA ROAD, U9017 ABBOT DRIVE, U0126 BOWTOWN ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ae8d77ea1293018135f90d9e",
+          "title": "U9204, BENNETTS AVENUE, DONAGHADEE - Lane closure, U9204, BENNETTS AVENUE, DONAGHADEE",
+          "summary": "17 Bennetts Avenue Roadworks will operate from 08:00 on Tue 12th Jan 2027 to 18:00 on Wed 13th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4e0be3790abffd031c03f99f",
+          "title": "U8015, BRYANSBURN GARDENS, BANGOR - Lane closure, U8015, BRYANSBURN GARDENS, BANGOR",
+          "summary": "11 & 12 Bryansburn Gardens Roadworks will operate from 08:00 on Tue 12th Jan 2027 to 18:00 on Tue 12th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:b6cf1eb4997cf429d566569c",
+          "title": "U1556, LONDON STREET, LONDONDERRY - Road closure, U1556, LONDON STREET, LONDONDERRY",
+          "summary": "Roadworks will operate from 08:00 on Mon 11th Jan 2027 to 18:00 on Wed 13th Jan 2027. Reason: Solar panel installation Diversion in place. Alternative Route Via: Diversion 1: U1556 PUMP STREET, U1556 LONDON STREET",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:08c1b38c47f58808a07d15a2",
+          "title": "A0044, DRONES ROAD, ARMOY - Lane closure, A0044, DRONES ROAD, ARMOY",
+          "summary": "A0044, DRONES ROAD, ARMOY Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Thu 14th Jan 2027. Reason: Fibre Blow & Splicing on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9622dd8207eab092341c1dca",
+          "title": "U9105, RAILWAY STREET, COMBER - Road closure, U9105, RAILWAY STREET, COMBER",
+          "summary": "Closure Map Roadworks will operate from 09:00 on Thu 7th Jan 2027 to 17:00 on Fri 15th Jan 2027. Reason: Footway and Carriageway Resurfacing Works Diversion in place. Alternative Route Via: Diversion 1: A0021 BALLYGOWAN ROAD, A0021 BRAE SIDE, A0021 HIGH STREET, U9107 CASTLE STREET, U9107 MILL STREET",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1a4034ad5f42fe493605f2e1",
+          "title": "A5002, WHITEPARK ROAD, BUSHMILLS - Lane closure, A5002, WHITEPARK ROAD, BUSHMILLS",
+          "summary": "A5002, WHITEPARK ROAD, BUSHMILLS Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Cabling and Blowing Fibre Cable on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:793ccae917d0b0a6f3856d50",
+          "title": "B0067, MAIN STREET, MOSSIDE - Lane closure, B0067, MOYARGET ROAD, MOSSIDE",
+          "summary": "B0067, MOYARGET ROAD-MAIN STREET, MOSSIDE Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Wed 13th Jan 2027. Reason: Cabling and Blowing Fibre Cable on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:07cfc4a541ec4eab333d7718",
+          "title": "B0062, CRAIGS ROAD, RASHARKIN - Lane closure, B0062, CRAIGS ROAD, RASHARKIN",
+          "summary": "B0062, CRAIGS ROAD, RASHARKIN Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Testing, Rodding and Roping with possible minor excavation on the Fibrus Network",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:8dc60226c9fbd2613318223b",
+          "title": "U2207, DERAMORE PARK, BALLYMENA - Lane closure, U2207, DERAMORE PARK, BALLYMENA",
+          "summary": "Roadworks will operate from Mon 4th Jan 2027 to Sun 31st Jan 2027. Continuously from first day / last day on following times:- start 04 01 27 8am finish 31 01 27 5pm Local Access Maintained for Residents in Works area. Advance Notice Boards to be put in place. Translink and Educational Authority to be notified. Reason: Manhole Chamber Construction",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:c4df6ae46641e533187e2618",
+          "title": "B0016, KILRAUGHTS ROAD, KILRAGHTS - Lane closure, B0016, KILRAUGHTS ROAD, KILRAGHTS",
+          "summary": "Roadworks will operate from 09:30 on Wed 13th Jan 2027 to 16:30 on Wed 13th Jan 2027. Reason: NIE Networks - Pole Replacement & Restringing",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:b0517e29933c7a6a8d7c007c",
+          "title": "B0016, KILRAUGHTS ROAD, DUNAGHY - Lane closure, B0016, KILRAUGHTS ROAD, DUNAGHY",
+          "summary": "Roadworks will operate from 09:30 on Tue 12th Jan 2027 to 16:30 on Tue 12th Jan 2027. Reason: NIE Networks - Pole Replacement & Restringing",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
           "id": "roadworks:9915dd024c20f628fb29c45c",
           "title": "U0185, LISDOONAN ROAD, CARRYDUFF - Road closure, U0185, LISDOONAN ROAD, CARRYDUFF",
           "summary": "LISDOONAN ROAD, CARRYDUFF Roadworks will operate from 08:00 on Mon 11th Jan 2027 to 18:00 on Mon 11th Jan 2027. Reason: replacement of BT poles Diversion in place. Alternative Route Via: Diversion 1: C0296 BALLYKNOCKAN ROAD, U0190 MONLOUGH ROAD",
@@ -530,39 +818,15 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:b0fc0fafe154fc2dd3c1b1d5",
-          "title": "B0023, BALLYLESSON ROAD, BELFAST - Lane closure, B0023, BALLYLESSON ROAD, BELFAST",
-          "summary": "works area Roadworks will operate from 09:30 on Thu 14th Jan 2027 to 16:30 on Thu 14th Jan 2027. Reason: Fibre Install",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:d1deecbd194e8a9f6d670307",
-          "title": "B0178, COMBER ROAD, HILLSBOROUGH - Lane closure, B0178, COMBER ROAD, HILLSBOROUGH",
-          "summary": "location of works Roadworks will operate from 09:30 on Wed 20th Jan 2027 to 16:30 on Wed 20th Jan 2027. Reason: NIW - Replace or Rebuild Chamber (SV AV FH)",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:c7184ba2a2218b07d35171a4",
           "title": "A0006, FOREGLEN ROAD, DUNGIVEN - Lane closure, A0006, FOREGLEN ROAD, DUNGIVEN",
           "summary": "Roadworks will operate from 08:00 on Sun 3rd Jan 2027 to 18:00 on Sat 13th Mar 2027. Reason: Construction of new cycle path",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:b47f76aa4afb9f2acba625ba",
-          "title": "U2132, KILLYLANE ROAD, GREYSTEEL - Lane closure, U2132, KILLYLANE ROAD, GREYSTEEL",
-          "summary": "Roadworks will operate from 09:30 on Tue 19th Jan 2027 to 16:30 on Tue 19th Jan 2027. Reason: NIE Overhead Line Work",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:d3a9d7805f87a4b3c42bf3ea",
           "title": "M0002, M2 MOTORWAY (SOUTH BOUND), TEMPLEPATRICK - Lane closure, M0002, M2 MOTORWAY (SOUTH BOUND), TEMPLEPATRICK",
           "summary": "M2 SB Lane 1 Roadworks will operate as follows:- 23:00-02:00 Lane 1 closure Reason: CAT 1 Carriageway Repairs",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:4e0be3790abffd031c03f99f",
-          "title": "U8015, BRYANSBURN GARDENS, BANGOR - Lane closure, U8015, BRYANSBURN GARDENS, BANGOR",
-          "summary": "11 & 12 Bryansburn Gardens Roadworks will operate from 08:00 on Tue 12th Jan 2027 to 18:00 on Tue 12th Jan 2027. Reason: new gas connection",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -623,24 +887,6 @@
           "id": "roadworks:a74a5f8089358414fa0d81c6",
           "title": "C0090, BURNQUARTER ROAD, BALLYMONEY - Lane closure, C0090, BURNQUARTER ROAD, BALLYMONEY",
           "summary": "Roadworks will operate from 09:30 on Wed 6th Jan 2027 to 16:30 on Wed 6th Jan 2027. Reason: Telecoms Works - Maintenance to phone mast TTM - 2-way Temporary traffic signals",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:1a4034ad5f42fe493605f2e1",
-          "title": "A5002, WHITEPARK ROAD, BUSHMILLS - Lane closure, A5002, WHITEPARK ROAD, BUSHMILLS",
-          "summary": "A5002, WHITEPARK ROAD, BUSHMILLS Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Cabling and Blowing Fibre Cable on the Fibrus Network",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:793ccae917d0b0a6f3856d50",
-          "title": "B0067, MAIN STREET, MOSSIDE - Lane closure, B0067, MOYARGET ROAD, MOSSIDE",
-          "summary": "B0067, MOYARGET ROAD-MAIN STREET, MOSSIDE Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Wed 13th Jan 2027. Reason: Cabling and Blowing Fibre Cable on the Fibrus Network",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:07cfc4a541ec4eab333d7718",
-          "title": "B0062, CRAIGS ROAD, RASHARKIN - Lane closure, B0062, CRAIGS ROAD, RASHARKIN",
-          "summary": "B0062, CRAIGS ROAD, RASHARKIN Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Testing, Rodding and Roping with possible minor excavation on the Fibrus Network",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8545,13 +8791,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-17T12:47:11.626410+00:00",
+      "checked_at": "2026-12-17T14:46:21.131784+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-17T12:47:11.626410+00:00",
+      "checked_at": "2026-12-17T14:46:21.131784+00:00",
       "items": []
     }
   }
