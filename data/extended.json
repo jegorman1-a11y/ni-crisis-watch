@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:43:05.361383+00:00",
+  "generated_at": "2026-12-17T06:53:35.849658+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,7 +9,7 @@
           "max_c": 10.3,
           "min_c": 5.3,
           "rain_pct": 100,
-          "wind_kmh": 42.1,
+          "wind_kmh": 40.7,
           "weather_code": 63
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T04:43:05.361383+00:00",
+      "checked_at": "2026-12-17T06:53:35.849658+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-17",
           "max_c": 10.1,
-          "min_c": 5.8,
+          "min_c": 5.2,
           "rain_pct": 31,
           "wind_kmh": 21.2,
           "weather_code": 51
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T04:43:05.361383+00:00",
+      "checked_at": "2026-12-17T06:53:35.849658+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -294,11 +294,11 @@
         {
           "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
           "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
+          "source": "BBC Politics",
           "published_at": "2026-12-16T22:31:12+00:00"
         },
         {
-          "title": "New BBC licence fee plan for every household set out by culture secretary",
+          "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
           "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-16T21:27:42+00:00"
@@ -312,13 +312,19 @@
       ],
       "Northern Ireland": [
         {
+          "title": "A welcome cry - breeding waders take flight with extra support",
+          "url": "https://www.bbc.co.uk/news/articles/c6kg7wvdzkmdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-17T06:17:24+00:00"
+        },
+        {
           "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
           "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-17T00:01:02+00:00"
         },
         {
-          "title": "Man arrested following 'suspicious death' of woman",
+          "title": "Man arrested after 'suspicious death' of woman",
           "url": "https://www.bbc.co.uk/news/articles/cwlymmnvgprvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-16T21:57:18+00:00"
@@ -334,58 +340,59 @@
           "url": "https://www.bbc.co.uk/news/articles/c6792p25e75xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-16T18:03:44+00:00"
-        },
-        {
-          "title": "Stormont Brake arguments not persuasive,  says Bryant",
-          "url": "https://www.bbc.co.uk/news/articles/cwn7030en2z2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-16T17:58:32+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Major disruption looming at Aer Lingus due to strike",
-          "url": "https://www.rte.ie/news/2026/1217/1603189-aer-lingus-strike/",
+          "title": "Trump vetoes Epstein files transparency bill",
+          "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/",
           "source": "RTÉ News",
-          "published_at": "2026-12-17T01:33:18+00:00"
+          "published_at": "2026-12-17T06:48:36+00:00"
         },
         {
-          "title": "Taoiseach draws a close to Ireland's presidency of the EU",
-          "url": "https://www.rte.ie/news/2026/1217/1603188-ireland-eu-presidecy/",
+          "title": "Hero's welcome home for Cork man after epic Everest cycle",
+          "url": "https://www.rte.ie/news/2026/1217/1603192-cyclist-everest-hero/",
           "source": "RTÉ News",
-          "published_at": "2026-12-17T01:19:41+00:00"
+          "published_at": "2026-12-17T06:48:22+00:00"
         },
         {
-          "title": "ECB rate decision to hit tracker mortgage holders",
-          "url": "https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T00:16:20+00:00"
-        },
-        {
-          "title": "Ireland 'extremely exposed' to risks of AI bubble - ESRI",
-          "url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T00:10:29+00:00"
-        },
-        {
-          "title": "€180m energy support fund goes largely unspent - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FWmFFb1hZU2dJT2ppVWZvMzRsVDdkc0lyZ19LcVVYdUdtdmhEVGhEc0ktdnhaaFMtNWYtQW96YVdYaTdiaXJGNmRnSkVscmxwUy1ITjBEZ1pIN3BneXR6M0E3MkhaMTNwcFE?oc=5",
+          "title": "Ireland could grow its way out of climate hypocrisy - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3VwX2pFTWE3ZmpJUTRjNElhRld4cjY4TWRuNDlUcnU5ZjJsbi15Sm1Sck84UFp6QjEtcV9xLUFmU1lHZlVzRlNwOVJQcGkwR1pyX0RKVldmcm1BcUZJcG44aVBDTk1kaU4yaHVGMmhoTnp0XzhjTjZZbXIzX0YwSlF6RXNnU0hiLXhPUVFYM3FVbkJrV0pnRkRBNkwyNFJvemxkcU40a1N5SVMzbGN5RkFzaTFqZl9F?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-17T00:01:28+00:00"
+          "published_at": "2026-12-17T06:11:15+00:00"
+        },
+        {
+          "title": "No rural wastewater facilities built under new initiative - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92M2RkSWk1ZzE1V200M0g3NUNlYk4xSnFndFNIYU1wcW9LcWE1c051QnRjYUZrMTJPcHpzQTdnaGRoQTJXa1JlWnpXank5ZWVRQW1Vb2tobXJKX0tVN1p1eWRMZHdDNjRELWx5UGFaNldxZw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-17T06:09:54+00:00"
+        },
+        {
+          "title": "How paedophile hunters unmasked a Donegal predator priest - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPczBWY0pRVnk3YTlrTUpQa0s1QXdCaERwaFpPbWQzNU1WMm9fenlRYktNdllrQ2ZOQTFGbHFpeVVaYmt1ZFFkSGNaaTdORkduWGY2TVZJOUJfaDlYMTNiTXl3S1NsQl9zYnp1XzBXckVnXzlVaHNYWjJiQTIzSVg0VmZYdVF0Nzd6MWZpLTYxWFlRY3ZnT2RybENkWmN1V24tYjZ1c1UyNnNWQQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-17T06:03:02+00:00"
         }
       ]
     },
     "priority": {
       "UK": [],
       "Northern Ireland": [],
-      "Republic of Ireland": []
+      "Republic of Ireland": [
+        {
+          "title": "Varadkar says playing UK PM in AI simulation brought back memories of pandemic - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXplU0RCZkZxR2pFS0w0YW5sWlZZQWZ3MXZFNm9tc0I1alN2T2tDeTh1MHFfOVFkczA5ZmIzQ29WNzNhWFRyWnI3eGNRNHhXLVF1S1p0eGRZaG50NzhjRXBocFAtVDFlcUZVbmo5ZUg1VEhvemJYV01KcVFVQ1BtMjJxa0IzLTgyQ3ZuSFc4S3NJZ09MMlYyTW42c04weHFsOW1rRFN4X3JVeklIR2pRZTVBZm5kN2JILVhONTBhWHlzaDZk?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-17T06:02:28+00:00"
+        }
+      ]
     },
     "sources": {
       "UK": [
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 29
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -397,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 39
+          "count": 26
         },
         {
           "source": "BBC NI Politics",
@@ -8298,13 +8305,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-17T04:43:05.361383+00:00",
+      "checked_at": "2026-12-17T06:53:35.849658+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-17T04:43:05.361383+00:00",
+      "checked_at": "2026-12-17T06:53:35.849658+00:00",
       "items": []
     }
   }
