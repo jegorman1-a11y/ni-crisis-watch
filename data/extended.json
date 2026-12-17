@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-17T02:44:01.785417+00:00",
+  "generated_at": "2026-12-17T04:43:05.361383+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-17",
-          "max_c": 10.4,
-          "min_c": 5.4,
+          "max_c": 10.3,
+          "min_c": 5.3,
           "rain_pct": 100,
-          "wind_kmh": 42.8,
+          "wind_kmh": 42.1,
           "weather_code": 63
         },
         {
           "date": "2026-12-18",
-          "max_c": 8.6,
-          "min_c": 6.3,
+          "max_c": 8.5,
+          "min_c": 6.1,
           "rain_pct": 100,
-          "wind_kmh": 33.5,
+          "wind_kmh": 32.8,
           "weather_code": 63
         },
         {
           "date": "2026-12-19",
-          "max_c": 10.0,
-          "min_c": 4.7,
+          "max_c": 9.4,
+          "min_c": 4.5,
           "rain_pct": 100,
-          "wind_kmh": 31.1,
+          "wind_kmh": 37.1,
           "weather_code": 63
         },
         {
           "date": "2026-12-20",
           "max_c": 7.8,
           "min_c": 1.7,
-          "rain_pct": 82,
+          "rain_pct": 84,
           "wind_kmh": 32.0,
           "weather_code": 61
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-21",
           "max_c": 7.6,
           "min_c": 1.5,
-          "rain_pct": 69,
+          "rain_pct": 70,
           "wind_kmh": 26.3,
           "weather_code": 53
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-22",
           "max_c": 7.8,
           "min_c": 3.4,
-          "rain_pct": 16,
+          "rain_pct": 14,
           "wind_kmh": 24.1,
           "weather_code": 3
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T02:44:01.785417+00:00",
+      "checked_at": "2026-12-17T04:43:05.361383+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,33 +143,33 @@
       "days": [
         {
           "date": "2026-12-17",
-          "max_c": 10.0,
-          "min_c": 6.2,
-          "rain_pct": 33,
-          "wind_kmh": 19.4,
+          "max_c": 10.1,
+          "min_c": 5.8,
+          "rain_pct": 31,
+          "wind_kmh": 21.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-18",
           "max_c": 10.2,
-          "min_c": 8.4,
-          "rain_pct": 96,
-          "wind_kmh": 21.2,
-          "weather_code": 61
+          "min_c": 8.2,
+          "rain_pct": 100,
+          "wind_kmh": 22.0,
+          "weather_code": 63
         },
         {
           "date": "2026-12-19",
           "max_c": 10.1,
-          "min_c": 7.9,
+          "min_c": 8.3,
           "rain_pct": 100,
-          "wind_kmh": 21.3,
+          "wind_kmh": 21.9,
           "weather_code": 53
         },
         {
           "date": "2026-12-20",
           "max_c": 8.3,
           "min_c": 5.2,
-          "rain_pct": 38,
+          "rain_pct": 51,
           "wind_kmh": 15.1,
           "weather_code": 51
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-21",
           "max_c": 7.7,
           "min_c": 3.3,
-          "rain_pct": 78,
+          "rain_pct": 77,
           "wind_kmh": 20.9,
           "weather_code": 53
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-22",
           "max_c": 7.8,
           "min_c": 5.4,
-          "rain_pct": 43,
+          "rain_pct": 33,
           "wind_kmh": 19.1,
           "weather_code": 61
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T02:44:01.785417+00:00",
+      "checked_at": "2026-12-17T04:43:05.361383+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+          "url": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-17T03:09:13+00:00"
+        },
+        {
+          "title": "UK to have warmest year ever in 2026, Met Office says",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-17T00:51:09+00:00"
+        },
         {
           "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
           "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
@@ -296,18 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "published_at": "2026-12-16T20:35:21+00:00"
-        },
-        {
-          "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
-          "url": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T20:24:22+00:00"
-        },
-        {
-          "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
-          "url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-16T19:41:08+00:00"
         }
       ],
       "Northern Ireland": [
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 27
+          "count": 29
         },
         {
           "source": "BBC Politics",
@@ -8298,13 +8298,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-17T02:44:01.785417+00:00",
+      "checked_at": "2026-12-17T04:43:05.361383+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-17T02:44:01.785417+00:00",
+      "checked_at": "2026-12-17T04:43:05.361383+00:00",
       "items": []
     }
   }
