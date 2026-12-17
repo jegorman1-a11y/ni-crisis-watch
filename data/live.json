@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-17T16:39:15.433889Z",
+  "generated_at": "2026-12-17T18:40:39.080675Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-17T16:39:15.433889Z",
+      "checked_at": "2026-12-17T18:40:39.080675Z",
       "status": "ok",
-      "last_success": "2026-12-17T16:39:15.433889Z",
+      "last_success": "2026-12-17T18:40:39.080675Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-17T16:39:15.433889Z",
+      "checked_at": "2026-12-17T18:40:39.080675Z",
       "status": "ok",
-      "last_success": "2026-12-17T16:39:15.433889Z",
+      "last_success": "2026-12-17T18:40:39.080675Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-17T16:39:15.433889Z",
+      "checked_at": "2026-12-17T18:40:39.080675Z",
       "status": "ok",
-      "last_success": "2026-12-17T16:39:15.433889Z",
+      "last_success": "2026-12-17T18:40:39.080675Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,49 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-17T16:39:15.433889Z",
+      "checked_at": "2026-12-17T18:40:39.080675Z",
       "status": "ok",
-      "last_success": "2026-12-17T16:39:15.433889Z",
+      "last_success": "2026-12-17T18:40:39.080675Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Research: Health Protection Report volume 20 (2026)",
+      "summary": "A national public health bulletin from the UK Health Security Agency (UKHSA).",
+      "published": "2026-12-17T17:45:02Z",
+      "url": "https://www.gov.uk/government/publications/health-protection-report-volume-20-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Environmental monitoring following the Grenfell Tower fire",
+      "summary": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
+      "published": "2026-12-17T17:00:01Z",
+      "url": "https://www.gov.uk/government/publications/environmental-monitoring-following-the-grenfell-tower-fire",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Pneumococcal vaccine coverage estimates",
+      "summary": "Annual reports from the national pneumococcal immunisation programme for adults aged 65 years and over, and for clinical risk groups.",
+      "published": "2026-12-17T17:00:00Z",
+      "url": "https://www.gov.uk/government/publications/pneumococcal-vaccine-coverage-estimates",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Mycoplasma pneumoniae surveillance: annual reports",
+      "summary": "Summaries of Mycoplasma pneumoniae infection reports from UKHSA and NHS laboratories in England and Wales.",
+      "published": "2026-12-17T17:00:00Z",
+      "url": "https://www.gov.uk/government/publications/mycoplasma-pneumoniae-surveillance-january-2019-to-march-2024",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Guidance: Malaria prevention guidelines for travellers from the UK 2026",
       "summary": "The UK Malaria Expert Advisory Group (formerly the Advisory Committee on Malaria Prevention) updates and reissues these guidelines every year for UK travellers.",
@@ -185,42 +221,6 @@
       "summary": "Information and resources to support UKHSA's national DBS testing service to improve uptake of testing in primary care of infants born to mothers living with hepatitis B.",
       "published": "2026-12-17T09:47:24Z",
       "url": "https://www.gov.uk/guidance/hepatitis-b-dried-blood-spot-dbs-testing-for-children",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: National norovirus and rotavirus surveillance reports: 2026 to 2027 season",
-      "summary": "Reports of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in hospital settings in England during the 2026 to 2027 season.",
-      "published": "2026-12-17T09:30:12Z",
-      "url": "https://www.gov.uk/government/statistics/national-norovirus-and-rotavirus-surveillance-reports-2026-to-2027-season",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Gastrointestinal infections and outbreak statistics for England",
-      "summary": "Surveillance data relating to gastrointestinal pathogens.",
-      "published": "2026-12-17T09:30:12Z",
-      "url": "https://www.gov.uk/government/publications/gastrointestinal-infections-in-england",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Salmonella statistical releases",
-      "summary": "Statistical release in response to cases of Salmonella in England connected to the outbreak likely associated with imported eggs.",
-      "published": "2026-12-17T09:30:11Z",
-      "url": "https://www.gov.uk/government/publications/salmonella-statistical-releases",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: UKHSA FluSurvey surveillance system",
-      "summary": "Information on the FluSurvey surveillance system data.",
-      "published": "2026-12-17T09:30:10Z",
-      "url": "https://www.gov.uk/government/publications/ukhsa-flusurvey-surveillance-system",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
