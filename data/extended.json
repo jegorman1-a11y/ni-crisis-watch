@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:35:29.984586+00:00",
+  "generated_at": "2026-12-17T22:33:51.933209+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,61 +9,61 @@
           "max_c": 10.4,
           "min_c": 5.3,
           "rain_pct": 100,
-          "wind_kmh": 41.8,
+          "wind_kmh": 42.1,
           "weather_code": 63
         },
         {
           "date": "2026-12-18",
-          "max_c": 9.1,
-          "min_c": 6.3,
+          "max_c": 8.9,
+          "min_c": 6.9,
           "rain_pct": 100,
-          "wind_kmh": 29.9,
-          "weather_code": 53
+          "wind_kmh": 34.2,
+          "weather_code": 61
         },
         {
           "date": "2026-12-19",
-          "max_c": 9.5,
-          "min_c": 3.7,
+          "max_c": 10.2,
+          "min_c": 4.9,
           "rain_pct": 100,
-          "wind_kmh": 37.1,
-          "weather_code": 63
+          "wind_kmh": 41.8,
+          "weather_code": 61
         },
         {
           "date": "2026-12-20",
-          "max_c": 7.4,
-          "min_c": 1.6,
+          "max_c": 7.8,
+          "min_c": 1.8,
           "rain_pct": 74,
-          "wind_kmh": 32.0,
-          "weather_code": 53
+          "wind_kmh": 34.6,
+          "weather_code": 55
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.2,
-          "min_c": 0.9,
+          "max_c": 7.7,
+          "min_c": 1.8,
           "rain_pct": 76,
-          "wind_kmh": 23.8,
-          "weather_code": 61
+          "wind_kmh": 23.0,
+          "weather_code": 55
         },
         {
           "date": "2026-12-22",
           "max_c": 5.3,
-          "min_c": 1.8,
+          "min_c": 2.4,
           "rain_pct": 27,
-          "wind_kmh": 22.3,
+          "wind_kmh": 25.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-23",
-          "max_c": 9.6,
-          "min_c": 1.7,
+          "max_c": 5.7,
+          "min_c": 0.7,
           "rain_pct": 27,
-          "wind_kmh": 18.1,
-          "weather_code": 2
+          "wind_kmh": 16.6,
+          "weather_code": 3
         },
         {
           "date": "2026-12-24",
           "max_c": 12.8,
-          "min_c": 8.7,
+          "min_c": 4.5,
           "rain_pct": 28,
           "wind_kmh": 26.2,
           "weather_code": 3
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T20:35:29.984586+00:00",
+      "checked_at": "2026-12-17T22:33:51.933209+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -151,59 +151,59 @@
         },
         {
           "date": "2026-12-18",
-          "max_c": 10.2,
-          "min_c": 8.1,
-          "rain_pct": 96,
-          "wind_kmh": 19.8,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-19",
           "max_c": 10.3,
-          "min_c": 7.2,
-          "rain_pct": 100,
-          "wind_kmh": 20.9,
+          "min_c": 7.9,
+          "rain_pct": 96,
+          "wind_kmh": 19.1,
           "weather_code": 53
         },
         {
+          "date": "2026-12-19",
+          "max_c": 10.4,
+          "min_c": 7.0,
+          "rain_pct": 100,
+          "wind_kmh": 19.1,
+          "weather_code": 61
+        },
+        {
           "date": "2026-12-20",
-          "max_c": 7.2,
-          "min_c": 4.9,
+          "max_c": 7.4,
+          "min_c": 4.0,
           "rain_pct": 55,
-          "wind_kmh": 11.5,
-          "weather_code": 51
+          "wind_kmh": 14.0,
+          "weather_code": 3
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.3,
-          "min_c": 4.1,
+          "max_c": 7.7,
+          "min_c": 3.1,
           "rain_pct": 76,
-          "wind_kmh": 16.2,
+          "wind_kmh": 14.8,
           "weather_code": 53
         },
         {
           "date": "2026-12-22",
           "max_c": 6.6,
-          "min_c": 4.2,
+          "min_c": 3.5,
           "rain_pct": 27,
           "wind_kmh": 16.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-23",
-          "max_c": 8.6,
-          "min_c": 2.5,
+          "max_c": 5.0,
+          "min_c": 2.0,
           "rain_pct": 20,
-          "wind_kmh": 10.9,
-          "weather_code": 2
+          "wind_kmh": 10.4,
+          "weather_code": 1
         },
         {
           "date": "2026-12-24",
           "max_c": 12.2,
-          "min_c": 6.0,
+          "min_c": 0.3,
           "rain_pct": 9,
           "wind_kmh": 15.8,
-          "weather_code": 3
+          "weather_code": 45
         },
         {
           "date": "2026-12-25",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T20:35:29.984586+00:00",
+      "checked_at": "2026-12-17T22:33:51.933209+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
+          "title": "Two men guilty of e-bike revenge murder",
+          "url": "https://www.bbc.co.uk/news/articles/c60mddkkrmz2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-17T21:40:31+00:00"
+        },
+        {
+          "title": "Loan shark postmaster found with gun, knives, £37k cash and gold bars jailed",
+          "url": "https://www.bbc.co.uk/news/articles/cr9300kjzlqvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-17T21:06:24+00:00"
+        },
+        {
+          "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-17T20:47:12+00:00"
+        },
+        {
           "title": "Jail and health board fined £460,000 over prisoner Covid death",
           "url": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-17T20:32:55+00:00"
         },
         {
-          "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-          "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+          "title": "Medics viewed tiger attack victim's body without permission, inquest told",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-17T19:25:59+00:00"
-        },
-        {
-          "title": "Will PM's 10-year plan build more council homes in England?",
-          "url": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-17T18:48:11+00:00"
-        },
-        {
-          "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-17T18:43:37+00:00"
-        },
-        {
-          "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-17T18:41:42+00:00"
+          "published_at": "2026-12-17T20:27:27+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "'Child predator' jailed for sexual communication with girl on Instagram",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjj42njd3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-17T21:10:46+00:00"
+        },
         {
           "title": "Olympic gold medallist Dixon dies aged 91",
           "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-17T17:26:57+00:00"
-        },
-        {
-          "title": "A killer who 'told 100 lies' to try to get away with Chloe Mitchell's murder",
-          "url": "https://www.bbc.co.uk/news/articles/cmn0d893gd7jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T16:33:02+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "Stephen Kinsella, economic adviser to Tánaiste Simon Harris, steps away from role - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWHNmTGsteUloY042MmtNUFRkeUNaQVdyeks0OHA1aXpoSW9paEJwbnViYi1TYzk5MGFxeXc3YTRxMnd5T1NOUjJ6M3M1UFdaZnNCc0I3dTJ2VmRfUjZWejBxQ1ZYQkRmdTdzMkhvSk5xM0NrQ24ybVlhaXl1bVpheGZ0bEtaVEtjSUxGOW92T2NwRlZJeGVtU0NVQWJkb2dHRnhyVmk2NXhHaEF6RDJaYTIxSk9nN05DSE1kbmgwbTdReDV5TWc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-17T22:01:08+00:00"
+        },
+        {
           "title": "US politicians urge Bryant to address Irish border poll - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TTkVYbE9zWkxjVEdKZUdmM05zZVY1OHlPMmRhMk16bkFUU3ZBTEhPbTVuSzk1Ym5odWlab3ZQU3NUODc1aEtXVGM2RlZuV3RxT19CeFNNalRaREdNbjJDNEI4MXNnZEFONC1qWEhEOFlxN2Rs?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-17T19:03:32+00:00"
+          "published_at": "2026-12-17T21:57:51+00:00"
         },
         {
-          "title": "US politicians urge Bryant to address Irish border poll",
-          "url": "https://www.rte.ie/news/world/2026/1217/1603306-united-ireland-us/",
+          "title": "Clonbullogue welcomes home Formula 2 champion Alex Dunne",
+          "url": "https://www.rte.ie/news/leinster/2026/1217/1603310-alex-dunne-clonbullogue/",
           "source": "RTÉ News",
-          "published_at": "2026-12-17T19:03:13+00:00"
+          "published_at": "2026-12-17T20:53:18+00:00"
         },
         {
-          "title": "Strangulation ‘understood as normal part of sexual activity’, TDs and senators told - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa3hmWDY4NUNSX3B2dEFMUlQ2LTNJRExILU1LUnJHS29nRzlLdEJRaFd3bjdETGNTY0RZX0RwX0J2TmhGSUZOQ2ZzZU9mMzZUbmxuNVNJQmIwSWFWWVlyQ1dlX01TZWdsQkxETkhfanVianNFcXlhdWZOcWdIM1FFS2RvNVo0UWh6WnIwNE5lQk1hMTFKQm16d1NWMHpNUEptRGtIaGRadmZTZzFaNktVMXJmMjRnTXlQczZvMnpNaGN2XzJ6SXVJTUFJZWtXM3djMHlPVkNwX2NoQQ?oc=5",
+          "title": "Scrooge accusations and book recommendations as Dáil breaks for Christmas - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1Bvc1p5SFVSOEFYbEk4Wl9xOXZHWVo3aDAtUFVVTV9oVzVYU0cxNllLZU5RV0pSdmhwdnhWcDlJZFhKOEtWbjI5QnpucjQ5eDNMMV9IRGIyazl5dko4VXpHSlZUckNHTGxtamhTUy1wTzB2VmwxNmJzTUpoZnI3NjBDUmhyOTRsdVFQczZLMTJKSEJLc0hSaEctT2lvakpKV1BSaG9uYkk3R19OU0FEdUUzMEV6UnRrYzJ0VTNrSzA4NFlScnQzaWhCVlM?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-17T18:29:33+00:00"
+          "published_at": "2026-12-17T20:52:43+00:00"
         },
         {
-          "title": "Why is Aer Lingus under pressure to cut costs?",
-          "url": "https://www.rte.ie/news/2026/1217/1603301-aer-lingus-financials/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T18:26:57+00:00"
-        },
-        {
-          "title": "Man not guilty of stepdad's murder by reason of insanity",
-          "url": "https://www.rte.ie/news/ireland/2026/1217/1603299-not-guilty-stabbing/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T18:13:49+00:00"
+          "title": "RTÉ Archives | Collections | Paisley Attacks Thatcher in European Parliament - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekV0aUpCZjctV1hGNGRoamptbFFJem9MUTM2c2YzMlNfdG1GUWdXa3ZYc255QTA3VW9nTjZlWnBuemRmVUx1ZWYtMXN3YW5mcTN4UEVUbVh3QkZJQXNjcFZCOG5qUHgtUkxvZjg0Nk8wUlFrSWoyZTZlQjVIVkNvSldTcF93VEh3dHhMaklySEdZM0tpTDlyZi0yWl9sbUIwNDdMYQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-17T19:25:30+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 36
+          "count": 31
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 27
+          "count": 28
         },
         {
           "source": "BBC NI Politics",
@@ -8905,13 +8905,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-17T20:35:29.984586+00:00",
+      "checked_at": "2026-12-17T22:33:51.933209+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-17T20:35:29.984586+00:00",
+      "checked_at": "2026-12-17T22:33:51.933209+00:00",
       "items": []
     }
   }
