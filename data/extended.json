@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-17T00:53:36.586985+00:00",
+  "generated_at": "2026-12-17T02:44:01.785417+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-17",
-          "max_c": 10.5,
-          "min_c": 4.7,
+          "max_c": 10.4,
+          "min_c": 5.4,
           "rain_pct": 100,
-          "wind_kmh": 45.4,
-          "weather_code": 61
+          "wind_kmh": 42.8,
+          "weather_code": 63
         },
         {
           "date": "2026-12-18",
-          "max_c": 8.0,
-          "min_c": 6.4,
+          "max_c": 8.6,
+          "min_c": 6.3,
           "rain_pct": 100,
-          "wind_kmh": 29.5,
+          "wind_kmh": 33.5,
           "weather_code": 63
         },
         {
@@ -25,7 +25,7 @@
           "max_c": 10.0,
           "min_c": 4.7,
           "rain_pct": 100,
-          "wind_kmh": 30.5,
+          "wind_kmh": 31.1,
           "weather_code": 63
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T00:53:36.586985+00:00",
+      "checked_at": "2026-12-17T02:44:01.785417+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,16 +143,16 @@
       "days": [
         {
           "date": "2026-12-17",
-          "max_c": 10.3,
-          "min_c": 5.8,
+          "max_c": 10.0,
+          "min_c": 6.2,
           "rain_pct": 33,
-          "wind_kmh": 20.2,
-          "weather_code": 3
+          "wind_kmh": 19.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-18",
           "max_c": 10.2,
-          "min_c": 8.1,
+          "min_c": 8.4,
           "rain_pct": 96,
           "wind_kmh": 21.2,
           "weather_code": 61
@@ -162,7 +162,7 @@
           "max_c": 10.1,
           "min_c": 7.9,
           "rain_pct": 100,
-          "wind_kmh": 22.3,
+          "wind_kmh": 21.3,
           "weather_code": 53
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-17T00:53:36.586985+00:00",
+      "checked_at": "2026-12-17T02:44:01.785417+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,6 +344,18 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Major disruption looming at Aer Lingus due to strike",
+          "url": "https://www.rte.ie/news/2026/1217/1603189-aer-lingus-strike/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-17T01:33:18+00:00"
+        },
+        {
+          "title": "Taoiseach draws a close to Ireland's presidency of the EU",
+          "url": "https://www.rte.ie/news/2026/1217/1603188-ireland-eu-presidecy/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-17T01:19:41+00:00"
+        },
+        {
           "title": "ECB rate decision to hit tracker mortgage holders",
           "url": "https://www.rte.ie/news/business/2026/1217/1603160-ecb-interest-rates/",
           "source": "RTÉ News",
@@ -360,18 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FWmFFb1hZU2dJT2ppVWZvMzRsVDdkc0lyZ19LcVVYdUdtdmhEVGhEc0ktdnhaaFMtNWYtQW96YVdYaTdiaXJGNmRnSkVscmxwUy1ITjBEZ1pIN3BneXR6M0E3MkhaMTNwcFE?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-17T00:01:28+00:00"
-        },
-        {
-          "title": "No rural wastewater facilities built under new initiative - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ296RlhSbGhURWJsaER4ZzBraFI3MUQ5eWVQVTA5aVRnM3QyNi1ScDdxX0tYSHlTZ2RQajZKUWxQMXN5SnRLR1FpSk5GemhpT0E1al91eE1MdUlQR2RCRnY2a2NCaXFfTGxhcWFvYnFCSjNYV2RqWmt2MnVLaGdQTWsxZlEweHQyazFYeGFTZVF6U1hrOU9FMm95MTNDcHNVdWc?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-17T00:01:28+00:00"
-        },
-        {
-          "title": "€180m energy support fund goes largely unspent",
-          "url": "https://www.rte.ie/news/2026/1217/1603175-market-cap-fund/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T00:01:00+00:00"
         }
       ]
     },
@@ -390,7 +390,7 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 39
+          "count": 38
         }
       ],
       "Northern Ireland": [
@@ -8298,13 +8298,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-17T00:53:36.586985+00:00",
+      "checked_at": "2026-12-17T02:44:01.785417+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-17T00:53:36.586985+00:00",
+      "checked_at": "2026-12-17T02:44:01.785417+00:00",
       "items": []
     }
   }
