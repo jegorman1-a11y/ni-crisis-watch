@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T04:44:54.242740+00:00",
+  "generated_at": "2026-12-18T06:53:27.348358+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-18",
-          "max_c": 8.9,
-          "min_c": 7.1,
+          "max_c": 8.8,
+          "min_c": 7.0,
           "rain_pct": 100,
           "wind_kmh": 31.7,
           "weather_code": 63
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-18T04:44:54.242740+00:00",
+      "checked_at": "2026-12-18T06:53:27.348358+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,11 +143,11 @@
       "days": [
         {
           "date": "2026-12-18",
-          "max_c": 10.6,
+          "max_c": 10.5,
           "min_c": 8.7,
           "rain_pct": 92,
-          "wind_kmh": 19.4,
-          "weather_code": 53
+          "wind_kmh": 20.2,
+          "weather_code": 55
         },
         {
           "date": "2026-12-19",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-18T04:44:54.242740+00:00",
+      "checked_at": "2026-12-18T06:53:27.348358+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
+          "title": "Derek Brockway bids farewell after nearly 30 years presenting Wales' weather",
+          "url": "https://www.bbc.co.uk/news/articles/cqrmg0g40z9ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-18T06:25:11+00:00"
+        },
+        {
+          "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-18T06:03:26+00:00"
+        },
+        {
+          "title": "'Judge me on the cost of living' says Burnham",
+          "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-18T06:00:23+00:00"
+        },
+        {
           "title": "The Papers: 'End of the peer show' and 'The King Lords it over PM'",
           "url": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-18T00:59:19+00:00"
+          "published_at": "2026-12-18T05:31:48+00:00"
         },
         {
           "title": "Why some cyclists run red lights - and what could stop them",
           "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-18T00:01:55+00:00"
-        },
-        {
-          "title": "Two men guilty of e-bike revenge murder",
-          "url": "https://www.bbc.co.uk/news/articles/c60mddkkrmz2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-17T21:40:31+00:00"
-        },
-        {
-          "title": "Loan shark postmaster found with gun, knives, £37k cash and gold bars jailed",
-          "url": "https://www.bbc.co.uk/news/articles/cr9300kjzlqvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-17T21:06:24+00:00"
-        },
-        {
-          "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-17T20:47:12+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Punk pioneers: The Undertones celebrate 50 years",
+          "url": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-18T06:50:01+00:00"
+        },
+        {
+          "title": "Curtain rises on Newry's £25m arts vision as work begins on new theatre",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d7zj415qgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-18T06:26:05+00:00"
+        },
         {
           "title": "'No plans' to cut classroom assistants in SEN reform, says EA",
           "url": "https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-17T18:56:31+00:00"
-        },
-        {
-          "title": "Viable device ignited at Royal Mail sorting office",
-          "url": "https://www.bbc.co.uk/news/articles/c699ee4rd5vmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T18:27:56+00:00"
-        },
-        {
-          "title": "Man convicted of the murder of Chloe Mitchell",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770xkxz9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-17T17:42:33+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Luigi Mangione to be sentenced for stalking US CEO",
-          "url": "https://www.rte.ie/news/us/2026/1218/1603320-luigi-mangione-sentencing/",
+          "title": "Talks continuing in bid to avert Aer Lingus strikes",
+          "url": "https://www.rte.ie/news/ireland/2026/1218/1603323-aer-lingus-forsa/",
           "source": "RTÉ News",
-          "published_at": "2026-12-18T04:26:11+00:00"
+          "published_at": "2026-12-18T06:21:53+00:00"
         },
         {
-          "title": "Inquiry says no intelligence failures before Bondi attack",
-          "url": "https://www.rte.ie/news/world/2026/1218/1603319-bondi-beach-shooting-inquiry/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-18T01:18:35+00:00"
-        },
-        {
-          "title": "Central Bank warns of corporate tax reliance risks - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rZkRxUHNZX3ktOF84VjBCa0Q2UGpvVV84c21hd3VTNFZJRWNmQXpwNFpqbzVaOFhZOXVKdXBBWTVmWVFMano1bTZtbEN5bzhpcElTQl9OeTN2SVpacTV6QVpyUGRwc2FxdGJRNFl5LUZTdw?oc=5",
+          "title": "How Meta is using Irish influencers to promote its message on teen safety - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcVAwc1ZIOUNoS0l1bjFVRUNPZUNleExyNUF0d2tFc0d1Tk5LbHZsV2h1VGF2aDUxdUpTVWxKQ1NNRFY4N2tValhDYXZqRTU2OHhkSFVKOGhyVWNlSVpabHM1ZVl3ZVhmcVJrZDJGQTVjVElWS2haNC1pb0dGVlFsbUNidjlKYlJxaGN3MDk4NFVYMnlLSklfenFSZGVnX09jQ2NFWG15dkY5YnhlNElzWktFVVNOWE5QcE1QbUc2NA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-18T00:00:22+00:00"
+          "published_at": "2026-12-18T06:15:19+00:00"
         },
         {
-          "title": "Central Bank warns of corporate tax reliance risks",
-          "url": "https://www.rte.ie/news/2026/1218/1603313-corporate-tax-warning/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-18T00:00:00+00:00"
+          "title": "Fishing quota fallout - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWWJoVGNnNE1Lb3dyWkc5SGs1aHJtMm8wbWRaMldHLUNWQ1QxbHp1S2xZVkNCMXZLdTlnWkQ1Wk93WW5oelZiVnFmMjZKUEdWY19QaUFCZC00Qmx1OGdvVVdNYWoydFlLRThESjkzYXoxbEtaR0YyUEdSbGp2d1A4RmZn?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-18T06:09:21+00:00"
         },
         {
-          "title": "Average delayed hospital discharge is 51.9 days - HSE",
-          "url": "https://www.rte.ie/news/ireland/2026/1217/1603317-delayed-discharge-hospital/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-17T23:52:48+00:00"
+          "title": "Waiting for a pension boost after Government’s allowance increase - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGgyemtjZjR5V2kyNDFqaHBnUUJlWlVtNGV6NjB0SmJrSGxFdWRJTnAyN1ZlSmNlSkRrc3kzLXlzdVVSWk1jZGNvOEU3NEZzSklycXVtM1hnYVdLWFFKOEdoNGVDbG01ZmFycWE0SGxxamhLM2NIby1FYWtmSl9XWTFILTlBbFBfdWYzV1NLT0p0SENCSXBvbERfN1lELUM5bXU1dkNPTEVpNlEtWm90QWFBWExqTEVsLWlF?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-18T06:06:02+00:00"
+        },
+        {
+          "title": "Sinn Féin’s US lobbying arm received more than $350,000 in six months from fundraising - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSzdoaUtmMjZIV0Y1VUtId3JlZzNIMllEZTM4MDNBLVRpWFZ6TFFfZ2xZUDFrc2tjeFk3NEJNb3hUZXJPY20yODN5RVRsY2hndXlUNDFYaFFobS0xV1poRUt3eG12Rm14U2lGRldaM1hfT0V5cnpJNFFmLWRnZzFVV05fMWo5Nkt2ZC1uc2NBYlVzVzVXZG9saFlrS3IwMjNpYmFjTy1Db3kzSi1LTXJmdDA1cHZ6WTVsUEYwV0VnVWRqUlIwcUVOcVMtQQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-18T06:05:08+00:00"
         }
       ]
     },
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 29
+          "count": 27
         },
         {
           "source": "BBC NI Politics",
@@ -659,18 +659,6 @@
           "id": "roadworks:81cdf35025458005c2c0bb76",
           "title": "U0606, ROSEMOUNT GARDENS, BELFAST - Road closure, U0606, ROSEMOUNT GARDENS, BELFAST",
           "summary": "Location of works Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: NIW - Separation Of Supply Diversion in place. Alternative Route Via: Diversion 1: B0501 CAVEHILL ROAD, U0606 WILLOWBANK GARDENS, A0006 ANTRIM ROAD, U0606 ROSEMOUNT GARDENS",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:5d85f4297afa6a2b7d3b8d0f",
-          "title": "M0002, M2 FORTWILLIAM RBT ON-SLIP ROAD (NORTH BOUND), BELFAST - Road closure, M0002, M2 FORTWILLIAM RBT ON-SLIP ROAD (NORTH BOUND), BELFAST",
-          "summary": "Jct 1 onslip Roadworks will operate from 23:00 on Thu 17th Dec 2026 to 06:00 on Fri 18th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: U0619 DARGAN ROAD, U0603 FORTWILLIAM OFFSLIP, A0002 SHORE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:4af90e73153fd7209df3d853",
-          "title": "M0002, M2 MOTORWAY (NORTH BOUND), BELFAST - Lane closure with Diversionary Measures, M0002, M2 MOTORWAY (NORTH BOUND), BELFAST",
-          "summary": "M2 NB L1,2 & 3 Roadworks will operate from 23:00 on Thu 17th Dec 2026 to 06:00 on Fri 18th Dec 2026. Reason: CAT 1 Carriageway Repairs Diversion in place. Alternative Route Via: Diversion 1: M0005 M5 MOTORWAY (NORTH BOUND), A0002 SHORE ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -1052,12 +1040,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:a27fe962556f00016b15d0d0",
-          "title": "A0001, A1 CHANCELLORS ROAD ON-SLIP ROAD (NORTH BOUND), NEWRY - Road closure, A0001, A1 CHANCELLORS ROAD ON-SLIP ROAD (NORTH BOUND), NEWRY",
-          "summary": "A1 Chancellor's Road Northbound On-slip Roadworks will operate from 23:00 on Thu 17th Dec 2026 to 06:00 on Fri 18th Dec 2026. Reason: Category 1 Barrier Repair Diversion in place. Alternative Route Via: Diversion 1: A0001 A1 CHANCELLORS ROAD ON-SLIP ROAD (NORTH BOUND), A0001 A1 NEWRY BY-PASS SLIP ROAD (SOUTH BOUND), A0001 A1 NEWRY BY-PASS ON-SLIP ROAD (SOUTH BOUND), A0001 A1 NEWRY BY-PASS DUAL CAR",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:b0fc0fafe154fc2dd3c1b1d5",
           "title": "B0023, BALLYLESSON ROAD, BELFAST - Lane closure, B0023, BALLYLESSON ROAD, BELFAST",
           "summary": "works area Roadworks will operate from 09:30 on Thu 14th Jan 2027 to 16:30 on Thu 14th Jan 2027. Reason: Fibre Install",
@@ -1295,12 +1277,6 @@
           "id": "roadworks:9f167a1440de93ae025ce971",
           "title": "A1 Dromore Lane Closure S/B Milebush Road to Tierny Road, A1, Dromore",
           "summary": "Lane Closure required to facilitate routine maintenance .﻿ Closure to operate: overnight only Traffic control to operate, delays expected. Alternative Route Via : N/A",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:dbf507799b448b6a7f075dfc",
-          "title": "A1 Newry Chanellors Road N/B onslip closed, A1, Newry",
-          "summary": "Road closure required to facilitate barrier repair ﻿ Closure to operate: overnight only Diversion/Traffic control to operate, delays expected. Alternative Route Via : A1 North to Newry By Pass & A1 South to Chancellors S/B offslip",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8863,13 +8839,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-18T04:44:54.242740+00:00",
+      "checked_at": "2026-12-18T06:53:27.348358+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-18T04:44:54.242740+00:00",
+      "checked_at": "2026-12-18T06:53:27.348358+00:00",
       "items": []
     }
   }
