@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T10:41:13.189800Z",
+  "generated_at": "2026-12-18T12:47:54.836600Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-18T10:41:13.189800Z",
+      "checked_at": "2026-12-18T12:47:54.836600Z",
       "status": "ok",
-      "last_success": "2026-12-18T10:41:13.189800Z",
+      "last_success": "2026-12-18T12:47:54.836600Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-18T10:41:13.189800Z",
+      "checked_at": "2026-12-18T12:47:54.836600Z",
       "status": "ok",
-      "last_success": "2026-12-18T10:41:13.189800Z",
+      "last_success": "2026-12-18T12:47:54.836600Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-18T10:41:13.189800Z",
+      "checked_at": "2026-12-18T12:47:54.836600Z",
       "status": "ok",
-      "last_success": "2026-12-18T10:41:13.189800Z",
+      "last_success": "2026-12-18T12:47:54.836600Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,22 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-18T10:41:13.189800Z",
+      "checked_at": "2026-12-18T12:47:54.836600Z",
       "status": "ok",
-      "last_success": "2026-12-18T10:41:13.189800Z",
+      "last_success": "2026-12-18T12:47:54.836600Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Official Statistics: Weekly all-cause mortality surveillance: week ending 20 December 2026",
+      "summary": "How the actual number of deaths in England compare with expected numbers for each week.",
+      "published": "2026-12-18T11:09:23Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/weekly-all-cause-mortality-surveillance-week-ending-27-december-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Research: Health Protection Report volume 20 (2026)",
       "summary": "A national public health bulletin from the UK Health Security Agency (UKHSA).",
@@ -212,15 +221,6 @@
       "summary": "This leaflet describes the vaccinations that help protect you and your baby during and after pregnancy.",
       "published": "2026-12-17T09:55:46Z",
       "url": "https://www.gov.uk/government/publications/pregnancy-how-to-help-protect-you-and-your-baby",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Hepatitis B dried blood spot (DBS) testing for children",
-      "summary": "Information and resources to support UKHSA's national DBS testing service to improve uptake of testing in primary care of infants born to mothers living with hepatitis B.",
-      "published": "2026-12-17T09:47:24Z",
-      "url": "https://www.gov.uk/guidance/hepatitis-b-dried-blood-spot-dbs-testing-for-children",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
