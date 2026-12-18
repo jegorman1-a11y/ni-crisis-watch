@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:47:56.848270+00:00",
+  "generated_at": "2026-12-18T14:44:17.228646+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,24 +9,24 @@
           "max_c": 9.0,
           "min_c": 5.8,
           "rain_pct": 100,
-          "wind_kmh": 34.9,
-          "weather_code": 63
+          "wind_kmh": 32.8,
+          "weather_code": 61
         },
         {
           "date": "2026-12-19",
-          "max_c": 9.7,
-          "min_c": 5.5,
+          "max_c": 10.4,
+          "min_c": 4.8,
           "rain_pct": 100,
-          "wind_kmh": 37.4,
+          "wind_kmh": 35.3,
           "weather_code": 61
         },
         {
           "date": "2026-12-20",
-          "max_c": 8.3,
+          "max_c": 8.9,
           "min_c": 3.6,
           "rain_pct": 92,
-          "wind_kmh": 35.6,
-          "weather_code": 63
+          "wind_kmh": 37.1,
+          "weather_code": 61
         },
         {
           "date": "2026-12-21",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-18T12:47:56.848270+00:00",
+      "checked_at": "2026-12-18T14:44:17.228646+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -151,19 +151,19 @@
         },
         {
           "date": "2026-12-19",
-          "max_c": 9.8,
-          "min_c": 8.1,
+          "max_c": 9.9,
+          "min_c": 7.5,
           "rain_pct": 100,
-          "wind_kmh": 22.0,
+          "wind_kmh": 23.0,
           "weather_code": 53
         },
         {
           "date": "2026-12-20",
-          "max_c": 8.2,
-          "min_c": 6.3,
+          "max_c": 8.4,
+          "min_c": 5.9,
           "rain_pct": 47,
-          "wind_kmh": 13.7,
-          "weather_code": 61
+          "wind_kmh": 14.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-21",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-18T12:47:56.848270+00:00",
+      "checked_at": "2026-12-18T14:44:17.228646+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,55 @@
     "stories": {
       "UK": [
         {
-          "title": "UK's oldest Indian restaurant must leave its home",
-          "url": "https://www.bbc.co.uk/news/articles/c6j4rrrjq4p4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-18T12:26:30+00:00"
+          "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-18T14:27:33+00:00"
         },
         {
-          "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+          "title": "Chloe Mitchell's killer was among NI's most dangerous sex offenders",
+          "url": "https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-18T12:26:05+00:00"
+          "published_at": "2026-12-18T13:21:47+00:00"
         },
         {
-          "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-          "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-18T12:20:42+00:00"
+          "title": "Does the PM's 10-year plan add up?",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l337xk0z9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-18T13:08:31+00:00"
         },
         {
-          "title": "Taxi driver accused of spying for Iran to face trial",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d77zz319xo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-18T11:41:44+00:00"
+          "title": "Why has the King got involved in Burnham's Lords plan?",
+          "url": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-18T13:00:09+00:00"
         },
         {
-          "title": "US politicians pressure PM on details of a potential united Ireland vote",
-          "url": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss",
+          "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-18T11:25:09+00:00"
+          "published_at": "2026-12-18T12:28:24+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Letter bomb at Royal Mail sorting office 'was intended for police station'",
+          "url": "https://www.bbc.co.uk/news/articles/cm93035g8731o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-18T14:29:15+00:00"
+        },
+        {
+          "title": "Over-65s spending more on Christmas as 18-25s cut back, says bank",
+          "url": "https://www.bbc.co.uk/news/articles/cmgj33jppj3lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-18T13:37:12+00:00"
+        },
+        {
+          "title": "Chloe Mitchell's killer was among NI's most dangerous sex offenders",
+          "url": "https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-18T13:21:47+00:00"
+        },
         {
           "title": "Man kidnapped by masked attackers",
           "url": "https://www.bbc.co.uk/news/articles/cmglrrl4546ko?at_medium=RSS&at_campaign=rss",
@@ -322,68 +340,43 @@
           "url": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-18T11:25:09+00:00"
-        },
-        {
-          "title": "Chloe Mitchell's killer was among NI's most dangerous sex offenders",
-          "url": "https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-18T10:59:25+00:00"
-        },
-        {
-          "title": "Missiles and data centres drive NI manufacturing to record high",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg22091dl2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-18T09:52:46+00:00"
-        },
-        {
-          "title": "Aer Lingus staff call off strike action over Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cvx2xxzd3w3ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-18T07:56:19+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "President set to convene Council of State on triple lock Bill - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dsN3FrZWNrMzlkT3NQWThzY0Q1OTlxbXlnRXZYcU1BUU9NWmJZWHNfcko0aU5GaV9vMTJZeTNsTE5jUmVTOHExX2F6MlhKQWVkd1VzMHl3bzBacXU4V3prQzhyd2s5Rmd2MFRuTXRlUHh1ajY2emJFMmZMSTFhM3UwckNFQjVZVEZuZjFidTllRDZ1OXNZTjRiWExTbGx6b0Z1eUVYNlFwYnlNcVE?oc=5",
+          "title": "Triple lock legislation passes in the Seanad by 33 votes to 17 - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamRMTThzVXV3VkhZUnZmc2FadElLY3VRNzFYUUo2QVRyeC1jVUxISGRqb21VU2c1RnhXWHlzNjlYQW5hZDQ4amhiSE1GLTFuZ0EtTklCSXoyTFFDd0RWSTRGb3dRSFlFMERjNWxUYzFWeW0wMF82OEg2VGFJbDVRcW1TRkozU3FxQmdVRExXT3JObkpqN2R5TS00UFZOcVFLNlR1V0Q2bWdWTVE5VGttUVhfS3FGbEdrY1AtV2dn?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-18T12:09:13+00:00"
+          "published_at": "2026-12-18T13:57:05+00:00"
+        },
+        {
+          "title": "Focus on CUH, patients after challenging period - Kearney",
+          "url": "https://www.rte.ie/news/health/2026/1218/1603402-cuh-kearney-macneill/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-18T13:44:07+00:00"
         },
         {
           "title": "Council of State on standby over Triple Lock bill - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aMHpvdkZrZmEzcFp4dHVsUVJXQm01SnhOaFBfQWxLcEltcTFfLTBfT1ViQko0YkZnc0tMWGlSOXBEa21XSW1vaVFlSGxydzRtSGhETmZfZDFleDlheXJwaVlJZ3RTTF9pR2kzYWVYVQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vWUNfcFhiMzJHWTVfX0k4UU1NX1dvR3hYeEdwekFKcTZRbUNuVHY0dDNfRGdJYVhlOXlWYmhoUlJtXy1FaUZXOGE2Z0hJbUo0c1l5djlCMWdSNDZOaklwMHdKejlGVGFJLS1QMUJwS2Q?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-18T12:05:33+00:00"
+          "published_at": "2026-12-18T13:41:15+00:00"
         },
         {
-          "title": "Irish theatre sector seeks urgent funding from Government for battle to survive - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV2RxeWxoQVZmSUdWWW4tczFUV2tuOU02N0NkN0ZmRnFSZjVzYlZwRVVUX0RDbGUzVndBbzFVbWN5ZGxub1hoOTZHczg4cnFpUUlTV2pjbVV6Zmw4WF9vSUo0STRJbm5ISDBuXzhIY1VSbS1lS192djdYRHZYc2ozNnloZWRqdUJ6OGdBSkt6V2JNdE54XzMyZEJJeTg0UWVvLTVsRHV3X2pPdWtVWXRIZjNZZUNSR280NWd0cGNISVRISmlIRkJLNjM4N00?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-18T12:01:46+00:00"
-        },
-        {
-          "title": "Irish edition of Vogue to launch in September 2027",
-          "url": "https://www.rte.ie/lifestyle/fashion/2026/1218/1603378-vogue-ireland-to-launch-in-september-2027/",
+          "title": "Two teenagers admit to manslaughter of Alex Coughlan",
+          "url": "https://www.rte.ie/news/courts/2026/1218/1603406-court-alex-coughlan/",
           "source": "RTÉ News",
-          "published_at": "2026-12-18T11:28:07+00:00"
+          "published_at": "2026-12-18T13:36:59+00:00"
         },
         {
-          "title": "Father died from crossbow injuries after son's death",
-          "url": "https://www.rte.ie/news/ireland/2026/1218/1603365-gardai-sligo-deaths/",
+          "title": "Change in law on Garda pursuits by summer - minister",
+          "url": "https://www.rte.ie/news/ireland/2026/1218/1603399-garda-graduat/",
           "source": "RTÉ News",
-          "published_at": "2026-12-18T11:05:41+00:00"
+          "published_at": "2026-12-18T13:26:12+00:00"
         }
       ]
     },
     "priority": {
-      "UK": [
-        {
-          "title": "Flood of console sales for GTA 6 drives up UK retail activity",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-18T10:28:56+00:00"
-        }
-      ],
+      "UK": [],
       "Northern Ireland": [],
       "Republic of Ireland": [
         {
@@ -399,19 +392,19 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 19
+          "count": 20
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 42
+          "count": 43
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 30
+          "count": 31
         },
         {
           "source": "BBC NI Politics",
@@ -518,6 +511,60 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:2528b5302e15283711301ded",
+          "title": "U8017, CROSBY STREET, BANGOR - Road closure, U8017, CROSBY STREET, BANGOR",
+          "summary": "Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: x2 Boreholes Diversion in place. Alternative Route Via: Diversion 1: U8017 ALBERT STREET, B0021 HIGH STREET, U8017 QUAY STREET Diversion 2: U8017 ALBERT STREET, U8017 VICTORIA ROAD, U8017 QUAY STREET",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:f2fbf3c10e69d0802121f8da",
+          "title": "U9016, INISHAROAN COURT, NEWTOWNARDS - Lane closure, U9016, INISHAROAN COURT, NEWTOWNARDS",
+          "summary": "26 Inisharoan Court Roadworks will operate from 08:00 on Wed 27th Jan 2027 to 18:00 on Wed 27th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:6139e62779fcbecbc0f1c62a",
+          "title": "U9010, GLENBURN ROAD, NEWTOWNARDS - Lane closure, U9010, GLENBURN ROAD, NEWTOWNARDS",
+          "summary": "39 Glenburn Road Roadworks will operate from 08:00 on Wed 27th Jan 2027 to 18:00 on Wed 27th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:3be3c025ac1dc087eb6dc1ac",
+          "title": "U9016, CULMORE AVENUE, NEWTOWNARDS - Lane closure, U9016, CULMORE AVENUE, NEWTOWNARDS",
+          "summary": "23 Culmore Avenue Roadworks will operate from 08:00 on Wed 27th Jan 2027 to 18:00 on Wed 27th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:1a581f3bddc88b3a21f8180e",
+          "title": "U9016, STRANMORE AVENUE, NEWTOWNARDS - Lane closure, U9016, STRANMORE AVENUE, NEWTOWNARDS",
+          "summary": "19 Stranmore Avenue Roadworks will operate from 08:00 on Wed 27th Jan 2027 to 18:00 on Wed 27th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:454339fb23cc3701cd7ebe58",
+          "title": "U9600, PROSPECT PARK, BALLYGOWAN - Lane closure, U9600, PROSPECT PARK, BALLYGOWAN",
+          "summary": "8 Prospect Park Roadworks will operate from 08:00 on Wed 27th Jan 2027 to 18:00 on Wed 27th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9bf9356595a7752a5a1be247",
+          "title": "B0010, SCARVA ROAD, BANBRIDGE - Lane closure, B0010, SCARVA ROAD, BANBRIDGE",
+          "summary": "Location of works Roadworks will operate from Mon 4th Jan 2027 to Fri 22nd Jan 2027. Continuously from first day / last day on following times:- Starting 0930 on 04-01-27 and will finish at 1630 on 22-01-27 Reason: NIW Works NEW SEWER CONNECTION",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:7524aaf2b90fe01b5e6c5d8e",
+          "title": "A0027, MAHON ROAD, PORTADOWN - Lane closure, A0027, MAHON ROAD, PORTADOWN",
+          "summary": "lane closure Roadworks will operate from 09:30 on Thu 7th Jan 2027 to 16:30 on Thu 7th Jan 2027. Reason: oh and ug cabling works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d0733072ac51499649fe42a9",
+          "title": "A0050, AUGHNACLOY ROAD, ANNACLONE - Lane closure, A0050, AUGHNACLOY ROAD, ANNACLONE",
+          "summary": "lane closure Roadworks will operate from 09:30 on Tue 5th Jan 2027 to 16:30 on Tue 5th Jan 2027. Reason: BT POLING WORKS",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:5296bcfe0b10073612149fc8",
           "title": "U0367, ABBEYVIEW ROAD, LISTOODER - Road closure, U0367, ABBEYVIEW ROAD, LISTOODER",
@@ -8984,13 +9031,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-18T12:47:56.848270+00:00",
+      "checked_at": "2026-12-18T14:44:17.228646+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-18T12:47:56.848270+00:00",
+      "checked_at": "2026-12-18T14:44:17.228646+00:00",
       "items": []
     }
   }
