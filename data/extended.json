@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:30:09.278238+00:00",
+  "generated_at": "2026-12-19T22:28:13.510958+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -17,55 +17,55 @@
           "max_c": 8.5,
           "min_c": 1.9,
           "rain_pct": 99,
-          "wind_kmh": 39.6,
-          "weather_code": 63
+          "wind_kmh": 37.4,
+          "weather_code": 55
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.9,
-          "min_c": 2.8,
+          "max_c": 8.6,
+          "min_c": 2.5,
           "rain_pct": 92,
-          "wind_kmh": 34.9,
+          "wind_kmh": 31.0,
           "weather_code": 61
         },
         {
           "date": "2026-12-22",
-          "max_c": 6.4,
-          "min_c": 4.0,
+          "max_c": 6.0,
+          "min_c": 2.8,
           "rain_pct": 52,
-          "wind_kmh": 23.0,
+          "wind_kmh": 26.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-23",
-          "max_c": 6.6,
-          "min_c": 3.0,
+          "max_c": 12.8,
+          "min_c": 6.0,
           "rain_pct": 51,
-          "wind_kmh": 13.0,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-24",
-          "max_c": 11.3,
-          "min_c": 5.7,
-          "rain_pct": 35,
-          "wind_kmh": 34.6,
+          "wind_kmh": 32.8,
           "weather_code": 3
         },
         {
+          "date": "2026-12-24",
+          "max_c": 13.5,
+          "min_c": 9.7,
+          "rain_pct": 35,
+          "wind_kmh": 24.5,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-25",
-          "max_c": 11.3,
-          "min_c": 7.1,
+          "max_c": 12.8,
+          "min_c": 8.2,
           "rain_pct": 43,
-          "wind_kmh": 33.1,
+          "wind_kmh": 23.8,
           "weather_code": 53
         },
         {
           "date": "2026-12-26",
-          "max_c": 8.0,
-          "min_c": 5.5,
+          "max_c": 8.3,
+          "min_c": 4.9,
           "rain_pct": 44,
-          "wind_kmh": 33.5,
+          "wind_kmh": 33.3,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T20:30:09.278238+00:00",
+      "checked_at": "2026-12-19T22:28:13.510958+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-19",
           "max_c": 9.5,
-          "min_c": 8.0,
+          "min_c": 7.7,
           "rain_pct": 100,
           "wind_kmh": 20.9,
           "weather_code": 63
@@ -152,58 +152,58 @@
         {
           "date": "2026-12-20",
           "max_c": 9.1,
-          "min_c": 7.4,
+          "min_c": 7.6,
           "rain_pct": 88,
-          "wind_kmh": 16.6,
-          "weather_code": 51
+          "wind_kmh": 17.6,
+          "weather_code": 63
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.3,
-          "min_c": 6.1,
+          "max_c": 8.5,
+          "min_c": 6.4,
           "rain_pct": 95,
-          "wind_kmh": 20.3,
-          "weather_code": 55
+          "wind_kmh": 17.7,
+          "weather_code": 61
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.5,
-          "min_c": 3.4,
+          "max_c": 7.7,
+          "min_c": 3.6,
           "rain_pct": 8,
-          "wind_kmh": 18.7,
-          "weather_code": 3
+          "wind_kmh": 17.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-23",
-          "max_c": 5.2,
-          "min_c": 2.5,
+          "max_c": 11.4,
+          "min_c": 3.5,
           "rain_pct": 20,
-          "wind_kmh": 7.6,
+          "wind_kmh": 18.4,
           "weather_code": 3
         },
         {
           "date": "2026-12-24",
-          "max_c": 7.7,
-          "min_c": 1.5,
+          "max_c": 11.9,
+          "min_c": 9.3,
           "rain_pct": 8,
-          "wind_kmh": 15.5,
-          "weather_code": 45
+          "wind_kmh": 19.1,
+          "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 12.0,
-          "min_c": 7.1,
+          "max_c": 13.8,
+          "min_c": 11.9,
           "rain_pct": 4,
-          "wind_kmh": 16.4,
+          "wind_kmh": 21.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-26",
-          "max_c": 12.7,
+          "max_c": 13.2,
           "min_c": 6.0,
           "rain_pct": 33,
-          "wind_kmh": 17.5,
-          "weather_code": 53
+          "wind_kmh": 21.6,
+          "weather_code": 55
         },
         {
           "date": "2026-12-27",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T20:30:09.278238+00:00",
+      "checked_at": "2026-12-19T22:28:13.510958+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "King's Christmas message to come from Highgrove for first time",
+          "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T22:02:29+00:00"
+        },
+        {
+          "title": "Strictly Come Dancing crowns its latest winner",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T21:49:01+00:00"
+        },
         {
           "title": "Three dead in overnight house fire in Londonderry",
           "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
@@ -296,21 +308,21 @@
           "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-19T16:52:47+00:00"
-        },
-        {
-          "title": "Man, 87, dies and wife critical after pair hit by van",
-          "url": "https://www.bbc.co.uk/news/articles/cqwy0ywew0j1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T15:51:08+00:00"
-        },
-        {
-          "title": "Letter bomb seized in NI was intended for police station",
-          "url": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T14:57:30+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Strictly Come Dancing crowns its latest winner",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-19T21:49:01+00:00"
+        },
+        {
+          "title": "Cliftonville want venue change for Linfield cup game after protest",
+          "url": "https://www.bbc.co.uk/sport/articles/cwzr5r2ryn8yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-19T20:25:01+00:00"
+        },
         {
           "title": "Three dead in house fire in Londonderry",
           "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
@@ -328,21 +340,21 @@
           "url": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-19T14:57:30+00:00"
-        },
-        {
-          "title": "Pupils in NI use AI for work much less than global average, study finds",
-          "url": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T06:37:31+00:00"
-        },
-        {
-          "title": "Christmas tree growers look to nature to beat climate change",
-          "url": "https://www.bbc.co.uk/news/articles/cx8dvzv2jl91o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T06:32:21+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Netanyahu calls for toppling of Eisenkot’s government as Tel Aviv protests again turn violent - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb0ZwQkNUYlZMM0d0TGJWX1A3aWp2b0hLOWZkbm9hR3ZRanlibVBSajRkdzJmM0N2MXlzbFJXOXV0bFhzTWRuM2FBVHRRaXk2Qnltd1BuY2xyZndQdGN4SzFvc3Q1ZGtNZzdKVVlBNzRBeUFsQnpWTVVDd1h2eURfYTRjMXh0MkVaa2tsYmlwSW9XZkpDVUo1dVRIeXRqaGx0dlNzVWtNWWJZVTM4b3R1WnpWU29yWUhPUVdQTGtCTnBZYkEzY3F4RmZ4RGZHWDZINHUwUGctMzFTbzNqdkV2MGpZVQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-19T22:07:30+00:00"
+        },
+        {
+          "title": "O'Connor named RTÉ Sport Sportsperson of the Year",
+          "url": "https://www.rte.ie/sport/athletics/2026/1219/1603511-oconnor-named-2026-rte-sportsperson-of-the-year/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-19T21:51:14+00:00"
+        },
         {
           "title": "Serbia issues call for assistance in explosion probe",
           "url": "https://www.rte.ie/news/2026/1219/1603517-serbia-international-help-explosion/",
@@ -350,7 +362,7 @@
           "published_at": "2026-12-19T19:54:54+00:00"
         },
         {
-          "title": "2026 RTÉ Sport Awards: live updates",
+          "title": "2026 RTÉ Sport Awards recap",
           "url": "https://www.rte.ie/sport/other-sport/2026/1219/1603466-2026-rte-sport-awards-live-updates/",
           "source": "RTÉ News",
           "published_at": "2026-12-19T19:49:07+00:00"
@@ -360,18 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNXdVcE5NY2k2dTNMYmtINU5EZUU2Qnlac1o5QS1tbE9XTGtrbE00b1NPZF9qZVg0QUNxSkxYSTNrZXdqVFN4NEdRVEwwb2V2REowNGxXaE8yVTdFZnBCMlpGR0NpRGNBTTU2Wjc3VmFMX3FnT0JRSDJYd1NQTXF0NEtUdHQwR3NGcVdtNzR2NS1VZ2NtbFhkNm1zZVdPaElVU2VPaDJfY3pOZWFGQlZrYWptVG0wbVY0YnlkYnJhcnFXaXpabk91UlZBcEhYZUdKalU0LUZhdDc?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-19T19:37:00+00:00"
-        },
-        {
-          "title": "Two killed in Russian strikes on Ukrainian cities",
-          "url": "https://www.rte.ie/news/ukraine/2026/1219/1603513-ukraine-zaporizhzhia-two-killed/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-19T17:25:30+00:00"
-        },
-        {
-          "title": "Romania blames Russia for strikes on ships in Black Sea",
-          "url": "https://www.rte.ie/news/world/2026/1219/1603506-romania-russia-drones/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-19T16:25:55+00:00"
         }
       ]
     },
@@ -405,7 +405,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 24
+          "count": 26
         },
         {
           "source": "BBC Politics",
@@ -8480,13 +8480,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-19T20:30:09.278238+00:00",
+      "checked_at": "2026-12-19T22:28:13.510958+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-19T20:30:09.278238+00:00",
+      "checked_at": "2026-12-19T22:28:13.510958+00:00",
       "items": []
     }
   }
