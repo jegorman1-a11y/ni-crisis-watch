@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:29:44.647750+00:00",
+  "generated_at": "2026-12-19T16:33:13.033315+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-19",
           "max_c": 9.9,
-          "min_c": 4.9,
+          "min_c": 5.0,
           "rain_pct": 100,
           "wind_kmh": 35.6,
           "weather_code": 61
@@ -16,7 +16,7 @@
           "date": "2026-12-20",
           "max_c": 8.5,
           "min_c": 2.1,
-          "rain_pct": 98,
+          "rain_pct": 99,
           "wind_kmh": 38.9,
           "weather_code": 61
         },
@@ -24,7 +24,7 @@
           "date": "2026-12-21",
           "max_c": 8.8,
           "min_c": 2.6,
-          "rain_pct": 86,
+          "rain_pct": 92,
           "wind_kmh": 33.8,
           "weather_code": 61
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-22",
           "max_c": 6.4,
           "min_c": 4.0,
-          "rain_pct": 44,
+          "rain_pct": 52,
           "wind_kmh": 23.0,
           "weather_code": 3
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-23",
           "max_c": 6.6,
           "min_c": 3.0,
-          "rain_pct": 43,
+          "rain_pct": 51,
           "wind_kmh": 13.0,
           "weather_code": 51
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-24",
           "max_c": 11.3,
           "min_c": 5.7,
-          "rain_pct": 24,
+          "rain_pct": 35,
           "wind_kmh": 34.6,
           "weather_code": 3
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T14:29:44.647750+00:00",
+      "checked_at": "2026-12-19T16:33:13.033315+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,32 +144,32 @@
         {
           "date": "2026-12-19",
           "max_c": 9.5,
-          "min_c": 8.0,
+          "min_c": 7.9,
           "rain_pct": 100,
           "wind_kmh": 20.9,
-          "weather_code": 63
+          "weather_code": 61
         },
         {
           "date": "2026-12-20",
           "max_c": 8.7,
           "min_c": 7.0,
-          "rain_pct": 90,
+          "rain_pct": 88,
           "wind_kmh": 18.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-21",
-          "max_c": 7.8,
+          "max_c": 8.1,
           "min_c": 5.7,
-          "rain_pct": 94,
-          "wind_kmh": 17.6,
+          "rain_pct": 95,
+          "wind_kmh": 19.1,
           "weather_code": 55
         },
         {
           "date": "2026-12-22",
           "max_c": 7.5,
           "min_c": 3.4,
-          "rain_pct": 10,
+          "rain_pct": 8,
           "wind_kmh": 18.7,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-23",
           "max_c": 5.2,
           "min_c": 2.5,
-          "rain_pct": 22,
+          "rain_pct": 20,
           "wind_kmh": 7.6,
           "weather_code": 3
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-24",
           "max_c": 7.7,
           "min_c": 1.5,
-          "rain_pct": 6,
+          "rain_pct": 8,
           "wind_kmh": 15.5,
           "weather_code": 45
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T14:29:44.647750+00:00",
+      "checked_at": "2026-12-19T16:33:13.033315+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,48 +280,54 @@
     "stories": {
       "UK": [
         {
-          "title": "Three dead in overnight house fire in Londonderry",
-          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T13:30:41+00:00"
-        },
-        {
-          "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-          "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T13:17:05+00:00"
-        },
-        {
-          "title": "Device found in security alert was intended for local station, police say",
-          "url": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T13:10:47+00:00"
-        },
-        {
-          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T13:01:23+00:00"
-        },
-        {
           "title": "Glasgow carnival ride accident 'was like watching a car crash'",
           "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-19T12:59:24+00:00"
+          "published_at": "2026-12-19T16:21:38+00:00"
+        },
+        {
+          "title": "Man, 87, dies and wife critical after pair hit by van",
+          "url": "https://www.bbc.co.uk/news/articles/cqwy0ywew0j1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T15:51:08+00:00"
+        },
+        {
+          "title": "Letter bomb seized in NI was intended for police station",
+          "url": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T14:57:30+00:00"
+        },
+        {
+          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T14:49:15+00:00"
+        },
+        {
+          "title": "West End star Kerry Ellis 'unnerved' after hotel staff entered room",
+          "url": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T13:45:40+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "'Viable' device was intended for local station, police say",
+          "url": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-19T14:57:30+00:00"
+        },
+        {
+          "title": "Cancer medication taken in burglary",
+          "url": "https://www.bbc.co.uk/news/articles/cmd616zqj4jqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-19T14:43:05+00:00"
+        },
         {
           "title": "Three dead in house fire in Londonderry",
           "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-19T13:30:41+00:00"
-        },
-        {
-          "title": "'Viable' device was intended for local station, police say",
-          "url": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T13:10:47+00:00"
         },
         {
           "title": "Pupils in NI use AI for work much less than global average, study finds",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cx8dvzv2jl91o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-19T06:32:21+00:00"
-        },
-        {
-          "title": "Can NI's first Strictly finalist bring home the glitterball trophy?",
-          "url": "https://www.bbc.co.uk/news/articles/crkgvvv5gx2zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T00:03:36+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Man charged after man dies following Tipperary assault",
-          "url": "https://www.rte.ie/news/munster/2026/1219/1603490-clonmel-assault/",
+          "title": "Romania blames Russia for strikes on ships in Black Sea",
+          "url": "https://www.rte.ie/news/world/2026/1219/1603506-romania-russia-drones/",
           "source": "RTÉ News",
-          "published_at": "2026-12-19T13:12:23+00:00"
+          "published_at": "2026-12-19T16:25:55+00:00"
         },
         {
-          "title": "Three people killed following house fire in Derry",
-          "url": "https://www.rte.ie/news/ulster/2026/1219/1603481-derry-fire/",
+          "title": "Balloons with cigarettes hit Ryanair plane in Lithuania",
+          "url": "https://www.rte.ie/news/world/2026/1219/1603503-balloons-cigarettes-ryanair/",
           "source": "RTÉ News",
-          "published_at": "2026-12-19T11:37:16+00:00"
+          "published_at": "2026-12-19T16:01:18+00:00"
         },
         {
-          "title": "Irish Involved In Mars Mission BROADCAST: 1988.JUN.29 - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc0sxMDhHUjctOW9zQ3lKSmhfYnctWHFDUV9oeXZrMDJWOFRJYm5Vd0tmQlU1UDExbzh0YWN0cm50bXBWR215Y1pmV2RaeDUxcG1xSXJMam55VmNnZHZHa1RjMklRb3oxRDVvVVdiTDhyS3JpRkx5SVktaF9ZaHZIamxjZUpqbS1zVUs0bjNB?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-19T10:04:01+00:00"
+          "title": "Hamas says Eisenkot has 'blatant disregard' for ceasefire",
+          "url": "https://www.rte.ie/news/middle-east/2026/1219/1603498-israel-gaza/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-19T15:36:16+00:00"
         },
         {
-          "title": "Flooding hampers rescue at India mine after deadly blast",
-          "url": "https://www.rte.ie/news/world/2026/1219/1603480-india-mine-blast/",
+          "title": "Woman charged with affray over violent incident in Dublin",
+          "url": "https://www.rte.ie/news/courts/2026/1219/1603497-courts-michelle-kenna/",
           "source": "RTÉ News",
-          "published_at": "2026-12-19T09:40:27+00:00"
+          "published_at": "2026-12-19T14:55:43+00:00"
         },
         {
-          "title": "France deploys heavy security for new nationwide protests",
-          "url": "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
+          "title": "Key labour sectors criticise citizenship changes",
+          "url": "https://www.rte.ie/news/ireland/2026/1219/1603496-labour-sectors-citizenship-bill/",
           "source": "RTÉ News",
-          "published_at": "2026-12-19T09:06:09+00:00"
+          "published_at": "2026-12-19T14:42:03+00:00"
         }
       ]
     },
@@ -405,7 +405,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 28
+          "count": 24
         },
         {
           "source": "BBC Politics",
@@ -422,7 +422,7 @@
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 4
+          "count": 3
         }
       ],
       "Republic of Ireland": [
@@ -5025,12 +5025,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:48e1101bd8eb9d485d616000",
-          "title": "A0032, TUMMERY ROAD, DROMORE - Lane closure, A0032, TUMMERY ROAD, DROMORE",
-          "summary": "Roadworks will operate from 09:30 on Mon 14th Dec 2026 to 16:30 on Sat 19th Dec 2026. Reason: PMcL Drainage Works for Barry Colton",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:4e735cea57fc5ca16ca90ad6",
           "title": "U3000, KEVLIN AVENUE, OMAGH - Lane closure, U3000, KEVLIN AVENUE, OMAGH",
           "summary": "Roadworks will operate as follows:- 06:00 - 12:30 permit granted - strictly no works permitted after 12:30 road must be clear for christmas traffic Reason: NI Water - CSO Duct & Kiosk Installation",
@@ -8486,13 +8480,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-19T14:29:44.647750+00:00",
+      "checked_at": "2026-12-19T16:33:13.033315+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-19T14:29:44.647750+00:00",
+      "checked_at": "2026-12-19T16:33:13.033315+00:00",
       "items": []
     }
   }
