@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T04:37:56.195001+00:00",
+  "generated_at": "2026-12-19T06:46:16.590683+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-19",
-          "max_c": 9.7,
+          "max_c": 9.8,
           "min_c": 5.5,
           "rain_pct": 100,
-          "wind_kmh": 39.6,
+          "wind_kmh": 35.6,
           "weather_code": 61
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T04:37:56.195001+00:00",
+      "checked_at": "2026-12-19T06:46:16.590683+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -146,8 +146,8 @@
           "max_c": 9.7,
           "min_c": 7.9,
           "rain_pct": 100,
-          "wind_kmh": 20.9,
-          "weather_code": 53
+          "wind_kmh": 23.4,
+          "weather_code": 61
         },
         {
           "date": "2026-12-20",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T04:37:56.195001+00:00",
+      "checked_at": "2026-12-19T06:46:16.590683+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -306,11 +306,23 @@
         {
           "title": "Fresh talks on future of Chagos Islands set for new year",
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
+          "source": "BBC UK",
           "published_at": "2026-12-18T19:50:41+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Pupils in NI use AI for work much less than global average, study finds",
+          "url": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-19T06:37:31+00:00"
+        },
+        {
+          "title": "Christmas tree growers look to nature to beat climate change",
+          "url": "https://www.bbc.co.uk/news/articles/cx8dvzv2jl91o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-19T06:32:21+00:00"
+        },
         {
           "title": "Can NI's first Strictly finalist bring home the glitterball trophy?",
           "url": "https://www.bbc.co.uk/news/articles/crkgvvv5gx2zo?at_medium=RSS&at_campaign=rss",
@@ -324,54 +336,42 @@
           "published_at": "2026-12-18T22:13:11+00:00"
         },
         {
-          "title": "Eight-try Ulster thrash Ospreys in Belfast",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-18T22:07:28+00:00"
-        },
-        {
           "title": "'Why was her killer released?' Chloe Mitchell's sister talks about impact of murder",
           "url": "https://www.bbc.co.uk/news/articles/cmedqd0d6d4jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-18T20:56:23+00:00"
-        },
-        {
-          "title": "Ryan McBride Brandywell stadium listed for sale",
-          "url": "https://www.bbc.co.uk/news/articles/ck5y1yx9nvq5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-18T19:06:52+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "The Christmas Eve Busk to be livestreamed this year",
-          "url": "https://www.rte.ie/news/ireland/2026/1219/1603463-christmas-busk/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-19T04:31:57+00:00"
-        },
-        {
-          "title": "Yellow wind warnings for six western coastal counties",
-          "url": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-19T03:32:46+00:00"
-        },
-        {
-          "title": "Burnham in dispute with the King over abolishing Lords",
-          "url": "https://www.rte.ie/news/2026/1219/1603460-burnham-king-lords/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-19T00:48:33+00:00"
-        },
-        {
-          "title": "Sinn Féin denies asking US Congress members to lobby Northern Secretary on Border poll - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ0Y0eWpnMmt2LWtlaVNZemM4a2liOVc4YnZMbWQ5aUxvUC1SSXlkblNYZldDRG14WDd3Q1Y5eWMxbVNHSWFNam1VVUhHR3luVmdhb1N0Ujc0a2FuZERqLVg0STViaVJOcGhOa2ZpUWl0d1dRUnJxb2R0V2VyNzJVVjdfVjFwWXhIM1VreUhVSk9aVHE0UGJoUDlVR0xoZzVwVEpWM0VsRWZWNnBVMkNfMjZKZjhqRWVIR0NNWGM4eEpkVDFOaXhoYTZXVDJfUEk?oc=5",
+          "title": "How about a 29.5% pension increase to match politicians’ expenses boost? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRURwaktBbURVcE9vWHREbFNiVUJtVGFuOEFDM1VybU9NSldaS3FYcllaWWZLOEZNblNkUFdrYVNKZE9vTDdUVy0tdVZOcm5wUE5zN200dTZZVC1LUk5hWnZkRWtVTnozX1VQQTZpTjRPOWRESUpEandfakZURzdkNEhpbEJHNHRjOFVNZEZLMU1sMmItNE9INjJ1OEp2TERJMlhJVGFra2ZIOUVPRTR4OW9vYk53dHB0V003aUZFajM?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-18T20:32:06+00:00"
+          "published_at": "2026-12-19T06:07:41+00:00"
         },
         {
-          "title": "Public consultation on GPO redevelopment launched",
-          "url": "https://www.rte.ie/news/2026/1218/1603452-gpo-redevelopment/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-18T19:22:46+00:00"
+          "title": "Cliff Taylor: If Ireland wants lower immigration, will it accept lower foreign investment? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVZDVTVkRnNPMTE0WDE3VGl5dThHQXRaNUU2aU9UUnAtWkhUZFU2M3BOenk5UHBGSzQ1UTJ0S1EyV3FWOVR2RG5hOG1KaXhvWEZNYXRRbWpqeVlPbDN5Y1ZxeHlhXzJyVFZTZEZGNjFfZjk5dUZaNWR2ZEdVcjdPdGdXRjJJMmN0aU5paUUzYVpucFVrWXJobmtHelNkbWx4XzhwMVN6bVFSQWFERXZ0STZ6M0tVSFZPbmtPMjZLRHdZSGxMRUlxU0s1TWM1WHc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-19T06:03:31+00:00"
+        },
+        {
+          "title": "‘Anxious for a break’: Government limps over Christmas finishing line after bruising few weeks - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQWZTU2FEZlF2WG5TQ2ZxOEVFMm1yTVBSbUNONVRSYXVfSFYxdWxFZlA4dDJMQUVtbTkxUU0xaVdlZ18zdUR1eTltV3BuVEZuVTFFWU9TMW1JbzdDV1ZnbUItYVZDLWNfbDZUZ0lVazd0eW5KYUxCVUsxU00wVC1RelUwT2Y1eHlMRDM4TnNkM1VOQUxNY2luc1hpSUpsODVWSXNDUEZha0ZSNTI5ekx2Qm5yY0VLOXJJYTFMNklRNFJuTE5hOHJzYjlMZkRmX1luRnh0QmxR?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-19T06:03:24+00:00"
+        },
+        {
+          "title": "Coalition TDs push for so-called ‘grandfather clause’ in citizenship reform Bill - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa05scTMxcXpmUXVRSWNoSlBmSjFocXRPdXNmODRSUGNmdUpJaFlYSnpILUVlSFhKRjRjUmQ2Zi1TUlIxa01aR3RNVjRQQnQtV3M3TGNQN3NubENVWE9SWGdsTTRoRFFrdEFMbE5UMWRDTFVIWG5ocWxjRnNXMU4tTXY5N3I2X3FBUTZiMnBwTGYxOTBQblA5T1BXUC1XSU5nSkpPVy12ZW1rNlY1SlktYzg4MXlCc2hnMlQxUHMxUFNKV1Za?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-19T06:02:29+00:00"
+        },
+        {
+          "title": "President to seek advice from Council of State over Bill abolishing triple lock - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1VCUXZrQnFkV0xkdEZBY1I1eUwzaEgwbE5YX3dXZXlVcWdoaU9ZMlFodllJalRyNmhzT0xVbHZDd3ZxNWdVTzRnZHk4MmZzV0p4dXpyN25zSE9jWDNLakRnNWo2cjRjYTFRZzJQa1JYT2xaSHlhN3YyakVlUzVTREVFZmxVcEJHbXdHUGFIWGNSYmVVbHFlaElTM3FFY1JqTGE2eHBpMWV2NU9ScElhd2NMUGNmNTcyUF9NVG9CMTBEWjY5OGc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-19T06:01:24+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 22
+          "count": 23
         },
         {
           "source": "BBC Politics",
@@ -404,12 +404,12 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 32
+          "count": 28
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 5
+          "count": 4
         }
       ],
       "Republic of Ireland": [
@@ -4700,12 +4700,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:3055b9e44bd57f160f9db3ff",
-          "title": "A1 Dromore Lurgan Road N/B off Slip closed, A1, Dromore",
-          "summary": "Road closure required to facilitate Tree and Branch cutting ﻿ Closure to operate: overnight only Diversion to operate, delays expected. Alternative Route Via : A1 Northbound to Hillsborough Road off slip, Princes Street, Market Square and Curch Street",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:8809736486e310bc2826a71d",
           "title": "B0002, DERRYTRASNA ROAD, DERRYTRASNA - Lane closure, B0002, DERRYTRASNA ROAD, DERRYTRASNA",
           "summary": "Work Location Roadworks will operate from 09:30 on Tue 29th Dec 2026 to 16:30 on Tue 29th Dec 2026. Reason: Fibre install to Customer",
@@ -5861,12 +5855,6 @@
           "id": "roadworks:587ab875c9f717ebbe15e940",
           "title": "U0410, FARRIER COURT, GLENGORMLEY - Road closure, U0410, FARRIER COURT, GLENGORMLEY",
           "summary": "Closure of this part of Farrier Court Roadworks will operate from Sun 29th Nov 2026 to Tue 27th Feb 2029. Continuously from first day / last day on following times:- We need a permit to close off the dead end section of farrier court in red on the attached drawing and the parking bays (indicated in yellow) on the attached as previously agreed with Cara Quinn McAllister. Reason: Road closure needed",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:4fe0a7743b88beb93181ab5e",
-          "title": "B0002, LURGAN ROAD LINK, DROMORE CO DOWN - Road closure, B0002, A1 BANBRIDGE ROAD OFF-SLIP ROAD (NORTH BOUND), DROMORE CO DOWN",
-          "summary": "Slip closure Roadworks will operate from 23:00 on Thu 17th Dec 2026 to 06:00 on Sat 19th Dec 2026. Reason: Cutting Trees and branches obstructing CCTV view on A1 Diversion in place. Alternative Route Via: Diversion 1: A0001 A1 BANBRIDGE ROAD DUAL CARRIAGEWAY (NORTH BOUND), B0002 A1 BANBRIDGE ROAD OFF-SLIP ROAD (NORTH BOUND), B0002 null, B0002 HILLSBOROUGH ROAD, B0002 PRINCES STREET, B0002 MARKET S",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -7139,12 +7127,6 @@
           "id": "roadworks:2cdf72a27f08bb90730be007",
           "title": "A0002, WARRENPOINT ROAD, ROSTREVOR - Lane closure, A0002, WARRENPOINT ROAD, ROSTREVOR",
           "summary": "location of works Roadworks will operate from 09:30 on Tue 5th Jan 2027 to 16:30 on Tue 5th Jan 2027. Reason: NIW - Reset Manhole Cover And Frame",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:ffdd9044a78561b4fd13a068",
-          "title": "B0018, TOOME ROAD, BALLYMENA - Road closure, B0018, TOOME ROAD, BALLYMENA",
-          "summary": "Work location Roadworks will operate from 23:00 on Thu 17th Dec 2026 to 06:00 on Sat 19th Dec 2026. Reason: Railway bridge maintenance Diversion in place. Alternative Route Via: Diversion 1: B0018 TOOME ROAD, B0018 TULLYGARLEY ROAD, B0018 CROMKILL RD ROUNDABOUT, C0047 CROMKILL ROAD, U2077 BALLEE ROAD WEST, A0523 ANTRIM ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8491,13 +8473,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-19T04:37:56.195001+00:00",
+      "checked_at": "2026-12-19T06:46:16.590683+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-19T04:37:56.195001+00:00",
+      "checked_at": "2026-12-19T06:46:16.590683+00:00",
       "items": []
     }
   }
