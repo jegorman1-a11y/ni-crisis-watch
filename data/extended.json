@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:41:32.374902+00:00",
+  "generated_at": "2026-12-19T14:29:44.647750+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,25 +7,25 @@
         {
           "date": "2026-12-19",
           "max_c": 9.9,
-          "min_c": 5.0,
+          "min_c": 4.9,
           "rain_pct": 100,
           "wind_kmh": 35.6,
           "weather_code": 61
         },
         {
           "date": "2026-12-20",
-          "max_c": 8.3,
-          "min_c": 2.0,
+          "max_c": 8.5,
+          "min_c": 2.1,
           "rain_pct": 98,
-          "wind_kmh": 35.6,
+          "wind_kmh": 38.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.3,
-          "min_c": 2.5,
+          "max_c": 8.8,
+          "min_c": 2.6,
           "rain_pct": 86,
-          "wind_kmh": 30.2,
+          "wind_kmh": 33.8,
           "weather_code": 61
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T12:41:32.374902+00:00",
+      "checked_at": "2026-12-19T14:29:44.647750+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-19",
           "max_c": 9.5,
-          "min_c": 8.2,
+          "min_c": 8.0,
           "rain_pct": 100,
           "wind_kmh": 20.9,
           "weather_code": 63
@@ -152,15 +152,15 @@
         {
           "date": "2026-12-20",
           "max_c": 8.7,
-          "min_c": 7.3,
+          "min_c": 7.0,
           "rain_pct": 90,
-          "wind_kmh": 15.8,
-          "weather_code": 3
+          "wind_kmh": 18.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-21",
           "max_c": 7.8,
-          "min_c": 3.8,
+          "min_c": 5.7,
           "rain_pct": 94,
           "wind_kmh": 17.6,
           "weather_code": 55
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T12:41:32.374902+00:00",
+      "checked_at": "2026-12-19T14:29:44.647750+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,31 +283,31 @@
           "title": "Three dead in overnight house fire in Londonderry",
           "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-19T12:24:05+00:00"
+          "published_at": "2026-12-19T13:30:41+00:00"
         },
         {
-          "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
-          "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
+          "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+          "url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-19T11:30:36+00:00"
+          "published_at": "2026-12-19T13:17:05+00:00"
         },
         {
-          "title": "Three teens arrested after shopping centre disorder",
-          "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss",
+          "title": "Device found in security alert was intended for local station, police say",
+          "url": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-19T10:26:48+00:00"
+          "published_at": "2026-12-19T13:10:47+00:00"
         },
         {
-          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-19T10:25:40+00:00"
+          "published_at": "2026-12-19T13:01:23+00:00"
         },
         {
-          "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+          "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-19T10:21:20+00:00"
+          "published_at": "2026-12-19T12:59:24+00:00"
         }
       ],
       "Northern Ireland": [
@@ -315,7 +315,13 @@
           "title": "Three dead in house fire in Londonderry",
           "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T12:24:05+00:00"
+          "published_at": "2026-12-19T13:30:41+00:00"
+        },
+        {
+          "title": "'Viable' device was intended for local station, police say",
+          "url": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-19T13:10:47+00:00"
         },
         {
           "title": "Pupils in NI use AI for work much less than global average, study finds",
@@ -334,15 +340,15 @@
           "url": "https://www.bbc.co.uk/news/articles/crkgvvv5gx2zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-19T00:03:36+00:00"
-        },
-        {
-          "title": "Police dealing with Strabane security alert",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyjyn6ddzdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-18T22:13:11+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Man charged after man dies following Tipperary assault",
+          "url": "https://www.rte.ie/news/munster/2026/1219/1603490-clonmel-assault/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-19T13:12:23+00:00"
+        },
         {
           "title": "Three people killed following house fire in Derry",
           "url": "https://www.rte.ie/news/ulster/2026/1219/1603481-derry-fire/",
@@ -362,16 +368,10 @@
           "published_at": "2026-12-19T09:40:27+00:00"
         },
         {
-          "title": "France deploys heavy security ahead of expected protests",
+          "title": "France deploys heavy security for new nationwide protests",
           "url": "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
           "source": "RTÉ News",
           "published_at": "2026-12-19T09:06:09+00:00"
-        },
-        {
-          "title": "Govt to face potentially defining challenges next year - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-19T08:31:15+00:00"
         }
       ]
     },
@@ -405,7 +405,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 24
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -8486,13 +8486,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-19T12:41:32.374902+00:00",
+      "checked_at": "2026-12-19T14:29:44.647750+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-19T12:41:32.374902+00:00",
+      "checked_at": "2026-12-19T14:29:44.647750+00:00",
       "items": []
     }
   }
