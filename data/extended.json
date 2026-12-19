@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:46:16.590683+00:00",
+  "generated_at": "2026-12-19T08:37:40.843932+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -54,75 +54,75 @@
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.6,
-          "min_c": 10.4,
+          "max_c": 13.3,
+          "min_c": 8.4,
           "rain_pct": 29,
           "wind_kmh": 37.1,
-          "weather_code": 3
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
-          "max_c": 12.8,
-          "min_c": 6.6,
+          "max_c": 9.1,
+          "min_c": 4.8,
           "rain_pct": 53,
-          "wind_kmh": 29.2,
-          "weather_code": 53
+          "wind_kmh": 35.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-27",
-          "max_c": 9.8,
-          "min_c": 7.0,
+          "max_c": 10.0,
+          "min_c": 8.4,
           "rain_pct": 52,
-          "wind_kmh": 33.2,
-          "weather_code": 3
+          "wind_kmh": 35.1,
+          "weather_code": 51
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.0,
-          "min_c": 6.9,
+          "max_c": 9.5,
+          "min_c": 6.6,
           "rain_pct": 33,
-          "wind_kmh": 32.8,
+          "wind_kmh": 32.7,
           "weather_code": 51
         },
         {
           "date": "2026-12-29",
-          "max_c": 8.1,
-          "min_c": 3.4,
+          "max_c": 6.7,
+          "min_c": 2.2,
           "rain_pct": 25,
-          "wind_kmh": 27.2,
+          "wind_kmh": 30.4,
           "weather_code": 51
         },
         {
           "date": "2026-12-30",
-          "max_c": 5.6,
-          "min_c": 2.7,
+          "max_c": 4.1,
+          "min_c": 1.2,
           "rain_pct": 34,
-          "wind_kmh": 33.6,
-          "weather_code": 85
+          "wind_kmh": 30.7,
+          "weather_code": 1
         },
         {
           "date": "2026-12-31",
-          "max_c": 4.2,
-          "min_c": 1.8,
+          "max_c": 5.1,
+          "min_c": 0.3,
           "rain_pct": 39,
-          "wind_kmh": 55.1,
-          "weather_code": 86
+          "wind_kmh": 31.1,
+          "weather_code": 51
         },
         {
           "date": "2027-01-01",
-          "max_c": 6.2,
-          "min_c": 2.7,
+          "max_c": 7.5,
+          "min_c": 4.8,
           "rain_pct": 25,
-          "wind_kmh": 39.6,
-          "weather_code": 85
+          "wind_kmh": 32.7,
+          "weather_code": 51
         },
         {
           "date": "2027-01-02",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 7.5,
+          "min_c": 4.4,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 35.0,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T06:46:16.590683+00:00",
+      "checked_at": "2026-12-19T08:37:40.843932+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -191,75 +191,75 @@
         },
         {
           "date": "2026-12-25",
-          "max_c": 12.4,
+          "max_c": 14.0,
           "min_c": 4.0,
           "rain_pct": 2,
-          "wind_kmh": 11.9,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-26",
-          "max_c": 13.2,
-          "min_c": 4.9,
-          "rain_pct": 14,
-          "wind_kmh": 19.0,
+          "wind_kmh": 19.6,
           "weather_code": 51
         },
         {
+          "date": "2026-12-26",
+          "max_c": 12.6,
+          "min_c": 6.2,
+          "rain_pct": 14,
+          "wind_kmh": 23.5,
+          "weather_code": 53
+        },
+        {
           "date": "2026-12-27",
-          "max_c": 9.2,
-          "min_c": 4.3,
+          "max_c": 10.8,
+          "min_c": 6.2,
           "rain_pct": 24,
-          "wind_kmh": 15.3,
+          "wind_kmh": 15.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 11.8,
-          "min_c": 5.9,
+          "max_c": 9.6,
+          "min_c": 6.6,
           "rain_pct": 28,
-          "wind_kmh": 15.5,
+          "wind_kmh": 14.3,
           "weather_code": 3
         },
         {
           "date": "2026-12-29",
-          "max_c": 8.7,
-          "min_c": 5.2,
+          "max_c": 8.9,
+          "min_c": 4.9,
           "rain_pct": 31,
-          "wind_kmh": 15.7,
+          "wind_kmh": 14.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-30",
-          "max_c": 8.3,
-          "min_c": 3.3,
+          "max_c": 5.1,
+          "min_c": 1.4,
           "rain_pct": 28,
-          "wind_kmh": 30.2,
-          "weather_code": 55
+          "wind_kmh": 14.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-31",
-          "max_c": 9.5,
-          "min_c": 2.6,
+          "max_c": 3.0,
+          "min_c": -0.8,
           "rain_pct": 34,
-          "wind_kmh": 36.5,
-          "weather_code": 80
+          "wind_kmh": 10.6,
+          "weather_code": 3
         },
         {
           "date": "2027-01-01",
-          "max_c": 6.5,
-          "min_c": 2.4,
+          "max_c": 9.1,
+          "min_c": -0.7,
           "rain_pct": 31,
-          "wind_kmh": 27.4,
+          "wind_kmh": 19.5,
           "weather_code": 51
         },
         {
           "date": "2027-01-02",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 10.2,
+          "min_c": 5.2,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 17.2,
+          "weather_code": 53
         },
         {
           "date": "2027-01-03",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T06:46:16.590683+00:00",
+      "checked_at": "2026-12-19T08:37:40.843932+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Meet Donut - a deaf cat with the world's loudest miaow",
+          "url": "https://www.bbc.co.uk/news/articles/c6j4rr48158do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T07:19:50+00:00"
+        },
+        {
+          "title": "The council chief, the consultant and the £5k 'culture-change' chat",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-19T06:40:47+00:00"
+        },
         {
           "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
           "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
@@ -292,25 +304,19 @@
           "published_at": "2026-12-19T03:02:12+00:00"
         },
         {
-          "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+          "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+          "url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-18T22:46:45+00:00"
-        },
-        {
-          "title": "Government publishes data on foreign national convictions after legal challenge",
-          "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-18T19:55:04+00:00"
-        },
-        {
-          "title": "Fresh talks on future of Chagos Islands set for new year",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-18T19:50:41+00:00"
+          "published_at": "2026-12-19T01:09:04+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Six crews at scene of house fire",
+          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-19T07:31:49+00:00"
+        },
         {
           "title": "Pupils in NI use AI for work much less than global average, study finds",
           "url": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmlyjyn6ddzdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-18T22:13:11+00:00"
-        },
-        {
-          "title": "'Why was her killer released?' Chloe Mitchell's sister talks about impact of murder",
-          "url": "https://www.bbc.co.uk/news/articles/cmedqd0d6d4jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-18T20:56:23+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "How about a 29.5% pension increase to match politicians’ expenses boost? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRURwaktBbURVcE9vWHREbFNiVUJtVGFuOEFDM1VybU9NSldaS3FYcllaWWZLOEZNblNkUFdrYVNKZE9vTDdUVy0tdVZOcm5wUE5zN200dTZZVC1LUk5hWnZkRWtVTnozX1VQQTZpTjRPOWRESUpEandfakZURzdkNEhpbEJHNHRjOFVNZEZLMU1sMmItNE9INjJ1OEp2TERJMlhJVGFra2ZIOUVPRTR4OW9vYk53dHB0V003aUZFajM?oc=5",
+          "title": "It's Christmas time but Government might still be afraid - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-19T06:07:41+00:00"
+          "published_at": "2026-12-19T08:26:15+00:00"
         },
         {
-          "title": "Cliff Taylor: If Ireland wants lower immigration, will it accept lower foreign investment? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVZDVTVkRnNPMTE0WDE3VGl5dThHQXRaNUU2aU9UUnAtWkhUZFU2M3BOenk5UHBGSzQ1UTJ0S1EyV3FWOVR2RG5hOG1KaXhvWEZNYXRRbWpqeVlPbDN5Y1ZxeHlhXzJyVFZTZEZGNjFfZjk5dUZaNWR2ZEdVcjdPdGdXRjJJMmN0aU5paUUzYVpucFVrWXJobmtHelNkbWx4XzhwMVN6bVFSQWFERXZ0STZ6M0tVSFZPbmtPMjZLRHdZSGxMRUlxU0s1TWM1WHc?oc=5",
+          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-19T06:03:31+00:00"
+          "published_at": "2026-12-19T07:01:17+00:00"
         },
         {
-          "title": "‘Anxious for a break’: Government limps over Christmas finishing line after bruising few weeks - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQWZTU2FEZlF2WG5TQ2ZxOEVFMm1yTVBSbUNONVRSYXVfSFYxdWxFZlA4dDJMQUVtbTkxUU0xaVdlZ18zdUR1eTltV3BuVEZuVTFFWU9TMW1JbzdDV1ZnbUItYVZDLWNfbDZUZ0lVazd0eW5KYUxCVUsxU00wVC1RelUwT2Y1eHlMRDM4TnNkM1VOQUxNY2luc1hpSUpsODVWSXNDUEZha0ZSNTI5ekx2Qm5yY0VLOXJJYTFMNklRNFJuTE5hOHJzYjlMZkRmX1luRnh0QmxR?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-19T06:03:24+00:00"
+          "title": "Irish EU Presidency: Positive verdict despite challenges",
+          "url": "https://www.rte.ie/news/analysis-and-comment/2026/1219/1603447-irish-eu-presidency-positive-verdict-despite-challenges/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-19T07:01:01+00:00"
         },
         {
-          "title": "Coalition TDs push for so-called ‘grandfather clause’ in citizenship reform Bill - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa05scTMxcXpmUXVRSWNoSlBmSjFocXRPdXNmODRSUGNmdUpJaFlYSnpILUVlSFhKRjRjUmQ2Zi1TUlIxa01aR3RNVjRQQnQtV3M3TGNQN3NubENVWE9SWGdsTTRoRFFrdEFMbE5UMWRDTFVIWG5ocWxjRnNXMU4tTXY5N3I2X3FBUTZiMnBwTGYxOTBQblA5T1BXUC1XSU5nSkpPVy12ZW1rNlY1SlktYzg4MXlCc2hnMlQxUHMxUFNKV1Za?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-19T06:02:29+00:00"
+          "title": "State-backed saving scheme sees 4% dropout rate - dept",
+          "url": "https://www.rte.ie/news/ireland/2026/1219/1603426-my-future-fund-scheme/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-19T07:00:00+00:00"
         },
         {
-          "title": "President to seek advice from Council of State over Bill abolishing triple lock - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1VCUXZrQnFkV0xkdEZBY1I1eUwzaEgwbE5YX3dXZXlVcWdoaU9ZMlFodllJalRyNmhzT0xVbHZDd3ZxNWdVTzRnZHk4MmZzV0p4dXpyN25zSE9jWDNLakRnNWo2cjRjYTFRZzJQa1JYT2xaSHlhN3YyakVlUzVTREVFZmxVcEJHbXdHUGFIWGNSYmVVbHFlaElTM3FFY1JqTGE2eHBpMWV2NU9ScElhd2NMUGNmNTcyUF9NVG9CMTBEWjY5OGc?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-19T06:01:24+00:00"
+          "title": "It's Christmas time but Government might still be afraid",
+          "url": "https://www.rte.ie/news/2026/1219/1603461-lehane-politics-analysis/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-19T07:00:00+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 23
+          "count": 25
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 28
+          "count": 29
         },
         {
           "source": "BBC NI Politics",
@@ -8473,13 +8473,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-19T06:46:16.590683+00:00",
+      "checked_at": "2026-12-19T08:37:40.843932+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-19T06:46:16.590683+00:00",
+      "checked_at": "2026-12-19T08:37:40.843932+00:00",
       "items": []
     }
   }
