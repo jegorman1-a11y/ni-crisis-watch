@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-19T02:41:39.322903+00:00",
+  "generated_at": "2026-12-19T04:37:56.195001+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-19",
-          "max_c": 10.0,
-          "min_c": 6.1,
+          "max_c": 9.7,
+          "min_c": 5.5,
           "rain_pct": 100,
-          "wind_kmh": 38.9,
-          "weather_code": 63
+          "wind_kmh": 39.6,
+          "weather_code": 61
         },
         {
           "date": "2026-12-20",
-          "max_c": 8.3,
+          "max_c": 8.4,
           "min_c": 2.3,
-          "rain_pct": 100,
-          "wind_kmh": 33.8,
-          "weather_code": 63
+          "rain_pct": 98,
+          "wind_kmh": 34.6,
+          "weather_code": 61
         },
         {
           "date": "2026-12-21",
           "max_c": 7.7,
-          "min_c": 2.6,
-          "rain_pct": 88,
+          "min_c": 2.8,
+          "rain_pct": 78,
           "wind_kmh": 23.8,
           "weather_code": 55
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-22",
           "max_c": 5.5,
           "min_c": 1.0,
-          "rain_pct": 32,
+          "rain_pct": 36,
           "wind_kmh": 21.6,
           "weather_code": 3
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-23",
           "max_c": 4.4,
           "min_c": -0.7,
-          "rain_pct": 27,
+          "rain_pct": 35,
           "wind_kmh": 7.9,
           "weather_code": 3
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-24",
           "max_c": 10.4,
           "min_c": 3.5,
-          "rain_pct": 11,
+          "rain_pct": 18,
           "wind_kmh": 29.2,
           "weather_code": 3
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T02:41:39.322903+00:00",
+      "checked_at": "2026-12-19T04:37:56.195001+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,25 +143,25 @@
       "days": [
         {
           "date": "2026-12-19",
-          "max_c": 10.0,
-          "min_c": 7.7,
+          "max_c": 9.7,
+          "min_c": 7.9,
           "rain_pct": 100,
-          "wind_kmh": 21.2,
-          "weather_code": 61
+          "wind_kmh": 20.9,
+          "weather_code": 53
         },
         {
           "date": "2026-12-20",
           "max_c": 8.6,
-          "min_c": 6.3,
-          "rain_pct": 63,
-          "wind_kmh": 15.8,
-          "weather_code": 53
+          "min_c": 6.6,
+          "rain_pct": 65,
+          "wind_kmh": 14.0,
+          "weather_code": 63
         },
         {
           "date": "2026-12-21",
           "max_c": 8.0,
           "min_c": 4.7,
-          "rain_pct": 86,
+          "rain_pct": 96,
           "wind_kmh": 18.4,
           "weather_code": 55
         },
@@ -169,7 +169,7 @@
           "date": "2026-12-22",
           "max_c": 7.1,
           "min_c": 3.7,
-          "rain_pct": 20,
+          "rain_pct": 16,
           "wind_kmh": 22.0,
           "weather_code": 51
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-24",
           "max_c": 4.0,
           "min_c": -2.8,
-          "rain_pct": 4,
+          "rain_pct": 6,
           "wind_kmh": 8.3,
           "weather_code": 45
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-19T02:41:39.322903+00:00",
+      "checked_at": "2026-12-19T04:37:56.195001+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,22 @@
     "stories": {
       "UK": [
         {
+          "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T04:28:08+00:00"
+        },
+        {
+          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-19T03:02:12+00:00"
+        },
+        {
           "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
           "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-18T22:46:45+00:00"
-        },
-        {
-          "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-          "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-18T20:19:17+00:00"
         },
         {
           "title": "Government publishes data on foreign national convictions after legal challenge",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "published_at": "2026-12-18T19:50:41+00:00"
-        },
-        {
-          "title": "Tourist tax is right thing to do, mayor insists",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnglpp342o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-18T17:11:21+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,18 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "The Christmas Eve Busk to be livestreamed this year",
+          "url": "https://www.rte.ie/news/ireland/2026/1219/1603463-christmas-busk/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-19T04:31:57+00:00"
+        },
+        {
+          "title": "Yellow wind warnings for six western coastal counties",
+          "url": "https://www.rte.ie/news/ireland/2026/1219/1603462-yellow-wind-warning/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-19T03:32:46+00:00"
+        },
+        {
           "title": "Burnham in dispute with the King over abolishing Lords",
           "url": "https://www.rte.ie/news/2026/1219/1603460-burnham-king-lords/",
           "source": "RTÉ News",
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/news/2026/1218/1603452-gpo-redevelopment/",
           "source": "RTÉ News",
           "published_at": "2026-12-18T19:22:46+00:00"
-        },
-        {
-          "title": "MEPs back call for uniformity in EU on heel prick test - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbVFLdUpNWTdvTnUteHBsVWliblhyVzlHcXFVNmxiTFp5Y3djUVVyam11Q3dtQk1vUHNNakhaZDFHN1dhOVJRX0c2UVQ3eFB1SjR4NW4tUWsydlZULU5Dajd6RkNObEo0TWZTYVdpR3dBR1hNaWNV?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-18T19:20:21+00:00"
-        },
-        {
-          "title": "MEPs back call for uniformity in EU on heel prick test",
-          "url": "https://www.rte.ie/news/politics/2026/1218/1603454-rare-diseases-eu/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-18T19:19:13+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 21
+          "count": 22
         },
         {
           "source": "BBC Politics",
@@ -8491,13 +8491,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-19T02:41:39.322903+00:00",
+      "checked_at": "2026-12-19T04:37:56.195001+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-19T02:41:39.322903+00:00",
+      "checked_at": "2026-12-19T04:37:56.195001+00:00",
       "items": []
     }
   }
