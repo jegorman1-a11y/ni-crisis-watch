@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20T00:47:02.159906+00:00",
+  "generated_at": "2026-12-20T02:38:25.581190+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-20",
-          "max_c": 8.5,
-          "min_c": 2.0,
+          "max_c": 8.3,
+          "min_c": 2.3,
           "rain_pct": 100,
-          "wind_kmh": 36.4,
+          "wind_kmh": 38.5,
           "weather_code": 63
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.5,
-          "min_c": 2.4,
+          "max_c": 8.8,
+          "min_c": 2.9,
           "rain_pct": 100,
-          "wind_kmh": 29.2,
+          "wind_kmh": 29.9,
           "weather_code": 61
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T00:47:02.159906+00:00",
+      "checked_at": "2026-12-20T02:38:25.581190+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,17 +144,17 @@
         {
           "date": "2026-12-20",
           "max_c": 9.1,
-          "min_c": 7.6,
+          "min_c": 7.2,
           "rain_pct": 90,
-          "wind_kmh": 18.7,
-          "weather_code": 61
+          "wind_kmh": 18.0,
+          "weather_code": 55
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.6,
-          "min_c": 6.1,
+          "max_c": 8.4,
+          "min_c": 6.6,
           "rain_pct": 97,
-          "wind_kmh": 19.1,
+          "wind_kmh": 16.6,
           "weather_code": 55
         },
         {
@@ -162,7 +162,7 @@
           "max_c": 7.7,
           "min_c": 3.6,
           "rain_pct": 18,
-          "wind_kmh": 17.5,
+          "wind_kmh": 14.8,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T00:47:02.159906+00:00",
+      "checked_at": "2026-12-20T02:38:25.581190+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,6 +344,24 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Melania Trump demands apology from Republican Massie",
+          "url": "https://www.rte.ie/news/world/2026/1220/1603526-melania-comments/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-20T02:14:42+00:00"
+        },
+        {
+          "title": "29 police wounded as Israel protests turn violent",
+          "url": "https://www.rte.ie/news/world/2026/1220/1603525-israel-protests/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-20T01:17:15+00:00"
+        },
+        {
+          "title": "How about a 29.5% pension increase to match politicians’ expenses boost? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRURwaktBbURVcE9vWHREbFNiVUJtVGFuOEFDM1VybU9NSldaS3FYcllaWWZLOEZNblNkUFdrYVNKZE9vTDdUVy0tdVZOcm5wUE5zN200dTZZVC1LUk5hWnZkRWtVTnozX1VQQTZpTjRPOWRESUpEandfakZURzdkNEhpbEJHNHRjOFVNZEZLMU1sMmItNE9INjJ1OEp2TERJMlhJVGFra2ZIOUVPRTR4OW9vYk53dHB0V003aUZFajM?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T00:34:17+00:00"
+        },
+        {
           "title": "Jordan to execute three men over deadly church attack",
           "url": "https://www.rte.ie/news/world/2026/1220/1603524-jordan-executions/",
           "source": "RTÉ News",
@@ -354,24 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb0ZwQkNUYlZMM0d0TGJWX1A3aWp2b0hLOWZkbm9hR3ZRanlibVBSajRkdzJmM0N2MXlzbFJXOXV0bFhzTWRuM2FBVHRRaXk2Qnltd1BuY2xyZndQdGN4SzFvc3Q1ZGtNZzdKVVlBNzRBeUFsQnpWTVVDd1h2eURfYTRjMXh0MkVaa2tsYmlwSW9XZkpDVUo1dVRIeXRqaGx0dlNzVWtNWWJZVTM4b3R1WnpWU29yWUhPUVdQTGtCTnBZYkEzY3F4RmZ4RGZHWDZINHUwUGctMzFTbzNqdkV2MGpZVQ?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-19T22:07:32+00:00"
-        },
-        {
-          "title": "O'Connor named RTÉ Sport Sportsperson of the Year",
-          "url": "https://www.rte.ie/sport/athletics/2026/1219/1603511-oconnor-named-2026-rte-sportsperson-of-the-year/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-19T21:51:14+00:00"
-        },
-        {
-          "title": "Serbia issues call for assistance in explosion probe",
-          "url": "https://www.rte.ie/news/2026/1219/1603517-serbia-international-help-explosion/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-19T19:54:54+00:00"
-        },
-        {
-          "title": "2026 RTÉ Sport Awards recap",
-          "url": "https://www.rte.ie/sport/other-sport/2026/1219/1603466-2026-rte-sport-awards-live-updates/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-19T19:49:07+00:00"
         }
       ]
     },
@@ -8474,13 +8474,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T00:47:02.159906+00:00",
+      "checked_at": "2026-12-20T02:38:25.581190+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T00:47:02.159906+00:00",
+      "checked_at": "2026-12-20T02:38:25.581190+00:00",
       "items": []
     }
   }
