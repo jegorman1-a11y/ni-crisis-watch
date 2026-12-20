@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:45:58.321976+00:00",
+  "generated_at": "2026-12-20T16:53:01.263724+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,24 +7,24 @@
         {
           "date": "2026-12-20",
           "max_c": 8.6,
-          "min_c": 2.2,
+          "min_c": 2.1,
           "rain_pct": 100,
           "wind_kmh": 35.6,
           "weather_code": 61
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.3,
-          "min_c": 2.8,
+          "max_c": 8.4,
+          "min_c": 2.2,
           "rain_pct": 100,
-          "wind_kmh": 28.4,
+          "wind_kmh": 28.8,
           "weather_code": 55
         },
         {
           "date": "2026-12-22",
           "max_c": 6.5,
-          "min_c": 2.6,
-          "rain_pct": 61,
+          "min_c": 2.3,
+          "rain_pct": 56,
           "wind_kmh": 24.5,
           "weather_code": 51
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-23",
           "max_c": 12.7,
           "min_c": 6.5,
-          "rain_pct": 39,
+          "rain_pct": 47,
           "wind_kmh": 35.6,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-24",
           "max_c": 13.4,
           "min_c": 10.2,
-          "rain_pct": 29,
+          "rain_pct": 41,
           "wind_kmh": 22.0,
           "weather_code": 51
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-25",
           "max_c": 12.5,
           "min_c": 7.4,
-          "rain_pct": 49,
+          "rain_pct": 58,
           "wind_kmh": 19.8,
           "weather_code": 53
         },
@@ -56,7 +56,7 @@
           "date": "2026-12-26",
           "max_c": 8.9,
           "min_c": 6.4,
-          "rain_pct": 52,
+          "rain_pct": 40,
           "wind_kmh": 34.2,
           "weather_code": 3
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T14:45:58.321976+00:00",
+      "checked_at": "2026-12-20T16:53:01.263724+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -151,25 +151,25 @@
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.2,
-          "min_c": 5.7,
+          "max_c": 8.4,
+          "min_c": 6.0,
           "rain_pct": 100,
-          "wind_kmh": 15.1,
-          "weather_code": 63
+          "wind_kmh": 16.2,
+          "weather_code": 61
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.3,
+          "max_c": 7.5,
           "min_c": 4.2,
-          "rain_pct": 37,
-          "wind_kmh": 17.6,
+          "rain_pct": 45,
+          "wind_kmh": 17.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-23",
           "max_c": 11.8,
           "min_c": 4.2,
-          "rain_pct": 8,
+          "rain_pct": 14,
           "wind_kmh": 20.5,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-24",
           "max_c": 12.9,
           "min_c": 10.0,
-          "rain_pct": 14,
+          "rain_pct": 29,
           "wind_kmh": 20.5,
           "weather_code": 3
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-25",
           "max_c": 13.7,
           "min_c": 11.9,
-          "rain_pct": 8,
+          "rain_pct": 17,
           "wind_kmh": 17.6,
           "weather_code": 3
         },
@@ -193,7 +193,7 @@
           "date": "2026-12-26",
           "max_c": 12.9,
           "min_c": 5.9,
-          "rain_pct": 43,
+          "rain_pct": 55,
           "wind_kmh": 26.6,
           "weather_code": 51
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T14:45:58.321976+00:00",
+      "checked_at": "2026-12-20T16:53:01.263724+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,10 +280,16 @@
     "stories": {
       "UK": [
         {
-          "title": "Victims of Derry house fire named locally",
+          "title": "'Absolute devastation' as victims of Derry house fire named",
           "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T13:48:54+00:00"
+          "published_at": "2026-12-20T16:42:40+00:00"
+        },
+        {
+          "title": "Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T16:20:24+00:00"
         },
         {
           "title": "Snow is on the way - but will it last until Christmas?",
@@ -302,20 +308,20 @@
           "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-20T13:11:23+00:00"
-        },
-        {
-          "title": "Two men held after British man's death in Pakistan",
-          "url": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-20T12:48:24+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Victims of Derry house fire named locally",
+          "title": "'Absolute devastation' as victims of Derry house fire named",
           "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-20T13:48:54+00:00"
+          "published_at": "2026-12-20T16:42:40+00:00"
+        },
+        {
+          "title": "Ballyhale defeat Sleacht Néill to reach final",
+          "url": "https://www.bbc.co.uk/sport/articles/cmlyy94enq79o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-20T15:09:06+00:00"
         },
         {
           "title": "Teenager charged with kidnapping and assault",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cwg5rr0nr4dqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-20T00:00:21+00:00"
-        },
-        {
-          "title": "Newry-born heptathlete Kate O'Connor is RTÉ Sportsperson of Year",
-          "url": "https://www.bbc.co.uk/news/articles/cqe9k97l0rmyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T23:19:41+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Largest ever telescope 80% done - Irishman leading build",
-          "url": "https://www.rte.ie/news/ireland/2026/1220/1603560-largest-telescope-done-irish-man/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T14:43:11+00:00"
-        },
-        {
-          "title": "Man arrested in Waterford arson attack investigation",
-          "url": "https://www.rte.ie/news/2026/1220/1603561-waterford-arson-investigation/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T14:40:09+00:00"
-        },
-        {
           "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-20T14:31:49+00:00"
+          "published_at": "2026-12-20T16:50:45+00:00"
+        },
+        {
+          "title": "‘It’s not right, it’s not fair, it’s not on’ – Peter ‘Chap’ Cleere hits out at chocolate ‘shrinkflation’ - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUDN3VmdjWDlxc2FZNm5yTERncGFRakwxRTdZTWdOWFltYkU1WUpyTnhrdGFuUjFoVGFQQ0ZpZkNpV3Fsbk5SM3NiVUlNQjJzQkRhWU5CeTFmemQwNERpZlZmQ1p4T2NRNUxDeUtIYnZMY08tWXo1R1R3enlEeVVfelBGTWlfRDVhWDdmY201U3RFTVhkUVZPWUxzQ0FxT191SHkzaUIyUEJENXhteGV0YnRZWEQwQkJJcEJmdU5HeWFLUlNmaTd5bkVHZWVwcE5yTUl2WHhR?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T16:30:52+00:00"
+        },
+        {
+          "title": "Two killed following Hezbollah-organised rally in Lebanon",
+          "url": "https://www.rte.ie/news/middle-east/2026/1220/1603566-beirut-protests/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-20T16:06:20+00:00"
         },
         {
           "title": "Govt to face potentially defining challenges next year - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-20T14:30:29+00:00"
+          "published_at": "2026-12-20T16:00:29+00:00"
         },
         {
-          "title": "UK PM's Lords reforms could become a 'crisis' - Puttnam",
-          "url": "https://www.rte.ie/news/2026/1220/1603556-putnam-house-of-lords-crisis/",
+          "title": "Ukraine says strikes halted transport on Crimean Bridge",
+          "url": "https://www.rte.ie/news/world/2026/1220/1603565-crimean-bridge-strike-transport-halted/",
           "source": "RTÉ News",
-          "published_at": "2026-12-20T14:16:55+00:00"
+          "published_at": "2026-12-20T15:23:04+00:00"
         }
       ]
     },
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 30
+          "count": 31
         },
         {
           "source": "BBC NI Politics",
@@ -8461,13 +8461,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T14:45:58.321976+00:00",
+      "checked_at": "2026-12-20T16:53:01.263724+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T14:45:58.321976+00:00",
+      "checked_at": "2026-12-20T16:53:01.263724+00:00",
       "items": []
     }
   }
