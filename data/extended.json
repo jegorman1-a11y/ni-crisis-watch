@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:49:51.904008+00:00",
+  "generated_at": "2026-12-20T22:42:45.762085+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,66 +7,66 @@
         {
           "date": "2026-12-20",
           "max_c": 8.6,
-          "min_c": 2.6,
+          "min_c": 2.2,
           "rain_pct": 100,
           "wind_kmh": 35.6,
           "weather_code": 61
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.4,
-          "min_c": 2.9,
+          "max_c": 8.3,
+          "min_c": 2.7,
           "rain_pct": 100,
-          "wind_kmh": 28.8,
-          "weather_code": 55
+          "wind_kmh": 28.4,
+          "weather_code": 61
         },
         {
           "date": "2026-12-22",
-          "max_c": 6.5,
-          "min_c": 2.3,
+          "max_c": 6.6,
+          "min_c": 2.7,
           "rain_pct": 56,
-          "wind_kmh": 24.5,
+          "wind_kmh": 20.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-23",
-          "max_c": 12.7,
-          "min_c": 6.5,
+          "max_c": 13.1,
+          "min_c": 6.6,
           "rain_pct": 47,
           "wind_kmh": 35.6,
-          "weather_code": 51
+          "weather_code": 3
         },
         {
           "date": "2026-12-24",
-          "max_c": 13.4,
-          "min_c": 10.2,
+          "max_c": 13.6,
+          "min_c": 10.4,
           "rain_pct": 41,
-          "wind_kmh": 22.0,
+          "wind_kmh": 26.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 12.5,
-          "min_c": 7.4,
+          "max_c": 13.0,
+          "min_c": 7.6,
           "rain_pct": 58,
-          "wind_kmh": 19.8,
-          "weather_code": 53
+          "wind_kmh": 28.8,
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
-          "max_c": 8.4,
-          "min_c": 6.4,
+          "max_c": 7.6,
+          "min_c": 5.3,
           "rain_pct": 40,
-          "wind_kmh": 34.2,
+          "wind_kmh": 37.1,
           "weather_code": 3
         },
         {
           "date": "2026-12-27",
           "max_c": 10.0,
-          "min_c": 8.7,
+          "min_c": 5.6,
           "rain_pct": 27,
-          "wind_kmh": 44.7,
-          "weather_code": 53
+          "wind_kmh": 41.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-28",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T20:49:51.904008+00:00",
+      "checked_at": "2026-12-20T22:42:45.762085+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -146,29 +146,29 @@
           "max_c": 8.7,
           "min_c": 7.2,
           "rain_pct": 84,
-          "wind_kmh": 17.6,
+          "wind_kmh": 16.9,
           "weather_code": 53
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.4,
-          "min_c": 6.0,
+          "max_c": 8.8,
+          "min_c": 6.6,
           "rain_pct": 100,
-          "wind_kmh": 16.2,
+          "wind_kmh": 18.0,
           "weather_code": 61
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.5,
-          "min_c": 4.2,
+          "max_c": 7.8,
+          "min_c": 4.1,
           "rain_pct": 45,
-          "wind_kmh": 17.3,
-          "weather_code": 51
+          "wind_kmh": 16.9,
+          "weather_code": 3
         },
         {
           "date": "2026-12-23",
-          "max_c": 11.8,
-          "min_c": 4.2,
+          "max_c": 11.5,
+          "min_c": 4.0,
           "rain_pct": 14,
           "wind_kmh": 20.5,
           "weather_code": 3
@@ -176,33 +176,33 @@
         {
           "date": "2026-12-24",
           "max_c": 12.9,
-          "min_c": 10.0,
+          "min_c": 9.8,
           "rain_pct": 29,
-          "wind_kmh": 20.5,
+          "wind_kmh": 20.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
           "max_c": 13.7,
-          "min_c": 11.9,
+          "min_c": 12.6,
           "rain_pct": 17,
-          "wind_kmh": 17.6,
-          "weather_code": 3
+          "wind_kmh": 25.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
           "max_c": 12.9,
           "min_c": 7.0,
           "rain_pct": 55,
-          "wind_kmh": 26.6,
-          "weather_code": 51
+          "wind_kmh": 24.8,
+          "weather_code": 61
         },
         {
           "date": "2026-12-27",
           "max_c": 11.3,
-          "min_c": 7.8,
+          "min_c": 5.8,
           "rain_pct": 16,
-          "wind_kmh": 23.1,
+          "wind_kmh": 22.7,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T20:49:51.904008+00:00",
+      "checked_at": "2026-12-20T22:42:45.762085+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,16 @@
     "stories": {
       "UK": [
         {
+          "title": "'Absolute devastation' as victims of Derry house fire named",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T22:30:27+00:00"
+        },
+        {
           "title": "Briefings against King over Lords plan must stop, says No 10",
           "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-20T19:08:49+00:00"
-        },
-        {
-          "title": "'Absolute devastation' as victims of Derry house fire named",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-20T16:42:40+00:00"
         },
         {
           "title": "Snow is on the way - but will it last until Christmas?",
@@ -315,7 +315,7 @@
           "title": "'Absolute devastation' as victims of Derry house fire named",
           "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-20T16:42:40+00:00"
+          "published_at": "2026-12-20T22:30:27+00:00"
         },
         {
           "title": "Ballyhale defeat Sleacht Néill to reach final",
@@ -347,31 +347,31 @@
           "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-20T20:31:49+00:00"
+          "published_at": "2026-12-20T22:01:49+00:00"
         },
         {
           "title": "Govt to face potentially defining challenges next year - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-20T20:30:29+00:00"
+          "published_at": "2026-12-20T22:00:29+00:00"
+        },
+        {
+          "title": "Israel to use ‘all means at its disposal’ if Hamas does not disarm in three months - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa21KX2t1YTUxUUpVcHRoODdRMnMzWlh1ell6bjhJSFl1REZyb0lQdHlUckJEdzFINHEyeUk3VHVUSXRTcTgwWGpuTmlad2dkd2ptMEt2OEpVWGNrWGoxNXN5NE1SQUZlUFFRa3AzT2JNWmxlRTNySFBLWGxTOXV1a0ZPVUdPekExVkZmZllZR3ZhOXdKS1Fmdk9mUC0wanFVU2dOWTg3aUF3b1JMYVZFU3FRMlJURl9CVURRVGNPSGY4Y0lzWmNwX3V6dXFaMkppbWpF?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T21:56:15+00:00"
+        },
+        {
+          "title": "One killed after Hizbullah stages largest anti-government rally yet in Beirut - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSkJ2MThWa3d5R3FsZjJhMGhpQ3ZIcEh1S2x4XzFOcWNzUzZuZXoxZjhHS0tUNnJwcVBkeEc1ZGJMTFRDNEtOUnQ4ajNObFVyUXVqTUVvQnhCYnlpdHFocnUxTVg2VkNZRGRKZHNzczRBUERoU3dQMWZWSzVzQjh3clhVZkpyUWpiblR2WUx1ZXlLT2c0akY0MGEtR0xVVkZLODVueDB4b0VZMC1mU29jZ29rOFFLY2tvaGExVFlhUlRRU3o0QUNzSlRGMmxCRUU?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T21:00:19+00:00"
         },
         {
           "title": "The Irish Times view on the latest economic forecasts: Ireland needs to manage its exposures - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT2g0OWF6VXJGUU9uaUhseGF2R0p1eC0yajV4emVCOVJjdGtGZmt4cUNVU2JzTDdqdDV6RWdrUGt5Tjk4eFhWOE5yZWhwMGJsaDU0bzdmTF9HcU0xcHZzQ05iYk5UNTdXb19WcWdVZmtkRzAzTDVpSVNzSVhkZlRwTEsyS2lRX2ZmcDE5OXd0bnRWVkdmZGR3S1lsdzNJTklpR24zazFqOXh3SjFwMHpmQWJ3RlJoV29iTzdzNEd2cVV2dDk5Q0pMc0hUTUpXb19FM3djR0o2YWdPNG11VFVUWlVoRQ?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-20T20:12:38+00:00"
-        },
-        {
-          "title": "Sharp reduction in smoking and alcohol consumption, according to Healthy Ireland survey - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUNQZThOemd6Z2U2QVZQQ05pZUEybTZSY1ZjSHdwNG5nZ0txbUM1RmtBY1ppejA0TlhtR3hUY0g4YTdwajl1MU01djRCS01iM1Z0TTRzNTRLeXNNVXBkUDFKREZTM3FKelZHRDFqNVJMYVNLOGNDQTZhZXhJNVg2Nk1tTzNiTzRHMjBKY0VpSENDZU5PMnRpV2xFeWM1cTlnM3Y0OHJOVTBZbFFkYzlTd1Z3dXlJN1ZoV2s5MDhONm52X2FTaGRoYkVBd1M?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T18:06:19+00:00"
-        },
-        {
-          "title": "US senators banned from sexual relations with staff",
-          "url": "https://www.rte.ie/news/world/2026/1220/1603571-us-senate-bans-relations-senators/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T17:39:06+00:00"
         }
       ]
     },
@@ -8455,13 +8455,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T20:49:51.904008+00:00",
+      "checked_at": "2026-12-20T22:42:45.762085+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T20:49:51.904008+00:00",
+      "checked_at": "2026-12-20T22:42:45.762085+00:00",
       "items": []
     }
   }
