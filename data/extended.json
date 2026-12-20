@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:44:50.489984+00:00",
+  "generated_at": "2026-12-20T20:49:51.904008+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -54,7 +54,7 @@
         },
         {
           "date": "2026-12-26",
-          "max_c": 8.9,
+          "max_c": 8.4,
           "min_c": 6.4,
           "rain_pct": 40,
           "wind_kmh": 34.2,
@@ -62,67 +62,67 @@
         },
         {
           "date": "2026-12-27",
-          "max_c": 10.7,
-          "min_c": 8.5,
+          "max_c": 10.0,
+          "min_c": 8.7,
           "rain_pct": 27,
-          "wind_kmh": 39.0,
-          "weather_code": 51
+          "wind_kmh": 44.7,
+          "weather_code": 53
         },
         {
           "date": "2026-12-28",
-          "max_c": 11.8,
-          "min_c": 8.4,
+          "max_c": 9.0,
+          "min_c": 4.3,
           "rain_pct": 23,
-          "wind_kmh": 34.7,
+          "wind_kmh": 41.0,
           "weather_code": 51
         },
         {
           "date": "2026-12-29",
-          "max_c": 11.2,
-          "min_c": 6.2,
+          "max_c": 5.4,
+          "min_c": 2.3,
           "rain_pct": 24,
-          "wind_kmh": 28.8,
-          "weather_code": 53
+          "wind_kmh": 35.9,
+          "weather_code": 85
         },
         {
           "date": "2026-12-30",
-          "max_c": 6.4,
-          "min_c": 2.2,
+          "max_c": 4.6,
+          "min_c": 0.5,
           "rain_pct": 25,
-          "wind_kmh": 23.8,
-          "weather_code": 51
+          "wind_kmh": 23.1,
+          "weather_code": 2
         },
         {
           "date": "2026-12-31",
-          "max_c": 3.7,
-          "min_c": 0.7,
+          "max_c": 3.4,
+          "min_c": -1.5,
           "rain_pct": 45,
-          "wind_kmh": 20.7,
-          "weather_code": 1
+          "wind_kmh": 29.2,
+          "weather_code": 3
         },
         {
           "date": "2027-01-01",
-          "max_c": 5.8,
-          "min_c": 0.7,
+          "max_c": 2.1,
+          "min_c": -1.6,
           "rain_pct": 33,
-          "wind_kmh": 21.0,
-          "weather_code": 53
+          "wind_kmh": 21.5,
+          "weather_code": 71
         },
         {
           "date": "2027-01-02",
-          "max_c": 9.7,
-          "min_c": 5.7,
+          "max_c": 4.1,
+          "min_c": -1.0,
           "rain_pct": 29,
-          "wind_kmh": 27.0,
-          "weather_code": 53
+          "wind_kmh": 24.2,
+          "weather_code": 2
         },
         {
           "date": "2027-01-03",
-          "max_c": 8.8,
-          "min_c": 4.8,
+          "max_c": 8.2,
+          "min_c": 1.0,
           "rain_pct": 30,
-          "wind_kmh": 22.0,
-          "weather_code": 51
+          "wind_kmh": 45.4,
+          "weather_code": 80
         },
         {
           "date": "2027-01-04",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T18:44:50.489984+00:00",
+      "checked_at": "2026-12-20T20:49:51.904008+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -192,74 +192,74 @@
         {
           "date": "2026-12-26",
           "max_c": 12.9,
-          "min_c": 5.9,
+          "min_c": 7.0,
           "rain_pct": 55,
           "wind_kmh": 26.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-27",
-          "max_c": 11.8,
-          "min_c": 6.0,
+          "max_c": 11.3,
+          "min_c": 7.8,
           "rain_pct": 16,
-          "wind_kmh": 15.7,
+          "wind_kmh": 23.1,
           "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.6,
-          "min_c": 6.1,
+          "max_c": 11.3,
+          "min_c": 5.8,
           "rain_pct": 4,
-          "wind_kmh": 18.4,
-          "weather_code": 3
+          "wind_kmh": 21.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-29",
-          "max_c": 11.4,
-          "min_c": 9.1,
+          "max_c": 7.6,
+          "min_c": 3.6,
           "rain_pct": 14,
-          "wind_kmh": 18.3,
-          "weather_code": 3
+          "wind_kmh": 21.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-30",
-          "max_c": 10.0,
-          "min_c": 5.3,
+          "max_c": 5.6,
+          "min_c": 1.9,
           "rain_pct": 29,
-          "wind_kmh": 16.7,
-          "weather_code": 3
+          "wind_kmh": 15.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-31",
-          "max_c": 6.2,
-          "min_c": 1.1,
+          "max_c": 3.7,
+          "min_c": 0.6,
           "rain_pct": 23,
-          "wind_kmh": 14.5,
-          "weather_code": 3
+          "wind_kmh": 14.6,
+          "weather_code": 51
         },
         {
           "date": "2027-01-01",
-          "max_c": 4.3,
-          "min_c": -0.4,
+          "max_c": 2.0,
+          "min_c": -1.6,
           "rain_pct": 31,
-          "wind_kmh": 11.1,
+          "wind_kmh": 11.3,
           "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "max_c": 7.4,
-          "min_c": -0.6,
+          "max_c": 2.3,
+          "min_c": -3.0,
           "rain_pct": 27,
-          "wind_kmh": 15.7,
-          "weather_code": 51
+          "wind_kmh": 11.7,
+          "weather_code": 45
         },
         {
           "date": "2027-01-03",
-          "max_c": 7.5,
-          "min_c": 4.2,
+          "max_c": 5.2,
+          "min_c": -1.6,
           "rain_pct": 22,
-          "wind_kmh": 16.9,
-          "weather_code": 3
+          "wind_kmh": 24.2,
+          "weather_code": 71
         },
         {
           "date": "2027-01-04",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T18:44:50.489984+00:00",
+      "checked_at": "2026-12-20T20:49:51.904008+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,16 @@
     "stories": {
       "UK": [
         {
+          "title": "Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T19:08:49+00:00"
+        },
+        {
           "title": "'Absolute devastation' as victims of Derry house fire named",
           "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-20T16:42:40+00:00"
-        },
-        {
-          "title": "Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-20T16:20:24+00:00"
         },
         {
           "title": "Snow is on the way - but will it last until Christmas?",
@@ -344,10 +344,22 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T20:31:49+00:00"
+        },
+        {
           "title": "Govt to face potentially defining challenges next year - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-20T18:09:05+00:00"
+          "published_at": "2026-12-20T20:30:29+00:00"
+        },
+        {
+          "title": "The Irish Times view on the latest economic forecasts: Ireland needs to manage its exposures - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT2g0OWF6VXJGUU9uaUhseGF2R0p1eC0yajV4emVCOVJjdGtGZmt4cUNVU2JzTDdqdDV6RWdrUGt5Tjk4eFhWOE5yZWhwMGJsaDU0bzdmTF9HcU0xcHZzQ05iYk5UNTdXb19WcWdVZmtkRzAzTDVpSVNzSVhkZlRwTEsyS2lRX2ZmcDE5OXd0bnRWVkdmZGR3S1lsdzNJTklpR24zazFqOXh3SjFwMHpmQWJ3RlJoV29iTzdzNEd2cVV2dDk5Q0pMc0hUTUpXb19FM3djR0o2YWdPNG11VFVUWlVoRQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T20:12:38+00:00"
         },
         {
           "title": "Sharp reduction in smoking and alcohol consumption, according to Healthy Ireland survey - The Irish Times",
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/news/world/2026/1220/1603571-us-senate-bans-relations-senators/",
           "source": "RTÉ News",
           "published_at": "2026-12-20T17:39:06+00:00"
-        },
-        {
-          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T17:31:49+00:00"
-        },
-        {
-          "title": "Ballyhale Shamrocks ease past Slaughtneil to make All-Ireland final - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUV9PVVp0bGZQR1QtM0RVVTctVVNzSmYxQ3BJUjVRZjN0RFVLdXhadmxtSnRhN013RFkyZDcta296QjlTWjhzc2pxQWhfTkI0TEs5bTJmcEdwYmV5ZEMtR1Q0NGF1R2pkTUtyRjh2OUt2eFRJbXBDb2VSOVhveG9BWm9PNmFkeUpsMlBrLXZSTC1WTW5PU0RLYlJBZGU0YnV6cFpXaVlockZWQVFwNGhMZk5R?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T17:15:38+00:00"
         }
       ]
     },
@@ -8455,13 +8455,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T18:44:50.489984+00:00",
+      "checked_at": "2026-12-20T20:49:51.904008+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T18:44:50.489984+00:00",
+      "checked_at": "2026-12-20T20:49:51.904008+00:00",
       "items": []
     }
   }
