@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:44:35.690336+00:00",
+  "generated_at": "2026-12-20T14:45:58.321976+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,18 +7,18 @@
         {
           "date": "2026-12-20",
           "max_c": 8.6,
-          "min_c": 2.5,
+          "min_c": 2.2,
           "rain_pct": 100,
-          "wind_kmh": 36.4,
+          "wind_kmh": 35.6,
           "weather_code": 61
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.4,
-          "min_c": 2.1,
+          "max_c": 8.3,
+          "min_c": 2.8,
           "rain_pct": 100,
-          "wind_kmh": 31.0,
-          "weather_code": 61
+          "wind_kmh": 28.4,
+          "weather_code": 55
         },
         {
           "date": "2026-12-22",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T12:44:35.690336+00:00",
+      "checked_at": "2026-12-20T14:45:58.321976+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -146,24 +146,24 @@
           "max_c": 8.7,
           "min_c": 7.2,
           "rain_pct": 84,
-          "wind_kmh": 18.0,
+          "wind_kmh": 17.6,
           "weather_code": 53
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.5,
+          "max_c": 8.2,
           "min_c": 5.7,
           "rain_pct": 100,
-          "wind_kmh": 14.8,
-          "weather_code": 55
+          "wind_kmh": 15.1,
+          "weather_code": 63
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.5,
+          "max_c": 7.3,
           "min_c": 4.2,
           "rain_pct": 37,
-          "wind_kmh": 17.3,
-          "weather_code": 3
+          "wind_kmh": 17.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-23",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T12:44:35.690336+00:00",
+      "checked_at": "2026-12-20T14:45:58.321976+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,48 +280,48 @@
     "stories": {
       "UK": [
         {
-          "title": "Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "title": "Victims of Derry house fire named locally",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T11:56:22+00:00"
+          "published_at": "2026-12-20T13:48:54+00:00"
         },
         {
-          "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
-          "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+          "title": "Snow is on the way - but will it last until Christmas?",
+          "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T09:23:15+00:00"
+          "published_at": "2026-12-20T13:34:53+00:00"
         },
         {
-          "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
-          "url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-20T08:49:42+00:00"
+          "title": "William drags Christmas tree as family laugh in festive photos",
+          "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T13:33:23+00:00"
         },
         {
-          "title": "Doctors could have saved my husband's life - but they let him die",
-          "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T07:27:37+00:00"
+          "published_at": "2026-12-20T13:11:23+00:00"
         },
         {
-          "title": "When is the 2026 winter solstice, and what does it mean?",
-          "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
+          "title": "Two men held after British man's death in Pakistan",
+          "url": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T03:20:28+00:00"
+          "published_at": "2026-12-20T12:48:24+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Victims of Derry house fire named locally",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-20T13:48:54+00:00"
+        },
         {
           "title": "Teenager charged with kidnapping and assault",
           "url": "https://www.bbc.co.uk/news/articles/c6kgg2rr70xxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-20T10:47:26+00:00"
-        },
-        {
-          "title": "'Get me Foster' - Cacace targets unification bout",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-20T10:38:31+00:00"
         },
         {
           "title": "Pain of Lisa's disappearance is never far away, says sister",
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Largest ever telescope 80% done - Irishman leading build",
+          "url": "https://www.rte.ie/news/ireland/2026/1220/1603560-largest-telescope-done-irish-man/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-20T14:43:11+00:00"
+        },
+        {
+          "title": "Man arrested in Waterford arson attack investigation",
+          "url": "https://www.rte.ie/news/2026/1220/1603561-waterford-arson-investigation/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-20T14:40:09+00:00"
+        },
+        {
+          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T14:31:49+00:00"
+        },
+        {
           "title": "Govt to face potentially defining challenges next year - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-20T12:07:20+00:00"
+          "published_at": "2026-12-20T14:30:29+00:00"
         },
         {
-          "title": "Eisenkot condemns violence as thousands take to the streets in Tel Aviv - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSUl3Nnk2aXF3UmdkY1dpcEllcS1WOXZzOVF1RWk3MG43UDR4TEV0OHhZclZMaHE3ZFdaa0ladG9vZ3dFNEZBakJ3Yk9GOTFVRUpaZ1IwNlcxcHNkSUJtV1hIaE9WcXlEcTlHYW5NT2pDRUt3Wm9MeVdxU0YtalFvWjgwbWdCeDJsb291Q2NSRWNCVV9RcUlSemJEUWM4V3VmdHpRQzNBZWlEeUd1OWVkdWk1X04yWTUyWDMzSHI4R2V5bzQ3WHBV?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T10:28:44+00:00"
-        },
-        {
-          "title": "JD Vance heckled during speech at conservative conference",
-          "url": "https://www.rte.ie/news/us/2026/1220/1603535-us-politics-jd-vance/",
+          "title": "UK PM's Lords reforms could become a 'crisis' - Puttnam",
+          "url": "https://www.rte.ie/news/2026/1220/1603556-putnam-house-of-lords-crisis/",
           "source": "RTÉ News",
-          "published_at": "2026-12-20T09:27:09+00:00"
-        },
-        {
-          "title": "Victims of Derry house fire named locally",
-          "url": "https://www.rte.ie/news/ulster/2026/1220/1603531-derry-fatal-house-fire/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T08:55:36+00:00"
-        },
-        {
-          "title": "Netanyahu calls for toppling of Eisenkot’s government as thousands protest in Tel Aviv - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOFB4ZGFqSGdWallYMlJLazMtX3NSWFQwRmtBSTNEZVdaMjF3ZHg4M1V0SzRzTEd6dFBkNFVPR1FXaTNJNnVPcWR1VkpJVndtc05ONU4xeGI5YU11T0J4b3pJSFNlS1dGV01IYXRSSnZ2U09YSUpEcE90a2NkSVJQeER2RFlBWnF4ZHNIZzhEWlFSN0RkcnpMbHM4dFRwdzhzTmZEdkttNUZyS1JOM0ItM0dlRFhxYmRvcUJ6QWIxVUQ2V2hmV1M3aWxOb2JCUWJ3Mi1oS3hmTGtCUQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T08:04:49+00:00"
+          "published_at": "2026-12-20T14:16:55+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 29
+          "count": 35
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 31
+          "count": 30
         },
         {
           "source": "BBC NI Politics",
@@ -8461,13 +8461,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T12:44:35.690336+00:00",
+      "checked_at": "2026-12-20T14:45:58.321976+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T12:44:35.690336+00:00",
+      "checked_at": "2026-12-20T14:45:58.321976+00:00",
       "items": []
     }
   }
