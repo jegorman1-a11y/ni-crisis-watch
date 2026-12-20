@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:30:28.419043+00:00",
+  "generated_at": "2026-12-20T12:44:35.690336+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -24,7 +24,7 @@
           "date": "2026-12-22",
           "max_c": 6.5,
           "min_c": 2.6,
-          "rain_pct": 46,
+          "rain_pct": 61,
           "wind_kmh": 24.5,
           "weather_code": 51
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-24",
           "max_c": 13.4,
           "min_c": 10.2,
-          "rain_pct": 24,
+          "rain_pct": 29,
           "wind_kmh": 22.0,
           "weather_code": 51
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-25",
           "max_c": 12.5,
           "min_c": 7.4,
-          "rain_pct": 47,
+          "rain_pct": 49,
           "wind_kmh": 19.8,
           "weather_code": 53
         },
@@ -56,7 +56,7 @@
           "date": "2026-12-26",
           "max_c": 8.9,
           "min_c": 6.4,
-          "rain_pct": 45,
+          "rain_pct": 52,
           "wind_kmh": 34.2,
           "weather_code": 3
         },
@@ -64,7 +64,7 @@
           "date": "2026-12-27",
           "max_c": 10.7,
           "min_c": 8.5,
-          "rain_pct": 11,
+          "rain_pct": 27,
           "wind_kmh": 39.0,
           "weather_code": 51
         },
@@ -72,7 +72,7 @@
           "date": "2026-12-28",
           "max_c": 11.8,
           "min_c": 8.4,
-          "rain_pct": 17,
+          "rain_pct": 23,
           "wind_kmh": 34.7,
           "weather_code": 51
         },
@@ -80,7 +80,7 @@
           "date": "2026-12-29",
           "max_c": 11.2,
           "min_c": 6.2,
-          "rain_pct": 31,
+          "rain_pct": 24,
           "wind_kmh": 28.8,
           "weather_code": 53
         },
@@ -88,7 +88,7 @@
           "date": "2026-12-30",
           "max_c": 6.4,
           "min_c": 2.2,
-          "rain_pct": 42,
+          "rain_pct": 25,
           "wind_kmh": 23.8,
           "weather_code": 51
         },
@@ -96,7 +96,7 @@
           "date": "2026-12-31",
           "max_c": 3.7,
           "min_c": 0.7,
-          "rain_pct": 43,
+          "rain_pct": 45,
           "wind_kmh": 20.7,
           "weather_code": 1
         },
@@ -104,7 +104,7 @@
           "date": "2027-01-01",
           "max_c": 5.8,
           "min_c": 0.7,
-          "rain_pct": 37,
+          "rain_pct": 33,
           "wind_kmh": 21.0,
           "weather_code": 53
         },
@@ -112,7 +112,7 @@
           "date": "2027-01-02",
           "max_c": 9.7,
           "min_c": 5.7,
-          "rain_pct": 35,
+          "rain_pct": 29,
           "wind_kmh": 27.0,
           "weather_code": 53
         },
@@ -120,7 +120,7 @@
           "date": "2027-01-03",
           "max_c": 8.8,
           "min_c": 4.8,
-          "rain_pct": null,
+          "rain_pct": 30,
           "wind_kmh": 22.0,
           "weather_code": 51
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T10:30:28.419043+00:00",
+      "checked_at": "2026-12-20T12:44:35.690336+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -146,7 +146,7 @@
           "max_c": 8.7,
           "min_c": 7.2,
           "rain_pct": 84,
-          "wind_kmh": 19.1,
+          "wind_kmh": 18.0,
           "weather_code": 53
         },
         {
@@ -161,7 +161,7 @@
           "date": "2026-12-22",
           "max_c": 7.5,
           "min_c": 4.2,
-          "rain_pct": 12,
+          "rain_pct": 37,
           "wind_kmh": 17.3,
           "weather_code": 3
         },
@@ -169,7 +169,7 @@
           "date": "2026-12-23",
           "max_c": 11.8,
           "min_c": 4.2,
-          "rain_pct": 16,
+          "rain_pct": 8,
           "wind_kmh": 20.5,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-24",
           "max_c": 12.9,
           "min_c": 10.0,
-          "rain_pct": 8,
+          "rain_pct": 14,
           "wind_kmh": 20.5,
           "weather_code": 3
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-25",
           "max_c": 13.7,
           "min_c": 11.9,
-          "rain_pct": 13,
+          "rain_pct": 8,
           "wind_kmh": 17.6,
           "weather_code": 3
         },
@@ -201,7 +201,7 @@
           "date": "2026-12-27",
           "max_c": 11.8,
           "min_c": 6.0,
-          "rain_pct": 18,
+          "rain_pct": 16,
           "wind_kmh": 15.7,
           "weather_code": 3
         },
@@ -209,7 +209,7 @@
           "date": "2026-12-28",
           "max_c": 10.6,
           "min_c": 6.1,
-          "rain_pct": 21,
+          "rain_pct": 4,
           "wind_kmh": 18.4,
           "weather_code": 3
         },
@@ -217,7 +217,7 @@
           "date": "2026-12-29",
           "max_c": 11.4,
           "min_c": 9.1,
-          "rain_pct": 22,
+          "rain_pct": 14,
           "wind_kmh": 18.3,
           "weather_code": 3
         },
@@ -225,7 +225,7 @@
           "date": "2026-12-30",
           "max_c": 10.0,
           "min_c": 5.3,
-          "rain_pct": 31,
+          "rain_pct": 29,
           "wind_kmh": 16.7,
           "weather_code": 3
         },
@@ -233,7 +233,7 @@
           "date": "2026-12-31",
           "max_c": 6.2,
           "min_c": 1.1,
-          "rain_pct": 31,
+          "rain_pct": 23,
           "wind_kmh": 14.5,
           "weather_code": 3
         },
@@ -241,7 +241,7 @@
           "date": "2027-01-01",
           "max_c": 4.3,
           "min_c": -0.4,
-          "rain_pct": 33,
+          "rain_pct": 31,
           "wind_kmh": 11.1,
           "weather_code": 3
         },
@@ -249,7 +249,7 @@
           "date": "2027-01-02",
           "max_c": 7.4,
           "min_c": -0.6,
-          "rain_pct": 25,
+          "rain_pct": 27,
           "wind_kmh": 15.7,
           "weather_code": 51
         },
@@ -257,7 +257,7 @@
           "date": "2027-01-03",
           "max_c": 7.5,
           "min_c": 4.2,
-          "rain_pct": null,
+          "rain_pct": 22,
           "wind_kmh": 16.9,
           "weather_code": 3
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T10:30:28.419043+00:00",
+      "checked_at": "2026-12-20T12:44:35.690336+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T11:56:22+00:00"
+        },
         {
           "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
           "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
@@ -302,15 +308,21 @@
           "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-20T03:20:28+00:00"
-        },
-        {
-          "title": "Discovering birdsong's secret language during my painful year",
-          "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-20T00:17:49+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Teenager charged with kidnapping and assault",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgg2rr70xxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-20T10:47:26+00:00"
+        },
+        {
+          "title": "'Get me Foster' - Cacace targets unification bout",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-20T10:38:31+00:00"
+        },
         {
           "title": "Pain of Lisa's disappearance is never far away, says sister",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1y85886po?at_medium=RSS&at_campaign=rss",
@@ -318,31 +330,31 @@
           "published_at": "2026-12-20T06:27:57+00:00"
         },
         {
-          "title": "'The generosity of people in NI is unrivalled' - Black Santa sets £300,000 target for 50th sit-out",
+          "title": "Black Santa sets £300k target for 50th sit-out",
           "url": "https://www.bbc.co.uk/news/articles/cwg5rr0nr4dqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-20T00:00:21+00:00"
-        },
-        {
-          "title": "Cacace beats Ball in thriller to retain world title",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T23:39:27+00:00"
         },
         {
           "title": "Newry-born heptathlete Kate O'Connor is RTÉ Sportsperson of Year",
           "url": "https://www.bbc.co.uk/news/articles/cqe9k97l0rmyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-19T23:19:41+00:00"
-        },
-        {
-          "title": "Cliftonville want venue change for Linfield cup game after protest",
-          "url": "https://www.bbc.co.uk/sport/articles/cwzr5r2ryn8yo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T20:25:01+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Govt to face potentially defining challenges next year - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T12:07:20+00:00"
+        },
+        {
+          "title": "Eisenkot condemns violence as thousands take to the streets in Tel Aviv - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSUl3Nnk2aXF3UmdkY1dpcEllcS1WOXZzOVF1RWk3MG43UDR4TEV0OHhZclZMaHE3ZFdaa0ladG9vZ3dFNEZBakJ3Yk9GOTFVRUpaZ1IwNlcxcHNkSUJtV1hIaE9WcXlEcTlHYW5NT2pDRUt3Wm9MeVdxU0YtalFvWjgwbWdCeDJsb291Q2NSRWNCVV9RcUlSemJEUWM4V3VmdHpRQzNBZWlEeUd1OWVkdWk1X04yWTUyWDMzSHI4R2V5bzQ3WHBV?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T10:28:44+00:00"
+        },
         {
           "title": "JD Vance heckled during speech at conservative conference",
           "url": "https://www.rte.ie/news/us/2026/1220/1603535-us-politics-jd-vance/",
@@ -360,18 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOFB4ZGFqSGdWallYMlJLazMtX3NSWFQwRmtBSTNEZVdaMjF3ZHg4M1V0SzRzTEd6dFBkNFVPR1FXaTNJNnVPcWR1VkpJVndtc05ONU4xeGI5YU11T0J4b3pJSFNlS1dGV01IYXRSSnZ2U09YSUpEcE90a2NkSVJQeER2RFlBWnF4ZHNIZzhEWlFSN0RkcnpMbHM4dFRwdzhzTmZEdkttNUZyS1JOM0ItM0dlRFhxYmRvcUJ6QWIxVUQ2V2hmV1M3aWxOb2JCUWJ3Mi1oS3hmTGtCUQ?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-20T08:04:49+00:00"
-        },
-        {
-          "title": "Mark O'Connell: Colm Brophy’s straw man on Newstalk was so flimsy a light breeze could have floored it - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDZyQzZDc3dJeVoyd0otdmx3UFRnOW9ZXzNGZi12dnNDVWE3RC16Q0R0RFBlenZGdFdNeHplM0RObDNfWlRscnFCQzdFcXM3XzVWTjFnbmlLaU5nam5SRjZpUG00bVBGUDI2QlJIMkN0TzFQVTI1NENhQnRJMk9kdzdCRmliamdQeVpkbUJIbFJoRmpDUURuRmlaV19hLWhtVGxUYmhZT0pvd0VzNHA2VVYwT3g2VlB2cF9OQUNjY0x0S2RIS1BKVXBPbnk?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T07:05:41+00:00"
-        },
-        {
-          "title": "Disability group calls for change to motor insurance law",
-          "url": "https://www.rte.ie/news/2026/1220/1603456-disability-group-motor-insurance/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T07:00:01+00:00"
         }
       ]
     },
@@ -8461,13 +8461,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T10:30:28.419043+00:00",
+      "checked_at": "2026-12-20T12:44:35.690336+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T10:30:28.419043+00:00",
+      "checked_at": "2026-12-20T12:44:35.690336+00:00",
       "items": []
     }
   }
