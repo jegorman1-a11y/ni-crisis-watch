@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T04:37:56.317395+00:00",
+  "generated_at": "2026-12-20T06:48:50.199710+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-20",
-          "max_c": 8.3,
+          "max_c": 8.4,
           "min_c": 2.4,
           "rain_pct": 100,
-          "wind_kmh": 38.5,
-          "weather_code": 63
+          "wind_kmh": 37.4,
+          "weather_code": 61
         },
         {
           "date": "2026-12-21",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T04:37:56.317395+00:00",
+      "checked_at": "2026-12-20T06:48:50.199710+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,10 +143,10 @@
       "days": [
         {
           "date": "2026-12-20",
-          "max_c": 9.0,
-          "min_c": 6.9,
+          "max_c": 8.8,
+          "min_c": 7.0,
           "rain_pct": 84,
-          "wind_kmh": 19.4,
+          "wind_kmh": 19.1,
           "weather_code": 53
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T04:37:56.317395+00:00",
+      "checked_at": "2026-12-20T06:48:50.199710+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-19T23:21:26+00:00"
+        },
         {
           "title": "King's Christmas message to come from Highgrove for first time",
           "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
@@ -302,15 +308,15 @@
           "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-19T17:16:57+00:00"
-        },
-        {
-          "title": "Three teens arrested after shopping centre disorder",
-          "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T16:52:47+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Pain of Lisa's disappearance is never far away, says sister",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1y85886po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-20T06:27:57+00:00"
+        },
         {
           "title": "'The generosity of people in NI is unrivalled' - Black Santa sets £300,000 target for 50th sit-out",
           "url": "https://www.bbc.co.uk/news/articles/cwg5rr0nr4dqo?at_medium=RSS&at_campaign=rss",
@@ -334,15 +340,21 @@
           "url": "https://www.bbc.co.uk/sport/articles/cwzr5r2ryn8yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-19T20:25:01+00:00"
-        },
-        {
-          "title": "Three dead in house fire in Londonderry",
-          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-19T18:27:37+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Ireland’s six month turn in the European spotlight: ‘We didn’t drop the ball’ - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZjVUSVdOWFFIaTl2blNGaXZtZGw0Q0ktZ0xnaHNadGk4U05nS0lmLVFlM0F0dHhuOWxjQjV4ZG5mcXlHelBhY1RWaWRVVThOT3U3ejJ5SXlxRVFMVU9uZ3V5YWtNTjZYeDljQUw3R0pkRWk5LS1SS3N3NTNKSXpqeFRXeUxQQ0dBTlRqQVdIZ1d6dlNOaEEwM1REUTRMekFtdzJpQ0E0NUMtMXdmTW9zX1lNUThhdkVULUZqMA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T06:03:09+00:00"
+        },
+        {
+          "title": "Pat Leahy: There is no mystery to the ‘vibecession’: the FF-FG vibe is not delivering for young people - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXAxdE80NEVnMmwtNjAxVHNWd19LN0N5N3phcHRmZXltMURKOFFEUVNSUUhZUUdKNVJ0bHBzalRCcVk3N2pBV3QtbGwyRHE2Qi0wdUgyOXBlUEhXbk04cjAtZEJtSlhockVYa0xjQ2JxZzdGc2h5cFBUbmdUU3c4Y1d5T0hLSEdoenR6Z2tuMDh0bDhFTW9GVEczZHc4YVdVNjhfTW9kTGs2R1RrMUIxZFdpVW1PWlFGTVVZQm1SM1QtWXQ5OW5kUWw3OHM1M0tERjFaWWlHNmc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T06:01:03+00:00"
+        },
         {
           "title": "35-year-old Irish man who died in Corfu drowning named",
           "url": "https://www.rte.ie/news/ireland/2026/1220/1603527-corfu-death/",
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/news/world/2026/1220/1603525-israel-protests/",
           "source": "RTÉ News",
           "published_at": "2026-12-20T01:17:15+00:00"
-        },
-        {
-          "title": "How about a 29.5% pension increase to match politicians’ expenses boost? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRURwaktBbURVcE9vWHREbFNiVUJtVGFuOEFDM1VybU9NSldaS3FYcllaWWZLOEZNblNkUFdrYVNKZE9vTDdUVy0tdVZOcm5wUE5zN200dTZZVC1LUk5hWnZkRWtVTnozX1VQQTZpTjRPOWRESUpEandfakZURzdkNEhpbEJHNHRjOFVNZEZLMU1sMmItNE9INjJ1OEp2TERJMlhJVGFra2ZIOUVPRTR4OW9vYk53dHB0V003aUZFajM?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T00:34:17+00:00"
-        },
-        {
-          "title": "Jordan to execute three men over deadly church attack",
-          "url": "https://www.rte.ie/news/world/2026/1220/1603524-jordan-executions/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T00:31:20+00:00"
         }
       ]
     },
@@ -391,12 +391,6 @@
           "url": "https://www.rte.ie/news/world/2026/1219/1603480-india-mine-blast/",
           "source": "RTÉ News",
           "published_at": "2026-12-19T09:40:27+00:00"
-        },
-        {
-          "title": "Varadkar says playing UK PM in AI simulation brought back memories of pandemic - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXplU0RCZkZxR2pFS0w0YW5sWlZZQWZ3MXZFNm9tc0I1alN2T2tDeTh1MHFfOVFkczA5ZmIzQ29WNzNhWFRyWnI3eGNRNHhXLVF1S1p0eGRZaG50NzhjRXBocFAtVDFlcUZVbmo5ZUg1VEhvemJYV01KcVFVQ1BtMjJxa0IzLTgyQ3ZuSFc4S3NJZ09MMlYyTW42c04weHFsOW1rRFN4X3JVeklIR2pRZTVBZm5kN2JILVhONTBhWHlzaDZk?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-17T06:02:28+00:00"
         }
       ]
     },
@@ -417,7 +411,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 30
+          "count": 31
         },
         {
           "source": "BBC NI Politics",
@@ -8474,13 +8468,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T04:37:56.317395+00:00",
+      "checked_at": "2026-12-20T06:48:50.199710+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T04:37:56.317395+00:00",
+      "checked_at": "2026-12-20T06:48:50.199710+00:00",
       "items": []
     }
   }
