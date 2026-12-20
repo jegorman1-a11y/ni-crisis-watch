@@ -1,128 +1,128 @@
 {
-  "generated_at": "2026-12-20T08:40:32.569665+00:00",
+  "generated_at": "2026-12-20T10:30:28.419043+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-20",
-          "max_c": 8.4,
-          "min_c": 2.4,
+          "max_c": 8.6,
+          "min_c": 2.5,
           "rain_pct": 100,
-          "wind_kmh": 37.4,
+          "wind_kmh": 36.4,
           "weather_code": 61
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.8,
-          "min_c": 2.6,
+          "max_c": 8.4,
+          "min_c": 2.1,
           "rain_pct": 100,
-          "wind_kmh": 33.1,
+          "wind_kmh": 31.0,
           "weather_code": 61
         },
         {
           "date": "2026-12-22",
-          "max_c": 6.0,
-          "min_c": 2.8,
+          "max_c": 6.5,
+          "min_c": 2.6,
           "rain_pct": 46,
-          "wind_kmh": 26.6,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-23",
-          "max_c": 12.8,
-          "min_c": 6.0,
-          "rain_pct": 39,
-          "wind_kmh": 32.8,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-24",
-          "max_c": 13.5,
-          "min_c": 9.7,
-          "rain_pct": 24,
           "wind_kmh": 24.5,
           "weather_code": 51
         },
         {
+          "date": "2026-12-23",
+          "max_c": 12.7,
+          "min_c": 6.5,
+          "rain_pct": 39,
+          "wind_kmh": 35.6,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-24",
+          "max_c": 13.4,
+          "min_c": 10.2,
+          "rain_pct": 24,
+          "wind_kmh": 22.0,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-25",
-          "max_c": 12.8,
-          "min_c": 8.2,
+          "max_c": 12.5,
+          "min_c": 7.4,
           "rain_pct": 47,
-          "wind_kmh": 23.8,
+          "wind_kmh": 19.8,
           "weather_code": 53
         },
         {
           "date": "2026-12-26",
-          "max_c": 8.3,
-          "min_c": 4.9,
+          "max_c": 8.9,
+          "min_c": 6.4,
           "rain_pct": 45,
-          "wind_kmh": 33.3,
+          "wind_kmh": 34.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-27",
-          "max_c": 9.7,
-          "min_c": 6.4,
+          "max_c": 10.7,
+          "min_c": 8.5,
           "rain_pct": 11,
-          "wind_kmh": 32.5,
-          "weather_code": 3
+          "wind_kmh": 39.0,
+          "weather_code": 51
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.1,
-          "min_c": 6.1,
+          "max_c": 11.8,
+          "min_c": 8.4,
           "rain_pct": 17,
-          "wind_kmh": 23.7,
-          "weather_code": 3
+          "wind_kmh": 34.7,
+          "weather_code": 51
         },
         {
           "date": "2026-12-29",
-          "max_c": 8.0,
-          "min_c": 5.4,
+          "max_c": 11.2,
+          "min_c": 6.2,
           "rain_pct": 31,
-          "wind_kmh": 24.8,
-          "weather_code": 3
+          "wind_kmh": 28.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-30",
-          "max_c": 11.0,
-          "min_c": 5.2,
+          "max_c": 6.4,
+          "min_c": 2.2,
           "rain_pct": 42,
-          "wind_kmh": 34.2,
+          "wind_kmh": 23.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-31",
-          "max_c": 10.6,
-          "min_c": 2.9,
+          "max_c": 3.7,
+          "min_c": 0.7,
           "rain_pct": 43,
-          "wind_kmh": 34.6,
-          "weather_code": 85
+          "wind_kmh": 20.7,
+          "weather_code": 1
         },
         {
           "date": "2027-01-01",
-          "max_c": 6.6,
-          "min_c": 2.8,
+          "max_c": 5.8,
+          "min_c": 0.7,
           "rain_pct": 37,
-          "wind_kmh": 31.6,
-          "weather_code": 85
+          "wind_kmh": 21.0,
+          "weather_code": 53
         },
         {
           "date": "2027-01-02",
-          "max_c": 2.8,
-          "min_c": -0.3,
+          "max_c": 9.7,
+          "min_c": 5.7,
           "rain_pct": 35,
-          "wind_kmh": 18.9,
-          "weather_code": 3
+          "wind_kmh": 27.0,
+          "weather_code": 53
         },
         {
           "date": "2027-01-03",
-          "max_c": 8.3,
-          "min_c": -2.0,
+          "max_c": 8.8,
+          "min_c": 4.8,
           "rain_pct": null,
-          "wind_kmh": 12.1,
-          "weather_code": 86
+          "wind_kmh": 22.0,
+          "weather_code": 51
         },
         {
           "date": "2027-01-04",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T08:40:32.569665+00:00",
+      "checked_at": "2026-12-20T10:30:28.419043+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,123 +143,123 @@
       "days": [
         {
           "date": "2026-12-20",
-          "max_c": 8.8,
-          "min_c": 7.0,
+          "max_c": 8.7,
+          "min_c": 7.2,
           "rain_pct": 84,
           "wind_kmh": 19.1,
           "weather_code": 53
         },
         {
           "date": "2026-12-21",
-          "max_c": 8.8,
-          "min_c": 6.2,
+          "max_c": 8.5,
+          "min_c": 5.7,
           "rain_pct": 100,
-          "wind_kmh": 19.4,
-          "weather_code": 61
+          "wind_kmh": 14.8,
+          "weather_code": 55
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.7,
-          "min_c": 3.6,
+          "max_c": 7.5,
+          "min_c": 4.2,
           "rain_pct": 12,
-          "wind_kmh": 15.5,
+          "wind_kmh": 17.3,
           "weather_code": 3
         },
         {
           "date": "2026-12-23",
-          "max_c": 11.4,
-          "min_c": 3.5,
+          "max_c": 11.8,
+          "min_c": 4.2,
           "rain_pct": 16,
-          "wind_kmh": 18.4,
+          "wind_kmh": 20.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-24",
-          "max_c": 11.9,
-          "min_c": 9.3,
+          "max_c": 12.9,
+          "min_c": 10.0,
           "rain_pct": 8,
-          "wind_kmh": 19.1,
+          "wind_kmh": 20.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.8,
+          "max_c": 13.7,
           "min_c": 11.9,
           "rain_pct": 13,
-          "wind_kmh": 21.2,
+          "wind_kmh": 17.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-26",
-          "max_c": 13.2,
-          "min_c": 6.0,
+          "max_c": 12.9,
+          "min_c": 5.9,
           "rain_pct": 43,
-          "wind_kmh": 21.6,
-          "weather_code": 55
+          "wind_kmh": 26.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-27",
-          "max_c": 8.8,
-          "min_c": 5.4,
+          "max_c": 11.8,
+          "min_c": 6.0,
           "rain_pct": 18,
-          "wind_kmh": 14.3,
+          "wind_kmh": 15.7,
           "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.5,
-          "min_c": 5.2,
+          "max_c": 10.6,
+          "min_c": 6.1,
           "rain_pct": 21,
-          "wind_kmh": 12.8,
-          "weather_code": 51
+          "wind_kmh": 18.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-29",
-          "max_c": 10.4,
-          "min_c": 5.4,
+          "max_c": 11.4,
+          "min_c": 9.1,
           "rain_pct": 22,
-          "wind_kmh": 12.1,
-          "weather_code": 51
+          "wind_kmh": 18.3,
+          "weather_code": 3
         },
         {
           "date": "2026-12-30",
-          "max_c": 10.3,
-          "min_c": 3.6,
+          "max_c": 10.0,
+          "min_c": 5.3,
           "rain_pct": 31,
-          "wind_kmh": 21.4,
-          "weather_code": 51
+          "wind_kmh": 16.7,
+          "weather_code": 3
         },
         {
           "date": "2026-12-31",
-          "max_c": 11.3,
-          "min_c": 5.4,
+          "max_c": 6.2,
+          "min_c": 1.1,
           "rain_pct": 31,
-          "wind_kmh": 30.1,
-          "weather_code": 55
+          "wind_kmh": 14.5,
+          "weather_code": 3
         },
         {
           "date": "2027-01-01",
-          "max_c": 7.8,
-          "min_c": 5.1,
+          "max_c": 4.3,
+          "min_c": -0.4,
           "rain_pct": 33,
-          "wind_kmh": 30.6,
-          "weather_code": 51
+          "wind_kmh": 11.1,
+          "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "max_c": 6.2,
-          "min_c": 0.8,
+          "max_c": 7.4,
+          "min_c": -0.6,
           "rain_pct": 25,
-          "wind_kmh": 20.1,
-          "weather_code": 55
+          "wind_kmh": 15.7,
+          "weather_code": 51
         },
         {
           "date": "2027-01-03",
-          "max_c": 7.6,
-          "min_c": -1.6,
+          "max_c": 7.5,
+          "min_c": 4.2,
           "rain_pct": null,
-          "wind_kmh": 12.1,
-          "weather_code": 85
+          "wind_kmh": 16.9,
+          "weather_code": 3
         },
         {
           "date": "2027-01-04",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T08:40:32.569665+00:00",
+      "checked_at": "2026-12-20T10:30:28.419043+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+          "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T09:23:15+00:00"
+        },
+        {
+          "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
+          "url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-20T08:49:42+00:00"
+        },
         {
           "title": "Doctors could have saved my husband's life - but they let him die",
           "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
@@ -296,18 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-20T00:17:49+00:00"
-        },
-        {
-          "title": "Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T23:21:26+00:00"
-        },
-        {
-          "title": "King's Christmas message to come from Highgrove for first time",
-          "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T22:02:29+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,24 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "JD Vance heckled during speech at conservative conference",
+          "url": "https://www.rte.ie/news/us/2026/1220/1603535-us-politics-jd-vance/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-20T09:27:09+00:00"
+        },
+        {
+          "title": "Victims of Derry house fire named locally",
+          "url": "https://www.rte.ie/news/ulster/2026/1220/1603531-derry-fatal-house-fire/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-20T08:55:36+00:00"
+        },
+        {
+          "title": "Netanyahu calls for toppling of Eisenkot’s government as thousands protest in Tel Aviv - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOFB4ZGFqSGdWallYMlJLazMtX3NSWFQwRmtBSTNEZVdaMjF3ZHg4M1V0SzRzTEd6dFBkNFVPR1FXaTNJNnVPcWR1VkpJVndtc05ONU4xeGI5YU11T0J4b3pJSFNlS1dGV01IYXRSSnZ2U09YSUpEcE90a2NkSVJQeER2RFlBWnF4ZHNIZzhEWlFSN0RkcnpMbHM4dFRwdzhzTmZEdkttNUZyS1JOM0ItM0dlRFhxYmRvcUJ6QWIxVUQ2V2hmV1M3aWxOb2JCUWJ3Mi1oS3hmTGtCUQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T08:04:49+00:00"
+        },
+        {
           "title": "Mark O'Connell: Colm Brophy’s straw man on Newstalk was so flimsy a light breeze could have floored it - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDZyQzZDc3dJeVoyd0otdmx3UFRnOW9ZXzNGZi12dnNDVWE3RC16Q0R0RFBlenZGdFdNeHplM0RObDNfWlRscnFCQzdFcXM3XzVWTjFnbmlLaU5nam5SRjZpUG00bVBGUDI2QlJIMkN0TzFQVTI1NENhQnRJMk9kdzdCRmliamdQeVpkbUJIbFJoRmpDUURuRmlaV19hLWhtVGxUYmhZT0pvd0VzNHA2VVYwT3g2VlB2cF9OQUNjY0x0S2RIS1BKVXBPbnk?oc=5",
           "source": "Google News / Ireland",
@@ -354,24 +372,6 @@
           "url": "https://www.rte.ie/news/2026/1220/1603456-disability-group-motor-insurance/",
           "source": "RTÉ News",
           "published_at": "2026-12-20T07:00:01+00:00"
-        },
-        {
-          "title": "Watch: Historic Kilkenny bell to chime before Christmas",
-          "url": "https://www.rte.ie/news/2026/1220/1603389-kilkenny-bell-christmas/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T07:00:01+00:00"
-        },
-        {
-          "title": "Christmas a hard time for those who are homeless - Depaul",
-          "url": "https://www.rte.ie/news/ireland/2026/1220/1603519-depaul-homeless-service/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T07:00:00+00:00"
-        },
-        {
-          "title": "Total Recall: The growing problem of faulty goods",
-          "url": "https://www.rte.ie/news/business/2026/1220/1603459-recall-fault-consumer/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T07:00:00+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 28
+          "count": 29
         },
         {
           "source": "BBC Politics",
@@ -8461,13 +8461,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T08:40:32.569665+00:00",
+      "checked_at": "2026-12-20T10:30:28.419043+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T08:40:32.569665+00:00",
+      "checked_at": "2026-12-20T10:30:28.419043+00:00",
       "items": []
     }
   }
