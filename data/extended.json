@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:53:01.263724+00:00",
+  "generated_at": "2026-12-20T18:44:50.489984+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-20",
           "max_c": 8.6,
-          "min_c": 2.1,
+          "min_c": 2.6,
           "rain_pct": 100,
           "wind_kmh": 35.6,
           "weather_code": 61
@@ -15,7 +15,7 @@
         {
           "date": "2026-12-21",
           "max_c": 8.4,
-          "min_c": 2.2,
+          "min_c": 2.9,
           "rain_pct": 100,
           "wind_kmh": 28.8,
           "weather_code": 55
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T16:53:01.263724+00:00",
+      "checked_at": "2026-12-20T18:44:50.489984+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T16:53:01.263724+00:00",
+      "checked_at": "2026-12-20T18:44:50.489984+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T16:50:45+00:00"
-        },
-        {
-          "title": "‘It’s not right, it’s not fair, it’s not on’ – Peter ‘Chap’ Cleere hits out at chocolate ‘shrinkflation’ - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUDN3VmdjWDlxc2FZNm5yTERncGFRakwxRTdZTWdOWFltYkU1WUpyTnhrdGFuUjFoVGFQQ0ZpZkNpV3Fsbk5SM3NiVUlNQjJzQkRhWU5CeTFmemQwNERpZlZmQ1p4T2NRNUxDeUtIYnZMY08tWXo1R1R3enlEeVVfelBGTWlfRDVhWDdmY201U3RFTVhkUVZPWUxzQ0FxT191SHkzaUIyUEJENXhteGV0YnRZWEQwQkJJcEJmdU5HeWFLUlNmaTd5bkVHZWVwcE5yTUl2WHhR?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T16:30:52+00:00"
-        },
-        {
-          "title": "Two killed following Hezbollah-organised rally in Lebanon",
-          "url": "https://www.rte.ie/news/middle-east/2026/1220/1603566-beirut-protests/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-20T16:06:20+00:00"
-        },
-        {
           "title": "Govt to face potentially defining challenges next year - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-20T16:00:29+00:00"
+          "published_at": "2026-12-20T18:09:05+00:00"
         },
         {
-          "title": "Ukraine says strikes halted transport on Crimean Bridge",
-          "url": "https://www.rte.ie/news/world/2026/1220/1603565-crimean-bridge-strike-transport-halted/",
+          "title": "Sharp reduction in smoking and alcohol consumption, according to Healthy Ireland survey - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUNQZThOemd6Z2U2QVZQQ05pZUEybTZSY1ZjSHdwNG5nZ0txbUM1RmtBY1ppejA0TlhtR3hUY0g4YTdwajl1MU01djRCS01iM1Z0TTRzNTRLeXNNVXBkUDFKREZTM3FKelZHRDFqNVJMYVNLOGNDQTZhZXhJNVg2Nk1tTzNiTzRHMjBKY0VpSENDZU5PMnRpV2xFeWM1cTlnM3Y0OHJOVTBZbFFkYzlTd1Z3dXlJN1ZoV2s5MDhONm52X2FTaGRoYkVBd1M?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T18:06:19+00:00"
+        },
+        {
+          "title": "US senators banned from sexual relations with staff",
+          "url": "https://www.rte.ie/news/world/2026/1220/1603571-us-senate-bans-relations-senators/",
           "source": "RTÉ News",
-          "published_at": "2026-12-20T15:23:04+00:00"
+          "published_at": "2026-12-20T17:39:06+00:00"
+        },
+        {
+          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T17:31:49+00:00"
+        },
+        {
+          "title": "Ballyhale Shamrocks ease past Slaughtneil to make All-Ireland final - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUV9PVVp0bGZQR1QtM0RVVTctVVNzSmYxQ3BJUjVRZjN0RFVLdXhadmxtSnRhN013RFkyZDcta296QjlTWjhzc2pxQWhfTkI0TEs5bTJmcEdwYmV5ZEMtR1Q0NGF1R2pkTUtyRjh2OUt2eFRJbXBDb2VSOVhveG9BWm9PNmFkeUpsMlBrLXZSTC1WTW5PU0RLYlJBZGU0YnV6cFpXaVlockZWQVFwNGhMZk5R?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-20T17:15:38+00:00"
         }
       ]
     },
@@ -2243,12 +2243,6 @@
           "id": "roadworks:4908188a1615ce3d6362466b",
           "title": "U0410, GLENDERMERE HEIGHTS, GLENGORMLEY - Lane closure, U0410, GLENDERMERE HEIGHTS, GLENGORMLEY",
           "summary": "17 Glendermere Heights Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:686c105f55129bf30b08e136",
-          "title": "U3374, MOVANAGHER ROAD, MONEYDIG - Road closure, U3374, MOVANAGHER ROAD, MONEYDIG",
-          "summary": "road closure Roadworks will operate from 08:00 on Tue 15th Dec 2026 to 18:00 on Sun 20th Dec 2026. Reason: oh & ug cabling works Diversion in place. Alternative Route Via: Diversion 1: A0054 AGIVEY ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -8461,13 +8455,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T16:53:01.263724+00:00",
+      "checked_at": "2026-12-20T18:44:50.489984+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T16:53:01.263724+00:00",
+      "checked_at": "2026-12-20T18:44:50.489984+00:00",
       "items": []
     }
   }
