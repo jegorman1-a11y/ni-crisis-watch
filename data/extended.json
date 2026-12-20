@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:48:50.199710+00:00",
+  "generated_at": "2026-12-20T08:40:32.569665+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -118,11 +118,11 @@
         },
         {
           "date": "2027-01-03",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 8.3,
+          "min_c": -2.0,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 12.1,
+          "weather_code": 86
         },
         {
           "date": "2027-01-04",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T06:48:50.199710+00:00",
+      "checked_at": "2026-12-20T08:40:32.569665+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -255,11 +255,11 @@
         },
         {
           "date": "2027-01-03",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 7.6,
+          "min_c": -1.6,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 12.1,
+          "weather_code": 85
         },
         {
           "date": "2027-01-04",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-20T06:48:50.199710+00:00",
+      "checked_at": "2026-12-20T08:40:32.569665+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,9 +280,27 @@
     "stories": {
       "UK": [
         {
+          "title": "Doctors could have saved my husband's life - but they let him die",
+          "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T07:27:37+00:00"
+        },
+        {
+          "title": "When is the 2026 winter solstice, and what does it mean?",
+          "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T03:20:28+00:00"
+        },
+        {
+          "title": "Discovering birdsong's secret language during my painful year",
+          "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-20T00:17:49+00:00"
+        },
+        {
           "title": "Briefings against King over Lords plan must stop, says No 10",
           "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
+          "source": "BBC UK",
           "published_at": "2026-12-19T23:21:26+00:00"
         },
         {
@@ -290,24 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-19T22:02:29+00:00"
-        },
-        {
-          "title": "Strictly Come Dancing crowns its latest winner",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T21:49:01+00:00"
-        },
-        {
-          "title": "Three dead in overnight house fire in Londonderry",
-          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T18:27:37+00:00"
-        },
-        {
-          "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T17:16:57+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,46 +344,39 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Ireland’s six month turn in the European spotlight: ‘We didn’t drop the ball’ - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZjVUSVdOWFFIaTl2blNGaXZtZGw0Q0ktZ0xnaHNadGk4U05nS0lmLVFlM0F0dHhuOWxjQjV4ZG5mcXlHelBhY1RWaWRVVThOT3U3ejJ5SXlxRVFMVU9uZ3V5YWtNTjZYeDljQUw3R0pkRWk5LS1SS3N3NTNKSXpqeFRXeUxQQ0dBTlRqQVdIZ1d6dlNOaEEwM1REUTRMekFtdzJpQ0E0NUMtMXdmTW9zX1lNUThhdkVULUZqMA?oc=5",
+          "title": "Mark O'Connell: Colm Brophy’s straw man on Newstalk was so flimsy a light breeze could have floored it - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaDZyQzZDc3dJeVoyd0otdmx3UFRnOW9ZXzNGZi12dnNDVWE3RC16Q0R0RFBlenZGdFdNeHplM0RObDNfWlRscnFCQzdFcXM3XzVWTjFnbmlLaU5nam5SRjZpUG00bVBGUDI2QlJIMkN0TzFQVTI1NENhQnRJMk9kdzdCRmliamdQeVpkbUJIbFJoRmpDUURuRmlaV19hLWhtVGxUYmhZT0pvd0VzNHA2VVYwT3g2VlB2cF9OQUNjY0x0S2RIS1BKVXBPbnk?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-20T06:03:09+00:00"
+          "published_at": "2026-12-20T07:05:41+00:00"
         },
         {
-          "title": "Pat Leahy: There is no mystery to the ‘vibecession’: the FF-FG vibe is not delivering for young people - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXAxdE80NEVnMmwtNjAxVHNWd19LN0N5N3phcHRmZXltMURKOFFEUVNSUUhZUUdKNVJ0bHBzalRCcVk3N2pBV3QtbGwyRHE2Qi0wdUgyOXBlUEhXbk04cjAtZEJtSlhockVYa0xjQ2JxZzdGc2h5cFBUbmdUU3c4Y1d5T0hLSEdoenR6Z2tuMDh0bDhFTW9GVEczZHc4YVdVNjhfTW9kTGs2R1RrMUIxZFdpVW1PWlFGTVVZQm1SM1QtWXQ5OW5kUWw3OHM1M0tERjFaWWlHNmc?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-20T06:01:03+00:00"
-        },
-        {
-          "title": "35-year-old Irish man who died in Corfu drowning named",
-          "url": "https://www.rte.ie/news/ireland/2026/1220/1603527-corfu-death/",
+          "title": "Disability group calls for change to motor insurance law",
+          "url": "https://www.rte.ie/news/2026/1220/1603456-disability-group-motor-insurance/",
           "source": "RTÉ News",
-          "published_at": "2026-12-20T03:16:09+00:00"
+          "published_at": "2026-12-20T07:00:01+00:00"
         },
         {
-          "title": "Melania Trump demands apology from Republican Massie",
-          "url": "https://www.rte.ie/news/world/2026/1220/1603526-melania-comments/",
+          "title": "Watch: Historic Kilkenny bell to chime before Christmas",
+          "url": "https://www.rte.ie/news/2026/1220/1603389-kilkenny-bell-christmas/",
           "source": "RTÉ News",
-          "published_at": "2026-12-20T02:14:42+00:00"
+          "published_at": "2026-12-20T07:00:01+00:00"
         },
         {
-          "title": "29 police wounded as Israel protests turn violent",
-          "url": "https://www.rte.ie/news/world/2026/1220/1603525-israel-protests/",
+          "title": "Christmas a hard time for those who are homeless - Depaul",
+          "url": "https://www.rte.ie/news/ireland/2026/1220/1603519-depaul-homeless-service/",
           "source": "RTÉ News",
-          "published_at": "2026-12-20T01:17:15+00:00"
+          "published_at": "2026-12-20T07:00:00+00:00"
+        },
+        {
+          "title": "Total Recall: The growing problem of faulty goods",
+          "url": "https://www.rte.ie/news/business/2026/1220/1603459-recall-fault-consumer/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-20T07:00:00+00:00"
         }
       ]
     },
     "priority": {
-      "UK": [
-        {
-          "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
-          "url": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-19T09:38:37+00:00"
-        }
-      ],
+      "UK": [],
       "Northern Ireland": [],
       "Republic of Ireland": [
         {
@@ -399,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 26
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -8468,13 +8461,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-20T06:48:50.199710+00:00",
+      "checked_at": "2026-12-20T08:40:32.569665+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-20T06:48:50.199710+00:00",
+      "checked_at": "2026-12-20T08:40:32.569665+00:00",
       "items": []
     }
   }
