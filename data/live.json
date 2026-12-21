@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T08:56:24.724293Z",
+  "generated_at": "2026-12-21T10:50:29.576599Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-21T08:56:24.724293Z",
+      "checked_at": "2026-12-21T10:50:29.576599Z",
       "status": "ok",
-      "last_success": "2026-12-21T08:56:24.724293Z",
+      "last_success": "2026-12-21T10:50:29.576599Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-21T08:56:24.724293Z",
+      "checked_at": "2026-12-21T10:50:29.576599Z",
       "status": "ok",
-      "last_success": "2026-12-21T08:56:24.724293Z",
+      "last_success": "2026-12-21T10:50:29.576599Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-21T08:56:24.724293Z",
+      "checked_at": "2026-12-21T10:50:29.576599Z",
       "status": "ok",
-      "last_success": "2026-12-21T08:56:24.724293Z",
+      "last_success": "2026-12-21T10:50:29.576599Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,31 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-21T08:56:24.724293Z",
+      "checked_at": "2026-12-21T10:50:29.576599Z",
       "status": "ok",
-      "last_success": "2026-12-21T08:56:24.724293Z",
+      "last_success": "2026-12-21T10:50:29.576599Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Guidance: Responsible use of artificial intelligence (AI) in evidence synthesis: UKHSA principles",
+      "summary": "Sets out UKHSA's principles for the responsible use of artificial intelligence (AI) in evidence synthesis and how to assess whether AI tools are suitable for this work.",
+      "published": "2026-12-21T09:30:06Z",
+      "url": "https://www.gov.uk/government/publications/responsible-use-of-artificial-intelligence-ai-in-evidence-synthesis-ukhsa-principles",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Salmonella Typhimurium ebg243, ST1805 (t5.16) outbreak report",
+      "summary": "Epidemiological, microbiological and food chain investigation summary about an outbreak of Salmonella Typhimurium ebg243, ST1805.",
+      "published": "2026-12-21T09:30:05Z",
+      "url": "https://www.gov.uk/government/publications/salmonella-typhimurium-ebg243-st1805-t516-outbreak-report",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Official Statistics: National flu and COVID-19 surveillance report, week 52 report: data to week 51 (data up to 20 December 2026)",
       "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
@@ -203,24 +221,6 @@
       "summary": "Monitors the number of people who visit their GP during surgery hours under the syndromic surveillance system.",
       "published": "2026-12-17T14:00:03Z",
       "url": "https://www.gov.uk/government/publications/gp-in-hours-weekly-bulletins-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Emergency department: weekly bulletins for 2026",
-      "summary": "The number of people going to emergency departments each day, with results published every week under the syndromic surveillance system.",
-      "published": "2026-12-17T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/emergency-department-weekly-bulletins-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: National flu and COVID-19 surveillance reports: 2026 to 2027 season",
-      "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
-      "published": "2026-12-17T14:00:02Z",
-      "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"

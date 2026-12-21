@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-21T08:56:26.916796+00:00",
+  "generated_at": "2026-12-21T10:50:31.340850+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-21",
-          "max_c": 8.6,
+          "max_c": 8.5,
           "min_c": 1.5,
           "rain_pct": 100,
-          "wind_kmh": 25.6,
-          "weather_code": 61
+          "wind_kmh": 25.9,
+          "weather_code": 55
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.1,
-          "min_c": 2.2,
+          "max_c": 6.5,
+          "min_c": 2.8,
           "rain_pct": 60,
-          "wind_kmh": 24.5,
-          "weather_code": 3
+          "wind_kmh": 25.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-23",
-          "max_c": 13.1,
-          "min_c": 7.1,
+          "max_c": 12.2,
+          "min_c": 6.5,
           "rain_pct": 47,
-          "wind_kmh": 35.6,
-          "weather_code": 3
+          "wind_kmh": 32.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 13.6,
-          "min_c": 10.4,
+          "max_c": 14.4,
+          "min_c": 9.7,
           "rain_pct": 35,
-          "wind_kmh": 26.3,
+          "wind_kmh": 30.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.0,
-          "min_c": 7.6,
+          "max_c": 11.0,
+          "min_c": 7.3,
           "rain_pct": 47,
-          "wind_kmh": 28.8,
-          "weather_code": 51
+          "wind_kmh": 24.5,
+          "weather_code": 3
         },
         {
           "date": "2026-12-26",
-          "max_c": 7.6,
-          "min_c": 5.3,
+          "max_c": 7.3,
+          "min_c": 4.6,
           "rain_pct": 45,
           "wind_kmh": 37.1,
-          "weather_code": 3
+          "weather_code": 51
         },
         {
           "date": "2026-12-27",
           "max_c": 10.4,
-          "min_c": 5.6,
+          "min_c": 5.2,
           "rain_pct": 59,
-          "wind_kmh": 39.8,
+          "wind_kmh": 42.1,
           "weather_code": 51
         },
         {
@@ -65,7 +65,7 @@
           "max_c": 9.4,
           "min_c": 5.0,
           "rain_pct": 31,
-          "wind_kmh": 35.7,
+          "wind_kmh": 36.1,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-21T08:56:26.916796+00:00",
+      "checked_at": "2026-12-21T10:50:31.340850+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,59 +143,59 @@
       "days": [
         {
           "date": "2026-12-21",
-          "max_c": 9.1,
-          "min_c": 6.8,
+          "max_c": 9.0,
+          "min_c": 7.1,
           "rain_pct": 100,
-          "wind_kmh": 19.1,
+          "wind_kmh": 16.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.8,
+          "max_c": 7.9,
           "min_c": 4.4,
           "rain_pct": 20,
-          "wind_kmh": 18.0,
+          "wind_kmh": 17.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-23",
-          "max_c": 11.5,
-          "min_c": 4.4,
+          "max_c": 11.1,
+          "min_c": 4.5,
           "rain_pct": 16,
-          "wind_kmh": 20.5,
+          "wind_kmh": 17.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-24",
-          "max_c": 12.9,
-          "min_c": 9.8,
+          "max_c": 13.3,
+          "min_c": 9.0,
           "rain_pct": 16,
-          "wind_kmh": 20.2,
+          "wind_kmh": 23.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.7,
-          "min_c": 12.6,
+          "max_c": 14.0,
+          "min_c": 12.8,
           "rain_pct": 5,
-          "wind_kmh": 25.2,
-          "weather_code": 51
+          "wind_kmh": 23.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-26",
-          "max_c": 12.9,
-          "min_c": 7.0,
+          "max_c": 13.1,
+          "min_c": 6.7,
           "rain_pct": 61,
-          "wind_kmh": 24.8,
+          "wind_kmh": 29.9,
           "weather_code": 61
         },
         {
           "date": "2026-12-27",
-          "max_c": 11.5,
-          "min_c": 5.8,
+          "max_c": 10.8,
+          "min_c": 6.7,
           "rain_pct": 25,
-          "wind_kmh": 19.0,
-          "weather_code": 3
+          "wind_kmh": 24.8,
+          "weather_code": 51
         },
         {
           "date": "2026-12-28",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-21T08:56:26.916796+00:00",
+      "checked_at": "2026-12-21T10:50:31.340850+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,39 +280,45 @@
     "stories": {
       "UK": [
         {
-          "title": "Councils confident they can offer all rough sleepers route off street by Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+          "title": "Briefings against King over Lords plan are unacceptable, Rayner says",
+          "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-21T08:36:49+00:00"
+          "published_at": "2026-12-21T10:33:45+00:00"
         },
         {
-          "title": "Drying clothes indoors? Three expert tips to get the most out of your dehumidifier",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss",
+          "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
+          "url": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-21T08:12:43+00:00"
+          "published_at": "2026-12-21T10:11:38+00:00"
         },
         {
-          "title": "'It's something I have to do': Joanne Young on speaking out in court",
-          "url": "https://www.bbc.co.uk/news/videos/cmx22809j7y5o?at_medium=RSS&at_campaign=rss",
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-21T07:39:25+00:00"
+          "published_at": "2026-12-21T09:28:34+00:00"
         },
         {
-          "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-          "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+          "title": "Door seal issue forces plane to return to Stansted",
+          "url": "https://www.bbc.co.uk/news/articles/crx22nj1dzelo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-21T06:31:12+00:00"
+          "published_at": "2026-12-21T09:21:00+00:00"
         },
         {
-          "title": "We have a fire station - but there's usually nobody in it to tackle a blaze in our village",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o?at_medium=RSS&at_campaign=rss",
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-21T06:27:33+00:00"
+          "published_at": "2026-12-21T09:18:33+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Meet the people fighting loneliness this Christmas",
+          "title": "'A whole city is in mourning': Tributes paid to three killed after house fire",
+          "url": "https://www.bbc.co.uk/news/articles/cm9335jden2xo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-21T10:29:30+00:00"
+        },
+        {
+          "title": "'I'll be doing turkey, gammon and stuffing' for those in need on Christmas Day",
           "url": "https://www.bbc.co.uk/news/articles/ck4gn13vgj0vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-21T06:28:23+00:00"
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/sport/articles/cmlyy94enq79o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-20T15:09:06+00:00"
-        },
-        {
-          "title": "Teenager charged with kidnapping and assault",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgg2rr70xxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-20T10:47:26+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "French minister 'symbolically' enters Gaza, calls for aid",
+          "url": "https://www.rte.ie/news/2026/1221/1603633-gaza-israel/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-21T10:48:25+00:00"
+        },
+        {
           "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-21T08:31:49+00:00"
+          "published_at": "2026-12-21T10:01:49+00:00"
         },
         {
-          "title": "Aliens and Millennium star Lance Henriksen dies aged 86",
-          "url": "https://www.rte.ie/entertainment/2026/1221/1603615-aliens-and-millennium-star-lance-henriksen-dies-aged-86/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-21T08:25:17+00:00"
+          "title": "Morning Ireland - 21 December 2026 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHd3aExCUEtVZW5pbFpnM09tdFNOODhDc3RTYU4wOFVRdWNjQ0hKT0gyamZsaVc2MnU2c28zZGl0RnVxYTZIV21JMXhWemRHTEFuRGZWMkxhcWhFeUdMX2pmY0FldEFlU0M4eUdSM0RYU2x2N3ZoSmV5OG5fWDBHRXdXekVmY1NsY3VZYXJEMG8?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-21T10:01:34+00:00"
         },
         {
-          "title": "Rooney family calls for apology from Defence Forces",
-          "url": "https://www.rte.ie/news/2026/1221/1603609-sean-rooney-lebanon/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-21T08:01:32+00:00"
+          "title": "Govt to face potentially defining challenges next year - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-21T10:00:29+00:00"
         },
         {
-          "title": "OpenAI halts experiment as agents arrange virtual wedding",
-          "url": "https://www.rte.ie/news/2026/1221/1603598-openai-agents-experiment/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-21T07:18:40+00:00"
-        },
-        {
-          "title": "Alphabet pays just $362m in EU tax outside Ireland",
-          "url": "https://www.rte.ie/news/business/2026/1221/1603602-alphabet-pays-just-362m-in-eu-tax-outside-ireland/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-21T07:14:35+00:00"
+          "title": "News | Latest Breaking News Stories & Headlines | RTÉ - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xMmcxWlBDUUROcWhZQXRyNDBlYmZJQTR6X0laNUk5MUtKYmQzSG1IbTQ4aG0zQ1dvak1vOWdwYk1mRDBfWTB6YUhtLXZHUQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-21T08:56:59+00:00"
         }
       ]
     },
@@ -398,19 +398,19 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 36
+          "count": 30
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 44
+          "count": 45
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 29
+          "count": 30
         },
         {
           "source": "BBC NI Politics",
@@ -8461,13 +8461,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-21T08:56:26.916796+00:00",
+      "checked_at": "2026-12-21T10:50:31.340850+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-21T08:56:26.916796+00:00",
+      "checked_at": "2026-12-21T10:50:31.340850+00:00",
       "items": []
     }
   }
