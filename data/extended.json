@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-21T02:51:32.217503+00:00",
+  "generated_at": "2026-12-21T04:57:39.615566+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-21",
-          "max_c": 8.4,
-          "min_c": 1.9,
+          "max_c": 8.5,
+          "min_c": 1.5,
           "rain_pct": 100,
-          "wind_kmh": 27.0,
-          "weather_code": 55
+          "wind_kmh": 26.3,
+          "weather_code": 61
         },
         {
           "date": "2026-12-22",
           "max_c": 7.1,
-          "min_c": 2.6,
+          "min_c": 2.2,
           "rain_pct": 60,
-          "wind_kmh": 22.3,
+          "wind_kmh": 24.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-23",
           "max_c": 13.1,
-          "min_c": 7.0,
+          "min_c": 7.1,
           "rain_pct": 47,
           "wind_kmh": 35.6,
           "weather_code": 3
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-21T02:51:32.217503+00:00",
+      "checked_at": "2026-12-21T04:57:39.615566+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,24 +143,24 @@
       "days": [
         {
           "date": "2026-12-21",
-          "max_c": 9.0,
-          "min_c": 6.8,
+          "max_c": 9.1,
+          "min_c": 6.9,
           "rain_pct": 100,
-          "wind_kmh": 15.8,
+          "wind_kmh": 19.1,
           "weather_code": 61
         },
         {
           "date": "2026-12-22",
-          "max_c": 7.7,
-          "min_c": 4.5,
+          "max_c": 7.8,
+          "min_c": 4.4,
           "rain_pct": 20,
-          "wind_kmh": 17.6,
+          "wind_kmh": 18.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-23",
           "max_c": 11.5,
-          "min_c": 4.2,
+          "min_c": 4.4,
           "rain_pct": 16,
           "wind_kmh": 20.5,
           "weather_code": 3
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-21T02:51:32.217503+00:00",
+      "checked_at": "2026-12-21T04:57:39.615566+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -344,16 +344,22 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Fresh Ukraine attacks on Crimean Bridge halt rail traffic",
+          "url": "https://www.rte.ie/news/2026/1221/1603593-crimean-bridge/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-21T04:47:55+00:00"
+        },
+        {
           "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-21T02:31:49+00:00"
+          "published_at": "2026-12-21T04:01:49+00:00"
         },
         {
           "title": "Govt to face potentially defining challenges next year - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-21T02:30:29+00:00"
+          "published_at": "2026-12-21T04:00:29+00:00"
         },
         {
           "title": "Man, 50s, killed after being struck by car near Ashbourne",
@@ -366,12 +372,6 @@
           "url": "https://www.rte.ie/news/2026/1221/1603591-struck-hormuz/",
           "source": "RTÉ News",
           "published_at": "2026-12-21T01:33:41+00:00"
-        },
-        {
-          "title": "Trial of man accused of ex-prince Andrew threats to begin",
-          "url": "https://www.rte.ie/news/2026/1221/1603590-prince-andrew/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-21T00:40:17+00:00"
         }
       ]
     },
@@ -8389,13 +8389,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-21T02:51:32.217503+00:00",
+      "checked_at": "2026-12-21T04:57:39.615566+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-21T02:51:32.217503+00:00",
+      "checked_at": "2026-12-21T04:57:39.615566+00:00",
       "items": []
     }
   }
