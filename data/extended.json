@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T04:57:39.615566+00:00",
+  "generated_at": "2026-12-21T07:18:05.446795+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-21",
-          "max_c": 8.5,
+          "max_c": 8.6,
           "min_c": 1.5,
           "rain_pct": 100,
-          "wind_kmh": 26.3,
+          "wind_kmh": 25.6,
           "weather_code": 61
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-21T04:57:39.615566+00:00",
+      "checked_at": "2026-12-21T07:18:05.446795+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,7 +144,7 @@
         {
           "date": "2026-12-21",
           "max_c": 9.1,
-          "min_c": 6.9,
+          "min_c": 6.8,
           "rain_pct": 100,
           "wind_kmh": 19.1,
           "weather_code": 61
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-21T04:57:39.615566+00:00",
+      "checked_at": "2026-12-21T07:18:05.446795+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
-          "title": "'Absolute devastation' as victims of Derry house fire named",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
+          "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
+          "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T22:30:27+00:00"
+          "published_at": "2026-12-21T06:31:12+00:00"
         },
         {
-          "title": "Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "title": "We have a fire station - but there's usually nobody in it to tackle a blaze in our village",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T19:08:49+00:00"
+          "published_at": "2026-12-21T06:27:33+00:00"
         },
         {
-          "title": "Snow is on the way - but will it last until Christmas?",
-          "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+          "title": "Lockerbie anniversary marked ahead of suspected bomb maker's trial",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy343pdw5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T13:34:53+00:00"
+          "published_at": "2026-12-21T06:17:21+00:00"
         },
         {
-          "title": "William drags Christmas tree as family laugh in festive photos",
-          "url": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
+          "title": "Woman abused for 13 years to face husband in court",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T13:33:23+00:00"
+          "published_at": "2026-12-21T06:16:59+00:00"
         },
         {
-          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+          "title": "Are you using your dehumidifier wrong? Three expert tips on how to get the most out of them",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-20T13:11:23+00:00"
+          "published_at": "2026-12-21T00:41:33+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Meet the people fighting loneliness this Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gn13vgj0vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-21T06:28:23+00:00"
+        },
         {
           "title": "Cocaine addiction recovery like 'wakening from the dead'",
           "url": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo?at_medium=RSS&at_campaign=rss",
@@ -318,7 +324,7 @@
           "published_at": "2026-12-21T00:00:06+00:00"
         },
         {
-          "title": "'Absolute devastation' as victims of Derry house fire named",
+          "title": "'Absolute devastation': Woman in critical condition after fire that killed three",
           "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-20T22:30:27+00:00"
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c6kgg2rr70xxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-20T10:47:26+00:00"
-        },
-        {
-          "title": "Pain of Lisa's disappearance is never far away, says sister",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1y85886po?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-20T06:27:57+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Fresh Ukraine attacks on Crimean Bridge halt rail traffic",
-          "url": "https://www.rte.ie/news/2026/1221/1603593-crimean-bridge/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-21T04:47:55+00:00"
+          "title": "Ireland ‘could have done more’ for environment during EU presidency - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT2ZfQXZ4cDBYS0NyZi1ZY0owU1hoejFxaUxPdVlicHcxTGl5Z1VPcVJfcWFnaWVlMm5JZW55VC1qTjZjRF9HZFBBbDZlNUNUdzJHbGZUV3JyOEprTDZOd01ka0xNd3l2cTNpX0loalJWNUhPX1RYdGZHSldNUWY5VGpidnlPd2lXLTJESUtnckU1SHhaQmJDOGVlVUdTaWNfdkdnekxPX1lwUVJWTmE1cXFZTGV1Q2M?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-21T07:02:35+00:00"
         },
         {
           "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-21T04:01:49+00:00"
+          "published_at": "2026-12-21T07:01:49+00:00"
         },
         {
           "title": "Govt to face potentially defining challenges next year - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-21T04:00:29+00:00"
+          "published_at": "2026-12-21T07:00:29+00:00"
         },
         {
-          "title": "Man, 50s, killed after being struck by car near Ashbourne",
-          "url": "https://www.rte.ie/news/2026/1221/1603592-car-ashbourne/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-21T02:03:48+00:00"
+          "title": "Ireland 'not prepared' for severe weather events - report - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWmV1LTQ0VWwyaEtvdmZZVndwbWd0Rjc2a05McE00bWFWU1VLai1sZURFMDZmQmxDc2tIbzNlbHJFZ3E1cGVlb1Z5bnliQ2h0a09FOGxweHZIUHpoeXV0LWx0TEtVa0lXZnJnbnEyR1U3YWlKc0ZqWWI0RWlSX0VIVXJEaw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-21T06:27:56+00:00"
         },
         {
-          "title": "Two vessels struck in Strait of Hormuz - maritime agency",
-          "url": "https://www.rte.ie/news/2026/1221/1603591-struck-hormuz/",
+          "title": "Four Seasons frontman Frankie Valli dies aged 92",
+          "url": "https://www.rte.ie/entertainment/2026/1221/1603596-frankie-valli/",
           "source": "RTÉ News",
-          "published_at": "2026-12-21T01:33:41+00:00"
+          "published_at": "2026-12-21T06:26:03+00:00"
         }
       ]
     },
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 31
+          "count": 34
         },
         {
           "source": "BBC NI Politics",
@@ -511,6 +511,72 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:7368bbd8b39f05bcb2c5ea6e",
+          "title": "A0055, BALLYSILLAN ROAD, BELFAST - Lane closure, A0055, BALLYSILLAN ROAD, BELFAST",
+          "summary": "Roadworks will operate from 09:30 on Mon 25th Jan 2027 to 16:30 on Fri 29th Jan 2027. Reason: NIW Lead Pipe Replacements",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ca283a4e58dc8f7e11f523e3",
+          "title": "B0023, BALLYLESSON ROAD, BELFAST - Lane closure, B0023, BALLYLESSON ROAD, BELFAST",
+          "summary": "Crooked Bridge location Roadworks will operate from 09:30 on Mon 4th Jan 2027 to 16:30 on Fri 15th Jan 2027. Reason: Repairs and raising of masonry parapet",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:7f6f8ff6e5e70845239a63fe",
+          "title": "B0502, OLDPARK ROAD, BELFAST - Lane closure, B0502, OLDPARK ROAD, BELFAST",
+          "summary": "Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Fri 22nd Jan 2027. Reason: NIW Lead Pipe Replacements",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ed13ed7364dc78839d046610",
+          "title": "A0055, PARKWAY, BELFAST - Lane closure, A0055, PARKWAY, BELFAST",
+          "summary": "Roadworks will operate from 09:30 on Fri 8th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Telecoms works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:100052e7bb9f729c52d6eb51",
+          "title": "B0023, UNIVERSITY ROAD, BELFAST - Lane closure, B0023, UNIVERSITY ROAD, BELFAST",
+          "summary": "Roadworks will operate as follows:- 06:00 - 16:00 Reason: Telecoms works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:e514edb2d89baf73e9d09095",
+          "title": "U0631, LANARK WAY, BELFAST - Lane closure, U0631, LANARK WAY, BELFAST",
+          "summary": "Roadworks will operate from 09:30 on Fri 8th Jan 2027 to 16:30 on Fri 8th Jan 2027. Reason: Slit trenches to identify depth of foundations at the Peace Gates",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:d7f90cd59bc1d19101adb62f",
+          "title": "B0503, DURHAM STREET, BELFAST - Lane closure, B0503, DURHAM STREET, BELFAST",
+          "summary": "Roadworks will operate from 09:30 on Tue 12th Jan 2027 to 16:30 on Wed 13th Jan 2027. Reason: NIE Substation Maintenance",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:0d799ce61e1ae8bfae3e3fea",
+          "title": "A0001, LISBURN ROAD, BELFAST - Lane closure, A0001, LISBURN ROAD, BELFAST",
+          "summary": "Roadworks will operate as follows:- 20:00 - 06:00 Reason: NI Water - CSO Duct & Kiosk Installation",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:44dfca8a58215942a0c57d0a",
+          "title": "A0055, BALMORAL AVENUE, BELFAST - Lane closure, A0055, BALMORAL AVENUE, BELFAST",
+          "summary": "location of works Roadworks will operate from Mon 11th Jan 2027 to Sun 31st Jan 2027. Continuously from first day / last day on following times:- 09:30 11-01-2027 - 16:30 31-01-2027 Reason: NIE works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:80647dfd01fdfd36296a920f",
+          "title": "A0055, BALMORAL AVENUE, BELFAST - Lane closure, A0055, BALMORAL AVENUE, BELFAST",
+          "summary": "location of works Roadworks will operate as follows:- 08:00 - 16:00 Reason: NIE works",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:98aeffda34ff33b5355185f9",
+          "title": "A0020, UPPER NEWTOWNARDS ROAD, BELFAST - Lane closure, A0020, UPPER NEWTOWNARDS ROAD, BELFAST",
+          "summary": "Location of works Roadworks will operate as follows:- Sunday 07:00 - 12:00 Reason: Replace or Relevel SV AV FH Box",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:f166ca037cff30817fe0e043",
           "title": "U0607, JOANMOUNT GARDENS, BELFAST - Lane closure, U0607, JOANMOUNT GARDENS, BELFAST",
@@ -8389,13 +8455,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-21T04:57:39.615566+00:00",
+      "checked_at": "2026-12-21T07:18:05.446795+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-21T04:57:39.615566+00:00",
+      "checked_at": "2026-12-21T07:18:05.446795+00:00",
       "items": []
     }
   }
