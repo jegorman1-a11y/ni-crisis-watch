@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T07:18:03.387377Z",
+  "generated_at": "2026-12-21T08:56:24.724293Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-21T07:18:03.387377Z",
+      "checked_at": "2026-12-21T08:56:24.724293Z",
       "status": "ok",
-      "last_success": "2026-12-21T07:18:03.387377Z",
+      "last_success": "2026-12-21T08:56:24.724293Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-21T07:18:03.387377Z",
+      "checked_at": "2026-12-21T08:56:24.724293Z",
       "status": "ok",
-      "last_success": "2026-12-21T07:18:03.387377Z",
+      "last_success": "2026-12-21T08:56:24.724293Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-21T07:18:03.387377Z",
+      "checked_at": "2026-12-21T08:56:24.724293Z",
       "status": "ok",
-      "last_success": "2026-12-21T07:18:03.387377Z",
+      "last_success": "2026-12-21T08:56:24.724293Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,31 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-21T07:18:03.387377Z",
+      "checked_at": "2026-12-21T08:56:24.724293Z",
       "status": "ok",
-      "last_success": "2026-12-21T07:18:03.387377Z",
+      "last_success": "2026-12-21T08:56:24.724293Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Official Statistics: National flu and COVID-19 surveillance report, week 52 report: data to week 51 (data up to 20 December 2026)",
+      "summary": "National influenza and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+      "published": "2026-12-21T08:05:36Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/national-flu-and-covid-19-surveillance-report-week-52-report-data-to-week-51-data-up-to-20-december-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: National norovirus and rotavirus report, week 52 report: data to week 51 (data up to 20 December 2026)",
+      "summary": "Summary of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in England during the 2026 to 2027 season.",
+      "published": "2026-12-21T07:56:12Z",
+      "url": "https://www.gov.uk/government/statistics/announcements/national-norovirus-and-rotavirus-report-week-52-report-data-to-week-51-data-up-to-20-december-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Research: Shingles immunisation programme: evaluation reports",
       "summary": "Evaluation of the herpes zoster (shingles) vaccination programme in England: programme years 2023/24, 2024/25 and 2025/26.",
@@ -203,24 +221,6 @@
       "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
       "published": "2026-12-17T14:00:02Z",
       "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Syndromic surveillance: weekly summaries for 2026",
-      "summary": "This weekly summary highlights changes in the number of people visiting GPs, going to emergency departments and calling NHS 111.",
-      "published": "2026-12-17T14:00:02Z",
-      "url": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: Weekly all-cause mortality surveillance: 2026 to 2027",
-      "summary": "How the actual number of deaths in England compare with the expected numbers of deaths for each week.",
-      "published": "2026-12-17T14:00:02Z",
-      "url": "https://www.gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
