@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T16:45:35.736683Z",
+  "generated_at": "2026-12-21T18:44:14.786416Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-21T16:45:35.736683Z",
+      "checked_at": "2026-12-21T18:44:14.786416Z",
       "status": "ok",
-      "last_success": "2026-12-21T16:45:35.736683Z",
+      "last_success": "2026-12-21T18:44:14.786416Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-21T16:45:35.736683Z",
+      "checked_at": "2026-12-21T18:44:14.786416Z",
       "status": "ok",
-      "last_success": "2026-12-21T16:45:35.736683Z",
+      "last_success": "2026-12-21T18:44:14.786416Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-21T16:45:35.736683Z",
+      "checked_at": "2026-12-21T18:44:14.786416Z",
       "status": "ok",
-      "last_success": "2026-12-21T16:45:35.736683Z",
+      "last_success": "2026-12-21T18:44:14.786416Z",
       "item_count": 30
     },
     {
@@ -38,18 +38,27 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-21T16:45:35.736683Z",
+      "checked_at": "2026-12-21T18:44:14.786416Z",
       "status": "ok",
-      "last_success": "2026-12-21T16:45:35.736683Z",
+      "last_success": "2026-12-21T18:44:14.786416Z",
       "item_count": 30
     }
   ],
   "items": [
     {
-      "title": "Guidance: Responsible use of artificial intelligence (AI) in evidence synthesis: UKHSA principles",
-      "summary": "Sets out UKHSA's principles for the responsible use of artificial intelligence (AI) in evidence synthesis and how to assess whether AI tools are suitable for this work.",
-      "published": "2026-12-21T09:30:06Z",
-      "url": "https://www.gov.uk/government/publications/responsible-use-of-artificial-intelligence-ai-in-evidence-synthesis-ukhsa-principles",
+      "title": "Malaria RL: reference, diagnostic and advisory services",
+      "summary": "The malaria reference laboratory provides reference and diagnostic parasitology of malaria, with surveillance of all imported malaria reported in the UK.",
+      "published": "2026-12-21T17:09:59Z",
+      "url": "https://www.gov.uk/guidance/mrl-reference-diagnostic-and-advisory-services",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Form: Malaria: risk assessment form",
+      "summary": "For healthcare professionals to email malaria prophylaxis queries to the National Travel Health Network and Centre (NaTHNaC).",
+      "published": "2026-12-21T17:09:37Z",
+      "url": "https://www.gov.uk/government/publications/malaria-risk-assessment-form",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
@@ -59,6 +68,15 @@
       "summary": "Epidemiological, microbiological and food chain investigation summary about an outbreak of Salmonella Typhimurium ebg243, ST1805.",
       "published": "2026-12-21T09:30:05Z",
       "url": "https://www.gov.uk/government/publications/salmonella-typhimurium-ebg243-st1805-t516-outbreak-report",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: Responsible use of artificial intelligence (AI) in evidence synthesis: UKHSA principles",
+      "summary": "Sets out UKHSA's principles for the responsible use of artificial intelligence (AI) in evidence synthesis and how to assess whether AI tools are suitable for this work.",
+      "published": "2026-12-21T09:30:00Z",
+      "url": "https://www.gov.uk/government/publications/responsible-use-of-artificial-intelligence-ai-in-evidence-synthesis-ukhsa-principles",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
@@ -208,21 +226,12 @@
       "category": "news"
     },
     {
-      "title": "Research: National ambulance syndromic surveillance: weekly bulletins 2026",
-      "summary": "The number of people calling ambulances each day, with results published every week under the syndromic surveillance system.",
-      "published": "2026-12-17T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/national-ambulance-syndromic-surveillance-weekly-bulletins-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: GP in-hours: weekly bulletins for 2026",
-      "summary": "Monitors the number of people who visit their GP during surgery hours under the syndromic surveillance system.",
-      "published": "2026-12-17T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/gp-in-hours-weekly-bulletins-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
+      "title": "Minister Butler urges older people to seek support this winter",
+      "summary": "Health Minister Robbie Butler is encouraging older people to seek support if they need it, following a visit to Age NI in Belfast.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/minister-butler-urges-older-people-seek-support-winter",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
       "category": "news"
     },
     {
@@ -347,15 +356,6 @@
       "summary": "The Department of Health today published the quarterly Northern Ireland Outpatient, Inpatient and Day Case, and Diagnostic Waiting Times Statistics, relating to the position on 30 September 2026.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/publication-quarterly-northern-ireland-outpatient-inpatient-and-day-case-and-diagnostic-waiting-times-statistics-position-30-september-2026",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Northern Ireland Abortion Statistics Publication 2025/26",
-      "summary": "The Department of Health today published statistics relating to abortions in Northern Ireland 2025/26.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/northern-ireland-abortion-statistics-publication-202526",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"
