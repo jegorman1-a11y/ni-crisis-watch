@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:49:38.856401+00:00",
+  "generated_at": "2026-12-22T06:58:18.044777+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-22",
           "max_c": 7.6,
-          "min_c": 3.0,
+          "min_c": 3.3,
           "rain_pct": 82,
           "wind_kmh": 25.6,
           "weather_code": 51
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T04:49:38.856401+00:00",
+      "checked_at": "2026-12-22T06:58:18.044777+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,10 +143,10 @@
       "days": [
         {
           "date": "2026-12-22",
-          "max_c": 8.3,
+          "max_c": 8.4,
           "min_c": 5.0,
           "rain_pct": 18,
-          "wind_kmh": 16.6,
+          "wind_kmh": 15.1,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T04:49:38.856401+00:00",
+      "checked_at": "2026-12-22T06:58:18.044777+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,55 @@
     "stories": {
       "UK": [
         {
+          "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-22T06:15:16+00:00"
+        },
+        {
           "title": "The Papers:  'He has broken me' and 'Silence isn't an option'",
           "url": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T03:04:51+00:00"
+          "published_at": "2026-12-22T06:10:14+00:00"
         },
         {
-          "title": "Rain and wind forecast ahead of mild Christmas Day",
-          "url": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro?at_medium=RSS&at_campaign=rss",
+          "title": "The team unmasking NHS fraudsters",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gj1ngwpdyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T00:56:38+00:00"
+          "published_at": "2026-12-22T06:05:51+00:00"
         },
         {
-          "title": "Why I'm choosing to spend Christmas alone",
-          "url": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo?at_medium=RSS&at_campaign=rss",
+          "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
+          "url": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T00:50:11+00:00"
+          "published_at": "2026-12-22T06:00:13+00:00"
         },
         {
-          "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-          "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+          "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+          "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T00:41:08+00:00"
-        },
-        {
-          "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-22T00:08:36+00:00"
+          "published_at": "2026-12-22T05:06:48+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "NI-GB electricity link restored to full capacity",
+          "url": "https://www.bbc.co.uk/news/articles/cmjee2el4zqdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-22T06:10:53+00:00"
+        },
+        {
+          "title": "'I'd like to have a shop one day'. The children making sales debuts at Christmas market",
+          "url": "https://www.bbc.co.uk/news/articles/c9n77lp634mko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-22T06:09:17+00:00"
+        },
+        {
+          "title": "With our first radio show at Christmas, we are being listened to, not spoken about",
+          "url": "https://www.bbc.co.uk/news/articles/cx2189wr4r4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-22T06:07:13+00:00"
+        },
         {
           "title": "Housing Executive to buy 150 properties for temporary accommodation",
           "url": "https://www.bbc.co.uk/news/articles/cmkggjpx26n1o?at_medium=RSS&at_campaign=rss",
@@ -318,60 +336,42 @@
           "published_at": "2026-12-22T00:00:45+00:00"
         },
         {
-          "title": "Security alert ends after 'nothing untoward' located",
-          "url": "https://www.bbc.co.uk/news/articles/ckpqqjqexvl4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-21T23:09:17+00:00"
-        },
-        {
           "title": "'A whole city is in mourning': Tributes paid to three killed after house fire",
           "url": "https://www.bbc.co.uk/news/articles/cm9335jden2xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-21T21:34:32+00:00"
-        },
-        {
-          "title": "'Nothing is agreed' on budget following 'successful' talks",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-21T21:09:44+00:00"
-        },
-        {
-          "title": "Warning over reduced Christmas pharmacy cover",
-          "url": "https://www.bbc.co.uk/news/articles/crx22xvjz79qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-21T18:41:45+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
+          "title": "President will convene Council of State on triple lock Bill next Tuesday - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dsN3FrZWNrMzlkT3NQWThzY0Q1OTlxbXlnRXZYcU1BUU9NWmJZWHNfcko0aU5GaV9vMTJZeTNsTE5jUmVTOHExX2F6MlhKQWVkd1VzMHl3bzBacXU4V3prQzhyd2s5Rmd2MFRuTXRlUHh1ajY2emJFMmZMSTFhM3UwckNFQjVZVEZuZjFidTllRDZ1OXNZTjRiWExTbGx6b0Z1eUVYNlFwYnlNcVE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T04:01:51+00:00"
+          "published_at": "2026-12-22T06:23:26+00:00"
         },
         {
-          "title": "Govt to face potentially defining challenges next year - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
+          "title": "Election loser Netanyahu called for street protests in Israel, thousands rioted - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWFqcmw4bkZjdFJ3VkRubnU3NTRWQnZZbTg5SVV3MzYtT3ZfYnQydzlhZXh4NHF0SFEyMzlXSmxQeGRyMktYT2pCOHdJZ05aN1BzUFdSVWh0T2JNSXAwZWJObVgta2s4UHU2YzlXUG9EQ1dCaExCZUN2bk5jVDhiY0VlZnVHNV9hWXVhYTZsVHVyYlN5UGs0NGZ0X2NmMUk5ZFNObW1Say14aW9HTVN2U2FvMFJmLWRBVnRpaW5yVG02Tkk0NHc?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T04:00:35+00:00"
+          "published_at": "2026-12-22T06:17:34+00:00"
         },
         {
-          "title": "UK PM's 10-year plan and winning elections - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vR2lMT1ljdXdPeFFDU1BxbXN5enpkdjlNMzFRT25uOFY5WloweUcxaGZ1YnpLUmQxNHI4YzVQUUNJWll3ZTBza0Njb1Zla2pJb18zbk84WE5yQmJxX2ViVGZhQXlEVC1icm16MHk4YkxDd2FhM0hfRHp5SDQ?oc=5",
+          "title": "We all share responsibility on Ireland’s roads - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQamwyVU1MNU5TTWpaWmY2eWgybXZUVGZ1R3c3d3Axdk9qdmFYZVoxVWNaZEk2dnFDVjQ4bU5hNEtRN1Zza2xFM3FLa3Y4U242bE4tQWdza08zS2lKYlFESExCckljYS1qaVB6TXdfQTRNX2JoRUE5M3hXazVoY2ZsYU9FNzRWVlI3ZVUxRzJidTF3VXFZb0hqaU9qaG1sUU5DU1RZa08xTjRiX2xwaWNSNEV0UXVtLVk3VE9kdTdZSF80VnhQUFRz?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T03:10:35+00:00"
+          "published_at": "2026-12-22T06:03:31+00:00"
         },
         {
-          "title": "Eisenkot to meet Trump in first US visit as PM",
-          "url": "https://www.rte.ie/news/world/2026/1222/1603730-eisenkot-trump-visit/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-22T02:30:21+00:00"
+          "title": "Reforming the Seanad - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0Q4VXpFN1JvNl9FU2VWNG8zSkxHcmNpdkxIVVBrSURzNWNDWldZYnVSWE5QREhfUmt1MTZBUklScGMyTGU4Z2U1UDgyeFUtbjN1UGlzUkgtS2kxTmJSTnRJZVgzVkZZMDFHUE9qdUpMSEp6YXo3QjVqWHIyd281eg?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T06:01:56+00:00"
         },
         {
-          "title": "SpaceX aims to 'catch' Starship rocket after launch",
-          "url": "https://www.rte.ie/news/world/2026/1222/1603728-spacex-aims-to-catch-starship-rocket-after-launch/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-22T00:39:28+00:00"
+          "title": "Ireland’s tax haven smear obscures US role in global tax avoidance - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzJBVC0tQmdMRzR6c0k2c01GTlVCREhOR2JZSWVWcjhCM1dpSXI5dk9jeWVGNGtodmRqTmZQTkFXNzBhN1hTS1pLbUtGemhXQjYxT2FzNGVIRWM4bGtITnpwYXZsRjg3UkRVVG9TWXhpWkUwOTh5MmVpSUo2dTlqVGp1cVAxNkdnQ1FtRE9jRGtGT05wdjhuN1diU3hWNmF5TGt1ZktGVjRQVmlCTFhNM1c1Yw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T06:01:46+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 28
+          "count": 30
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 31
+          "count": 33
         },
         {
           "source": "BBC NI Politics",
@@ -8929,13 +8929,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-22T04:49:38.856401+00:00",
+      "checked_at": "2026-12-22T06:58:18.044777+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-22T04:49:38.856401+00:00",
+      "checked_at": "2026-12-22T06:58:18.044777+00:00",
       "items": [
         {
           "title": "Appeal for information following assault in Newcastle",
