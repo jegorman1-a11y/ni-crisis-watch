@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-22T00:55:29.885382+00:00",
+  "generated_at": "2026-12-22T02:49:38.256357+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-22",
-          "max_c": 7.4,
-          "min_c": 2.8,
+          "max_c": 7.5,
+          "min_c": 2.9,
           "rain_pct": 94,
-          "wind_kmh": 25.6,
+          "wind_kmh": 26.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-23",
-          "max_c": 12.0,
-          "min_c": 7.3,
+          "max_c": 12.3,
+          "min_c": 7.5,
           "rain_pct": 59,
-          "wind_kmh": 40.0,
-          "weather_code": 51
+          "wind_kmh": 38.5,
+          "weather_code": 3
         },
         {
           "date": "2026-12-24",
           "max_c": 13.7,
-          "min_c": 9.5,
+          "min_c": 9.8,
           "rain_pct": 44,
           "wind_kmh": 30.2,
           "weather_code": 51
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T00:55:29.885382+00:00",
+      "checked_at": "2026-12-22T02:49:38.256357+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,18 +143,18 @@
       "days": [
         {
           "date": "2026-12-22",
-          "max_c": 8.1,
-          "min_c": 5.0,
+          "max_c": 8.2,
+          "min_c": 4.8,
           "rain_pct": 2,
-          "wind_kmh": 17.3,
-          "weather_code": 51
+          "wind_kmh": 15.5,
+          "weather_code": 3
         },
         {
           "date": "2026-12-23",
-          "max_c": 11.1,
-          "min_c": 5.3,
+          "max_c": 11.6,
+          "min_c": 5.0,
           "rain_pct": 10,
-          "wind_kmh": 17.3,
+          "wind_kmh": 16.2,
           "weather_code": 51
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T00:55:29.885382+00:00",
+      "checked_at": "2026-12-22T02:49:38.256357+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Rain and wind forecast ahead of mild Christmas Day",
+          "url": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-22T00:56:38+00:00"
+        },
         {
           "title": "Why I'm choosing to spend Christmas alone",
           "url": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo?at_medium=RSS&at_campaign=rss",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm9335jden2xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-21T21:34:32+00:00"
-        },
-        {
-          "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-          "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-21T21:13:41+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "SpaceX aims to catch Starship rocket after launch",
-          "url": "https://www.rte.ie/news/world/2026/1222/1603728-spacex-aims-to-catch-starship-rocket-after-launch/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-22T00:39:28+00:00"
+          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T02:31:50+00:00"
         },
         {
           "title": "Govt to face potentially defining challenges next year - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T00:27:22+00:00"
+          "published_at": "2026-12-22T02:30:35+00:00"
         },
         {
-          "title": "Government publishes homelessness prevention framework - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3l3cHphSEF0djFxU21jY3ZSWXV2a3M5M3J1QXRzUnNOV1hndVNoUTMtWURPYkdiaGFVcm1fbGVpUkpKalNSMVhFR1YwRjV6ZkpMNWNHX2NQWlZ1MGU2cHlvNnU2Z1pacEFULUNaVEVtYmpxdjRkR2o3bk8zLXRtckF2c1ZlRkpBcXZqWQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-22T00:01:12+00:00"
-        },
-        {
-          "title": "Government publishes homelessness prevention framework",
-          "url": "https://www.rte.ie/news/ireland/2026/1222/1603727-government-homelessness-framework/",
+          "title": "Eisenkot to meet Trump in first US visit as PM",
+          "url": "https://www.rte.ie/news/world/2026/1222/1603730-eisenkot-trump-visit/",
           "source": "RTÉ News",
-          "published_at": "2026-12-22T00:01:00+00:00"
+          "published_at": "2026-12-22T02:30:21+00:00"
         },
         {
-          "title": "Council of State to advise on Triple Lock legislation - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV0NvU3RER3Q5MXRFeU1nelQ3cTNKa0MzTS1YTjJjeVdISUVGMXB5RjdoekRTOVNNVVowbGtCd045eUxHSExJMDVhX3pNSU1XNENKNV80bGh6ZExCcUJMZ0x1SW8xVWV3aVdwX1BMek8tZXBWcUtaV0tmdFVsV1p0UEh2MA?oc=5",
+          "title": "UK PM's 10-year plan and winning elections - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vR2lMT1ljdXdPeFFDU1BxbXN5enpkdjlNMzFRT25uOFY5WloweUcxaGZ1YnpLUmQxNHI4YzVQUUNJWll3ZTBza0Njb1Zla2pJb18zbk84WE5yQmJxX2ViVGZhQXlEVC1icm16MHk4YkxDd2FhM0hfRHp5SDQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T00:00:34+00:00"
+          "published_at": "2026-12-22T01:40:35+00:00"
+        },
+        {
+          "title": "UK PM says leaks against Charles must stop amid Lords row - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nSEZ0TTdhX21FZW04T1lRYVBaekRBWUl0N2RBdDlQbnk3M2lFaElTcTlqX3ZWSm1LamFVdnR4Y3oxRndxSUxMOHRINk8zYXU2Y2thZW1PNVZDUm80WnBZMDFOYWFYQ2hUN2RHUEwyZVI3dw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T01:20:56+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 27
+          "count": 28
         },
         {
           "source": "BBC Politics",
@@ -8929,13 +8929,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-22T00:55:29.885382+00:00",
+      "checked_at": "2026-12-22T02:49:38.256357+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-22T00:55:29.885382+00:00",
+      "checked_at": "2026-12-22T02:49:38.256357+00:00",
       "items": [
         {
           "title": "Appeal for information following assault in Newcastle",
