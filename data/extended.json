@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-22T06:58:18.044777+00:00",
+  "generated_at": "2026-12-22T08:51:32.091133+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-22",
-          "max_c": 7.6,
-          "min_c": 3.3,
+          "max_c": 7.2,
+          "min_c": 3.2,
           "rain_pct": 82,
-          "wind_kmh": 25.6,
+          "wind_kmh": 24.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-23",
-          "max_c": 12.2,
-          "min_c": 7.6,
+          "max_c": 12.4,
+          "min_c": 7.2,
           "rain_pct": 55,
-          "wind_kmh": 39.2,
-          "weather_code": 53
+          "wind_kmh": 43.6,
+          "weather_code": 3
         },
         {
           "date": "2026-12-24",
-          "max_c": 13.7,
-          "min_c": 9.8,
+          "max_c": 13.9,
+          "min_c": 9.9,
           "rain_pct": 49,
-          "wind_kmh": 30.2,
+          "wind_kmh": 28.4,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 9.8,
-          "min_c": 7.3,
+          "max_c": 13.5,
+          "min_c": 7.7,
           "rain_pct": 76,
-          "wind_kmh": 22.7,
-          "weather_code": 3
+          "wind_kmh": 32.0,
+          "weather_code": 53
         },
         {
           "date": "2026-12-26",
-          "max_c": 7.8,
-          "min_c": 4.1,
+          "max_c": 8.2,
+          "min_c": 4.4,
           "rain_pct": 67,
-          "wind_kmh": 40.0,
-          "weather_code": 51
+          "wind_kmh": 31.7,
+          "weather_code": 53
         },
         {
           "date": "2026-12-27",
-          "max_c": 11.1,
-          "min_c": 5.2,
+          "max_c": 11.3,
+          "min_c": 4.2,
           "rain_pct": 27,
-          "wind_kmh": 40.3,
-          "weather_code": 51
+          "wind_kmh": 31.3,
+          "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.1,
-          "min_c": 6.1,
+          "max_c": 10.4,
+          "min_c": 6.2,
           "rain_pct": 18,
-          "wind_kmh": 37.8,
+          "wind_kmh": 31.7,
           "weather_code": 51
         },
         {
@@ -118,11 +118,11 @@
         },
         {
           "date": "2027-01-05",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 11.8,
+          "min_c": 1.1,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 27.3,
+          "weather_code": 53
         },
         {
           "date": "2027-01-06",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T06:58:18.044777+00:00",
+      "checked_at": "2026-12-22T08:51:32.091133+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,58 +143,58 @@
       "days": [
         {
           "date": "2026-12-22",
-          "max_c": 8.4,
-          "min_c": 5.0,
+          "max_c": 8.3,
+          "min_c": 5.1,
           "rain_pct": 18,
-          "wind_kmh": 15.1,
+          "wind_kmh": 14.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-23",
           "max_c": 11.7,
-          "min_c": 5.2,
+          "min_c": 5.3,
           "rain_pct": 6,
-          "wind_kmh": 16.2,
+          "wind_kmh": 17.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 12.9,
+          "max_c": 13.1,
           "min_c": 8.8,
           "rain_pct": 24,
-          "wind_kmh": 23.4,
+          "wind_kmh": 20.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.7,
-          "min_c": 12.7,
+          "max_c": 13.1,
+          "min_c": 12.0,
           "rain_pct": 4,
-          "wind_kmh": 23.0,
-          "weather_code": 3
+          "wind_kmh": 18.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
-          "max_c": 13.0,
-          "min_c": 7.1,
+          "max_c": 12.2,
+          "min_c": 5.8,
           "rain_pct": 73,
-          "wind_kmh": 28.8,
+          "wind_kmh": 26.6,
           "weather_code": 61
         },
         {
           "date": "2026-12-27",
-          "max_c": 11.3,
-          "min_c": 5.8,
+          "max_c": 10.2,
+          "min_c": 4.8,
           "rain_pct": 12,
-          "wind_kmh": 23.4,
-          "weather_code": 51
+          "wind_kmh": 18.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.9,
-          "min_c": 7.6,
+          "max_c": 11.2,
+          "min_c": 8.3,
           "rain_pct": 4,
-          "wind_kmh": 24.1,
+          "wind_kmh": 18.4,
           "weather_code": 3
         },
         {
@@ -255,11 +255,11 @@
         },
         {
           "date": "2027-01-05",
-          "max_c": null,
-          "min_c": null,
+          "max_c": 10.4,
+          "min_c": -0.2,
           "rain_pct": null,
-          "wind_kmh": null,
-          "weather_code": null
+          "wind_kmh": 21.7,
+          "weather_code": 53
         },
         {
           "date": "2027-01-06",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T06:58:18.044777+00:00",
+      "checked_at": "2026-12-22T08:51:32.091133+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
-          "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-22T06:15:16+00:00"
-        },
-        {
-          "title": "The Papers:  'He has broken me' and 'Silence isn't an option'",
-          "url": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-22T06:10:14+00:00"
-        },
-        {
-          "title": "The team unmasking NHS fraudsters",
+          "title": "Team unmasking NHS fraudsters discovers crimes worth £190m",
           "url": "https://www.bbc.co.uk/news/articles/cm4gj1ngwpdyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T06:05:51+00:00"
+          "published_at": "2026-12-22T08:33:06+00:00"
         },
         {
-          "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
-          "url": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
+          "title": "Government borrows less than expected in November",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T06:00:13+00:00"
+          "published_at": "2026-12-22T08:12:50+00:00"
         },
         {
-          "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
-          "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+          "title": "Burnham urges Stormont parties to agree multi-year budget",
+          "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-22T07:55:44+00:00"
+        },
+        {
+          "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T05:06:48+00:00"
+          "published_at": "2026-12-22T07:54:31+00:00"
+        },
+        {
+          "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+          "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-22T07:28:17+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Burnham urges Stormont parties to agree multi-year budget",
+          "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-22T07:55:44+00:00"
+        },
         {
           "title": "NI-GB electricity link restored to full capacity",
           "url": "https://www.bbc.co.uk/news/articles/cmjee2el4zqdo?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmkggjpx26n1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-22T00:00:45+00:00"
-        },
-        {
-          "title": "'A whole city is in mourning': Tributes paid to three killed after house fire",
-          "url": "https://www.bbc.co.uk/news/articles/cm9335jden2xo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-21T21:34:32+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "Irish EU Presidency: Positive verdict despite challenges - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0VKMURJQ0FsZXczUnVEYnNOTzBUblpDbzlTUFdIcFBxam82WU5oSWRvU01NNDhhcWV4dUJXMUItSmYxZkNHdEVqMkRCekV1ZjhsVUxodjJyNDE2eU1oUGJFbk96cVM3VDUxMEhGQVVDeDBsbTVwaTgwdkZyZGNESnRLVTBvZjdURXlqNm5RaTBMZ2Q5QXBSbVRVMHNFbFN0UmlPWEZfd0lRc292X3hTT1BmNEZoMHAzX1d3?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T08:31:51+00:00"
+        },
+        {
+          "title": "Govt to face potentially defining challenges next year - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kbm1yUFlwVUF1Z0d2ZTQ0eHRWaUM0NGJKcGNIRlcxZUJZS0JIaEF0ZUNsYlZYeDRzSXIweFBvaGs3N19PMGdPOEh0Y1ljeW9fZnVSWHVjNk9zN3pFZUFyUzQ1QW5pdHd5NnZIQ0xFOGE4Wnd4VlE?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T08:30:35+00:00"
+        },
+        {
+          "title": "Cyclist 'heartbroken' after medals stolen from car in UK",
+          "url": "https://www.rte.ie/news/ireland/2026/1222/1603739-cyclist-alice-sharpe-medals/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-22T08:17:06+00:00"
+        },
+        {
           "title": "President will convene Council of State on triple lock Bill next Tuesday - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dsN3FrZWNrMzlkT3NQWThzY0Q1OTlxbXlnRXZYcU1BUU9NWmJZWHNfcko0aU5GaV9vMTJZeTNsTE5jUmVTOHExX2F6MlhKQWVkd1VzMHl3bzBacXU4V3prQzhyd2s5Rmd2MFRuTXRlUHh1ajY2emJFMmZMSTFhM3UwckNFQjVZVEZuZjFidTllRDZ1OXNZTjRiWExTbGx6b0Z1eUVYNlFwYnlNcVE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T06:23:26+00:00"
+          "published_at": "2026-12-22T07:53:26+00:00"
         },
         {
-          "title": "Election loser Netanyahu called for street protests in Israel, thousands rioted - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWFqcmw4bkZjdFJ3VkRubnU3NTRWQnZZbTg5SVV3MzYtT3ZfYnQydzlhZXh4NHF0SFEyMzlXSmxQeGRyMktYT2pCOHdJZ05aN1BzUFdSVWh0T2JNSXAwZWJObVgta2s4UHU2YzlXUG9EQ1dCaExCZUN2bk5jVDhiY0VlZnVHNV9hWXVhYTZsVHVyYlN5UGs0NGZ0X2NmMUk5ZFNObW1Say14aW9HTVN2U2FvMFJmLWRBVnRpaW5yVG02Tkk0NHc?oc=5",
+          "title": "A clean sweep for the Irish provinces; a sign of good things to come? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOejd0RE5ldTVBYm8xa05jbllObmRCNFM3Y2ZLcWdHTDBOY1E1eWctb19rMnlGQTREM3hnZFJ5NzA0cklCS3MyM3FZR0pyYmZGV2VJMU81R0RxaWpnckpucU1FNnlDem1Wa2tHRTQ4Q25RMlJqZkRsMUxzaG1kSmxPam95a195a19pZGVHWGV6cGhlLUN3emdkYk04elItanBvLVBmV2QteW5vVVFjTEh2RlByUS1adVlMU0JXTk1B?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T06:17:34+00:00"
-        },
-        {
-          "title": "We all share responsibility on Ireland’s roads - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQamwyVU1MNU5TTWpaWmY2eWgybXZUVGZ1R3c3d3Axdk9qdmFYZVoxVWNaZEk2dnFDVjQ4bU5hNEtRN1Zza2xFM3FLa3Y4U242bE4tQWdza08zS2lKYlFESExCckljYS1qaVB6TXdfQTRNX2JoRUE5M3hXazVoY2ZsYU9FNzRWVlI3ZVUxRzJidTF3VXFZb0hqaU9qaG1sUU5DU1RZa08xTjRiX2xwaWNSNEV0UXVtLVk3VE9kdTdZSF80VnhQUFRz?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-22T06:03:31+00:00"
-        },
-        {
-          "title": "Reforming the Seanad - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ0Q4VXpFN1JvNl9FU2VWNG8zSkxHcmNpdkxIVVBrSURzNWNDWldZYnVSWE5QREhfUmt1MTZBUklScGMyTGU4Z2U1UDgyeFUtbjN1UGlzUkgtS2kxTmJSTnRJZVgzVkZZMDFHUE9qdUpMSEp6YXo3QjVqWHIyd281eg?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-22T06:01:56+00:00"
-        },
-        {
-          "title": "Ireland’s tax haven smear obscures US role in global tax avoidance - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzJBVC0tQmdMRzR6c0k2c01GTlVCREhOR2JZSWVWcjhCM1dpSXI5dk9jeWVGNGtodmRqTmZQTkFXNzBhN1hTS1pLbUtGemhXQjYxT2FzNGVIRWM4bGtITnpwYXZsRjg3UkRVVG9TWXhpWkUwOTh5MmVpSUo2dTlqVGp1cVAxNkdnQ1FtRE9jRGtGT05wdjhuN1diU3hWNmF5TGt1ZktGVjRQVmlCTFhNM1c1Yw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-22T06:01:46+00:00"
+          "published_at": "2026-12-22T07:41:14+00:00"
         }
       ]
     },
@@ -392,12 +392,12 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 30
+          "count": 35
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 47
+          "count": 48
         }
       ],
       "Northern Ireland": [
@@ -409,7 +409,7 @@
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 4
+          "count": 5
         }
       ],
       "Republic of Ireland": [
@@ -511,6 +511,36 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:23a7b3f55c9126cd4353c8fd",
+          "title": "U1507, WATERLOO STREET, LONDONDERRY - Road closure, U1507, WATERLOO STREET, LONDONDERRY",
+          "summary": "Roadworks will operate from Tue 22nd Dec 2026 to Tue 22nd Dec 2026. Continuously from first day / last day on following times:- Emergerncy works. Repair will take place between 4am and 10am. Reason: Emergency - Repair Burst Watermain Diversion in place. Alternative Route Via: Diversion 1: C0578 BUTCHER STREET, C0578 THE DIAMOND, C0578 SHIPQUAY STREET, U0528 SHIPQUAY STREET, U0528 SHIPQUAY PLACE, U",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:144022f2f70b880665c7a0d5",
+          "title": "U0422, LISBANE AVENUE, NEWTOWNABBEY - Lane closure, U0422, LISBANE AVENUE, NEWTOWNABBEY",
+          "summary": "20 Lisbane Avenue Roadworks will operate from 08:00 on Tue 26th Jan 2027 to 18:00 on Tue 26th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:374b6ebadde162418eccb7a5",
+          "title": "U0412, DORCHESTER GARDENS, NEWTOWNABBEY - Lane closure, U0412, DORCHESTER GARDENS, NEWTOWNABBEY",
+          "summary": "5a Dorchester Gardens Roadworks will operate from 08:00 on Tue 26th Jan 2027 to 18:00 on Tue 26th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:4defb1abc9a8d60b21397e59",
+          "title": "U0424, BALLYFORE PARADE, CARNMONEY - Lane closure, U0424, BALLYFORE PARADE, CARNMONEY",
+          "summary": "19 Ballyfore Parade Roadworks will operate from 08:00 on Tue 26th Jan 2027 to 18:00 on Tue 26th Jan 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:ce64d66a5a55e91a8392fd42",
+          "title": "U0408, ARDMILLAN GARDENS, NEWTOWNABBEY - Lane closure, U0408, ARDMILLAN GARDENS, NEWTOWNABBEY",
+          "summary": "Lane Closure Roadworks will operate from 09:30 on Wed 20th Jan 2027 to 16:30 on Wed 20th Jan 2027. Reason: Defective apparatus",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:d76df515bfedee9618ada142",
           "title": "U1193, DERRYLETTIFF ROAD, PORTADOWN - Road closure, U1193, DERRYLETTIFF ROAD, PORTADOWN",
@@ -8929,13 +8959,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-22T06:58:18.044777+00:00",
+      "checked_at": "2026-12-22T08:51:32.091133+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-22T06:58:18.044777+00:00",
+      "checked_at": "2026-12-22T08:51:32.091133+00:00",
       "items": [
         {
           "title": "Appeal for information following assault in Newcastle",

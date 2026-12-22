@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T06:58:15.398975Z",
+  "generated_at": "2026-12-22T08:51:29.256644Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-22T06:58:15.398975Z",
+      "checked_at": "2026-12-22T08:51:29.256644Z",
       "status": "ok",
-      "last_success": "2026-12-22T06:58:15.398975Z",
+      "last_success": "2026-12-22T08:51:29.256644Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-22T06:58:15.398975Z",
+      "checked_at": "2026-12-22T08:51:29.256644Z",
       "status": "ok",
-      "last_success": "2026-12-22T06:58:15.398975Z",
+      "last_success": "2026-12-22T08:51:29.256644Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-22T06:58:15.398975Z",
+      "checked_at": "2026-12-22T08:51:29.256644Z",
       "status": "ok",
-      "last_success": "2026-12-22T06:58:15.398975Z",
+      "last_success": "2026-12-22T08:51:29.256644Z",
       "item_count": 30
     },
     {
@@ -38,9 +38,9 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-22T06:58:15.398975Z",
+      "checked_at": "2026-12-22T08:51:29.256644Z",
       "status": "ok",
-      "last_success": "2026-12-22T06:58:15.398975Z",
+      "last_success": "2026-12-22T08:51:29.256644Z",
       "item_count": 30
     }
   ],
@@ -226,6 +226,15 @@
       "category": "news"
     },
     {
+      "title": "Minister Butler urges older people to seek support this winter",
+      "summary": "Health Minister Robbie Butler is encouraging older people to seek support if they need it, following a visit to Age NI in Belfast.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/minister-butler-urges-older-people-seek-support-winter",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
+      "category": "news"
+    },
+    {
       "title": "Minister Butler appeals for respectful treatment of health workers and first responders",
       "summary": "With the Christmas festivities fast approaching and winter pressures affecting hospital emergency departments Minister Robbie Butler has appealed for people to be patient with health workers and first responders, saying “they deserve gratit",
       "published": null,
@@ -347,15 +356,6 @@
       "summary": "The Department of Health today published the quarterly Northern Ireland Outpatient, Inpatient and Day Case, and Diagnostic Waiting Times Statistics, relating to the position on 30 September 2026.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/publication-quarterly-northern-ireland-outpatient-inpatient-and-day-case-and-diagnostic-waiting-times-statistics-position-30-september-2026",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Northern Ireland Abortion Statistics Publication 2025/26",
-      "summary": "The Department of Health today published statistics relating to abortions in Northern Ireland 2025/26.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/northern-ireland-abortion-statistics-publication-202526",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"
