@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T16:46:27.842610Z",
+  "generated_at": "2026-12-22T18:47:04.585840Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-22T16:46:27.842610Z",
+      "checked_at": "2026-12-22T18:47:04.585840Z",
       "status": "ok",
-      "last_success": "2026-12-22T16:46:27.842610Z",
+      "last_success": "2026-12-22T18:47:04.585840Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-22T16:46:27.842610Z",
+      "checked_at": "2026-12-22T18:47:04.585840Z",
       "status": "ok",
-      "last_success": "2026-12-22T16:46:27.842610Z",
+      "last_success": "2026-12-22T18:47:04.585840Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-22T16:46:27.842610Z",
+      "checked_at": "2026-12-22T18:47:04.585840Z",
       "status": "ok",
-      "last_success": "2026-12-22T16:46:27.842610Z",
+      "last_success": "2026-12-22T18:47:04.585840Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,22 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-22T16:46:27.842610Z",
+      "checked_at": "2026-12-22T18:47:04.585840Z",
       "status": "ok",
-      "last_success": "2026-12-22T16:46:27.842610Z",
+      "last_success": "2026-12-22T18:47:04.585840Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Research: Notifiable diseases: causative agents reports for 2026",
+      "summary": "Weekly data from UK laboratories on the number of cases of notifiable bacteria and viruses (see important note in Details section, below).",
+      "published": "2026-12-22T17:03:31Z",
+      "url": "https://www.gov.uk/government/publications/notifiable-diseases-causative-agents-reports-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Promotional material: Measles outbreak resources",
       "summary": "Posters and leaflets for use by health professionals and community engagement groups to raise awareness of measles.",
@@ -212,15 +221,6 @@
       "summary": "Summaries of Mycoplasma pneumoniae infection reports from UKHSA and NHS laboratories in England and Wales.",
       "published": "2026-12-17T17:00:00Z",
       "url": "https://www.gov.uk/government/publications/mycoplasma-pneumoniae-surveillance-january-2019-to-march-2024",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Malaria prevention guidelines for travellers from the UK 2026",
-      "summary": "The UK Malaria Expert Advisory Group (formerly the Advisory Committee on Malaria Prevention) updates and reissues these guidelines every year for UK travellers.",
-      "published": "2026-12-17T16:37:50Z",
-      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
