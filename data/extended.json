@@ -1,127 +1,127 @@
 {
-  "generated_at": "2026-12-22T20:40:45.733775+00:00",
+  "generated_at": "2026-12-22T22:38:04.754876+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-22",
-          "max_c": 7.6,
+          "max_c": 7.7,
           "min_c": 3.0,
           "rain_pct": 93,
-          "wind_kmh": 21.2,
+          "wind_kmh": 20.9,
           "weather_code": 51
         },
         {
           "date": "2026-12-23",
           "max_c": 13.0,
-          "min_c": 7.6,
+          "min_c": 7.7,
           "rain_pct": 80,
-          "wind_kmh": 38.9,
-          "weather_code": 3
+          "wind_kmh": 38.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 13.9,
-          "min_c": 9.9,
+          "max_c": 14.0,
+          "min_c": 10.6,
           "rain_pct": 39,
           "wind_kmh": 26.3,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.5,
-          "min_c": 7.7,
+          "max_c": 13.2,
+          "min_c": 8.8,
           "rain_pct": 61,
-          "wind_kmh": 32.0,
+          "wind_kmh": 26.6,
           "weather_code": 53
         },
         {
           "date": "2026-12-26",
-          "max_c": 8.2,
-          "min_c": 4.4,
+          "max_c": 11.0,
+          "min_c": 4.8,
           "rain_pct": 61,
-          "wind_kmh": 31.7,
+          "wind_kmh": 32.4,
           "weather_code": 53
         },
         {
           "date": "2026-12-27",
-          "max_c": 11.3,
-          "min_c": 4.2,
+          "max_c": 10.2,
+          "min_c": 4.4,
           "rain_pct": 25,
-          "wind_kmh": 31.3,
+          "wind_kmh": 27.7,
           "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.4,
-          "min_c": 6.6,
+          "max_c": 9.8,
+          "min_c": 6.3,
           "rain_pct": 25,
-          "wind_kmh": 31.7,
+          "wind_kmh": 28.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-29",
-          "max_c": 6.8,
+          "max_c": 7.5,
           "min_c": 3.6,
           "rain_pct": 25,
-          "wind_kmh": 28.0,
-          "weather_code": 51
+          "wind_kmh": 26.8,
+          "weather_code": 3
         },
         {
           "date": "2026-12-30",
-          "max_c": 6.4,
-          "min_c": 2.1,
+          "max_c": 5.6,
+          "min_c": 2.8,
           "rain_pct": 24,
-          "wind_kmh": 29.2,
-          "weather_code": 51
+          "wind_kmh": 32.2,
+          "weather_code": 2
         },
         {
           "date": "2026-12-31",
-          "max_c": 7.1,
-          "min_c": 0.4,
+          "max_c": 4.2,
+          "min_c": 0.8,
           "rain_pct": 30,
-          "wind_kmh": 37.7,
-          "weather_code": 51
+          "wind_kmh": 33.6,
+          "weather_code": 2
         },
         {
           "date": "2027-01-01",
-          "max_c": 9.7,
-          "min_c": 3.0,
+          "max_c": 4.0,
+          "min_c": -0.7,
           "rain_pct": 31,
-          "wind_kmh": 39.5,
-          "weather_code": 80
+          "wind_kmh": 32.7,
+          "weather_code": 71
         },
         {
           "date": "2027-01-02",
-          "max_c": 4.5,
-          "min_c": 2.1,
+          "max_c": 6.5,
+          "min_c": 0.4,
           "rain_pct": 31,
-          "wind_kmh": 21.0,
+          "wind_kmh": 32.9,
           "weather_code": 85
         },
         {
           "date": "2027-01-03",
-          "max_c": 2.8,
-          "min_c": 0.5,
+          "max_c": 3.8,
+          "min_c": -0.1,
           "rain_pct": 28,
-          "wind_kmh": 22.8,
+          "wind_kmh": 23.7,
           "weather_code": 51
         },
         {
           "date": "2027-01-04",
-          "max_c": 1.6,
-          "min_c": -0.0,
+          "max_c": 7.1,
+          "min_c": 2.7,
           "rain_pct": 39,
-          "wind_kmh": 17.9,
-          "weather_code": 45
+          "wind_kmh": 32.6,
+          "weather_code": 51
         },
         {
           "date": "2027-01-05",
-          "max_c": 9.4,
-          "min_c": 0.4,
+          "max_c": 10.9,
+          "min_c": 2.9,
           "rain_pct": 45,
-          "wind_kmh": 27.0,
+          "wind_kmh": 32.6,
           "weather_code": 51
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T20:40:45.733775+00:00",
+      "checked_at": "2026-12-22T22:38:04.754876+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -152,113 +152,113 @@
         {
           "date": "2026-12-23",
           "max_c": 12.1,
-          "min_c": 5.9,
+          "min_c": 6.0,
           "rain_pct": 18,
           "wind_kmh": 18.7,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 13.1,
+          "max_c": 13.3,
           "min_c": 9.4,
           "rain_pct": 20,
-          "wind_kmh": 17.9,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-25",
-          "max_c": 13.1,
-          "min_c": 12.0,
-          "rain_pct": 2,
-          "wind_kmh": 18.4,
+          "wind_kmh": 18.2,
           "weather_code": 51
         },
         {
-          "date": "2026-12-26",
-          "max_c": 12.2,
-          "min_c": 5.8,
-          "rain_pct": 78,
-          "wind_kmh": 26.6,
-          "weather_code": 61
-        },
-        {
-          "date": "2026-12-27",
-          "max_c": 10.2,
-          "min_c": 4.8,
-          "rain_pct": 6,
-          "wind_kmh": 18.4,
+          "date": "2026-12-25",
+          "max_c": 13.3,
+          "min_c": 11.9,
+          "rain_pct": 2,
+          "wind_kmh": 18.0,
           "weather_code": 3
         },
         {
+          "date": "2026-12-26",
+          "max_c": 12.4,
+          "min_c": 6.3,
+          "rain_pct": 78,
+          "wind_kmh": 29.9,
+          "weather_code": 53
+        },
+        {
+          "date": "2026-12-27",
+          "max_c": 7.4,
+          "min_c": 5.3,
+          "rain_pct": 6,
+          "wind_kmh": 16.2,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-28",
-          "max_c": 11.2,
-          "min_c": 8.7,
+          "max_c": 10.1,
+          "min_c": 7.4,
           "rain_pct": 2,
-          "wind_kmh": 18.4,
+          "wind_kmh": 17.3,
           "weather_code": 3
         },
         {
           "date": "2026-12-29",
-          "max_c": 9.6,
-          "min_c": 3.6,
+          "max_c": 10.6,
+          "min_c": 6.0,
           "rain_pct": 23,
-          "wind_kmh": 15.8,
+          "wind_kmh": 19.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-30",
-          "max_c": 5.7,
-          "min_c": 1.2,
+          "max_c": 7.1,
+          "min_c": 2.8,
           "rain_pct": 22,
-          "wind_kmh": 12.4,
-          "weather_code": 0
-        },
-        {
-          "date": "2026-12-31",
-          "max_c": 4.5,
-          "min_c": 0.1,
-          "rain_pct": 25,
-          "wind_kmh": 10.5,
+          "wind_kmh": 13.9,
           "weather_code": 3
         },
         {
+          "date": "2026-12-31",
+          "max_c": 5.3,
+          "min_c": 2.0,
+          "rain_pct": 25,
+          "wind_kmh": 18.9,
+          "weather_code": 1
+        },
+        {
           "date": "2027-01-01",
-          "max_c": 7.9,
-          "min_c": 0.8,
+          "max_c": 3.6,
+          "min_c": 0.4,
           "rain_pct": 29,
-          "wind_kmh": 24.3,
-          "weather_code": 53
+          "wind_kmh": 13.5,
+          "weather_code": 3
         },
         {
           "date": "2027-01-02",
-          "max_c": 8.0,
-          "min_c": 2.3,
+          "max_c": 5.2,
+          "min_c": 0.9,
           "rain_pct": 40,
-          "wind_kmh": 18.0,
-          "weather_code": 80
+          "wind_kmh": 14.3,
+          "weather_code": 85
         },
         {
           "date": "2027-01-03",
-          "max_c": 6.8,
-          "min_c": 0.5,
+          "max_c": 4.7,
+          "min_c": 0.4,
           "rain_pct": 29,
-          "wind_kmh": 17.8,
-          "weather_code": 80
+          "wind_kmh": 14.0,
+          "weather_code": 3
         },
         {
           "date": "2027-01-04",
-          "max_c": 1.1,
-          "min_c": -1.7,
+          "max_c": 4.5,
+          "min_c": 1.3,
           "rain_pct": 31,
-          "wind_kmh": 5.4,
-          "weather_code": 45
+          "wind_kmh": 10.5,
+          "weather_code": 51
         },
         {
           "date": "2027-01-05",
-          "max_c": 8.4,
-          "min_c": -0.8,
+          "max_c": 10.4,
+          "min_c": 1.3,
           "rain_pct": 33,
-          "wind_kmh": 11.9,
+          "wind_kmh": 17.8,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T20:40:45.733775+00:00",
+      "checked_at": "2026-12-22T22:38:04.754876+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,10 +280,16 @@
     "stories": {
       "UK": [
         {
-          "title": "Budget deadlock broken but Stormont ministers seek more time",
+          "title": "Stormont budget breakthrough 'gives us immediate stability'",
           "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T20:20:50+00:00"
+          "published_at": "2026-12-22T22:16:36+00:00"
+        },
+        {
+          "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+          "url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-22T20:27:10+00:00"
         },
         {
           "title": "Police hunt seventh suspect in Joanne Young case",
@@ -302,20 +308,20 @@
           "url": "https://www.bbc.co.uk/news/articles/cx300l79q1zdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-22T17:48:49+00:00"
-        },
-        {
-          "title": "Reform councillor charged over election papers",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-22T17:44:27+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Budget deadlock broken but Stormont ministers seek more time",
+          "title": "Stormont budget breakthrough 'gives us immediate stability'",
           "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-22T20:20:50+00:00"
+          "published_at": "2026-12-22T22:16:36+00:00"
+        },
+        {
+          "title": "Share Energy set to increase electricity prices by 21%",
+          "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-22T21:37:36+00:00"
         },
         {
           "title": "'Significant number of gaps' in Christmas pharmacy rotas",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cmkggjpx26n1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-22T14:57:19+00:00"
-        },
-        {
-          "title": "Paedophile ex-MP Donaldson is 'skilled manipulator', review finds",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmm23eekjxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-22T13:59:04+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "SpaceX secures first double catch of Starship",
-          "url": "https://www.rte.ie/news/2026/1222/1603850-spacex-double-catch/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-22T20:37:31+00:00"
-        },
-        {
           "title": "NI Executive accepts terms of £1.5bn extra budget funding from UK government - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3M2FKSEU1N1dLaDlWTGp2M0NUWi0xREZaVTc3Q1pYd0oxWUpSVzZPUkJMZUV5cERMUTZoQ1RTVU5HYlEycUNhZjBLdHBHMDUtRDhab29XTWZ2RmhpeTJaMXRaMDJaeF9BWTNQRnVIT3FPVTMy?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T20:26:15+00:00"
+          "published_at": "2026-12-22T21:54:34+00:00"
         },
         {
-          "title": "NI Executive accepts terms of £1.5bn extra budget funding",
-          "url": "https://www.rte.ie/news/ireland/2026/1222/1603848-stormont-budget/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-22T20:11:52+00:00"
+          "title": "The Irish Times view on the data centre debate: a delicate balance - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLVVKbVFIdVpQS1BxMmVadEptc2d5Vko1Nkw1UFNfamRjX0NGbG5NRG05VHh4M0VZU2JRZkVJdnM4ODUyWlZSc05wYWxJc3BlQXd5akY3V2swZFpCeXhENVRqWXRsa0N1OVdMOVA0OEtOcTJqZVpvV3FTZUxwS2dvaC1jUExDcjh6M2lfSkJMYUxsV2tuMWJtYjItMjlZY1dIQm5Ual9Rb0lYaXRPbUw4YTV3eDV6ejRkbXJkeWxUSUs?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T21:31:43+00:00"
         },
         {
           "title": "President convenes Council of State on triple lock Bill - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dsN3FrZWNrMzlkT3NQWThzY0Q1OTlxbXlnRXZYcU1BUU9NWmJZWHNfcko0aU5GaV9vMTJZeTNsTE5jUmVTOHExX2F6MlhKQWVkd1VzMHl3bzBacXU4V3prQzhyd2s5Rmd2MFRuTXRlUHh1ajY2emJFMmZMSTFhM3UwckNFQjVZVEZuZjFidTllRDZ1OXNZTjRiWExTbGx6b0Z1eUVYNlFwYnlNcVE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T19:58:06+00:00"
+          "published_at": "2026-12-22T21:23:31+00:00"
         },
         {
-          "title": "US holds military drills near Cuba as tensions grow",
-          "url": "https://www.rte.ie/news/us/2026/1222/1603847-cuba-us-military/",
+          "title": "Brother 'deeply disappointed' over O'Connor sentence",
+          "url": "https://www.rte.ie/news/2026/1222/1603851-robert-o-connor-court/",
           "source": "RTÉ News",
-          "published_at": "2026-12-22T19:51:15+00:00"
+          "published_at": "2026-12-22T20:49:44+00:00"
+        },
+        {
+          "title": "President considers triple lock referral after four-hour Council of State meeting - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONV9qRHd4bVltZzBSOWhSNzRrSHRiZzI4N2h0Y1RocnplRFItcGVfV2ZldEdEUDF0X3NCclYzeXVQd3lpdTZsdmpCN2dnNnN0OXlNc2ZuRHppQkZRWDU4VUUxX1lldWdNcjdNM3N3aExyd2Vrb3QwVlpOR0lfSzIyOFFwTmQwdFhDMGtmaXI3V3plWjJhUHBycjgxT2pwYjhQNEtHYjV5MzRaN05PV0Ryb1V0VFpkbjMtdHNLeTRyeGtETGkyQllhWQ?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T20:48:43+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 33
+          "count": 34
         },
         {
           "source": "BBC Politics",
@@ -9907,13 +9907,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-22T20:40:45.733775+00:00",
+      "checked_at": "2026-12-22T22:38:04.754876+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-22T20:40:45.733775+00:00",
+      "checked_at": "2026-12-22T22:38:04.754876+00:00",
       "items": []
     }
   }
