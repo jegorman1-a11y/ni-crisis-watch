@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T18:47:06.744982+00:00",
+  "generated_at": "2026-12-22T20:40:45.733775+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-22",
-          "max_c": 7.9,
+          "max_c": 7.6,
           "min_c": 3.0,
           "rain_pct": 93,
           "wind_kmh": 21.2,
@@ -14,19 +14,19 @@
         },
         {
           "date": "2026-12-23",
-          "max_c": 12.7,
-          "min_c": 7.7,
+          "max_c": 13.0,
+          "min_c": 7.6,
           "rain_pct": 80,
-          "wind_kmh": 40.7,
+          "wind_kmh": 38.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-24",
-          "max_c": 14.0,
+          "max_c": 13.9,
           "min_c": 9.9,
           "rain_pct": 39,
-          "wind_kmh": 25.6,
-          "weather_code": 51
+          "wind_kmh": 26.3,
+          "weather_code": 3
         },
         {
           "date": "2026-12-25",
@@ -118,10 +118,10 @@
         },
         {
           "date": "2027-01-05",
-          "max_c": 6.1,
+          "max_c": 9.4,
           "min_c": 0.4,
           "rain_pct": 45,
-          "wind_kmh": 27.3,
+          "wind_kmh": 27.0,
           "weather_code": 51
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T18:47:06.744982+00:00",
+      "checked_at": "2026-12-22T20:40:45.733775+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -151,18 +151,18 @@
         },
         {
           "date": "2026-12-23",
-          "max_c": 11.8,
-          "min_c": 5.6,
+          "max_c": 12.1,
+          "min_c": 5.9,
           "rain_pct": 18,
-          "wind_kmh": 18.0,
+          "wind_kmh": 18.7,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 13.0,
-          "min_c": 9.3,
+          "max_c": 13.1,
+          "min_c": 9.4,
           "rain_pct": 20,
-          "wind_kmh": 20.2,
+          "wind_kmh": 17.9,
           "weather_code": 3
         },
         {
@@ -255,10 +255,10 @@
         },
         {
           "date": "2027-01-05",
-          "max_c": 2.5,
+          "max_c": 8.4,
           "min_c": -0.8,
           "rain_pct": 33,
-          "wind_kmh": 8.4,
+          "wind_kmh": 11.9,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-22T18:47:06.744982+00:00",
+      "checked_at": "2026-12-22T20:40:45.733775+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,13 +283,19 @@
           "title": "Budget deadlock broken but Stormont ministers seek more time",
           "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T18:39:22+00:00"
+          "published_at": "2026-12-22T20:20:50+00:00"
         },
         {
           "title": "Police hunt seventh suspect in Joanne Young case",
           "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-22T18:03:44+00:00"
+          "published_at": "2026-12-22T19:01:53+00:00"
+        },
+        {
+          "title": "Deported foosball champ back in UK for Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cm2006njw6vjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-22T17:59:58+00:00"
         },
         {
           "title": "Alleged Serbian war criminal to be extradited",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
           "published_at": "2026-12-22T17:44:27+00:00"
-        },
-        {
-          "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
-          "url": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-22T17:41:51+00:00"
         }
       ],
       "Northern Ireland": [
@@ -315,7 +315,13 @@
           "title": "Budget deadlock broken but Stormont ministers seek more time",
           "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-22T18:39:22+00:00"
+          "published_at": "2026-12-22T20:20:50+00:00"
+        },
+        {
+          "title": "'Significant number of gaps' in Christmas pharmacy rotas",
+          "url": "https://www.bbc.co.uk/news/articles/c6y443d2ln57o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-22T19:03:06+00:00"
         },
         {
           "title": "In Case You Missed It",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c6rmm23eekjxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-22T13:59:04+00:00"
-        },
-        {
-          "title": "Arrest after woman rescued by police from house fire",
-          "url": "https://www.bbc.co.uk/news/articles/cw077n12e92jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-22T13:53:15+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "SpaceX secures first double catch of Starship",
+          "url": "https://www.rte.ie/news/2026/1222/1603850-spacex-double-catch/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-22T20:37:31+00:00"
+        },
+        {
+          "title": "NI Executive accepts terms of £1.5bn extra budget funding from UK government - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3M2FKSEU1N1dLaDlWTGp2M0NUWi0xREZaVTc3Q1pYd0oxWUpSVzZPUkJMZUV5cERMUTZoQ1RTVU5HYlEycUNhZjBLdHBHMDUtRDhab29XTWZ2RmhpeTJaMXRaMDJaeF9BWTNQRnVIT3FPVTMy?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-22T20:26:15+00:00"
+        },
+        {
+          "title": "NI Executive accepts terms of £1.5bn extra budget funding",
+          "url": "https://www.rte.ie/news/ireland/2026/1222/1603848-stormont-budget/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-22T20:11:52+00:00"
+        },
+        {
           "title": "President convenes Council of State on triple lock Bill - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dsN3FrZWNrMzlkT3NQWThzY0Q1OTlxbXlnRXZYcU1BUU9NWmJZWHNfcko0aU5GaV9vMTJZeTNsTE5jUmVTOHExX2F6MlhKQWVkd1VzMHl3bzBacXU4V3prQzhyd2s5Rmd2MFRuTXRlUHh1ajY2emJFMmZMSTFhM3UwckNFQjVZVEZuZjFidTllRDZ1OXNZTjRiWExTbGx6b0Z1eUVYNlFwYnlNcVE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-22T18:23:29+00:00"
+          "published_at": "2026-12-22T19:58:06+00:00"
         },
         {
-          "title": "Call for people to get flu vaccine to protect hearts",
-          "url": "https://www.rte.ie/news/health/2026/1222/1603838-flu-hse-heart-disease/",
+          "title": "US holds military drills near Cuba as tensions grow",
+          "url": "https://www.rte.ie/news/us/2026/1222/1603847-cuba-us-military/",
           "source": "RTÉ News",
-          "published_at": "2026-12-22T17:57:17+00:00"
-        },
-        {
-          "title": "Kate O’Connor named Irish Times/Sport Ireland Sportswoman of the Year for second consecutive year - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ0RPRlBwTHhFaU5qUC0teUpoTWJkNlZHTmxYRllFRGItUDZDaEhFUmp3M1QwV2JhNFJPRkkxMEZUMmhpVHJEWEZUNUY2VGhibldsZUtxX25HZXdFUDZGa0R2bHNzS2VjQnpNNk5FV3VLNDJmTjNkTzloQ2NHdUtRQ05SOUZTb2kyaVRsZHd0c0xiV3BBbG1uZllaMkllcV8tUTRzSWxhcEdzYlJNamw0cUM0QmxLZXZvcDltbkFBaDF4eGdHUHc?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-22T17:49:30+00:00"
-        },
-        {
-          "title": "Walnut Whip removed from sale over egg allergen labelling",
-          "url": "https://www.rte.ie/news/ireland/2026/1222/1603836-walnut-whip/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-22T17:41:26+00:00"
-        },
-        {
-          "title": "Zelenskiy claims first successful strike using Ukrainian-made ballistic missile - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FrbFU5TFBNd09FRHF6bTJEQ1lkeUV1MEVUbnRzLWNBQ0xSSTBuaTZQVkdoRW1BTXphY0FRSGRRTmNlQUM5MnFqbnlxUDJjN3dQN1F1T213TTJLcE9yRElEUFRXTkFvMURRWkFZazd6d2F3elpMZnJJektKaHM3bVhDd0tkOEd3dHp6REFmZURxM2xQa1VQNXR6c21BbXdqekU1X3libG1rRG8wSDZWQzZTVHc2YVZNbWdGeHk4VkZsUHdzRzZkalFoOA?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-22T17:17:08+00:00"
+          "published_at": "2026-12-22T19:51:15+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 32
+          "count": 33
         },
         {
           "source": "BBC Politics",
@@ -404,7 +404,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 27
+          "count": 28
         },
         {
           "source": "BBC NI Politics",
@@ -511,6 +511,18 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:e68d620414dd121931460783",
+          "title": "U3112, CRAIGS ROAD, CARRICKFERGUS - Lane closure, U3112, CRAIGS ROAD, CARRICKFERGUS",
+          "summary": "130 craigs road Roadworks will operate from 09:30 on Mon 1st Feb 2027 to 16:30 on Mon 1st Feb 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:190fb55530ab9be8ba67d709",
+          "title": "U3107, HILLVIEW CRESCENT, CARRICKFERGUS - Lane closure, U3107, HILLVIEW CRESCENT, CARRICKFERGUS",
+          "summary": "8 Hillview Crescent Roadworks will operate from 08:00 on Mon 1st Feb 2027 to 18:00 on Mon 1st Feb 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:5afb2cb8abf32c6192b920d2",
           "title": "U1185, TRINITY PARK, MAGHERALIN - Lane closure, U1185, TRINITY PARK, MAGHERALIN",
@@ -9895,13 +9907,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-22T18:47:06.744982+00:00",
+      "checked_at": "2026-12-22T20:40:45.733775+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-22T18:47:06.744982+00:00",
+      "checked_at": "2026-12-22T20:40:45.733775+00:00",
       "items": []
     }
   }
