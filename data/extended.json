@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T18:47:34.064855+00:00",
+  "generated_at": "2026-12-23T20:38:30.908109+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-23",
-          "max_c": 12.8,
+          "max_c": 13.0,
           "min_c": 7.5,
           "rain_pct": 78,
           "wind_kmh": 37.4,
@@ -15,18 +15,18 @@
         {
           "date": "2026-12-24",
           "max_c": 14.2,
-          "min_c": 10.5,
+          "min_c": 10.4,
           "rain_pct": 35,
-          "wind_kmh": 30.6,
+          "wind_kmh": 31.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 12.9,
-          "min_c": 8.9,
+          "max_c": 12.8,
+          "min_c": 9.4,
           "rain_pct": 81,
-          "wind_kmh": 27.7,
-          "weather_code": 53
+          "wind_kmh": 22.0,
+          "weather_code": 61
         },
         {
           "date": "2026-12-26",
@@ -55,74 +55,74 @@
         {
           "date": "2026-12-29",
           "max_c": 7.4,
-          "min_c": 3.2,
+          "min_c": 4.0,
           "rain_pct": 31,
           "wind_kmh": 33.1,
           "weather_code": 2
         },
         {
           "date": "2026-12-30",
-          "max_c": 4.9,
-          "min_c": 1.5,
+          "max_c": 5.5,
+          "min_c": 2.4,
           "rain_pct": 20,
-          "wind_kmh": 34.6,
+          "wind_kmh": 31.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-31",
-          "max_c": 3.8,
+          "max_c": 4.0,
           "min_c": 0.8,
           "rain_pct": 14,
-          "wind_kmh": 21.9,
+          "wind_kmh": 26.9,
           "weather_code": 85
         },
         {
           "date": "2027-01-01",
-          "max_c": 4.3,
-          "min_c": 0.3,
+          "max_c": 4.8,
+          "min_c": 2.4,
           "rain_pct": 40,
-          "wind_kmh": 21.1,
-          "weather_code": 1
+          "wind_kmh": 29.2,
+          "weather_code": 51
         },
         {
           "date": "2027-01-02",
-          "max_c": 7.3,
-          "min_c": -0.6,
+          "max_c": 6.8,
+          "min_c": 3.1,
           "rain_pct": 39,
-          "wind_kmh": 26.9,
-          "weather_code": 45
+          "wind_kmh": 31.5,
+          "weather_code": 55
         },
         {
           "date": "2027-01-03",
-          "max_c": 9.7,
-          "min_c": 7.3,
+          "max_c": 6.3,
+          "min_c": 1.8,
           "rain_pct": 43,
-          "wind_kmh": 36.9,
-          "weather_code": 80
+          "wind_kmh": 27.5,
+          "weather_code": 0
         },
         {
           "date": "2027-01-04",
-          "max_c": 8.3,
-          "min_c": 2.7,
+          "max_c": 5.7,
+          "min_c": 1.2,
           "rain_pct": 41,
-          "wind_kmh": 32.9,
-          "weather_code": 53
+          "wind_kmh": 19.5,
+          "weather_code": 51
         },
         {
           "date": "2027-01-05",
-          "max_c": 8.4,
-          "min_c": 2.9,
+          "max_c": 4.4,
+          "min_c": 1.0,
           "rain_pct": 37,
-          "wind_kmh": 39.6,
-          "weather_code": 53
+          "wind_kmh": 28.8,
+          "weather_code": 51
         },
         {
           "date": "2027-01-06",
-          "max_c": 14.0,
-          "min_c": 8.6,
+          "max_c": 3.3,
+          "min_c": -0.5,
           "rain_pct": 41,
-          "wind_kmh": 41.9,
-          "weather_code": 53
+          "wind_kmh": 19.3,
+          "weather_code": 1
         },
         {
           "date": "2027-01-07",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T18:47:34.064855+00:00",
+      "checked_at": "2026-12-23T20:38:30.908109+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,23 +143,23 @@
       "days": [
         {
           "date": "2026-12-23",
-          "max_c": 12.0,
+          "max_c": 12.2,
           "min_c": 6.1,
           "rain_pct": 14,
-          "wind_kmh": 20.5,
+          "wind_kmh": 21.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 12.9,
-          "min_c": 9.3,
+          "max_c": 13.0,
+          "min_c": 9.6,
           "rain_pct": 8,
-          "wind_kmh": 18.7,
+          "wind_kmh": 17.6,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 14.1,
+          "max_c": 14.2,
           "min_c": 12.1,
           "rain_pct": 2,
           "wind_kmh": 16.2,
@@ -192,74 +192,74 @@
         {
           "date": "2026-12-29",
           "max_c": 10.6,
-          "min_c": 7.4,
+          "min_c": 7.2,
           "rain_pct": 33,
           "wind_kmh": 19.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-30",
-          "max_c": 7.8,
-          "min_c": 2.3,
+          "max_c": 7.5,
+          "min_c": 3.8,
           "rain_pct": 16,
-          "wind_kmh": 17.6,
-          "weather_code": 2
+          "wind_kmh": 14.5,
+          "weather_code": 3
         },
         {
           "date": "2026-12-31",
           "max_c": 4.7,
-          "min_c": 0.1,
+          "min_c": 2.1,
           "rain_pct": 14,
-          "wind_kmh": 10.5,
-          "weather_code": 3
+          "wind_kmh": 13.3,
+          "weather_code": 51
         },
         {
           "date": "2027-01-01",
-          "max_c": 2.8,
-          "min_c": -1.0,
+          "max_c": 4.3,
+          "min_c": 0.6,
           "rain_pct": 29,
-          "wind_kmh": 11.2,
-          "weather_code": 45
+          "wind_kmh": 14.7,
+          "weather_code": 51
         },
         {
           "date": "2027-01-02",
-          "max_c": 2.1,
-          "min_c": -1.9,
+          "max_c": 9.1,
+          "min_c": 0.2,
           "rain_pct": 39,
-          "wind_kmh": 6.4,
-          "weather_code": 3
+          "wind_kmh": 26.1,
+          "weather_code": 53
         },
         {
           "date": "2027-01-03",
-          "max_c": 5.1,
-          "min_c": -2.1,
+          "max_c": 7.1,
+          "min_c": 3.4,
           "rain_pct": 27,
-          "wind_kmh": 18.4,
+          "wind_kmh": 19.1,
           "weather_code": 51
         },
         {
           "date": "2027-01-04",
-          "max_c": 9.9,
-          "min_c": 4.1,
+          "max_c": 4.7,
+          "min_c": -0.4,
           "rain_pct": 35,
-          "wind_kmh": 19.8,
-          "weather_code": 55
+          "wind_kmh": 12.1,
+          "weather_code": 3
         },
         {
           "date": "2027-01-05",
-          "max_c": 6.9,
-          "min_c": 3.4,
+          "max_c": 5.0,
+          "min_c": 1.1,
           "rain_pct": 25,
-          "wind_kmh": 17.2,
+          "wind_kmh": 13.2,
           "weather_code": 3
         },
         {
           "date": "2027-01-06",
-          "max_c": 13.5,
-          "min_c": 4.4,
+          "max_c": 4.4,
+          "min_c": -0.6,
           "rain_pct": 36,
-          "wind_kmh": 20.8,
-          "weather_code": 53
+          "wind_kmh": 9.9,
+          "weather_code": 1
         },
         {
           "date": "2027-01-07",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T18:47:34.064855+00:00",
+      "checked_at": "2026-12-23T20:38:30.908109+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,10 +280,22 @@
     "stories": {
       "UK": [
         {
-          "title": "Medals stolen from ex armed forces minister",
+          "title": "BBC appeals to UN against Iran after being called 'military target'",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-23T20:17:22+00:00"
+        },
+        {
+          "title": "Student denies charge over World Cup horn honking",
+          "url": "https://www.bbc.co.uk/news/articles/c6reezd5rw4jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-23T20:09:19+00:00"
+        },
+        {
+          "title": "Charity offers £50k for ex-minister's stolen medals",
           "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-23T17:41:21+00:00"
+          "published_at": "2026-12-23T20:04:41+00:00"
         },
         {
           "title": "Farage to receive state-funded armed security after increase in threats",
@@ -296,21 +308,15 @@
           "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-23T16:34:01+00:00"
-        },
-        {
-          "title": "Burnham says government did not buckle in Stormont budget negotiations",
-          "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-23T16:34:01+00:00"
-        },
-        {
-          "title": "Man jailed after abuse victim signalled stranger",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-23T16:06:58+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Man dies after one-vehicle collision",
+          "url": "https://www.bbc.co.uk/news/articles/cw988e14dvzlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-23T19:10:03+00:00"
+        },
         {
           "title": "Burnham says government did not buckle in Stormont budget talks",
           "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c6lyylr17nn2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-23T13:55:29+00:00"
-        },
-        {
-          "title": "Teen admits to twice vandalising Sean Graham bookmakers memorial",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkj0ylknzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-23T12:57:06+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "Christmas Eve supermoon to light up night sky",
+          "url": "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T20:32:23+00:00"
+        },
+        {
+          "title": "'Community' - Galway choirs prepare for Christmas",
+          "url": "https://www.rte.ie/news/2026/1223/1603859-christmas-choirs-galway/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T20:00:00+00:00"
+        },
+        {
           "title": "Supreme Court to examine Triple Lock bill in January - RTE.ie",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oX0tnRDN5X1dsdlB2MFlDUzBCN0xMa2RHNUxETjQwMTEtSXZqMjE3X1UyRW5uUUdnNFpia2VRZW9mU09qUkJDTjQyNHF2UHN2X3VHcDk0Tm5FM2xQZHIyT3N2cTk1QnhIeXowaXFDUU84SW5DOHI5U21mX0I?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-23T17:41:48+00:00"
+          "published_at": "2026-12-23T19:22:12+00:00"
         },
         {
           "title": "Supreme Court triple lock hearing to take place over two days next month - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2VuYUpsT2VuQi00VnlWdmNESWltclA3MmNHczNhcjJoOGxTYkRUcTkwakVIMzFRNVRTZ1M0WmhpdFZxZTVVLUlXbW5YSWQxN05PR2VtSFQzalJaS3RLMWxZT0dVWHRCWkRxV0s0aHIzMWdqQXF1cjFXSTNmNVJCdDBWT1ZSUE1VbXhUbFlmQ1pPZDlSRGZra1hjY002ZFZFSENkTXFKaVFJRmcw?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-23T17:37:30+00:00"
+          "published_at": "2026-12-23T17:37:49+00:00"
         },
         {
           "title": "‘One of the hardest moments of my life’: Gaza student ‘ashamed’ leaving family for Ireland - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMUdIczRJZEI4ZF9UUl9PV0NhREJkYkJvbjFqLTR3Z0FmNW1MRFRPX0VidDlFeEtvMlF1Wjc2SW44VVM5R1lYdXdNSk44eEFMaDhMeDhvMTltSkk0UVkwdXlIbGI0RHRtZEloVHkyUmtaeFFzdXgwZ0RKYjlHMFFHOTVmMUVNMjlsa1hhMkgwcTdxQlh4SFdDaE5TTjJEVzhRT2YyTXo3Ty1tN0xsTDhHbEF5TXMzQTFIcmZYNVY0Rm9zTmxqdHdkZ3F4LWdnVVc1MFpfM3Q1Q3liZw?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-23T17:31:14+00:00"
-        },
-        {
-          "title": "Toscan du Plantier family marks 30 years since murder",
-          "url": "https://www.rte.ie/news/ireland/2026/1223/1603955-frederic-gazeau-interview/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T16:43:13+00:00"
-        },
-        {
-          "title": "Kildare's 'Eastwood Saloon' remembers star's visit to pub",
-          "url": "https://www.rte.ie/news/2026/1223/1603952-clint-eastwood-pub-moone/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T16:32:52+00:00"
         }
       ]
     },
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 30
+          "count": 32
         },
         {
           "source": "BBC Politics",
@@ -397,7 +397,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 31
+          "count": 32
         },
         {
           "source": "BBC NI Politics",
@@ -504,6 +504,18 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:825a69c8deeeabf347670247",
+          "title": "U3104, BLACKTHORN PARK, CARRICKFERGUS - Lane closure, U3104, BLACKTHORN PARK, CARRICKFERGUS",
+          "summary": "6 Blackthorn Park Roadworks will operate from 08:00 on Mon 1st Feb 2027 to 18:00 on Mon 1st Feb 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:98d2055969d3a3ae0b241160",
+          "title": "U3107, COLLIN HEIGHTS, CARRICKFERGUS - Lane closure, U3107, COLLIN HEIGHTS, CARRICKFERGUS",
+          "summary": "35 Collin Heights Roadworks will operate from 08:00 on Mon 1st Feb 2027 to 18:00 on Mon 1st Feb 2027. Reason: new gas connection",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:80c65bc40101e3344ac09081",
           "title": "U3120, KNOCKFERGUS PARK, GREENISLAND - Lane closure, U3120, KNOCKFERGUS PARK, GREENISLAND",
@@ -10158,13 +10170,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-23T18:47:34.064855+00:00",
+      "checked_at": "2026-12-23T20:38:30.908109+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-23T18:47:34.064855+00:00",
+      "checked_at": "2026-12-23T20:38:30.908109+00:00",
       "items": [
         {
           "title": "Appeal for information after injured man found on Bangor street",
