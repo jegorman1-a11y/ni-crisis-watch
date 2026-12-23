@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:38:30.908109+00:00",
+  "generated_at": "2026-12-23T22:38:18.194078+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,63 +9,63 @@
           "max_c": 13.0,
           "min_c": 7.5,
           "rain_pct": 78,
-          "wind_kmh": 37.4,
+          "wind_kmh": 38.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
           "max_c": 14.2,
-          "min_c": 10.4,
+          "min_c": 10.7,
           "rain_pct": 35,
           "wind_kmh": 31.0,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 12.8,
-          "min_c": 9.4,
+          "max_c": 12.9,
+          "min_c": 9.3,
           "rain_pct": 81,
-          "wind_kmh": 22.0,
+          "wind_kmh": 22.7,
           "weather_code": 61
         },
         {
           "date": "2026-12-26",
           "max_c": 9.8,
-          "min_c": 4.9,
+          "min_c": 4.7,
           "rain_pct": 100,
-          "wind_kmh": 27.7,
+          "wind_kmh": 27.4,
           "weather_code": 55
         },
         {
           "date": "2026-12-27",
-          "max_c": 11.3,
-          "min_c": 4.4,
+          "max_c": 10.5,
+          "min_c": 4.7,
           "rain_pct": 20,
-          "wind_kmh": 29.9,
+          "wind_kmh": 28.1,
           "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 10.2,
-          "min_c": 6.9,
+          "max_c": 10.8,
+          "min_c": 9.3,
           "rain_pct": 11,
-          "wind_kmh": 31.0,
-          "weather_code": 51
+          "wind_kmh": 24.1,
+          "weather_code": 3
         },
         {
           "date": "2026-12-29",
-          "max_c": 7.4,
-          "min_c": 4.0,
+          "max_c": 10.1,
+          "min_c": 4.3,
           "rain_pct": 31,
-          "wind_kmh": 33.1,
-          "weather_code": 2
+          "wind_kmh": 26.6,
+          "weather_code": 51
         },
         {
           "date": "2026-12-30",
           "max_c": 5.5,
           "min_c": 2.4,
           "rain_pct": 20,
-          "wind_kmh": 31.0,
+          "wind_kmh": 23.0,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T20:38:30.908109+00:00",
+      "checked_at": "2026-12-23T22:38:18.194078+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,67 +143,67 @@
       "days": [
         {
           "date": "2026-12-23",
-          "max_c": 12.2,
+          "max_c": 12.3,
           "min_c": 6.1,
           "rain_pct": 14,
-          "wind_kmh": 21.2,
+          "wind_kmh": 19.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 13.0,
-          "min_c": 9.6,
+          "max_c": 13.1,
+          "min_c": 9.8,
           "rain_pct": 8,
-          "wind_kmh": 17.6,
+          "wind_kmh": 19.4,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 14.2,
-          "min_c": 12.1,
+          "max_c": 14.0,
+          "min_c": 12.0,
           "rain_pct": 2,
-          "wind_kmh": 16.2,
+          "wind_kmh": 15.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-26",
-          "max_c": 12.1,
-          "min_c": 6.8,
+          "max_c": 11.7,
+          "min_c": 6.5,
           "rain_pct": 63,
-          "wind_kmh": 27.0,
-          "weather_code": 53
+          "wind_kmh": 26.3,
+          "weather_code": 55
         },
         {
           "date": "2026-12-27",
-          "max_c": 9.3,
-          "min_c": 5.8,
+          "max_c": 7.9,
+          "min_c": 4.9,
           "rain_pct": 24,
-          "wind_kmh": 17.3,
-          "weather_code": 51
+          "wind_kmh": 14.4,
+          "weather_code": 3
         },
         {
           "date": "2026-12-28",
-          "max_c": 11.4,
-          "min_c": 8.7,
+          "max_c": 9.9,
+          "min_c": 7.2,
           "rain_pct": 4,
-          "wind_kmh": 18.4,
+          "wind_kmh": 12.2,
           "weather_code": 3
         },
         {
           "date": "2026-12-29",
-          "max_c": 10.6,
-          "min_c": 7.2,
+          "max_c": 10.8,
+          "min_c": 8.1,
           "rain_pct": 33,
-          "wind_kmh": 19.1,
-          "weather_code": 51
+          "wind_kmh": 22.7,
+          "weather_code": 61
         },
         {
           "date": "2026-12-30",
-          "max_c": 7.5,
-          "min_c": 3.8,
+          "max_c": 10.1,
+          "min_c": 4.2,
           "rain_pct": 16,
-          "wind_kmh": 14.5,
-          "weather_code": 3
+          "wind_kmh": 15.5,
+          "weather_code": 61
         },
         {
           "date": "2026-12-31",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T20:38:30.908109+00:00",
+      "checked_at": "2026-12-23T22:38:18.194078+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -292,7 +292,7 @@
           "published_at": "2026-12-23T20:09:19+00:00"
         },
         {
-          "title": "Charity offers £50k for ex-minister's stolen medals",
+          "title": "Lord offers £50k for ex-minister's stolen medals",
           "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-23T20:04:41+00:00"
@@ -312,6 +312,12 @@
       ],
       "Northern Ireland": [
         {
+          "title": "Constitutionality of Triple lock bill to be examined by Irish Supreme Court",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkdkg7we2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-23T21:48:00+00:00"
+        },
+        {
           "title": "Man dies after one-vehicle collision",
           "url": "https://www.bbc.co.uk/news/articles/cw988e14dvzlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
@@ -322,12 +328,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-23T16:34:01+00:00"
-        },
-        {
-          "title": "Triple lock bill referred to supreme court by Irish president",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkdkg7we2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-23T15:55:42+00:00"
         },
         {
           "title": "Inquest 'flawed' in ruling Army shooting of teen was unjustified",
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Man charged with possession of hatchet in Sligo",
+          "url": "https://www.rte.ie/news/ireland/2026/1223/1603972-man-charged-sligo/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T22:31:00+00:00"
+        },
+        {
+          "title": "Man, 27, charged in connection with fatal Waterford arson",
+          "url": "https://www.rte.ie/news/2026/1223/1603970-waterford-arson/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T22:13:33+00:00"
+        },
+        {
+          "title": "Catherine Pollard sworn in as UN interim leader",
+          "url": "https://www.rte.ie/news/2026/1223/1603966-catherine-pollard-un/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T21:06:41+00:00"
+        },
+        {
           "title": "Christmas Eve supermoon to light up night sky",
           "url": "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/",
           "source": "RTÉ News",
           "published_at": "2026-12-23T20:32:23+00:00"
         },
         {
-          "title": "'Community' - Galway choirs prepare for Christmas",
-          "url": "https://www.rte.ie/news/2026/1223/1603859-christmas-choirs-galway/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T20:00:00+00:00"
-        },
-        {
-          "title": "Supreme Court to examine Triple Lock bill in January - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oX0tnRDN5X1dsdlB2MFlDUzBCN0xMa2RHNUxETjQwMTEtSXZqMjE3X1UyRW5uUUdnNFpia2VRZW9mU09qUkJDTjQyNHF2UHN2X3VHcDk0Tm5FM2xQZHIyT3N2cTk1QnhIeXowaXFDUU84SW5DOHI5U21mX0I?oc=5",
+          "title": "Catherine Connolly refers Triple Lock to Supreme Court Part 1 | Drivetime - RTÉ Radio 1 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNclhWZDJ0WWdyWG13NHFOeURfQUp1eEt6amMyNW9jeEFYNEliMTdWalo5eVg5NmxVTXB4TV9ENXZkQnJWZ2hwMHQ0amZ5dHBGd3laOFJQVkU3WXpXalJadWF1ZjVEcmk3a0NrOUZabjN1OVNBa18zdk54a2dNcDJUWA?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-23T19:22:12+00:00"
-        },
-        {
-          "title": "Supreme Court triple lock hearing to take place over two days next month - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2VuYUpsT2VuQi00VnlWdmNESWltclA3MmNHczNhcjJoOGxTYkRUcTkwakVIMzFRNVRTZ1M0WmhpdFZxZTVVLUlXbW5YSWQxN05PR2VtSFQzalJaS3RLMWxZT0dVWHRCWkRxV0s0aHIzMWdqQXF1cjFXSTNmNVJCdDBWT1ZSUE1VbXhUbFlmQ1pPZDlSRGZra1hjY002ZFZFSENkTXFKaVFJRmcw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-23T17:37:49+00:00"
-        },
-        {
-          "title": "‘One of the hardest moments of my life’: Gaza student ‘ashamed’ leaving family for Ireland - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMUdIczRJZEI4ZF9UUl9PV0NhREJkYkJvbjFqLTR3Z0FmNW1MRFRPX0VidDlFeEtvMlF1Wjc2SW44VVM5R1lYdXdNSk44eEFMaDhMeDhvMTltSkk0UVkwdXlIbGI0RHRtZEloVHkyUmtaeFFzdXgwZ0RKYjlHMFFHOTVmMUVNMjlsa1hhMkgwcTdxQlh4SFdDaE5TTjJEVzhRT2YyTXo3Ty1tN0xsTDhHbEF5TXMzQTFIcmZYNVY0Rm9zTmxqdHdkZ3F4LWdnVVc1MFpfM3Q1Q3liZw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-23T17:31:14+00:00"
+          "published_at": "2026-12-23T20:16:25+00:00"
         }
       ]
     },
@@ -10170,13 +10170,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-23T20:38:30.908109+00:00",
+      "checked_at": "2026-12-23T22:38:18.194078+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-23T20:38:30.908109+00:00",
+      "checked_at": "2026-12-23T22:38:18.194078+00:00",
       "items": [
         {
           "title": "Appeal for information after injured man found on Bangor street",
