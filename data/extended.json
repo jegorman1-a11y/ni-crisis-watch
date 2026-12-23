@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23T08:52:08.372041+00:00",
+  "generated_at": "2026-12-23T10:46:44.384871+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-23",
-          "max_c": 12.9,
+          "max_c": 12.8,
           "min_c": 7.5,
           "rain_pct": 78,
-          "wind_kmh": 35.6,
-          "weather_code": 53
+          "wind_kmh": 36.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-24",
           "max_c": 13.8,
           "min_c": 10.6,
           "rain_pct": 40,
-          "wind_kmh": 28.8,
+          "wind_kmh": 27.7,
           "weather_code": 51
         },
         {
@@ -25,7 +25,7 @@
           "max_c": 13.2,
           "min_c": 9.2,
           "rain_pct": 67,
-          "wind_kmh": 26.3,
+          "wind_kmh": 26.6,
           "weather_code": 53
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T08:52:08.372041+00:00",
+      "checked_at": "2026-12-23T10:46:44.384871+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,23 +143,23 @@
       "days": [
         {
           "date": "2026-12-23",
-          "max_c": 11.9,
+          "max_c": 11.8,
           "min_c": 6.1,
           "rain_pct": 45,
-          "wind_kmh": 19.1,
+          "wind_kmh": 18.4,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 13.3,
-          "min_c": 9.2,
+          "max_c": 13.4,
+          "min_c": 9.3,
           "rain_pct": 25,
-          "wind_kmh": 18.7,
+          "wind_kmh": 19.1,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.1,
+          "max_c": 13.2,
           "min_c": 12.1,
           "rain_pct": 0,
           "wind_kmh": 16.2,
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T08:52:08.372041+00:00",
+      "checked_at": "2026-12-23T10:46:44.384871+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,55 @@
     "stories": {
       "UK": [
         {
-          "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "title": "Executive must agree multi-year budget spend before NI Assembly elections",
+          "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-23T08:04:26+00:00"
+          "published_at": "2026-12-23T10:21:02+00:00"
         },
         {
-          "title": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
-          "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-23T06:49:31+00:00"
-        },
-        {
-          "title": "AI slop at Christmas markets is ruining my livelihood",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrrldkvx00o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-23T06:43:45+00:00"
-        },
-        {
-          "title": "Royal Navy nuclear sub is first to be dismantled at Scottish yard",
-          "url": "https://www.bbc.co.uk/news/articles/c8vgglv6n2v1o?at_medium=RSS&at_campaign=rss",
+          "title": "NI  Executive must agree multi-year budget before Assembly elections",
+          "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Politics",
-          "published_at": "2026-12-23T06:18:51+00:00"
+          "published_at": "2026-12-23T10:21:02+00:00"
         },
         {
-          "title": "Son's balcony death 'like tornado ripping through my heart'",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0xe8r4l5do?at_medium=RSS&at_campaign=rss",
+          "title": "Exceptionally mild weather could break Christmas temperature records",
+          "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-23T06:05:11+00:00"
+          "published_at": "2026-12-23T10:18:11+00:00"
+        },
+        {
+          "title": "Government to quash approval of large solar farm",
+          "url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Politics",
+          "published_at": "2026-12-23T09:39:47+00:00"
+        },
+        {
+          "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+          "url": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-23T09:28:19+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Love for those who died in house fire 'cannot be destroyed'",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyylr17nn2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-23T10:23:39+00:00"
+        },
+        {
+          "title": "Executive must agree multi-year budget spend before NI Assembly elections",
+          "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-23T10:21:02+00:00"
+        },
+        {
+          "title": "Woman charged with attempted murder after house fire",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqn89we5eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-23T10:04:13+00:00"
+        },
         {
           "title": "Pupils discover the joy of a screen-free Christmas past",
           "url": "https://www.bbc.co.uk/news/articles/cwq6en2jpnvzo?at_medium=RSS&at_campaign=rss",
@@ -322,56 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cm702p2z0047o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-23T00:00:16+00:00"
-        },
-        {
-          "title": "Stormont budget breakthrough 'gives us immediate stability'",
-          "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-22T22:16:36+00:00"
-        },
-        {
-          "title": "Share Energy set to increase electricity prices by 21%",
-          "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-22T21:37:36+00:00"
-        },
-        {
-          "title": "'Significant number of gaps' in Christmas pharmacy rotas",
-          "url": "https://www.bbc.co.uk/news/articles/c6y443d2ln57o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-22T19:03:06+00:00"
         }
       ],
       "Republic of Ireland": [
         {
+          "title": "NI Executive accepts £1.5bn UK funding deal | Morning Ireland - RTÉ Radio 1 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLTJkdnlrd29TS0ttNXNWcGN5dzRKam9UeXlTREp4eGFZU1BqNDdDYmVXdnVPNFgwZm1MX3g0UmR3dElmX0VzT3h5WjRndGJlZmJkZGRCR21nV08zOS1oUkZvdFpCRjN2NTFNcGlscmNZdlR1NGhlNXhwOUNsSUxhTw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-23T10:19:59+00:00"
+        },
+        {
+          "title": "Hezbollah supporters block Beirut roads as protests grow",
+          "url": "https://www.rte.ie/news/2026/1223/1603892-hezbollah-lebanon/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T10:12:31+00:00"
+        },
+        {
+          "title": "NI Executive accepts £1.5bn UK funding deal - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNzk1ZUFoa0ZLYUd3bHh1TkhXTTdwMGpvZGZqXzJEaDFRamhmeU9tdzdwS1ZUV1o2TWwxQnBvNzdvMVBjdEZPZWpQZjduX1Q2eEd2ZC1Kakh4OTlXS1dibnNHRDRfOGVENElZT3hHcnNhQmNlQ1B1Y3pJLUd0LXcyTWd0VXEtTzh0LW5kZllUUjk?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-23T09:57:59+00:00"
+        },
+        {
           "title": "After a turbulent 2026, what awaits the world in 2027? - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHRsWlYwb2FZYU1mSkRaS1RkQU1CUnh4T21Jb2Y3S2JYWUFndUc4Qlp5RGtqRG5JRmJXNE1SdzBod3kzeFNmb29PbXNKX1c3SklNY3JLTXAtTHlGeWJrMGtHeU5RUkRGTjF2dkVaY3VqdWxBUEJIQWNjTVdUajk0Z1dhRk1lcEJ1QVJXMGdyVnZjaGZIb0Y5X1NsMXJ6QkhzbXZVWGVsVGo?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-23T08:05:45+00:00"
+          "published_at": "2026-12-23T09:27:11+00:00"
         },
         {
           "title": "President convenes Council of State on triple lock Bill - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dsN3FrZWNrMzlkT3NQWThzY0Q1OTlxbXlnRXZYcU1BUU9NWmJZWHNfcko0aU5GaV9vMTJZeTNsTE5jUmVTOHExX2F6MlhKQWVkd1VzMHl3bzBacXU4V3prQzhyd2s5Rmd2MFRuTXRlUHh1ajY2emJFMmZMSTFhM3UwckNFQjVZVEZuZjFidTllRDZ1OXNZTjRiWExTbGx6b0Z1eUVYNlFwYnlNcVE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-23T07:53:36+00:00"
-        },
-        {
-          "title": "After a year of rising bills, can Irish consumers look forward to energy prices declining in 2027? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS2ZyMDdBMGdkR0JWSlN5WWZJTVRHZEhvd0l2SFhaWmNoSDc5cUx4WkZ1RVV1TTFrMU84ZEVmVE1Kel9qMU1PZEh3ejB1NU1wS2ZTVC05ZWlFaUlCcWhxTGRRNHpzeVNBVXZsQjdQZTBKVVdLSW4taFk1ZnJsektTbEl0Q3A4aTlLODQzQ0x6ZW9yX0tKbk0xYUlIVlFvQkQzU0xJWjJYLThBcmZoRmE5Zi1LVVVyM0NFSWR5RXUybWczUDA5WG9La0ptME56THJqdVJ1NkhkMkI1UXhzUDdLRGY2VQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-23T07:52:30+00:00"
-        },
-        {
-          "title": "Drivers urged to reduce speed during festive period",
-          "url": "https://www.rte.ie/news/2026/1223/1603873-garda-national-slow-down-day/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T07:40:53+00:00"
-        },
-        {
-          "title": "Anthropic AI agents lied more than company knew - report",
-          "url": "https://www.rte.ie/news/business/2026/1223/1603872-anthropic-ai-agents-lied-cheated-more-than-company-knew/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T07:25:09+00:00"
+          "published_at": "2026-12-23T09:23:37+00:00"
         }
       ]
     },
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 29
+          "count": 23
         },
         {
           "source": "BBC Politics",
@@ -397,12 +397,12 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 29
+          "count": 30
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 6
+          "count": 7
         }
       ],
       "Republic of Ireland": [
@@ -504,6 +504,18 @@
     "roadworks": {
       "status": "ok",
       "items": [
+        {
+          "id": "roadworks:9c3a795f242dbbd6dcf739b5",
+          "title": "U0918, TULLYLEEK ROAD, DUNGANNON - Road closure, U0918, TULLYLEEK ROAD, DUNGANNON",
+          "summary": "road closure Roadworks will operate from 08:00 on Wed 23rd Dec 2026 to 18:00 on Wed 23rd Dec 2026. Reason: damaged poles Diversion in place. Alternative Route Via: Diversion 1: C0634 GORTNAGOLA ROAD, B0043 POMEROY ROAD",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
+        {
+          "id": "roadworks:9a847d3df483792c82ccecb7",
+          "title": "C0010, BRANKINSTOWN ROAD, AGHALEE - Road closure, C0010, BOGHEAD BRIDGE ROAD, AGHALEE",
+          "summary": "road closure Roadworks will operate from 00:00 on Tue 24th Nov 2026 to 23:59 on Wed 31st Mar 2027. Reason: Bridge Collapse Diversion in place. Alternative Route Via: Diversion 1: U1005 DIAMOND LANE, C0010 BRANKINSTOWN ROAD, U1024 FEATHERBED ROAD, U1002 BOGHEAD BRIDGE ROAD Diversion 2:",
+          "url": "https://www.trafficwatchni.com/twni/"
+        },
         {
           "id": "roadworks:b49c452bd1cfd47ce6121bd2",
           "title": "U2130, KNOWEHEAD ROAD, BROUGHSHANE - Road closure, U2130, KNOWEHEAD ROAD, BROUGHSHANE",
@@ -9894,14 +9906,19 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-23T08:52:08.372041+00:00",
+      "checked_at": "2026-12-23T10:46:44.384871+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-23T08:52:08.372041+00:00",
-      "items": []
+      "checked_at": "2026-12-23T10:46:44.384871+00:00",
+      "items": [
+        {
+          "title": "Appeal for information after injured man found on Bangor street",
+          "url": "https://www.psni.police.uk/latest-news/appeal-information-after-injured-man-found-bangor-street"
+        }
+      ]
     }
   }
 }

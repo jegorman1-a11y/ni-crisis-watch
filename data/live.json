@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T08:52:06.717406Z",
+  "generated_at": "2026-12-23T10:46:41.378566Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-23T08:52:06.717406Z",
+      "checked_at": "2026-12-23T10:46:41.378566Z",
       "status": "ok",
-      "last_success": "2026-12-23T08:52:06.717406Z",
+      "last_success": "2026-12-23T10:46:41.378566Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-23T08:52:06.717406Z",
+      "checked_at": "2026-12-23T10:46:41.378566Z",
       "status": "ok",
-      "last_success": "2026-12-23T08:52:06.717406Z",
+      "last_success": "2026-12-23T10:46:41.378566Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-23T08:52:06.717406Z",
+      "checked_at": "2026-12-23T10:46:41.378566Z",
       "status": "ok",
-      "last_success": "2026-12-23T08:52:06.717406Z",
+      "last_success": "2026-12-23T10:46:41.378566Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,49 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-23T08:52:06.717406Z",
+      "checked_at": "2026-12-23T10:46:41.378566Z",
       "status": "ok",
-      "last_success": "2026-12-23T08:52:06.717406Z",
+      "last_success": "2026-12-23T10:46:41.378566Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Correspondence: Meningococcal B (MenB) time-limited vaccination offer letter",
+      "summary": "Information on the Meningococcal B (MenB) time-limited vaccination offer.",
+      "published": "2026-12-23T09:30:01Z",
+      "url": "https://www.gov.uk/government/publications/meningococcal-b-menb-time-limited-vaccination-offer-letter",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: National norovirus and rotavirus surveillance reports: 2026 to 2027 season",
+      "summary": "Reports of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in hospital settings in England during the 2026 to 2027 season.",
+      "published": "2026-12-23T09:30:01Z",
+      "url": "https://www.gov.uk/government/statistics/national-norovirus-and-rotavirus-surveillance-reports-2026-to-2027-season",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "UK National Radon Action Plan: second edition draft",
+      "summary": "This consultation invites feedback on the draft updated National Radon Action Plan (NRAP), which addresses the health risks from public exposure to radon.",
+      "published": "2026-12-23T09:30:01Z",
+      "url": "https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Guidance: UK National Radon Action Plan (NRAP) – second edition",
+      "summary": "The NRAP describes the national radon strategy and arrangements for managing exposure to radon in homes and workplaces.",
+      "published": "2026-12-23T09:30:01Z",
+      "url": "https://www.gov.uk/government/publications/uk-national-radon-action-plan-nrap-second-edition",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Research: Notifiable diseases: causative agents reports for 2026",
       "summary": "Weekly data from UK laboratories on the number of cases of notifiable bacteria and viruses (see important note in Details section, below).",
@@ -136,15 +172,6 @@
       "category": "news"
     },
     {
-      "title": "Official Statistics: National norovirus and rotavirus report, week 52 report: data to week 51 (data up to 20 December 2026)",
-      "summary": "Summary of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in England during the 2026 to 2027 season.",
-      "published": "2026-12-21T07:56:12Z",
-      "url": "https://www.gov.uk/government/statistics/announcements/national-norovirus-and-rotavirus-report-week-52-report-data-to-week-51-data-up-to-20-december-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
       "title": "Research: Shingles immunisation programme: evaluation reports",
       "summary": "Evaluation of the herpes zoster (shingles) vaccination programme in England: programme years 2023/24, 2024/25 and 2025/26.",
       "published": "2026-12-18T17:15:02Z",
@@ -194,33 +221,6 @@
       "summary": "A national public health bulletin from the UK Health Security Agency (UKHSA).",
       "published": "2026-12-17T17:45:02Z",
       "url": "https://www.gov.uk/government/publications/health-protection-report-volume-20-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Environmental monitoring following the Grenfell Tower fire",
-      "summary": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
-      "published": "2026-12-17T17:00:01Z",
-      "url": "https://www.gov.uk/government/publications/environmental-monitoring-following-the-grenfell-tower-fire",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Pneumococcal vaccine coverage estimates",
-      "summary": "Annual reports from the national pneumococcal immunisation programme for adults aged 65 years and over, and for clinical risk groups.",
-      "published": "2026-12-17T17:00:00Z",
-      "url": "https://www.gov.uk/government/publications/pneumococcal-vaccine-coverage-estimates",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Mycoplasma pneumoniae surveillance: annual reports",
-      "summary": "Summaries of Mycoplasma pneumoniae infection reports from UKHSA and NHS laboratories in England and Wales.",
-      "published": "2026-12-17T17:00:00Z",
-      "url": "https://www.gov.uk/government/publications/mycoplasma-pneumoniae-surveillance-january-2019-to-march-2024",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
