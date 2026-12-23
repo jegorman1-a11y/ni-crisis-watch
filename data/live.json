@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T10:46:41.378566Z",
+  "generated_at": "2026-12-23T12:53:14.084364Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-23T10:46:41.378566Z",
+      "checked_at": "2026-12-23T12:53:14.084364Z",
       "status": "ok",
-      "last_success": "2026-12-23T10:46:41.378566Z",
+      "last_success": "2026-12-23T12:53:14.084364Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-23T10:46:41.378566Z",
+      "checked_at": "2026-12-23T12:53:14.084364Z",
       "status": "ok",
-      "last_success": "2026-12-23T10:46:41.378566Z",
+      "last_success": "2026-12-23T12:53:14.084364Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-23T10:46:41.378566Z",
+      "checked_at": "2026-12-23T12:53:14.084364Z",
       "status": "ok",
-      "last_success": "2026-12-23T10:46:41.378566Z",
+      "last_success": "2026-12-23T12:53:14.084364Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,31 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-23T10:46:41.378566Z",
+      "checked_at": "2026-12-23T12:53:14.084364Z",
       "status": "ok",
-      "last_success": "2026-12-23T10:46:41.378566Z",
+      "last_success": "2026-12-23T12:53:14.084364Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Guidance: MenB time-limited vaccination offer: healthcare practitioners",
+      "summary": "For those delivering MenB vaccination to year-13 age group, academic year 2025 to 2026, and eligible higher and further education entrants under 25 years, 2026 to 2027",
+      "published": "2026-12-23T12:31:51Z",
+      "url": "https://www.gov.uk/government/publications/meningococcal-b-menb-time-limited-vaccination-offer-information-for-healthcare-practitioners",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "MERS-CoV: diagnosis and management of cases and contacts",
+      "summary": "This guidance is for healthcare professionals and health protection teams (HPTs) on identifying and managing cases of Middle East respiratory syndrome (MERS).",
+      "published": "2026-12-23T12:00:00Z",
+      "url": "https://www.gov.uk/guidance/mers-cov-diagnosis-and-management-of-cases-and-contacts",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Correspondence: Meningococcal B (MenB) time-limited vaccination offer letter",
       "summary": "Information on the Meningococcal B (MenB) time-limited vaccination offer.",
@@ -203,24 +221,6 @@
       "summary": "Analysis of epidemiological reports of LGV infections in England (and the UK as a whole).",
       "published": "2026-12-18T14:00:00Z",
       "url": "https://www.gov.uk/government/publications/lgv-infections-in-the-uk-trends-and-epidemiology",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: Weekly all-cause mortality surveillance: week ending 20 December 2026",
-      "summary": "How the actual number of deaths in England compare with expected numbers for each week.",
-      "published": "2026-12-18T11:09:23Z",
-      "url": "https://www.gov.uk/government/statistics/announcements/weekly-all-cause-mortality-surveillance-week-ending-27-december-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Health Protection Report volume 20 (2026)",
-      "summary": "A national public health bulletin from the UK Health Security Agency (UKHSA).",
-      "published": "2026-12-17T17:45:02Z",
-      "url": "https://www.gov.uk/government/publications/health-protection-report-volume-20-2026",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
