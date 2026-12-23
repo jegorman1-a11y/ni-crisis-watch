@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T04:50:47.432668+00:00",
+  "generated_at": "2026-12-23T06:57:30.289481+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-23",
-          "max_c": 12.9,
+          "max_c": 13.0,
           "min_c": 7.5,
           "rain_pct": 78,
           "wind_kmh": 38.2,
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T04:50:47.432668+00:00",
+      "checked_at": "2026-12-23T06:57:30.289481+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T04:50:47.432668+00:00",
+      "checked_at": "2026-12-23T06:57:30.289481+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,16 @@
     "stories": {
       "UK": [
         {
+          "title": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+          "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-23T06:49:31+00:00"
+        },
+        {
           "title": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
           "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-23T04:11:17+00:00"
-        },
-        {
-          "title": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
-          "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-23T02:59:01+00:00"
         },
         {
           "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
@@ -311,6 +311,12 @@
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Pupils discover the joy of a screen-free Christmas past",
+          "url": "https://www.bbc.co.uk/news/articles/cwq6en2jpnvzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-23T06:10:10+00:00"
+        },
         {
           "title": "New heart is 'every Christmas present rolled into one'",
           "url": "https://www.bbc.co.uk/news/articles/cm702p2z0047o?at_medium=RSS&at_campaign=rss",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c6y443d2ln57o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-22T19:03:06+00:00"
-        },
-        {
-          "title": "In Case You Missed It",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m003724d?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-22T16:00:00+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "President considers Council of State views on Triple Lock",
-          "url": "https://www.rte.ie/news/ireland/2026/1223/1603865-president-triple-lock/",
+          "title": "'Go ahead, make my day', and other famous Eastwood quotes",
+          "url": "https://www.rte.ie/entertainment/2026/1223/1603868-go-ahead-make-my-day-and-other-famous-eastwood-quotes/",
           "source": "RTÉ News",
-          "published_at": "2026-12-23T04:23:04+00:00"
-        },
-        {
-          "title": "Russian attacks kill 7 in Ukraine before Christmas truce",
-          "url": "https://www.rte.ie/news/ukraine/2026/1223/1603864-ukraine-russia-world/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T04:13:33+00:00"
+          "published_at": "2026-12-23T06:47:08+00:00"
         },
         {
           "title": "President convenes Council of State on triple lock Bill - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dsN3FrZWNrMzlkT3NQWThzY0Q1OTlxbXlnRXZYcU1BUU9NWmJZWHNfcko0aU5GaV9vMTJZeTNsTE5jUmVTOHExX2F6MlhKQWVkd1VzMHl3bzBacXU4V3prQzhyd2s5Rmd2MFRuTXRlUHh1ajY2emJFMmZMSTFhM3UwckNFQjVZVEZuZjFidTllRDZ1OXNZTjRiWExTbGx6b0Z1eUVYNlFwYnlNcVE?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-23T03:23:33+00:00"
+          "published_at": "2026-12-23T06:23:35+00:00"
         },
         {
-          "title": "Funerals to be held for three killed in Derry house fire",
-          "url": "https://www.rte.ie/news/2026/1223/1603863-ulster-fire-funerals/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T03:23:30+00:00"
+          "title": "Human cost of a middle-class Ireland’s cocaine habit is harder than ever to ignore - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPczMxT1ZHVi1GS3ZkMkhHNndkSUxSQ1djcVhHanNMV0IwenJISFM1R2NHSmZmdDdYNmphVGc5NkdVTmIxYWlkeWJRREwyVFZkeThyeHBDejNNbW9MbjFGczBQcGJIN2Qyc2dZVFNJcVcyZDc3eUpFZTB1UHJKblhHeTlramVvTHk5bnBhRjhWVHA5T3RtQWd2TDJlMG9KZFRlSnpvNHRQeFR3ODM2Z2g5RE1GS1VtWU5ob3NPMFJKbXhyUnQxRlhsMFVUTDFuYzg?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-23T06:06:34+00:00"
         },
         {
-          "title": "Veteran US actor and director Clint Eastwood dies at 96",
-          "url": "https://www.rte.ie/entertainment/movies/2026/1223/1603862-veteran-us-actor-and-director-clint-eastwood-dies-at-96/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T02:23:41+00:00"
+          "title": "Galway mayor Helen Ogbu ‘at a low point’ after racist abuse - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM0ZiS3loTy1SSnRzRDFJV3ZXQXNLUTNyWXR6cWF4dXVFUjJOVXlSck1za2tsaFctak1SdXpHbTJMQlZ0MDNDdWJzd1NHX05hUjNleFNvOFBMXzdKSkctVFFVZTBUclR3aVFYNndmS0JJVHdZSEppVjFSaFEtdUxwWlhmSmtNby1RX2pvUTNLWmdLcGtqUE80QW13?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-23T06:04:33+00:00"
+        },
+        {
+          "title": "Universities to get more funding if they deliver ‘national priorities’ like AI courses - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY25tM29IYTJKNkJiNG1tZ1FqYzBianplTmd1a013SGs3Um5HUmdTUjBTTldFNWdENVVTYndONlZXU1dDZGo4Mk84YzJYRmQ0d2ZUSmU0Z0hlNzNMRTdiQm1aMW9hTldOOUxEYUxWbTlqOGZBSDJXWEtrLWhIakJZQWRFbmJlYUlyclp2aEZZX0U1cEwwZ1FLV3NWeGZiOXJTMlo3Sml1bVRyZGlkenZ6TGlDd0phVzFkWk5JT0NkUjRvcFpjeFA4ZFZLVEU?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-23T06:01:30+00:00"
         }
       ]
     },
@@ -390,14 +390,14 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 47
+          "count": 45
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 28
+          "count": 29
         },
         {
           "source": "BBC NI Politics",
@@ -9816,13 +9816,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-23T04:50:47.432668+00:00",
+      "checked_at": "2026-12-23T06:57:30.289481+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-23T04:50:47.432668+00:00",
+      "checked_at": "2026-12-23T06:57:30.289481+00:00",
       "items": []
     }
   }
