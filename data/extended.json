@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:47:24.001676+00:00",
+  "generated_at": "2026-12-23T04:50:47.432668+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -8,23 +8,23 @@
           "date": "2026-12-23",
           "max_c": 12.9,
           "min_c": 7.5,
-          "rain_pct": 55,
-          "wind_kmh": 36.7,
+          "rain_pct": 78,
+          "wind_kmh": 38.2,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
-          "max_c": 14.1,
-          "min_c": 10.8,
-          "rain_pct": 24,
-          "wind_kmh": 25.6,
+          "max_c": 14.0,
+          "min_c": 10.7,
+          "rain_pct": 40,
+          "wind_kmh": 25.9,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.3,
+          "max_c": 13.6,
           "min_c": 8.8,
-          "rain_pct": 71,
+          "rain_pct": 67,
           "wind_kmh": 25.9,
           "weather_code": 53
         },
@@ -32,7 +32,7 @@
           "date": "2026-12-26",
           "max_c": 11.0,
           "min_c": 4.8,
-          "rain_pct": 90,
+          "rain_pct": 89,
           "wind_kmh": 32.4,
           "weather_code": 53
         },
@@ -40,7 +40,7 @@
           "date": "2026-12-27",
           "max_c": 10.2,
           "min_c": 4.4,
-          "rain_pct": 35,
+          "rain_pct": 47,
           "wind_kmh": 27.7,
           "weather_code": 3
         },
@@ -48,7 +48,7 @@
           "date": "2026-12-28",
           "max_c": 9.8,
           "min_c": 6.3,
-          "rain_pct": 17,
+          "rain_pct": 14,
           "wind_kmh": 28.1,
           "weather_code": 51
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T02:47:24.001676+00:00",
+      "checked_at": "2026-12-23T04:50:47.432668+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,32 +144,32 @@
         {
           "date": "2026-12-23",
           "max_c": 12.1,
-          "min_c": 6.2,
-          "rain_pct": 22,
-          "wind_kmh": 17.6,
+          "min_c": 6.1,
+          "rain_pct": 45,
+          "wind_kmh": 17.3,
           "weather_code": 51
         },
         {
           "date": "2026-12-24",
           "max_c": 13.5,
           "min_c": 9.1,
-          "rain_pct": 20,
-          "wind_kmh": 17.3,
+          "rain_pct": 25,
+          "wind_kmh": 16.9,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
           "max_c": 13.5,
           "min_c": 11.9,
-          "rain_pct": 2,
+          "rain_pct": 0,
           "wind_kmh": 17.6,
-          "weather_code": 51
+          "weather_code": 3
         },
         {
           "date": "2026-12-26",
           "max_c": 12.4,
           "min_c": 6.3,
-          "rain_pct": 78,
+          "rain_pct": 82,
           "wind_kmh": 29.9,
           "weather_code": 53
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-27",
           "max_c": 7.4,
           "min_c": 5.3,
-          "rain_pct": 10,
+          "rain_pct": 6,
           "wind_kmh": 16.2,
           "weather_code": 51
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-23T02:47:24.001676+00:00",
+      "checked_at": "2026-12-23T04:50:47.432668+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,24 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
+          "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-23T04:11:17+00:00"
+        },
+        {
+          "title": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+          "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-23T02:59:01+00:00"
+        },
+        {
+          "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-23T02:01:15+00:00"
+        },
         {
           "title": "The night of football violence outside Villa Park that took three years to unpick",
           "url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
@@ -290,24 +308,6 @@
           "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-23T01:32:25+00:00"
-        },
-        {
-          "title": "How to enjoy playing family games at Christmas (no arguments necessary)",
-          "url": "https://www.bbc.co.uk/news/articles/c61wr217njx2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-23T00:44:43+00:00"
-        },
-        {
-          "title": "Stormont budget breakthrough 'gives us immediate stability'",
-          "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-22T22:16:36+00:00"
-        },
-        {
-          "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
-          "url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-22T20:27:10+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "President considers Council of State views on Triple Lock",
+          "url": "https://www.rte.ie/news/ireland/2026/1223/1603865-president-triple-lock/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T04:23:04+00:00"
+        },
+        {
+          "title": "Russian attacks kill 7 in Ukraine before Christmas truce",
+          "url": "https://www.rte.ie/news/ukraine/2026/1223/1603864-ukraine-russia-world/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T04:13:33+00:00"
+        },
+        {
+          "title": "President convenes Council of State on triple lock Bill - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dsN3FrZWNrMzlkT3NQWThzY0Q1OTlxbXlnRXZYcU1BUU9NWmJZWHNfcko0aU5GaV9vMTJZeTNsTE5jUmVTOHExX2F6MlhKQWVkd1VzMHl3bzBacXU4V3prQzhyd2s5Rmd2MFRuTXRlUHh1ajY2emJFMmZMSTFhM3UwckNFQjVZVEZuZjFidTllRDZ1OXNZTjRiWExTbGx6b0Z1eUVYNlFwYnlNcVE?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-23T03:23:33+00:00"
+        },
+        {
+          "title": "Funerals to be held for three killed in Derry house fire",
+          "url": "https://www.rte.ie/news/2026/1223/1603863-ulster-fire-funerals/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-23T03:23:30+00:00"
+        },
+        {
           "title": "Veteran US actor and director Clint Eastwood dies at 96",
           "url": "https://www.rte.ie/entertainment/movies/2026/1223/1603862-veteran-us-actor-and-director-clint-eastwood-dies-at-96/",
           "source": "RTÉ News",
           "published_at": "2026-12-23T02:23:41+00:00"
-        },
-        {
-          "title": "'No immediate plan' for Iran as Trump meets new Israel PM",
-          "url": "https://www.rte.ie/news/world/2026/1223/1603861-israel-us-world/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T01:50:18+00:00"
-        },
-        {
-          "title": "Households to spend an extra €1,040 in December - report",
-          "url": "https://www.rte.ie/news/business/2026/1223/1603828-household-spending-december/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T00:00:01+00:00"
-        },
-        {
-          "title": "Man praises Salvation Army after homelessness help",
-          "url": "https://www.rte.ie/news/2026/1223/1603849-salvation-army/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T00:00:01+00:00"
-        },
-        {
-          "title": "Trump and Eisenkot begin face-to-face talks",
-          "url": "https://www.rte.ie/news/middle-east/2026/1222/1603857-trump-eisenkot-meeting/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-22T22:47:18+00:00"
         }
       ]
     },
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 35
+          "count": 36
         },
         {
           "source": "BBC Politics",
@@ -413,8 +413,8 @@
         },
         {
           "source": "Google News / Ireland",
-          "status": "unavailable",
-          "reason": "HTTP Error 429: Too Many Requests"
+          "status": "ok",
+          "count": 100
         }
       ]
     },
@@ -9816,13 +9816,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-23T02:47:24.001676+00:00",
+      "checked_at": "2026-12-23T04:50:47.432668+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-23T02:47:24.001676+00:00",
+      "checked_at": "2026-12-23T04:50:47.432668+00:00",
       "items": []
     }
   }
