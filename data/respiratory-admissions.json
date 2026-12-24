@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-23T00:56:34.033361+00:00",
-  "checked_day": "2026-12-23",
+  "checked_at": "2026-12-24T00:55:29.705914+00:00",
+  "checked_day": "2026-12-24",
   "rows": [
     {
       "area": "Northern Ireland",
@@ -17,13 +17,13 @@
     },
     {
       "area": "Republic of Ireland",
-      "period_end": "2026-12-13",
-      "influenza": 201,
-      "rsv": 61,
-      "covid": 114,
+      "period_end": "2026-12-20",
+      "influenza": 189,
+      "rsv": 77,
+      "covid": 87,
       "definition": "Hospitalisations notified that week",
       "source": "HPSC bulletin",
-      "url": "https://file.hpsc.ie/uploads/acuterespiratoryinfection/surveillancereports/1797501347.html",
+      "url": "https://file.hpsc.ie/uploads/acuterespiratoryinfection/surveillancereports/1798040566.html",
       "status": "ok"
     }
   ]
