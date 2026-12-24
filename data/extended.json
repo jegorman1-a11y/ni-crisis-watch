@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:42:52.519820+00:00",
+  "generated_at": "2026-12-24T20:38:06.371150+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -55,73 +55,73 @@
         {
           "date": "2026-12-30",
           "max_c": 5.8,
-          "min_c": 2.4,
+          "min_c": 3.2,
           "rain_pct": 24,
           "wind_kmh": 28.1,
           "weather_code": 3
         },
         {
           "date": "2026-12-31",
-          "max_c": 3.3,
-          "min_c": 1.3,
+          "max_c": 6.2,
+          "min_c": 0.8,
           "rain_pct": 28,
-          "wind_kmh": 21.9,
-          "weather_code": 85
+          "wind_kmh": 29.8,
+          "weather_code": 3
         },
         {
           "date": "2027-01-01",
-          "max_c": 5.3,
-          "min_c": 0.6,
+          "max_c": 6.3,
+          "min_c": -0.3,
           "rain_pct": 46,
-          "wind_kmh": 43.7,
-          "weather_code": 51
+          "wind_kmh": 40.3,
+          "weather_code": 53
         },
         {
           "date": "2027-01-02",
-          "max_c": 5.6,
+          "max_c": 4.8,
           "min_c": 0.4,
           "rain_pct": 47,
-          "wind_kmh": 35.8,
+          "wind_kmh": 37.8,
           "weather_code": 51
         },
         {
           "date": "2027-01-03",
-          "max_c": 5.0,
-          "min_c": -0.1,
+          "max_c": 4.5,
+          "min_c": -0.5,
           "rain_pct": 31,
-          "wind_kmh": 17.3,
-          "weather_code": 51
-        },
-        {
-          "date": "2027-01-04",
-          "max_c": 8.8,
-          "min_c": 1.8,
-          "rain_pct": 41,
-          "wind_kmh": 40.1,
-          "weather_code": 61
-        },
-        {
-          "date": "2027-01-05",
-          "max_c": 9.4,
-          "min_c": 4.6,
-          "rain_pct": 33,
-          "wind_kmh": 39.5,
-          "weather_code": 61
-        },
-        {
-          "date": "2027-01-06",
-          "max_c": 6.2,
-          "min_c": 2.0,
-          "rain_pct": 30,
-          "wind_kmh": 26.5,
+          "wind_kmh": 26.4,
           "weather_code": 1
         },
         {
+          "date": "2027-01-04",
+          "max_c": 8.4,
+          "min_c": 0.2,
+          "rain_pct": 41,
+          "wind_kmh": 48.1,
+          "weather_code": 80
+        },
+        {
+          "date": "2027-01-05",
+          "max_c": 7.6,
+          "min_c": 2.1,
+          "rain_pct": 33,
+          "wind_kmh": 31.2,
+          "weather_code": 80
+        },
+        {
+          "date": "2027-01-06",
+          "max_c": 6.6,
+          "min_c": 2.1,
+          "rain_pct": 30,
+          "wind_kmh": 35.8,
+          "weather_code": 2
+        },
+        {
           "date": "2027-01-07",
-          "max_c": 6.4,
-          "min_c": 1.8,
+          "max_c": 5.9,
+          "min_c": 2.8,
           "rain_pct": 31,
-          "wind_kmh": 16.4,
+          "wind_kmh": 30.2,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T18:42:52.519820+00:00",
+      "checked_at": "2026-12-24T20:38:06.371150+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -192,73 +192,73 @@
         {
           "date": "2026-12-30",
           "max_c": 9.2,
-          "min_c": 2.1,
+          "min_c": 3.8,
           "rain_pct": 13,
           "wind_kmh": 15.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-31",
-          "max_c": 5.6,
-          "min_c": -0.8,
+          "max_c": 5.7,
+          "min_c": 1.9,
           "rain_pct": 17,
-          "wind_kmh": 22.8,
-          "weather_code": 51
+          "wind_kmh": 13.7,
+          "weather_code": 0
         },
         {
           "date": "2027-01-01",
-          "max_c": 5.9,
-          "min_c": 1.7,
+          "max_c": 8.3,
+          "min_c": -0.3,
           "rain_pct": 29,
-          "wind_kmh": 23.3,
+          "wind_kmh": 20.3,
           "weather_code": 55
         },
         {
           "date": "2027-01-02",
-          "max_c": 4.6,
-          "min_c": 1.7,
+          "max_c": 6.7,
+          "min_c": 1.5,
           "rain_pct": 33,
-          "wind_kmh": 12.7,
-          "weather_code": 51
+          "wind_kmh": 23.8,
+          "weather_code": 53
         },
         {
           "date": "2027-01-03",
-          "max_c": 3.7,
-          "min_c": -0.8,
+          "max_c": 3.8,
+          "min_c": -0.2,
           "rain_pct": 29,
-          "wind_kmh": 12.9,
+          "wind_kmh": 18.7,
           "weather_code": 1
         },
         {
           "date": "2027-01-04",
-          "max_c": 7.4,
-          "min_c": -1.5,
+          "max_c": 5.6,
+          "min_c": -1.8,
           "rain_pct": 35,
-          "wind_kmh": 17.7,
+          "wind_kmh": 19.6,
           "weather_code": 3
         },
         {
           "date": "2027-01-05",
-          "max_c": 10.4,
-          "min_c": 4.8,
+          "max_c": 6.4,
+          "min_c": 2.2,
           "rain_pct": 35,
-          "wind_kmh": 26.3,
-          "weather_code": 55
+          "wind_kmh": 26.8,
+          "weather_code": 85
         },
         {
           "date": "2027-01-06",
-          "max_c": 6.9,
-          "min_c": 0.9,
+          "max_c": 6.4,
+          "min_c": 2.8,
           "rain_pct": 36,
-          "wind_kmh": 13.2,
-          "weather_code": 0
+          "wind_kmh": 18.5,
+          "weather_code": 3
         },
         {
           "date": "2027-01-07",
-          "max_c": 5.6,
-          "min_c": -0.2,
+          "max_c": 6.7,
+          "min_c": 2.1,
           "rain_pct": 35,
-          "wind_kmh": 6.7,
+          "wind_kmh": 14.2,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T18:42:52.519820+00:00",
+      "checked_at": "2026-12-24T20:38:06.371150+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Man, 18, dies after being hit by police car",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T20:20:43+00:00"
+        },
         {
           "title": "Couple told to move caravan parked outside their flood-wrecked home",
           "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
@@ -302,26 +308,20 @@
           "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-24T17:40:07+00:00"
-        },
-        {
-          "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-24T17:34:32+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+          "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-24T18:44:18+00:00"
+        },
         {
           "title": "Man in his 30s taken to hospital after house fire in Dunmurry",
           "url": "https://www.bbc.co.uk/news/articles/ckx22nyj7yngo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-24T18:32:25+00:00"
-        },
-        {
-          "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
-          "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T18:18:43+00:00"
         },
         {
           "title": "Warmest Christmas Eve on record for Northern Ireland",
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 29
+          "count": 30
         },
         {
           "source": "BBC Politics",
@@ -10111,13 +10111,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-24T18:42:52.519820+00:00",
+      "checked_at": "2026-12-24T20:38:06.371150+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-24T18:42:52.519820+00:00",
+      "checked_at": "2026-12-24T20:38:06.371150+00:00",
       "items": []
     }
   }
