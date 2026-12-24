@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T08:53:54.122884Z",
+  "generated_at": "2026-12-24T10:51:26.116865Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-24T08:53:54.122884Z",
+      "checked_at": "2026-12-24T10:51:26.116865Z",
       "status": "ok",
-      "last_success": "2026-12-24T08:53:54.122884Z",
+      "last_success": "2026-12-24T10:51:26.116865Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-24T08:53:54.122884Z",
+      "checked_at": "2026-12-24T10:51:26.116865Z",
       "status": "ok",
-      "last_success": "2026-12-24T08:53:54.122884Z",
+      "last_success": "2026-12-24T10:51:26.116865Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-24T08:53:54.122884Z",
+      "checked_at": "2026-12-24T10:51:26.116865Z",
       "status": "ok",
-      "last_success": "2026-12-24T08:53:54.122884Z",
+      "last_success": "2026-12-24T10:51:26.116865Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,40 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-24T08:53:54.122884Z",
+      "checked_at": "2026-12-24T10:51:26.116865Z",
       "status": "ok",
-      "last_success": "2026-12-24T08:53:54.122884Z",
+      "last_success": "2026-12-24T10:51:26.116865Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
+      "summary": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
+      "published": "2026-12-24T09:30:00Z",
+      "url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "High consequence infectious disease: country specific risk",
+      "summary": "Listing of countries with a known occurrence of high consequence infectious disease (HCID).",
+      "published": "2026-12-24T09:30:00Z",
+      "url": "https://www.gov.uk/guidance/high-consequence-infectious-disease-country-specific-risk",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Outbreaks under monitoring in 2026",
+      "summary": "Latest information on global disease events under monitoring.",
+      "published": "2026-12-24T09:30:00Z",
+      "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Promotional material: Vaccine update: issue 380, December 2026",
       "summary": "Latest developments in vaccines, vaccination policies and procedures for immunisation practitioners.",
@@ -194,33 +221,6 @@
       "summary": "The malaria reference laboratory provides reference and diagnostic parasitology of malaria, with surveillance of all imported malaria reported in the UK.",
       "published": "2026-12-21T17:09:59Z",
       "url": "https://www.gov.uk/guidance/mrl-reference-diagnostic-and-advisory-services",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Form: Malaria: risk assessment form",
-      "summary": "For healthcare professionals to email malaria prophylaxis queries to the National Travel Health Network and Centre (NaTHNaC).",
-      "published": "2026-12-21T17:09:37Z",
-      "url": "https://www.gov.uk/government/publications/malaria-risk-assessment-form",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Salmonella Typhimurium ebg243, ST1805 (t5.16) outbreak report",
-      "summary": "Epidemiological, microbiological and food chain investigation summary about an outbreak of Salmonella Typhimurium ebg243, ST1805.",
-      "published": "2026-12-21T09:30:05Z",
-      "url": "https://www.gov.uk/government/publications/salmonella-typhimurium-ebg243-st1805-t516-outbreak-report",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Responsible use of artificial intelligence (AI) in evidence synthesis: UKHSA principles",
-      "summary": "Sets out UKHSA's principles for the responsible use of artificial intelligence (AI) in evidence synthesis and how to assess whether AI tools are suitable for this work.",
-      "published": "2026-12-21T09:30:00Z",
-      "url": "https://www.gov.uk/government/publications/responsible-use-of-artificial-intelligence-ai-in-evidence-synthesis-ukhsa-principles",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"

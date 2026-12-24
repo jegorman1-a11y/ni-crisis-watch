@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-24T08:54:00.603748+00:00",
+  "generated_at": "2026-12-24T10:51:31.528399+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-24",
-          "max_c": 14.0,
-          "min_c": 9.8,
+          "max_c": 13.9,
+          "min_c": 10.5,
           "rain_pct": 40,
-          "wind_kmh": 28.4,
+          "wind_kmh": 25.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 12.8,
-          "min_c": 10.8,
+          "max_c": 12.7,
+          "min_c": 9.6,
           "rain_pct": 82,
-          "wind_kmh": 23.0,
-          "weather_code": 53
+          "wind_kmh": 24.5,
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
-          "max_c": 10.8,
-          "min_c": 4.7,
+          "max_c": 10.0,
+          "min_c": 3.8,
           "rain_pct": 100,
-          "wind_kmh": 27.4,
-          "weather_code": 55
+          "wind_kmh": 24.1,
+          "weather_code": 61
         },
         {
           "date": "2026-12-27",
-          "max_c": 10.5,
-          "min_c": 4.7,
+          "max_c": 10.9,
+          "min_c": 3.3,
           "rain_pct": 15,
-          "wind_kmh": 28.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-28",
-          "max_c": 10.8,
-          "min_c": 9.3,
-          "rain_pct": 8,
-          "wind_kmh": 24.1,
-          "weather_code": 3
-        },
-        {
-          "date": "2026-12-29",
-          "max_c": 10.1,
-          "min_c": 4.3,
-          "rain_pct": 29,
           "wind_kmh": 26.6,
           "weather_code": 51
         },
         {
+          "date": "2026-12-28",
+          "max_c": 10.3,
+          "min_c": 6.9,
+          "rain_pct": 8,
+          "wind_kmh": 26.3,
+          "weather_code": 51
+        },
+        {
+          "date": "2026-12-29",
+          "max_c": 8.5,
+          "min_c": 5.1,
+          "rain_pct": 29,
+          "wind_kmh": 24.5,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-30",
-          "max_c": 4.8,
-          "min_c": 1.5,
+          "max_c": 5.8,
+          "min_c": 2.4,
           "rain_pct": 18,
-          "wind_kmh": 23.3,
+          "wind_kmh": 28.1,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T08:54:00.603748+00:00",
+      "checked_at": "2026-12-24T10:51:31.528399+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -144,58 +144,58 @@
         {
           "date": "2026-12-24",
           "max_c": 13.2,
-          "min_c": 9.6,
+          "min_c": 9.8,
           "rain_pct": 2,
           "wind_kmh": 18.4,
-          "weather_code": 51
+          "weather_code": 3
         },
         {
           "date": "2026-12-25",
-          "max_c": 14.2,
-          "min_c": 12.6,
+          "max_c": 14.1,
+          "min_c": 12.7,
           "rain_pct": 0,
-          "wind_kmh": 15.8,
+          "wind_kmh": 16.6,
           "weather_code": 3
         },
         {
           "date": "2026-12-26",
-          "max_c": 12.8,
-          "min_c": 6.5,
+          "max_c": 12.9,
+          "min_c": 6.9,
           "rain_pct": 76,
-          "wind_kmh": 26.3,
-          "weather_code": 55
+          "wind_kmh": 24.5,
+          "weather_code": 61
         },
         {
           "date": "2026-12-27",
-          "max_c": 7.9,
-          "min_c": 4.9,
+          "max_c": 8.1,
+          "min_c": 4.2,
           "rain_pct": 47,
-          "wind_kmh": 14.4,
-          "weather_code": 3
+          "wind_kmh": 15.1,
+          "weather_code": 51
         },
         {
           "date": "2026-12-28",
           "max_c": 9.9,
-          "min_c": 7.2,
+          "min_c": 7.5,
           "rain_pct": 4,
-          "wind_kmh": 12.2,
+          "wind_kmh": 15.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-29",
-          "max_c": 10.8,
-          "min_c": 8.1,
+          "max_c": 11.9,
+          "min_c": 7.3,
           "rain_pct": 31,
-          "wind_kmh": 22.7,
-          "weather_code": 61
+          "wind_kmh": 20.9,
+          "weather_code": 51
         },
         {
           "date": "2026-12-30",
-          "max_c": 10.1,
-          "min_c": 1.3,
+          "max_c": 9.2,
+          "min_c": 2.1,
           "rain_pct": 25,
-          "wind_kmh": 15.5,
-          "weather_code": 61
+          "wind_kmh": 15.8,
+          "weather_code": 51
         },
         {
           "date": "2026-12-31",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T08:54:00.603748+00:00",
+      "checked_at": "2026-12-24T10:51:31.528399+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -283,31 +283,31 @@
           "title": "Medal thieves are scum of the earth, MP Carns says",
           "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-24T08:41:20+00:00"
+          "published_at": "2026-12-24T10:45:26+00:00"
         },
         {
-          "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-          "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+          "title": "UK could see one of its warmest Christmas Days on record",
+          "url": "https://www.bbc.co.uk/news/videos/c3wyy5175qjro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-24T07:51:44+00:00"
+          "published_at": "2026-12-24T10:01:05+00:00"
         },
         {
-          "title": "I struggle to eat since having cancer - Christmas is daunting",
-          "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
+          "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-24T06:11:50+00:00"
+          "published_at": "2026-12-24T10:01:04+00:00"
         },
         {
-          "title": "£50k reward offered in hunt for ex-minister's stolen medals",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Politics",
-          "published_at": "2026-12-24T06:08:43+00:00"
-        },
-        {
-          "title": "Anger over HS2 construction work on Christmas Day",
-          "url": "https://www.bbc.co.uk/news/articles/crz66jxen5wyo?at_medium=RSS&at_campaign=rss",
+          "title": "Drone restrictions introduced at over 150 UK defence sites",
+          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-24T06:03:24+00:00"
+          "published_at": "2026-12-24T09:11:03+00:00"
+        },
+        {
+          "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
+          "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T09:11:00+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,13 +344,25 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Driver detected at 102km/h in 60km/h zone in Dublin",
+          "url": "https://www.rte.ie/news/2026/1224/1603996-roads-speeding-slowdown/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-24T09:46:08+00:00"
+        },
+        {
           "title": "Hezbollah suspends Lebanon protests for Christmas",
           "url": "https://www.rte.ie/news/world/2026/1224/1603993-hezbollah-lebanon/",
           "source": "RTÉ News",
           "published_at": "2026-12-24T08:45:36+00:00"
         },
         {
-          "title": "OpenAI resuming use of AI model that planned wedding",
+          "title": "Meta smart glasses could face Dutch ban on privacy fears",
+          "url": "https://www.rte.ie/news/business/2026/1224/1603985-meta-dutch-ban/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-24T07:43:50+00:00"
+        },
+        {
+          "title": "OpenAI resumes use of model whose agents planned wedding",
           "url": "https://www.rte.ie/news/2026/1224/1603981-openai-wedding/",
           "source": "RTÉ News",
           "published_at": "2026-12-24T07:12:47+00:00"
@@ -360,18 +372,6 @@
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPamFuUzMwaDN3MWlXX01URWVzX0s4Y0RYa2xySUVwM09KRGlCSHFOMDdFZHkzV0QxZEFRdy0xbFBQT2xSaDJNZTdFZ2F6RlZaNndtQTNJc2lTVk11MGkzWEhxMm5Db2t4SEFhS0t6Mi15S25VSUxUV3RXS1BVd2lxS05KOVU1Umt3em5yeEFEYXlzRWhXNFlTR1ZpVkxXaHdteEgxRlFSdXpvWDRmbXBISkhtSVNzZ1BHNUJ1c2k2MWRtQ1REa3psMC15cmFJZHhUWWktZHZZMFZCMkthNHRF?oc=5",
           "source": "Google News / Ireland",
           "published_at": "2026-12-24T07:09:17+00:00"
-        },
-        {
-          "title": "SpaceX confirms limiting Starlink in Ukraine",
-          "url": "https://www.rte.ie/news/2026/1224/1603979-spacex-starlink-ukraine/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-24T06:50:29+00:00"
-        },
-        {
-          "title": "Man due in court over Waterford arson investigation",
-          "url": "https://www.rte.ie/news/ireland/2026/1224/1603978-waterford-arson-investigation/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-24T06:34:49+00:00"
         }
       ]
     },
@@ -385,12 +385,12 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 22
+          "count": 23
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 46
+          "count": 47
         }
       ],
       "Northern Ireland": [
@@ -10116,13 +10116,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-24T08:54:00.603748+00:00",
+      "checked_at": "2026-12-24T10:51:31.528399+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-24T08:54:00.603748+00:00",
+      "checked_at": "2026-12-24T10:51:31.528399+00:00",
       "items": [
         {
           "title": "Appeal for information after injured man found on Bangor street",
