@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-24T00:55:05.077162+00:00",
+  "generated_at": "2026-12-24T02:48:27.209609+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-24",
-          "max_c": 14.2,
-          "min_c": 11.0,
+          "max_c": 14.1,
+          "min_c": 10.4,
           "rain_pct": 40,
-          "wind_kmh": 31.0,
+          "wind_kmh": 27.7,
           "weather_code": 3
         },
         {
           "date": "2026-12-25",
           "max_c": 12.9,
-          "min_c": 9.3,
+          "min_c": 10.7,
           "rain_pct": 81,
-          "wind_kmh": 22.7,
-          "weather_code": 61
+          "wind_kmh": 24.8,
+          "weather_code": 53
         },
         {
           "date": "2026-12-26",
-          "max_c": 9.8,
+          "max_c": 10.6,
           "min_c": 4.7,
           "rain_pct": 100,
           "wind_kmh": 27.4,
-          "weather_code": 55
+          "weather_code": 53
         },
         {
           "date": "2026-12-27",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T00:55:05.077162+00:00",
+      "checked_at": "2026-12-24T02:48:27.209609+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,23 +143,23 @@
       "days": [
         {
           "date": "2026-12-24",
-          "max_c": 13.1,
-          "min_c": 9.8,
+          "max_c": 13.2,
+          "min_c": 9.7,
           "rain_pct": 12,
-          "wind_kmh": 19.4,
+          "wind_kmh": 18.7,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 14.0,
-          "min_c": 12.0,
+          "max_c": 14.2,
+          "min_c": 12.5,
           "rain_pct": 0,
           "wind_kmh": 15.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-26",
-          "max_c": 11.7,
+          "max_c": 12.5,
           "min_c": 6.5,
           "rain_pct": 56,
           "wind_kmh": 26.3,
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T00:55:05.077162+00:00",
+      "checked_at": "2026-12-24T02:48:27.209609+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,24 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+          "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T01:50:32+00:00"
+        },
+        {
+          "title": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T01:26:32+00:00"
+        },
+        {
+          "title": "The Papers:  'A fistful of memories and 'Have more babies'",
+          "url": "https://www.bbc.co.uk/news/articles/cm1jjr0825w9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T00:56:26+00:00"
+        },
         {
           "title": "Drone restrictions introduced at over 150 UK defence sites",
           "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
@@ -290,24 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-23T22:00:01+00:00"
-        },
-        {
-          "title": "BBC appeals to UN against Iran after being called 'military target'",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-23T20:17:22+00:00"
-        },
-        {
-          "title": "Student denies charge over World Cup horn honking",
-          "url": "https://www.bbc.co.uk/news/articles/c6reezd5rw4jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-23T20:09:19+00:00"
-        },
-        {
-          "title": "Lord offers £50k for ex-minister's stolen medals",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-23T20:04:41+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,12 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Ukraine truce starts after day of massive Russian attacks",
+          "url": "https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia-world/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-24T02:33:40+00:00"
+        },
+        {
           "title": "Annual Christmas Eve busk set to remember Glen Hansard",
           "url": "https://www.rte.ie/news/ireland/2026/1224/1603961-christmas-eve-busk/",
           "source": "RTÉ News",
@@ -366,12 +372,6 @@
           "url": "https://www.rte.ie/news/2026/1223/1603966-catherine-pollard-un/",
           "source": "RTÉ News",
           "published_at": "2026-12-23T21:06:41+00:00"
-        },
-        {
-          "title": "Christmas Eve supermoon to light up night sky",
-          "url": "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-23T20:32:23+00:00"
         }
       ]
     },
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 33
+          "count": 34
         },
         {
           "source": "BBC Politics",
@@ -10110,13 +10110,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-24T00:55:05.077162+00:00",
+      "checked_at": "2026-12-24T02:48:27.209609+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-24T00:55:05.077162+00:00",
+      "checked_at": "2026-12-24T02:48:27.209609+00:00",
       "items": [
         {
           "title": "Appeal for information after injured man found on Bangor street",
