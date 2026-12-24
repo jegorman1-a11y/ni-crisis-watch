@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:38:06.371150+00:00",
+  "generated_at": "2026-12-24T22:41:11.472113+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -14,19 +14,19 @@
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.0,
-          "min_c": 9.5,
+          "max_c": 13.2,
+          "min_c": 10.5,
           "rain_pct": 71,
-          "wind_kmh": 24.5,
+          "wind_kmh": 22.7,
           "weather_code": 53
         },
         {
           "date": "2026-12-26",
-          "max_c": 9.5,
+          "max_c": 11.2,
           "min_c": 3.8,
           "rain_pct": 100,
           "wind_kmh": 24.1,
-          "weather_code": 53
+          "weather_code": 61
         },
         {
           "date": "2026-12-27",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T20:38:06.371150+00:00",
+      "checked_at": "2026-12-24T22:41:11.472113+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-24",
-          "max_c": 13.4,
+          "max_c": 13.7,
           "min_c": 9.8,
           "rain_pct": 14,
           "wind_kmh": 18.4,
@@ -151,18 +151,18 @@
         },
         {
           "date": "2026-12-25",
-          "max_c": 13.9,
-          "min_c": 12.4,
+          "max_c": 13.8,
+          "min_c": 12.5,
           "rain_pct": 0,
-          "wind_kmh": 16.6,
-          "weather_code": 51
+          "wind_kmh": 15.1,
+          "weather_code": 3
         },
         {
           "date": "2026-12-26",
-          "max_c": 12.6,
+          "max_c": 12.7,
           "min_c": 6.9,
           "rain_pct": 78,
-          "wind_kmh": 26.6,
+          "wind_kmh": 28.4,
           "weather_code": 61
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T20:38:06.371150+00:00",
+      "checked_at": "2026-12-24T22:41:11.472113+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,12 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T22:28:24+00:00"
+        },
         {
           "title": "Man, 18, dies after being hit by police car",
           "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-24T17:53:39+00:00"
-        },
-        {
-          "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-24T17:40:07+00:00"
         }
       ],
       "Northern Ireland": [
@@ -315,13 +315,13 @@
           "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
           "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T18:44:18+00:00"
+          "published_at": "2026-12-24T21:31:04+00:00"
         },
         {
           "title": "Man in his 30s taken to hospital after house fire in Dunmurry",
           "url": "https://www.bbc.co.uk/news/articles/ckx22nyj7yngo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T18:32:25+00:00"
+          "published_at": "2026-12-24T20:44:36+00:00"
         },
         {
           "title": "Warmest Christmas Eve on record for Northern Ireland",
@@ -350,6 +350,12 @@
           "published_at": "2026-12-24T14:44:15+00:00"
         },
         {
+          "title": "Kenmare willing to accept lower Abu Dhabi takeover bid as cash flow falls - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQVVwaEYyemI3ajYyTFI3bWJ3YkhJYnZHN3llOE90SThaZjRSdWlENVlsaFdQMm1teFgyNlo5ZkFmZEF1MFJxaVM4ZndLREUxWWk1MU40MmNMOHFtM0RscTJlRU1LMXZGSk1SU0t3anNid0gyR0ZQb1g0VjlWNEFUMjJtY3pKdVlCc3FmTWNMalVTVlFSaWRHeHFkLWFTNlNKVnBXYVZNSEZ3TUxxVC12Q2doSlZac2FmWVJhRGlR?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-24T14:43:19+00:00"
+        },
+        {
           "title": "Releasing gas from our electricity supply is critical for cost and climate - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbW04WmtNNFRBN1FVMVktZktQOWZQb2phODQyaGJNbk9PM2EtdGtJOWRpajBBSVZkbU1Id2dYeDZZd2RHTVdpYzFBejNFYm1RWWhvNHg5aF9WZEc1bldWODZFaEx1ZmM1WHZ0WGZwcm0wZVQzZ0lBempKOUpHZEtMZWtaMDZKSG5jZ3ZaMWlwSDFfQW5POHcyVVAzNTJsVDhJbmFVcmh6TWNzLTZMaUtnYjZaTVlTcE1TN1NhZVBVWkRfTlU?oc=5",
           "source": "Google News / Ireland",
@@ -366,12 +372,6 @@
           "url": "https://www.rte.ie/news/business/2026/1224/1604005-tony-kealys-data-breach/",
           "source": "RTÉ News",
           "published_at": "2026-12-24T11:52:25+00:00"
-        },
-        {
-          "title": "Countdown is over as Santa's sleigh is on its way",
-          "url": "https://www.rte.ie/news/ireland/2026/1224/1604003-santa-christmas-eve/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-24T11:37:32+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 30
+          "count": 31
         },
         {
           "source": "BBC Politics",
@@ -10111,13 +10111,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-24T20:38:06.371150+00:00",
+      "checked_at": "2026-12-24T22:41:11.472113+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-24T20:38:06.371150+00:00",
+      "checked_at": "2026-12-24T22:41:11.472113+00:00",
       "items": []
     }
   }
