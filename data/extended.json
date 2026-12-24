@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T12:51:37.922159+00:00",
+  "generated_at": "2026-12-24T14:47:00.696776+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-24",
-          "max_c": 13.7,
-          "min_c": 10.4,
+          "max_c": 13.8,
+          "min_c": 10.5,
           "rain_pct": 28,
           "wind_kmh": 24.8,
-          "weather_code": 3
+          "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 12.7,
+          "max_c": 13.0,
           "min_c": 9.6,
           "rain_pct": 76,
           "wind_kmh": 24.5,
@@ -22,11 +22,11 @@
         },
         {
           "date": "2026-12-26",
-          "max_c": 10.0,
+          "max_c": 9.6,
           "min_c": 3.8,
           "rain_pct": 100,
           "wind_kmh": 24.1,
-          "weather_code": 61
+          "weather_code": 55
         },
         {
           "date": "2026-12-27",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T12:51:37.922159+00:00",
+      "checked_at": "2026-12-24T14:47:00.696776+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,26 +143,26 @@
       "days": [
         {
           "date": "2026-12-24",
-          "max_c": 13.2,
-          "min_c": 9.9,
+          "max_c": 13.3,
+          "min_c": 9.8,
           "rain_pct": 0,
           "wind_kmh": 18.4,
-          "weather_code": 51
-        },
-        {
-          "date": "2026-12-25",
-          "max_c": 14.1,
-          "min_c": 12.7,
-          "rain_pct": 0,
-          "wind_kmh": 16.6,
           "weather_code": 3
         },
         {
+          "date": "2026-12-25",
+          "max_c": 14.0,
+          "min_c": 12.4,
+          "rain_pct": 0,
+          "wind_kmh": 15.8,
+          "weather_code": 51
+        },
+        {
           "date": "2026-12-26",
-          "max_c": 12.9,
+          "max_c": 12.6,
           "min_c": 6.9,
           "rain_pct": 82,
-          "wind_kmh": 24.5,
+          "wind_kmh": 25.8,
           "weather_code": 61
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T12:51:37.922159+00:00",
+      "checked_at": "2026-12-24T14:47:00.696776+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,13 +280,19 @@
     "stories": {
       "UK": [
         {
+          "title": "Partner of woman shot in bed arrested in connection with organised crime",
+          "url": "https://www.bbc.co.uk/news/articles/cm3ee87l1llgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T12:51:44+00:00"
+        },
+        {
           "title": "Medal thieves are scum of the earth, MP Carns says",
           "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-24T12:32:28+00:00"
         },
         {
-          "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
           "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-24T11:59:46+00:00"
@@ -302,15 +308,27 @@
           "url": "https://www.bbc.co.uk/news/videos/c3wyy5175qjro?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-24T10:01:05+00:00"
-        },
-        {
-          "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-24T10:01:04+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Man in court after arson attack that killed five",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44v02k7w5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-24T13:47:09+00:00"
+        },
+        {
+          "title": "Theft of billboard 'sinister and deliberate'",
+          "url": "https://www.bbc.co.uk/news/articles/cmdxxyr24wvxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-24T13:43:54+00:00"
+        },
+        {
+          "title": "Man who died in road crash named",
+          "url": "https://www.bbc.co.uk/news/articles/cjr44l3n53qxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-24T12:57:26+00:00"
+        },
         {
           "title": "Asking public to make their own way to hospital 'not something we take lightly'",
           "url": "https://www.bbc.co.uk/news/articles/ck3rrx41r9x9o?at_medium=RSS&at_campaign=rss",
@@ -322,27 +340,27 @@
           "url": "https://www.bbc.co.uk/news/articles/cqx2ezg39jgvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-24T06:45:21+00:00"
-        },
-        {
-          "title": "Thrifty shoppers find pre-loved bargains at in-person Vinted events",
-          "url": "https://www.bbc.co.uk/news/articles/c63dgnm0pyeyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T06:33:21+00:00"
-        },
-        {
-          "title": "No trains between Bangor and Belfast for 10 days over Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/crn44v98jpk3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T00:00:18+00:00"
-        },
-        {
-          "title": "Man in his 40s dies in single-vehicle crash",
-          "url": "https://www.bbc.co.uk/news/articles/cq1448d4n7klo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-23T23:16:19+00:00"
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Releasing gas from our electricity supply is critical for cost and climate - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbW04WmtNNFRBN1FVMVktZktQOWZQb2phODQyaGJNbk9PM2EtdGtJOWRpajBBSVZkbU1Id2dYeDZZd2RHTVdpYzFBejNFYm1RWWhvNHg5aF9WZEc1bldWODZFaEx1ZmM1WHZ0WGZwcm0wZVQzZ0lBempKOUpHZEtMZWtaMDZKSG5jZ3ZaMWlwSDFfQW5POHcyVVAzNTJsVDhJbmFVcmh6TWNzLTZMaUtnYjZaTVlTcE1TN1NhZVBVWkRfTlU?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-24T14:37:44+00:00"
+        },
+        {
+          "title": "Santa tracker live 2026: Watch his progress as he delivers Christmas presents across globe - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb1dQemZ2emhMUkptOGpHV0I0RkZkUHZSa0VYVzZ4TzY4WVpaU3hUcWtHak52UU5OY0dEWGFXZGJmbVM1OXhUem01Q3VKcUNQeFNBWEpDLXlyUGpVSzhUMUxQZUlBTmN6OTdiQ0RpbnRlbjdyZHJpdW5fT2QwVHpOblJZdTV6VlpMM1dTaXZuc0RzRFVnLXhRVVFRako3THVCTjZnQUc2YUVRbTNsX2w2aDJVZ0txN0c1bmdxRnZfRDMyc3djck5ySmdWTzNPU2hHUGc?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-24T13:26:33+00:00"
+        },
+        {
+          "title": "Nursery retailer Tony Kealys hit by customer data theft",
+          "url": "https://www.rte.ie/news/business/2026/1224/1604005-tony-kealys-data-breach/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-24T11:52:25+00:00"
+        },
         {
           "title": "Countdown is over as Santa's sleigh is on its way",
           "url": "https://www.rte.ie/news/ireland/2026/1224/1604003-santa-christmas-eve/",
@@ -354,24 +372,6 @@
           "url": "https://www.rte.ie/news/business/2026/1224/1604001-rollingnews-closure/",
           "source": "RTÉ News",
           "published_at": "2026-12-24T11:06:24+00:00"
-        },
-        {
-          "title": "Government set to consider extension of payment to people hosting Ukrainian refugees - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZHJaYkdNckhhSUg3TVdjRHlFdTBreUZzLXc0OGJWTDh4ZnZ4QlhDODJfNExCSnhnbkhPNzY2M1NzUWd6Zjl1ZldtZUViSHVhZlhSOVFsT3o3T2FGNnQ5MWk3ZHVTdzN0dTJFOENnN2RlVGx3V0xxUkNZNEEtYklHZkV3ZGI0MDRtLTVyRUw3STNWMWV3R1I1NDEtUThtQ09pMk8tNzhNMEpKT3NrWl9IdzI0R2xNbEw1SnpDVlM4aTVadnNNc2NSbTVIUks?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-24T11:06:11+00:00"
-        },
-        {
-          "title": "Man arrested as cannabis worth €1.6m seized in Dublin",
-          "url": "https://www.rte.ie/news/2026/1224/1604002-dublin-drug-seizure/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-24T11:03:53+00:00"
-        },
-        {
-          "title": "Driver detected at 102km/h in 60km/h zone in Dublin",
-          "url": "https://www.rte.ie/news/2026/1224/1603996-roads-speeding-slowdown/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-24T09:46:08+00:00"
         }
       ]
     },
@@ -385,7 +385,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 26
+          "count": 27
         },
         {
           "source": "BBC Politics",
@@ -397,7 +397,7 @@
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 33
+          "count": 36
         },
         {
           "source": "BBC NI Politics",
@@ -10116,13 +10116,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-24T12:51:37.922159+00:00",
+      "checked_at": "2026-12-24T14:47:00.696776+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-24T12:51:37.922159+00:00",
+      "checked_at": "2026-12-24T14:47:00.696776+00:00",
       "items": []
     }
   }

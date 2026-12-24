@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T12:51:37.006872Z",
+  "generated_at": "2026-12-24T14:46:56.133347Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-24T12:51:37.006872Z",
+      "checked_at": "2026-12-24T14:46:56.133347Z",
       "status": "ok",
-      "last_success": "2026-12-24T12:51:37.006872Z",
+      "last_success": "2026-12-24T14:46:56.133347Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-24T12:51:37.006872Z",
+      "checked_at": "2026-12-24T14:46:56.133347Z",
       "status": "ok",
-      "last_success": "2026-12-24T12:51:37.006872Z",
+      "last_success": "2026-12-24T14:46:56.133347Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-24T12:51:37.006872Z",
+      "checked_at": "2026-12-24T14:46:56.133347Z",
       "status": "ok",
-      "last_success": "2026-12-24T12:51:37.006872Z",
+      "last_success": "2026-12-24T14:46:56.133347Z",
       "item_count": 30
     },
     {
@@ -38,13 +38,103 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-24T12:51:37.006872Z",
+      "checked_at": "2026-12-24T14:46:56.133347Z",
       "status": "ok",
-      "last_success": "2026-12-24T12:51:37.006872Z",
+      "last_success": "2026-12-24T14:46:56.133347Z",
       "item_count": 30
     }
   ],
   "items": [
+    {
+      "title": "Official Statistics: National flu and COVID-19 surveillance reports: 2026 to 2027 season",
+      "summary": "National influenza (flu) and COVID-19 report, monitoring COVID-19 activity, seasonal flu and other seasonal respiratory illnesses.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/statistics/national-flu-and-covid-19-surveillance-reports-2026-to-2027-season",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Syndromic surveillance: weekly summaries for 2026",
+      "summary": "This weekly summary highlights changes in the number of people visiting GPs, going to emergency departments and calling NHS 111.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: National ambulance syndromic surveillance: weekly bulletins 2026",
+      "summary": "The number of people calling ambulances each day, with results published every week under the syndromic surveillance system.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/publications/national-ambulance-syndromic-surveillance-weekly-bulletins-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Official Statistics: Weekly all-cause mortality surveillance: 2026 to 2027",
+      "summary": "How the actual number of deaths in England compare with the expected numbers of deaths for each week.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Remote health advice: weekly bulletins for 2026",
+      "summary": "Summary of the number of people calling NHS 111 for health advice within England on a weekly basis under the syndromic surveillance system.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/publications/remote-health-advice-weekly-bulletins-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: GP in-hours: weekly bulletins for 2026",
+      "summary": "Monitors the number of people who visit their GP during surgery hours under the syndromic surveillance system.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/publications/gp-in-hours-weekly-bulletins-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Environmental monitoring following the Grenfell Tower fire",
+      "summary": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/publications/environmental-monitoring-following-the-grenfell-tower-fire",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Emergency department: weekly bulletins for 2026",
+      "summary": "The number of people going to emergency departments each day, with results published every week under the syndromic surveillance system.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/publications/emergency-department-weekly-bulletins-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Latest weekly winter virus surveillance data",
+      "summary": "Report monitoring respiratory viruses for the 2026 to 2027 season.",
+      "published": "2026-12-24T14:00:03Z",
+      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: GP out-of-hours syndromic surveillance: weekly bulletins for 2026",
+      "summary": "The number of people contacting their GPs outside of surgery hours under the syndromic surveillance system.",
+      "published": "2026-12-24T14:00:02Z",
+      "url": "https://www.gov.uk/government/publications/gp-out-of-hours-syndromic-surveillance-weekly-bulletins-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
     {
       "title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
       "summary": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
@@ -131,96 +221,6 @@
       "summary": "This guidance is for healthcare professionals and health protection teams (HPTs) on identifying and managing cases of Middle East respiratory syndrome (MERS).",
       "published": "2026-12-23T12:00:00Z",
       "url": "https://www.gov.uk/guidance/mers-cov-diagnosis-and-management-of-cases-and-contacts",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Correspondence: Meningococcal B (MenB) time-limited vaccination offer letter",
-      "summary": "Information on the Meningococcal B (MenB) time-limited vaccination offer.",
-      "published": "2026-12-23T09:30:01Z",
-      "url": "https://www.gov.uk/government/publications/meningococcal-b-menb-time-limited-vaccination-offer-letter",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Official Statistics: National norovirus and rotavirus surveillance reports: 2026 to 2027 season",
-      "summary": "Reports of norovirus and rotavirus laboratory surveillance and enteric virus outbreaks in hospital settings in England during the 2026 to 2027 season.",
-      "published": "2026-12-23T09:30:01Z",
-      "url": "https://www.gov.uk/government/statistics/national-norovirus-and-rotavirus-surveillance-reports-2026-to-2027-season",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "UK National Radon Action Plan: second edition draft",
-      "summary": "This consultation invites feedback on the draft updated National Radon Action Plan (NRAP), which addresses the health risks from public exposure to radon.",
-      "published": "2026-12-23T09:30:01Z",
-      "url": "https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: UK National Radon Action Plan (NRAP) – second edition",
-      "summary": "The NRAP describes the national radon strategy and arrangements for managing exposure to radon in homes and workplaces.",
-      "published": "2026-12-23T09:30:01Z",
-      "url": "https://www.gov.uk/government/publications/uk-national-radon-action-plan-nrap-second-edition",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Notifiable diseases: causative agents reports for 2026",
-      "summary": "Weekly data from UK laboratories on the number of cases of notifiable bacteria and viruses (see important note in Details section, below).",
-      "published": "2026-12-22T17:03:31Z",
-      "url": "https://www.gov.uk/government/publications/notifiable-diseases-causative-agents-reports-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Promotional material: Measles outbreak resources",
-      "summary": "Posters and leaflets for use by health professionals and community engagement groups to raise awareness of measles.",
-      "published": "2026-12-22T12:13:49Z",
-      "url": "https://www.gov.uk/government/publications/measles-outbreak",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "UKHSA Non-Ionising Radiation (NIR) training courses",
-      "summary": "Find training courses on laser, optical and electromagnetic radiation safety, including scheduled, residential and custom training.",
-      "published": "2026-12-22T10:44:16Z",
-      "url": "https://www.gov.uk/guidance/ukhsa-non-ionising-radiation-nir-training-courses",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "UKHSA Non-Ionising Radiation (NIR) Service",
-      "summary": "UKHSA provides advice, assessments, surveys and training to help organisations manage risks from non-ionising radiation and comply with legislation.",
-      "published": "2026-12-22T10:33:00Z",
-      "url": "https://www.gov.uk/guidance/ukhsa-non-ionising-radiation-nir-service",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Guidance: Pregnancy: how to help protect you and your baby",
-      "summary": "This leaflet describes the vaccinations that help protect you and your baby during and after pregnancy.",
-      "published": "2026-12-22T09:39:11Z",
-      "url": "https://www.gov.uk/government/publications/pregnancy-how-to-help-protect-you-and-your-baby",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Malaria RL: reference, diagnostic and advisory services",
-      "summary": "The malaria reference laboratory provides reference and diagnostic parasitology of malaria, with surveillance of all imported malaria reported in the UK.",
-      "published": "2026-12-21T17:09:59Z",
-      "url": "https://www.gov.uk/guidance/mrl-reference-diagnostic-and-advisory-services",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
