@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:45:04.945457+00:00",
+  "generated_at": "2026-12-24T18:42:52.519820+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -9,12 +9,12 @@
           "max_c": 13.7,
           "min_c": 10.5,
           "rain_pct": 23,
-          "wind_kmh": 25.2,
+          "wind_kmh": 24.8,
           "weather_code": 51
         },
         {
           "date": "2026-12-25",
-          "max_c": 12.9,
+          "max_c": 13.0,
           "min_c": 9.5,
           "rain_pct": 71,
           "wind_kmh": 24.5,
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T16:45:04.945457+00:00",
+      "checked_at": "2026-12-24T18:42:52.519820+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,11 +143,11 @@
       "days": [
         {
           "date": "2026-12-24",
-          "max_c": 13.3,
+          "max_c": 13.4,
           "min_c": 9.8,
           "rain_pct": 14,
-          "wind_kmh": 19.8,
-          "weather_code": 3
+          "wind_kmh": 18.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-25",
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-24T16:45:04.945457+00:00",
+      "checked_at": "2026-12-24T18:42:52.519820+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,42 +280,48 @@
     "stories": {
       "UK": [
         {
-          "title": "Man arrested after teenager found with fatal stab wounds after crash",
-          "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss",
+          "title": "Couple told to move caravan parked outside their flood-wrecked home",
+          "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-24T16:28:41+00:00"
+          "published_at": "2026-12-24T18:33:42+00:00"
+        },
+        {
+          "title": "Warning for Christmas Day swims as large waves and high tides forecast",
+          "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T18:10:35+00:00"
+        },
+        {
+          "title": "Tube strike on New Year's Eve called off",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T17:53:39+00:00"
         },
         {
           "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
           "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-24T16:28:23+00:00"
+          "published_at": "2026-12-24T17:40:07+00:00"
         },
         {
-          "title": "All Thanet beaches reopen after oil pollution",
-          "url": "https://www.bbc.co.uk/news/articles/cxvggl1gqmlzo?at_medium=RSS&at_campaign=rss",
+          "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
+          "url": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-24T16:08:39+00:00"
-        },
-        {
-          "title": "Smithfield Market holds Christmas Eve meat auction",
-          "url": "https://www.bbc.co.uk/news/articles/c3x22lpx1v9do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-24T15:56:56+00:00"
-        },
-        {
-          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-24T15:28:06+00:00"
+          "published_at": "2026-12-24T17:34:32+00:00"
         }
       ],
       "Northern Ireland": [
         {
-          "title": "Glen Hansard commemorated in Christmas Eve busk",
+          "title": "Man in his 30s taken to hospital after house fire in Dunmurry",
+          "url": "https://www.bbc.co.uk/news/articles/ckx22nyj7yngo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-24T18:32:25+00:00"
+        },
+        {
+          "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
           "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T16:28:07+00:00"
+          "published_at": "2026-12-24T18:18:43+00:00"
         },
         {
           "title": "Warmest Christmas Eve on record for Northern Ireland",
@@ -334,12 +340,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cmdxxyr24wvxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-24T13:43:54+00:00"
-        },
-        {
-          "title": "Man who died in road crash named",
-          "url": "https://www.bbc.co.uk/news/articles/cjr44l3n53qxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T12:57:26+00:00"
         }
       ],
       "Republic of Ireland": [
@@ -376,7 +376,14 @@
       ]
     },
     "priority": {
-      "UK": [],
+      "UK": [
+        {
+          "title": "Couple told to move caravan parked outside their flood-wrecked home",
+          "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-24T18:33:42+00:00"
+        }
+      ],
       "Northern Ireland": [],
       "Republic of Ireland": []
     },
@@ -385,12 +392,12 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 27
+          "count": 29
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 45
+          "count": 44
         }
       ],
       "Northern Ireland": [
@@ -402,7 +409,7 @@
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 5
+          "count": 4
         }
       ],
       "Republic of Ireland": [
@@ -10104,13 +10111,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-24T16:45:04.945457+00:00",
+      "checked_at": "2026-12-24T18:42:52.519820+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-24T16:45:04.945457+00:00",
+      "checked_at": "2026-12-24T18:42:52.519820+00:00",
       "items": []
     }
   }
