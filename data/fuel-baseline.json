@@ -1,17 +1,23 @@
 {
   "oil": {
-    "value": 861.68,
+    "value": 806.35,
     "unit": "£ / 900 litres (NI average)",
-    "observed_date": "26 November 2026"
+    "observed_date": "17 December 2026",
+    "source_url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
+    "manual_verified_at": "2026-12-25T18:35:00+00:00"
   },
   "petrol": {
-    "value": 146.7,
+    "value": 139.5,
     "unit": "pence / litre (NI average)",
-    "observed_date": "26 November 2026"
+    "observed_date": "25 December 2026",
+    "source_url": "https://www.consumercouncil.org.uk/ni-fuel-checker",
+    "manual_verified_at": "2026-12-25T18:35:00+00:00"
   },
   "diesel": {
-    "value": 179,
+    "value": 168.3,
     "unit": "pence / litre (NI average)",
-    "observed_date": "26 November 2026"
+    "observed_date": "25 December 2026",
+    "source_url": "https://www.consumercouncil.org.uk/ni-fuel-checker",
+    "manual_verified_at": "2026-12-25T18:35:00+00:00"
   }
 }
