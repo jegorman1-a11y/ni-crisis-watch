@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T04:53:31.587862+00:00",
+  "generated_at": "2026-12-25T06:59:30.357534+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-25",
-          "max_c": 12.9,
+          "max_c": 13.0,
           "min_c": 10.0,
           "rain_pct": 87,
-          "wind_kmh": 24.5,
+          "wind_kmh": 24.1,
           "weather_code": 61
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T04:53:31.587862+00:00",
+      "checked_at": "2026-12-25T06:59:30.357534+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,10 +143,10 @@
       "days": [
         {
           "date": "2026-12-25",
-          "max_c": 14.0,
+          "max_c": 13.9,
           "min_c": 12.0,
           "rain_pct": 0,
-          "wind_kmh": 15.8,
+          "wind_kmh": 16.2,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T04:53:31.587862+00:00",
+      "checked_at": "2026-12-25T06:59:30.357534+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -312,6 +312,12 @@
       ],
       "Northern Ireland": [
         {
+          "title": "School band pipes festive cheer to nine nursing homes in a day",
+          "url": "https://www.bbc.co.uk/news/articles/cx4gg4eqgq3zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-25T06:48:59+00:00"
+        },
+        {
           "title": "Hot water bottles in the pews - the fight to protect church buildings",
           "url": "https://www.bbc.co.uk/news/articles/crvg24yyxlw2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
@@ -334,44 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/c8lyyv3n21l2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-24T14:54:46+00:00"
-        },
-        {
-          "title": "Man in court after arson attack that killed five",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44v02k7w5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T13:47:09+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "‘Rejected by Ireland when most needed’: Gazan student awaits appeal of visa refusal - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYWxxcm4wV3dOdzY1SHhOaVBrampzaWVRMjhoYklUckQza1dJM0NDMVAzZVYwR3RZVWxkcDN5SjE4aUZsbWNzU0F6bDdNb2pWNHpEcnlhU0NFejYzdEp6WWtsRUs4SGt3V2tBNzVLemh0aUYxN0lnWWhDTmdYVUY3WWNHMjRxSGVpUVZISURSVkJMSlg0RngxT2xzb1RWLXNvaVV2MFFnS1ZjNG5sck5sbk1fSk54S29ySFo1bDNZc0JkUFF4SFE?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-24T14:44:15+00:00"
-        },
-        {
-          "title": "Releasing gas from our electricity supply is critical for cost and climate - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbW04WmtNNFRBN1FVMVktZktQOWZQb2phODQyaGJNbk9PM2EtdGtJOWRpajBBSVZkbU1Id2dYeDZZd2RHTVdpYzFBejNFYm1RWWhvNHg5aF9WZEc1bldWODZFaEx1ZmM1WHZ0WGZwcm0wZVQzZ0lBempKOUpHZEtMZWtaMDZKSG5jZ3ZaMWlwSDFfQW5POHcyVVAzNTJsVDhJbmFVcmh6TWNzLTZMaUtnYjZaTVlTcE1TN1NhZVBVWkRfTlU?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-24T14:40:15+00:00"
-        },
-        {
-          "title": "Santa tracker 2026 live: Watch his progress as he delivers Christmas presents across the globe - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb1dQemZ2emhMUkptOGpHV0I0RkZkUHZSa0VYVzZ4TzY4WVpaU3hUcWtHak52UU5OY0dEWGFXZGJmbVM1OXhUem01Q3VKcUNQeFNBWEpDLXlyUGpVSzhUMUxQZUlBTmN6OTdiQ0RpbnRlbjdyZHJpdW5fT2QwVHpOblJZdTV6VlpMM1dTaXZuc0RzRFVnLXhRVVFRako3THVCTjZnQUc2YUVRbTNsX2w2aDJVZ0txN0c1bmdxRnZfRDMyc3djck5ySmdWTzNPU2hHUGc?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-24T13:26:33+00:00"
-        },
-        {
-          "title": "Nursery retailer Tony Kealys hit by customer data theft",
-          "url": "https://www.rte.ie/news/business/2026/1224/1604005-tony-kealys-data-breach/",
+          "title": "Helplines to help you this Christmas",
+          "url": "https://www.rte.ie/news/2026/1225/1604018-helplines-christmas/",
           "source": "RTÉ News",
-          "published_at": "2026-12-24T11:52:25+00:00"
+          "published_at": "2026-12-25T06:01:02+00:00"
         },
         {
-          "title": "Countdown is over as Santa's sleigh is on its way",
-          "url": "https://www.rte.ie/news/ireland/2026/1224/1604003-santa-christmas-eve/",
+          "title": "What should fans of Irish politics read this Christmas? - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmNpRWZFNmxnY0RNQUg2TnhTWVdTN3Jlc2xIZ2VxMVZDU21VQ2ZaUDZOQUJsZGJ4N2MxM1NYU2dPbWlDZG54MmdlcWM2d3ZEWjREb2xTeHoxSGhwdkhEaUFFZlItTDRWbWlBN0FuaURDMk9SZ1FiTTlHZ0w4Y243TjVVV0NRMnpIcFRrX1UxbXh4cEVPZXNuUG1xWlNNQUpjMEpGWmg4WU8?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-25T06:00:36+00:00"
+        },
+        {
+          "title": "2026: The year in entertainment",
+          "url": "https://www.rte.ie/entertainment/2026/1225/1603969-2026-the-year-in-entertainment/",
           "source": "RTÉ News",
-          "published_at": "2026-12-24T11:37:32+00:00"
+          "published_at": "2026-12-25T06:00:00+00:00"
+        },
+        {
+          "title": "Exploring questions that need answering before any vote on a united Ireland - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQamdsQ1JSX2RSYjNqTENfazZjb2xVdERiRG1uUjR1UmJfMG9weTlMR25TRGRIN0JvVkRCVlVEVjc2N0NaVTczTTFMLWFRQllCOFppd1JnOE5tWFNyVG1haVlmNFpIQ1h0RE9sOVBJcUxpZU9LWE5xTlFrS3RuYWNCckxMRDN3dm9PQ19hZ2ZMWE5CMnVQbzQwY24zQWNMUE1WQ1BYamhGbUp4QnRnNHdCb0x5VDdORDRoek9YaGtTazU4MDRhTXNWNUE2aDVDdWxI?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-25T04:59:09+00:00"
+        },
+        {
+          "title": "Hundreds turn out to Christmas busk to remember Glen Hansard - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbVRVZGx0R2dxUFlxZ2o5Y3I0djVYZkZEbkEzUzhZbDV5R1Y3UXkwX2E3VERrWkVtaktMN0ZUZVdnM29MVDk0Smx2N0lYU2xzejIybWVoM2Y1MVhZZ1BVXzd1azFITS1NbHFxakZkaDhvbVFkQ2tyMFZLRWRBSVJRMUlua3VyX3Q0Qmx2czMxcDRydzByc1JaazhkYXV2Szdrb21GWEsyUHh2X2Z2cDIwVA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-25T04:19:09+00:00"
         }
       ]
     },
@@ -10099,13 +10099,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-25T04:53:31.587862+00:00",
+      "checked_at": "2026-12-25T06:59:30.357534+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-25T04:53:31.587862+00:00",
+      "checked_at": "2026-12-25T06:59:30.357534+00:00",
       "items": []
     }
   }
