@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:12:18.966861+00:00",
+  "generated_at": "2026-12-25T18:42:11.629660+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,7 +7,7 @@
         {
           "date": "2026-12-25",
           "max_c": 12.9,
-          "min_c": 10.1,
+          "min_c": 10.0,
           "rain_pct": 78,
           "wind_kmh": 18.4,
           "weather_code": 51
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T18:12:18.966861+00:00",
+      "checked_at": "2026-12-25T18:42:11.629660+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T18:12:18.966861+00:00",
+      "checked_at": "2026-12-25T18:42:11.629660+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -425,33 +425,51 @@
     "oil_url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
     "forecourt_url": "https://www.consumercouncil.org.uk/ni-fuel-checker",
     "oil": {
-      "value": 861.68,
+      "value": 806.35,
       "unit": "£ / 900 litres (NI average)",
-      "observed_date": "26 November 2026",
+      "observed_date": "17 December 2026",
+      "source_url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
+      "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
-      "stale": true,
-      "age_days": 29,
-      "change": null
+      "stale": false,
+      "age_days": 8,
+      "change": -55.33
     },
     "petrol": {
-      "value": 146.7,
+      "value": 139.5,
       "unit": "pence / litre (NI average)",
-      "observed_date": "26 November 2026",
+      "observed_date": "25 December 2026",
+      "source_url": "https://www.consumercouncil.org.uk/ni-fuel-checker",
+      "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
-      "stale": true,
-      "age_days": 29,
-      "change": null
+      "stale": false,
+      "age_days": 0,
+      "change": -7.2
     },
     "diesel": {
-      "value": 179,
+      "value": 168.3,
       "unit": "pence / litre (NI average)",
-      "observed_date": "26 November 2026",
+      "observed_date": "25 December 2026",
+      "source_url": "https://www.consumercouncil.org.uk/ni-fuel-checker",
+      "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
-      "stale": true,
-      "age_days": 29,
-      "change": null
+      "stale": false,
+      "age_days": 0,
+      "change": -10.7
     },
-    "status": "ok"
+    "status": "unavailable",
+    "source_checks": {
+      "https://www.consumercouncil.org.uk/home-heating/price-checker": {
+        "status": "unavailable",
+        "checked_at": "2026-12-25T18:42:11.629660+00:00",
+        "reason": "HTTPError: HTTP Error 403: Forbidden"
+      },
+      "https://www.consumercouncil.org.uk/ni-fuel-checker": {
+        "status": "unavailable",
+        "checked_at": "2026-12-25T18:42:11.629660+00:00",
+        "reason": "HTTPError: HTTP Error 403: Forbidden"
+      }
+    }
   },
   "traffic": {
     "incidents": {
@@ -10085,14 +10103,25 @@
   },
   "security": {
     "threat": {
-      "status": "unavailable",
-      "checked_at": "2026-12-25T18:12:18.966861+00:00",
-      "verified_at": null,
-      "levels": null
+      "status": "ok",
+      "checked_at": "2026-12-25T18:42:11.629660+00:00",
+      "verified_at": "2026-12-25T18:42:11.629660+00:00",
+      "levels": {
+        "uk": {
+          "level": "SEVERE",
+          "changed_on": null
+        },
+        "ni": {
+          "level": "SUBSTANTIAL",
+          "changed_on": null
+        }
+      },
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/terrorism-national-emergency/terrorism-threat-levels"
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-25T18:12:18.966861+00:00",
+      "checked_at": "2026-12-25T18:42:11.629660+00:00",
       "items": []
     }
   }
