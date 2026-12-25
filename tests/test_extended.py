@@ -1,5 +1,7 @@
 import importlib.util
 import pathlib
+import datetime as dt
+import email.utils
 import unittest
 
 P=pathlib.Path(__file__).resolve().parents[1]/'scripts'/'extended.py'
@@ -19,8 +21,13 @@ class ExtendedTests(unittest.TestCase):
   p=m.extract_prices('900 litres £861.68', 'Diesel average price free today')
   self.assertEqual(p['status'],'unavailable')
  def test_rss_future_excluded(self):
-  xml=b'<rss><channel><item><title>Tomorrow news</title><link>https://example.org/x</link><pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate></item></channel></rss>'
+  future=email.utils.format_datetime(m.NOW+dt.timedelta(days=1),usegmt=True)
+  xml=f'<rss><channel><item><title>Tomorrow news</title><link>https://example.org/x</link><pubDate>{future}</pubDate></item></channel></rss>'.encode()
   self.assertEqual(m.parse_rss(xml,'test'),[])
+ def test_rss_recent_included(self):
+  recent=email.utils.format_datetime(m.NOW-dt.timedelta(hours=1),usegmt=True)
+  xml=f'<rss><channel><item><title>Recent news</title><link>https://example.org/x</link><pubDate>{recent}</pubDate></item></channel></rss>'.encode()
+  self.assertEqual([item['title'] for item in m.parse_rss(xml,'test')],['Recent news'])
  def test_weather_labels(self):
   self.assertFalse(m.is_recent(None))
 if __name__=='__main__':unittest.main()
