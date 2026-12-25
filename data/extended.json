@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:42:11.629660+00:00",
+  "generated_at": "2026-12-25T18:43:14.167033+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T18:42:11.629660+00:00",
+      "checked_at": "2026-12-25T18:43:14.167033+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T18:42:11.629660+00:00",
+      "checked_at": "2026-12-25T18:43:14.167033+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -461,12 +461,12 @@
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-25T18:42:11.629660+00:00",
+        "checked_at": "2026-12-25T18:43:14.167033+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-25T18:42:11.629660+00:00",
+        "checked_at": "2026-12-25T18:43:14.167033+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -10104,8 +10104,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2026-12-25T18:42:11.629660+00:00",
-      "verified_at": "2026-12-25T18:42:11.629660+00:00",
+      "checked_at": "2026-12-25T18:43:14.167033+00:00",
+      "verified_at": "2026-12-25T18:43:14.167033+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10121,7 +10121,7 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-25T18:42:11.629660+00:00",
+      "checked_at": "2026-12-25T18:43:14.167033+00:00",
       "items": []
     }
   }
