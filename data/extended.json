@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:54:49.918993+00:00",
+  "generated_at": "2026-12-25T02:47:47.978644+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,17 +7,17 @@
         {
           "date": "2026-12-25",
           "max_c": 13.2,
-          "min_c": 10.3,
+          "min_c": 10.5,
           "rain_pct": 84,
           "wind_kmh": 23.0,
-          "weather_code": 55
+          "weather_code": 61
         },
         {
           "date": "2026-12-26",
-          "max_c": 11.1,
-          "min_c": 3.8,
+          "max_c": 11.2,
+          "min_c": 4.1,
           "rain_pct": 100,
-          "wind_kmh": 26.1,
+          "wind_kmh": 25.6,
           "weather_code": 55
         },
         {
@@ -25,8 +25,8 @@
           "max_c": 11.1,
           "min_c": 4.9,
           "rain_pct": 24,
-          "wind_kmh": 28.4,
-          "weather_code": 51
+          "wind_kmh": 25.9,
+          "weather_code": 3
         },
         {
           "date": "2026-12-28",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T00:54:49.918993+00:00",
+      "checked_at": "2026-12-25T02:47:47.978644+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,16 +143,16 @@
       "days": [
         {
           "date": "2026-12-25",
-          "max_c": 13.6,
-          "min_c": 12.5,
+          "max_c": 14.1,
+          "min_c": 12.3,
           "rain_pct": 0,
-          "wind_kmh": 16.6,
+          "wind_kmh": 15.8,
           "weather_code": 3
         },
         {
           "date": "2026-12-26",
           "max_c": 12.7,
-          "min_c": 6.6,
+          "min_c": 6.5,
           "rain_pct": 85,
           "wind_kmh": 28.1,
           "weather_code": 61
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T00:54:49.918993+00:00",
+      "checked_at": "2026-12-25T02:47:47.978644+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
+          "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-25T02:05:23+00:00"
+        },
+        {
+          "title": "Royal Family to attend traditional Christmas service at Sandringham",
+          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-25T01:59:32+00:00"
+        },
         {
           "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
           "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
@@ -296,18 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-24T22:28:24+00:00"
-        },
-        {
-          "title": "Man, 18, dies after being hit by police car",
-          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-24T20:20:43+00:00"
-        },
-        {
-          "title": "Couple told to move caravan parked outside their flood-wrecked home",
-          "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-24T18:33:42+00:00"
         }
       ],
       "Northern Ireland": [
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 31
+          "count": 32
         },
         {
           "source": "BBC Politics",
@@ -10099,13 +10099,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-25T00:54:49.918993+00:00",
+      "checked_at": "2026-12-25T02:47:47.978644+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-25T00:54:49.918993+00:00",
+      "checked_at": "2026-12-25T02:47:47.978644+00:00",
       "items": []
     }
   }
