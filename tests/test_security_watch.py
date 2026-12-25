@@ -2,7 +2,7 @@ import datetime as dt
 import unittest
 
 from scripts.extended import TextParser
-from scripts.security_watch import MI5, collect_security, parse_levels, parse_local_notices
+from scripts.security_watch import MI5, GOVUK, collect_security, parse_levels, parse_local_notices
 
 
 MI5_PAGE = b"""
@@ -44,6 +44,20 @@ class SecurityWatchTests(unittest.TestCase):
         notices = parse_local_notices(PSNI_PAGE.decode())
         self.assertEqual(len(notices), 1)
         self.assertEqual(notices[0]['url'], 'https://www.psni.police.uk/latest-news/nearby')
+
+    def test_govuk_fallback(self):
+        now = dt.datetime(2026, 12, 25, tzinfo=dt.timezone.utc)
+        page = b'<h2>National threat level</h2><p>The threat to the UK (England, Wales, Scotland and Northern Ireland) from terrorism is severe.</p><h2>Northern Ireland-related threat level</h2><p>The threat to Northern Ireland from Northern Ireland-related terrorism is substantial.</p>'
+        first = collect_security(lambda url: MI5_PAGE if url == MI5 else PSNI_PAGE, TextParser, {}, now)
+        def get(url):
+            if url == MI5:
+                raise OSError('HTTP 403')
+            return page if url == GOVUK else PSNI_PAGE
+        second = collect_security(get, TextParser, first, now + dt.timedelta(hours=2))
+        self.assertEqual(second['threat']['status'], 'ok')
+        self.assertEqual(second['threat']['source'], 'GOV.UK')
+        self.assertEqual(second['threat']['levels'], first['threat']['levels'])
+        self.assertNotEqual(second['threat']['verified_at'], first['threat']['verified_at'])
 
     def test_failed_mi5_check_keeps_previous_verification_date(self):
         now = dt.datetime(2026, 11, 28, tzinfo=dt.timezone.utc)
