@@ -318,14 +318,14 @@ render();document.getElementById('printBtn').addEventListener('click',()=>window
  function render(v){last=v;window.localWatch.traffic(v);window.securityWatch.render(v);let date=v.generated_at?new Date(v.generated_at):null;let stale=!date||Date.now()-date.getTime()>6*3600000;
   $('weatherStamp').textContent=stale?'Data may be stale':'Collected '+dateText(v.generated_at);$('newsStamp').textContent=stale?'Headlines may be stale':'Updated '+dateText(v.generated_at);
   for(const [name,mini,full] of [['County Down','downForecast','down16'],['London','londonForecast','london16']]){let d=v.weather?.[name];daysInto(mini,d?.days,false);daysInto(full,d?.days,true);}
-  renderNews();const f=v.fuel||{};$('fuelStamp').textContent=stale?'Prices not current':'Consumer Council NI';$('oilPrice').textContent=fuelText(f.oil,'£');$('petrolPrice').textContent=fuelText(f.petrol,'')+(f.petrol?'p':'');$('dieselPrice').textContent=fuelText(f.diesel,'')+(f.diesel?'p':'');for (const fuel of ['oil','petrol','diesel']) {
+  renderNews();const f=v.fuel||{};$('fuelStamp').textContent=stale?'Prices not current':f.status==='ok'?'Consumer Council NI':f.status==='partial'?'Some price checks unavailable':'Live price check unavailable';$('oilPrice').textContent=fuelText(f.oil,'£');$('petrolPrice').textContent=fuelText(f.petrol,'')+(f.petrol?'p':'');$('dieselPrice').textContent=fuelText(f.diesel,'')+(f.diesel?'p':'');for (const fuel of ['oil','petrol','diesel']) {
    const reading=f[fuel];
    const unit=fuel==='oil'?'':'p/L';
    const change=reading?.change;
    const delta=Number.isFinite(change) ? (change===0?'No change':(change>0?'↑ ':'↓ ')+(fuel==='oil'?'£':'')+Math.abs(change).toFixed(fuel==='oil'?2:1)+unit+' vs previous reading') : '';
-   $(fuel+'Reading').textContent=reading?[reading.observed_date,reading.saved?'Saved price':'',delta].filter(Boolean).join(' · '):'';
+   $(fuel+'Reading').textContent=reading?[reading.observed_date,reading.stale?'Stale price':reading.saved?'Saved price':'',delta].filter(Boolean).join(' · '):'';
   }
-  $('fuelNote').textContent='NI averages. Check the original source for supplier and forecourt prices.';
+  $('fuelNote').textContent='NI averages. Saved or stale readings are not live prices. Check the original source for supplier and forecourt prices.';
  }
  async function load(){try{let response=await fetch('data/extended.json?t='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);render(await response.json());}catch(e){window.localWatch.traffic(null);window.securityWatch.render(last, true);$('weatherStamp').textContent='Feed unavailable';$('newsStamp').textContent='Feed unavailable';$('fuelStamp').textContent='Feed unavailable';}}
  load();setInterval(load,5*60*1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load();});

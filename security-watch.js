@@ -30,10 +30,11 @@
     const levels = valid ? threat.levels : baseline;
     const check = format(threat?.checked_at, true);
     const verified = valid ? format(threat.verified_at, true) : '28 Nov 2026';
+    const source = threat?.source === 'GOV.UK' ? 'GOV.UK' : 'MI5';
     const current = !refreshFailed && valid && threat.status === 'ok' && fresh(threat.checked_at);
     status.textContent = current
-      ? 'MI5 source checked ' + check + ' UK'
-      : (refreshFailed ? 'Dashboard refresh failed. ' : check ? (threat.status === 'ok' ? 'MI5 check stale · ' : 'MI5 check unsuccessful · ') + check + ' UK. ' : '') +
+      ? source + ' source checked ' + check + ' UK'
+      : (refreshFailed ? 'Dashboard refresh failed. ' : check ? (threat.status === 'ok' ? 'Official check stale · ' : 'Official check unsuccessful · ') + check + ' UK. ' : '') +
         'Showing last verified assessment' + (verified ? ' (' + verified + (valid ? ' UK' : '') + ')' : '') + '.';
     for (const key of ['ni','uk']) {
       const item = levels[key];
