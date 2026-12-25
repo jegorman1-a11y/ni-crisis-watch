@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:36:14.316161+00:00",
+  "generated_at": "2026-12-25T22:38:21.788496+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -7,33 +7,33 @@
         {
           "date": "2026-12-25",
           "max_c": 12.9,
-          "min_c": 9.9,
+          "min_c": 9.6,
           "rain_pct": 78,
           "wind_kmh": 18.4,
-          "weather_code": 51
+          "weather_code": 53
         },
         {
           "date": "2026-12-26",
-          "max_c": 10.9,
-          "min_c": 4.3,
+          "max_c": 10.5,
+          "min_c": 4.2,
           "rain_pct": 100,
-          "wind_kmh": 25.2,
+          "wind_kmh": 30.6,
           "weather_code": 61
         },
         {
           "date": "2026-12-27",
           "max_c": 11.4,
-          "min_c": 3.8,
+          "min_c": 3.9,
           "rain_pct": 31,
           "wind_kmh": 31.7,
-          "weather_code": 51
+          "weather_code": 55
         },
         {
           "date": "2026-12-28",
           "max_c": 9.1,
           "min_c": 6.7,
           "rain_pct": 18,
-          "wind_kmh": 28.1,
+          "wind_kmh": 27.3,
           "weather_code": 3
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T20:36:14.316161+00:00",
+      "checked_at": "2026-12-25T22:38:21.788496+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -151,18 +151,18 @@
         },
         {
           "date": "2026-12-26",
-          "max_c": 12.9,
+          "max_c": 12.8,
           "min_c": 6.2,
           "rain_pct": 98,
-          "wind_kmh": 27.7,
+          "wind_kmh": 26.6,
           "weather_code": 61
         },
         {
           "date": "2026-12-27",
-          "max_c": 10.8,
-          "min_c": 5.6,
+          "max_c": 11.2,
+          "min_c": 5.3,
           "rain_pct": 6,
-          "wind_kmh": 17.2,
+          "wind_kmh": 18.7,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T20:36:14.316161+00:00",
+      "checked_at": "2026-12-25T22:38:21.788496+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -350,35 +350,42 @@
           "published_at": "2026-12-25T20:31:27+00:00"
         },
         {
+          "title": "‘We have a lot of financial trouble’: Christmas dinner served up to 500 people at the RDS - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRTVXNVFaZTN0bnVUMzRvTEhIZGxhYkRPTVpqVHFZT3pDZFQtUF9OWEJiT3JDbk1ZcGo0WmVkX3B4ek03YW9Ec2ZSSW90eWYtYlRRWGNEX0x0WnVOaUNkYXB0OWZRUUFERWZfSDNLLUR5X3ZzZkE2aFVmcDdaMzNYejBJbUxkaWM4WnBTR0EzY3F6RWhOUFhRSlVFUzBSVW5NYWpvSHppLTRiNmp1bVdmalFEdm1DV3FOMGlFQS1GZEVUSXgzOV9OcDN5d3E4Zw?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-25T18:01:01+00:00"
+        },
+        {
           "title": "NI volunteers bring 'joy' to those in need on Christmas",
           "url": "https://www.rte.ie/news/2026/1225/1604042-belfast-volunteers-christmas/",
           "source": "RTÉ News",
           "published_at": "2026-12-25T17:31:13+00:00"
         },
         {
-          "title": "Man critically injured in Christmas Day shooting in Finglas - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWJWODhCTlVBUFJpclI5TlFFQmQtaEhpY2FoUzdKRUluMm92MzlFQ0hCWFNDLVoyd3BZbGxhdUNvd2pYN2xMZEdCMjlJT19KV0VybnlOV3lxMFRqT2lPSjYtLXNuTl85bm5YbVppeGQ0clVIQUtiNzNZVHpjb193Mnh4M053bEVKelRNUUpmT3lmRTExeGZSQU9HTGJHZFM1cmFQX1RzcllSZ2pTWTVlT0g0eG5oR3FaQ0RUeHVn?oc=5",
+          "title": "‘It just makes you feel alive’: Hundreds take a Christmas dip for Galway charity Cope - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ1ZFMVQ5TmZ6UWt1Wm5KOTVIYWZPTTNyVW9vMDlnbmpSNXIxZjJtUklMTi0zd0hZYV9aVm0wZW9JaTZwVDFTVzFfZEg4UmMyN3g0V1VJRXNLWU8wdkVKY2JfZjBpSjNBeEZqdWNYMkdFLXZsbC1NejI0RUNWMHkyY2VaV0tLY2FQM2tqazh6Q3FQYmZMdEdTUDFsYlNXSFU4VDFILTF6SkdnY0ExeEZZb3hGZFh6cHd0UV9OQmxKN1o0dw?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-25T16:39:17+00:00"
+          "published_at": "2026-12-25T17:16:23+00:00"
         },
         {
-          "title": "Northern Irish group bridging communities with pagan Christmas tradition - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQno1YVljdThzaVJkeEZ6OG1NX1pPdnFFR1Izd1ZKenlOc3pUamdsaDVaTllBRGNtdzk1akc3WElib09jZmVuYUxZSTFzTnJLSkcyQ3JXWlpNNXNrb2drTzhDYTBtVWJ1eXRvS0lQQlkyNmNJTzlzQzBtZHE2STdFcDJSSTYwbmNFbFBFVTZGbnZBY1p1V2h6bWxwek80Qkh4dkI2NXVoQUgwQTIweWd2bk94MU10YUhuVDdrQ0FLSk85VVByTGVmMXZWSmZZMk0?oc=5",
+          "title": "Unseasonably warm weather attracts big crowds for sea dip and Goal Mile in Dublin - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTFPcXQtOG9ncnhPZnlUb2xJMlpVX2VlS29LTHRUUGRrV1Z3QlRiaVkxRGc3bUxwUmpVN2x1ZUV4eS1wcThNVlhHSHYybXBHNnFaaTdRdDJFMElIZVZTSjl2SHVoakJraVZpR1FGcm9LZnFSdU5GU2tQZVd5aHZhWWJkZVc3RlpvZmFabHFXTmJWTDdiWjllUjMwbFVSUFBYMUZGTFBDSEE4X1NpV2pWX0JDcHRlb0Ryb2pHY3dCZkQySzZoWnlJ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-25T16:30:35+00:00"
-        },
-        {
-          "title": "Christmas Day dip 'never been better' for Dublin swimmers",
-          "url": "https://www.rte.ie/news/dublin/2026/1225/1604041-dublin-christmas-day-swim/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-25T14:44:27+00:00"
+          "published_at": "2026-12-25T17:10:41+00:00"
         }
       ]
     },
     "priority": {
       "UK": [],
       "Northern Ireland": [],
-      "Republic of Ireland": []
+      "Republic of Ireland": [
+        {
+          "title": "Christmas storm disrupts more than 1,000 US flights and leaves 230,000 homes without power - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnNjTFloaFVnSGIzdTRYUFNCdVdXNkZNMU9Dd29WQ3oyLVc2bWFfR3E5R2ZmMzVoeW9QeVc5eWNUaEJPRGVoNXhMYlRVcFF5R2Z6SkVCNUdQeDMxNkZfcFJ1YlNkT1RBUEs3WFVCb2J4aVljTS1NcXhndHpYR25rVlhVMDZWdElxcmFURlhaOFZWeEdIc2xuTGlENko?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-25T15:33:29+00:00"
+        }
+      ]
     },
     "sources": {
       "UK": [
@@ -461,12 +468,12 @@
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-25T20:36:14.316161+00:00",
+        "checked_at": "2026-12-25T22:38:21.788496+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-25T20:36:14.316161+00:00",
+        "checked_at": "2026-12-25T22:38:21.788496+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -10104,8 +10111,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2026-12-25T20:36:14.316161+00:00",
-      "verified_at": "2026-12-25T20:36:14.316161+00:00",
+      "checked_at": "2026-12-25T22:38:21.788496+00:00",
+      "verified_at": "2026-12-25T22:38:21.788496+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10121,7 +10128,7 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-25T20:36:14.316161+00:00",
+      "checked_at": "2026-12-25T22:38:21.788496+00:00",
       "items": []
     }
   }
