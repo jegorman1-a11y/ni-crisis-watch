@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T00:55:12.430333+00:00",
-  "checked_day": "2026-12-24",
+  "checked_at": "2026-12-25T00:54:55.655744+00:00",
+  "checked_day": "2026-12-25",
   "rows": [
     {
       "area": "Northern Ireland",
@@ -10,7 +10,7 @@
       "expected": 390,
       "source": "NISRA",
       "url": "https://www.nisra.gov.uk/news/weekly-registered-deaths-417-week-ending-11-december-2026",
-      "status": "saved"
+      "status": "ok"
     },
     {
       "area": "United Kingdom",
