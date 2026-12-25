@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-25T10:42:46.874426+00:00",
+  "generated_at": "2026-12-25T18:12:18.966861+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-25",
-          "max_c": 13.1,
-          "min_c": 9.6,
-          "rain_pct": 87,
-          "wind_kmh": 21.6,
-          "weather_code": 55
+          "max_c": 12.9,
+          "min_c": 10.1,
+          "rain_pct": 78,
+          "wind_kmh": 18.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-26",
-          "max_c": 9.9,
-          "min_c": 4.4,
+          "max_c": 10.3,
+          "min_c": 4.2,
           "rain_pct": 100,
-          "wind_kmh": 28.1,
+          "wind_kmh": 29.5,
           "weather_code": 61
         },
         {
           "date": "2026-12-27",
-          "max_c": 11.1,
-          "min_c": 4.6,
-          "rain_pct": 24,
-          "wind_kmh": 28.8,
+          "max_c": 11.2,
+          "min_c": 4.0,
+          "rain_pct": 31,
+          "wind_kmh": 31.7,
           "weather_code": 51
         },
         {
           "date": "2026-12-28",
           "max_c": 9.9,
           "min_c": 7.2,
-          "rain_pct": 10,
+          "rain_pct": 18,
           "wind_kmh": 26.6,
           "weather_code": 51
         },
@@ -64,7 +64,7 @@
           "date": "2027-01-01",
           "max_c": 2.2,
           "min_c": 0.0,
-          "rain_pct": 57,
+          "rain_pct": 37,
           "wind_kmh": 21.1,
           "weather_code": 45
         },
@@ -72,7 +72,7 @@
           "date": "2027-01-02",
           "max_c": 1.9,
           "min_c": -0.5,
-          "rain_pct": 53,
+          "rain_pct": 46,
           "wind_kmh": 18.9,
           "weather_code": 45
         },
@@ -80,7 +80,7 @@
           "date": "2027-01-03",
           "max_c": 2.4,
           "min_c": -0.7,
-          "rain_pct": 18,
+          "rain_pct": 25,
           "wind_kmh": 19.9,
           "weather_code": 45
         },
@@ -88,7 +88,7 @@
           "date": "2027-01-04",
           "max_c": 4.6,
           "min_c": 1.9,
-          "rain_pct": 47,
+          "rain_pct": 39,
           "wind_kmh": 29.8,
           "weather_code": 85
         },
@@ -104,7 +104,7 @@
           "date": "2027-01-06",
           "max_c": 10.0,
           "min_c": -0.7,
-          "rain_pct": 33,
+          "rain_pct": 36,
           "wind_kmh": 43.5,
           "weather_code": 80
         },
@@ -120,7 +120,7 @@
           "date": "2027-01-08",
           "max_c": 6.2,
           "min_c": 3.7,
-          "rain_pct": null,
+          "rain_pct": 40,
           "wind_kmh": 37.2,
           "weather_code": 1
         },
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T10:42:46.874426+00:00",
+      "checked_at": "2026-12-25T18:12:18.966861+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,25 +143,25 @@
       "days": [
         {
           "date": "2026-12-25",
-          "max_c": 13.9,
-          "min_c": 12.3,
-          "rain_pct": 0,
+          "max_c": 13.6,
+          "min_c": 12.4,
+          "rain_pct": 1,
           "wind_kmh": 15.5,
           "weather_code": 3
         },
         {
           "date": "2026-12-26",
           "max_c": 12.8,
-          "min_c": 6.5,
-          "rain_pct": 91,
-          "wind_kmh": 29.2,
+          "min_c": 6.4,
+          "rain_pct": 98,
+          "wind_kmh": 26.6,
           "weather_code": 63
         },
         {
           "date": "2026-12-27",
           "max_c": 10.1,
-          "min_c": 5.2,
-          "rain_pct": 18,
+          "min_c": 5.1,
+          "rain_pct": 6,
           "wind_kmh": 17.3,
           "weather_code": 3
         },
@@ -169,7 +169,7 @@
           "date": "2026-12-28",
           "max_c": 10.4,
           "min_c": 8.1,
-          "rain_pct": 3,
+          "rain_pct": 2,
           "wind_kmh": 17.3,
           "weather_code": 3
         },
@@ -177,7 +177,7 @@
           "date": "2026-12-29",
           "max_c": 11.6,
           "min_c": 8.1,
-          "rain_pct": 25,
+          "rain_pct": 38,
           "wind_kmh": 23.0,
           "weather_code": 61
         },
@@ -185,7 +185,7 @@
           "date": "2026-12-30",
           "max_c": 8.8,
           "min_c": 5.9,
-          "rain_pct": 21,
+          "rain_pct": 37,
           "wind_kmh": 20.5,
           "weather_code": 61
         },
@@ -201,7 +201,7 @@
           "date": "2027-01-01",
           "max_c": 4.9,
           "min_c": 0.2,
-          "rain_pct": 38,
+          "rain_pct": 31,
           "wind_kmh": 18.2,
           "weather_code": 86
         },
@@ -209,7 +209,7 @@
           "date": "2027-01-02",
           "max_c": 1.4,
           "min_c": -3.6,
-          "rain_pct": 51,
+          "rain_pct": 45,
           "wind_kmh": 20.6,
           "weather_code": 86
         },
@@ -217,7 +217,7 @@
           "date": "2027-01-03",
           "max_c": -0.2,
           "min_c": -4.5,
-          "rain_pct": 31,
+          "rain_pct": 22,
           "wind_kmh": 7.3,
           "weather_code": 0
         },
@@ -225,7 +225,7 @@
           "date": "2027-01-04",
           "max_c": 4.8,
           "min_c": -3.6,
-          "rain_pct": 33,
+          "rain_pct": 32,
           "wind_kmh": 19.1,
           "weather_code": 51
         },
@@ -233,7 +233,7 @@
           "date": "2027-01-05",
           "max_c": 4.9,
           "min_c": -0.1,
-          "rain_pct": 31,
+          "rain_pct": 30,
           "wind_kmh": 18.8,
           "weather_code": 80
         },
@@ -241,7 +241,7 @@
           "date": "2027-01-06",
           "max_c": 6.0,
           "min_c": -1.3,
-          "rain_pct": 33,
+          "rain_pct": 23,
           "wind_kmh": 22.0,
           "weather_code": 51
         },
@@ -249,7 +249,7 @@
           "date": "2027-01-07",
           "max_c": 12.7,
           "min_c": 6.1,
-          "rain_pct": 43,
+          "rain_pct": 31,
           "wind_kmh": 22.7,
           "weather_code": 51
         },
@@ -257,7 +257,7 @@
           "date": "2027-01-08",
           "max_c": 10.4,
           "min_c": 4.4,
-          "rain_pct": null,
+          "rain_pct": 31,
           "wind_kmh": 17.9,
           "weather_code": 51
         },
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T10:42:46.874426+00:00",
+      "checked_at": "2026-12-25T18:12:18.966861+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,43 @@
     "stories": {
       "UK": [
         {
-          "title": "Camilla to miss traditional service at Sandringham due to flu",
+          "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-25T15:33:54+00:00"
+        },
+        {
+          "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+          "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-25T15:19:36+00:00"
+        },
+        {
+          "title": "Watch: The King's Christmas message in full",
+          "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-25T15:10:04+00:00"
+        },
+        {
+          "title": "Camilla misses traditional service at Sandringham due to flu",
           "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-25T10:32:25+00:00"
+          "published_at": "2026-12-25T14:18:05+00:00"
         },
         {
-          "title": "UK records its mildest Christmas Day morning on record",
-          "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+          "title": "Royals attend Christmas Day church service without Queen Camilla",
+          "url": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-25T09:58:08+00:00"
-        },
-        {
-          "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-          "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T08:19:46+00:00"
-        },
-        {
-          "title": "Owner of 'best beach hut' explains Britain's obsession with them",
-          "url": "https://www.bbc.co.uk/news/articles/cm62plg9j85jo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T05:38:55+00:00"
-        },
-        {
-          "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
-          "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T02:05:23+00:00"
+          "published_at": "2026-12-25T12:35:46+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "Warmest start to Christmas Day on NI record",
+          "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-25T10:48:04+00:00"
+        },
         {
           "title": "School band pipes festive cheer to nine nursing homes in a day",
           "url": "https://www.bbc.co.uk/news/articles/cx4gg4eqgq3zo?at_medium=RSS&at_campaign=rss",
@@ -334,84 +340,64 @@
           "url": "https://www.bbc.co.uk/news/articles/ckx22nyj7yngo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-24T20:44:36+00:00"
-        },
-        {
-          "title": "Warmest Christmas Eve on record for Northern Ireland",
-          "url": "https://www.bbc.co.uk/news/articles/c8lyyv3n21l2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-24T14:54:46+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Christmas travel chaos in US amid powerful winter storm",
-          "url": "https://www.rte.ie/news/us/2026/1225/1604035-us-weather/",
+          "title": "NI volunteers bring 'joy' to those in need on Christmas",
+          "url": "https://www.rte.ie/news/2026/1225/1604042-belfast-volunteers-christmas/",
           "source": "RTÉ News",
-          "published_at": "2026-12-25T10:20:20+00:00"
+          "published_at": "2026-12-25T17:31:13+00:00"
         },
         {
-          "title": "Man, 20s, critically injured in Finglas shooting incident",
-          "url": "https://www.rte.ie/news/ireland/2026/1225/1604032-finglas-investigation/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-25T09:41:00+00:00"
-        },
-        {
-          "title": "Japan says data of 300,000 people exposed after hack",
-          "url": "https://www.rte.ie/news/world/2026/1225/1604033-japan-data-breach/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-25T09:25:25+00:00"
-        },
-        {
-          "title": "Man injured in Christmas Day hit and run incident in Co Cavan - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUZQZnJhbTh4c2EzRkNsQmZwaHdYS25JRUVmSnhpcUpGWm5TeUxVWFFLd1ZHMXlIVG1CZTk4ekpSRWxjajZwQmoyd1pjWm9GZEd6azV6RF9TdjA2bU00dXk3QnpiSFJqX01hSVVjTXY1VU9HUmtSSGhJWmVnZTF5eXR1T3RzajViQUVHbHpqSzBnNlI5VDdfLWFDUzRHUzFHMFRBVk81NHBmaWNq?oc=5",
+          "title": "Northern Irish group bridging communities with pagan Christmas tradition - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQno1YVljdThzaVJkeEZ6OG1NX1pPdnFFR1Izd1ZKenlOc3pUamdsaDVaTllBRGNtdzk1akc3WElib09jZmVuYUxZSTFzTnJLSkcyQ3JXWlpNNXNrb2drTzhDYTBtVWJ1eXRvS0lQQlkyNmNJTzlzQzBtZHE2STdFcDJSSTYwbmNFbFBFVTZGbnZBY1p1V2h6bWxwek80Qkh4dkI2NXVoQUgwQTIweWd2bk94MU10YUhuVDdrQ0FLSk85VVByTGVmMXZWSmZZMk0?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-25T08:28:01+00:00"
+          "published_at": "2026-12-25T16:30:35+00:00"
         },
         {
-          "title": "Investigation after man injured in Cavan hit-and-run",
-          "url": "https://www.rte.ie/news/ireland/2026/1225/1604030-ballinagh-cavan-rte/",
+          "title": "Man critically injured in Christmas Day shooting in Finglas - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWJWODhCTlVBUFJpclI5TlFFQmQtaEhpY2FoUzdKRUluMm92MzlFQ0hCWFNDLVoyd3BZbGxhdUNvd2pYN2xMZEdCMjlJT19KV0VybnlOV3lxMFRqT2lPSjYtLXNuTl85bm5YbVppeGQ0clVIQUtiNzNZVHpjb193Mnh4M053bEVKelRNUUpmT3lmRTExeGZSQU9HTGJHZFM1cmFQX1RzcllSZ2pTWTVlT0g0eG5oR3FaQ0RUeHVn?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-25T15:06:43+00:00"
+        },
+        {
+          "title": "Christmas Day dip 'never been better' for Dublin swimmers",
+          "url": "https://www.rte.ie/news/dublin/2026/1225/1604041-dublin-christmas-day-swim/",
           "source": "RTÉ News",
-          "published_at": "2026-12-25T08:15:59+00:00"
+          "published_at": "2026-12-25T14:44:27+00:00"
+        },
+        {
+          "title": "Florida places sanctions on Ireland over ban on goods from Israeli settlements - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRkNhZk5oY1U4OHF0X2RrS1owbW1rSGFxdzd1M0M2NEM3eDFBTm9ESks4czNPNmo2bmJrUkt4clNvOTJsbXBuWExObzZkQXRuX2oxdXJaaFpFMm81ZnJaXzFMektUV1Z5RXJOMmxTZDFTQUMxcjk2SDEwNmE2ZlVFSWxJUklibVhGMUhvbXE3ZkFWVGtja1BOeEItT3VyanBLWGhDbTMxTUljSWlHS19RaXZZWTdIbFJFaFUweE96aWZldkl6?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-25T11:05:12+00:00"
         }
       ]
     },
     "priority": {
-      "UK": [
-        {
-          "title": "Couple told to move caravan parked outside their flood-wrecked home",
-          "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-24T18:33:42+00:00"
-        }
-      ],
+      "UK": [],
       "Northern Ireland": [],
-      "Republic of Ireland": [
-        {
-          "title": "Christmas travel chaos in US amid powerful winter storm",
-          "url": "https://www.rte.ie/news/us/2026/1225/1604035-us-weather/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-25T10:20:20+00:00"
-        }
-      ]
+      "Republic of Ireland": []
     },
     "sources": {
       "UK": [
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 32
+          "count": 24
         },
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 44
+          "count": 37
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 29
+          "count": 27
         },
         {
           "source": "BBC NI Politics",
@@ -9945,12 +9931,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:45065c19e875522624c85a93",
-          "title": "U1516, AILEACH ROAD, LONDONDERRY - Lane closure with Diversionary Measures, U1516, AILEACH ROAD, LONDONDERRY",
-          "summary": "Scheme Extents Roadworks will operate from 09:30 on Sun 27th Sep 2026 to 16:30 on Fri 25th Dec 2026. Reason: Civils works on Aileach Rd Diversion in place. Alternative Route Via: Diversion 1: U1516 AILEACH ROAD, U1516 HEWITT ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:d872742341c38ba9a31ac3d5",
           "title": "U4016, MULLAGHSANDALL ROAD, CARNALBANAGH - Lane closure, U4016, MULLAGHSANDALL ROAD, CARNALBANAGH",
           "summary": "Lane Closure Roadworks will operate from Sun 27th Sep 2026 to Fri 26th Mar 2027. Continuously from first day / last day on following times:- Sun 27 Sep 08:00 2026 Date End Fri 26 Mar 2027 17:00 : Continuous. Do restrictions permit access to emergency vehicles? : Yes Additional details : Access to be maintained for residents and emergency services. Additional TTR Information : Continuous restrictio",
@@ -10106,13 +10086,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-25T10:42:46.874426+00:00",
+      "checked_at": "2026-12-25T18:12:18.966861+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-25T10:42:46.874426+00:00",
+      "checked_at": "2026-12-25T18:12:18.966861+00:00",
       "items": []
     }
   }
