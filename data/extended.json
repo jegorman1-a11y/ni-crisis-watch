@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T08:51:17.783243+00:00",
+  "generated_at": "2026-12-25T10:42:46.874426+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2026-12-25",
-          "max_c": 12.8,
+          "max_c": 13.1,
           "min_c": 9.6,
           "rain_pct": 87,
-          "wind_kmh": 22.3,
+          "wind_kmh": 21.6,
           "weather_code": 55
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T08:51:17.783243+00:00",
+      "checked_at": "2026-12-25T10:42:46.874426+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,7 +143,7 @@
       "days": [
         {
           "date": "2026-12-25",
-          "max_c": 14.1,
+          "max_c": 13.9,
           "min_c": 12.3,
           "rain_pct": 0,
           "wind_kmh": 15.5,
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T08:51:17.783243+00:00",
+      "checked_at": "2026-12-25T10:42:46.874426+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,22 @@
     "stories": {
       "UK": [
         {
+          "title": "Camilla to miss traditional service at Sandringham due to flu",
+          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-25T10:32:25+00:00"
+        },
+        {
+          "title": "UK records its mildest Christmas Day morning on record",
+          "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-25T09:58:08+00:00"
+        },
+        {
           "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
           "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-25T08:19:46+00:00"
-        },
-        {
-          "title": "Royal Family to attend traditional Christmas service at Sandringham",
-          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T07:49:35+00:00"
         },
         {
           "title": "Owner of 'best beach hut' explains Britain's obsession with them",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-25T02:05:23+00:00"
-        },
-        {
-          "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T00:27:01+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,34 +344,34 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Man seriously injured in Cavan hit-and-run incident",
+          "title": "Christmas travel chaos in US amid powerful winter storm",
+          "url": "https://www.rte.ie/news/us/2026/1225/1604035-us-weather/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-25T10:20:20+00:00"
+        },
+        {
+          "title": "Man, 20s, critically injured in Finglas shooting incident",
+          "url": "https://www.rte.ie/news/ireland/2026/1225/1604032-finglas-investigation/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-25T09:41:00+00:00"
+        },
+        {
+          "title": "Japan says data of 300,000 people exposed after hack",
+          "url": "https://www.rte.ie/news/world/2026/1225/1604033-japan-data-breach/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-25T09:25:25+00:00"
+        },
+        {
+          "title": "Man injured in Christmas Day hit and run incident in Co Cavan - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUZQZnJhbTh4c2EzRkNsQmZwaHdYS25JRUVmSnhpcUpGWm5TeUxVWFFLd1ZHMXlIVG1CZTk4ekpSRWxjajZwQmoyd1pjWm9GZEd6azV6RF9TdjA2bU00dXk3QnpiSFJqX01hSVVjTXY1VU9HUmtSSGhJWmVnZTF5eXR1T3RzajViQUVHbHpqSzBnNlI5VDdfLWFDUzRHUzFHMFRBVk81NHBmaWNq?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-25T08:28:01+00:00"
+        },
+        {
+          "title": "Investigation after man injured in Cavan hit-and-run",
           "url": "https://www.rte.ie/news/ireland/2026/1225/1604030-ballinagh-cavan-rte/",
           "source": "RTÉ News",
           "published_at": "2026-12-25T08:15:59+00:00"
-        },
-        {
-          "title": "From survivors to headless chickens: Pat Leahy’s political awards - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHJ4dDQ4SEVGSGM1aFdFa1Nyb3dGMGhXdWJVSjRCN1hBM1JWbjdKbTZBbi1XaGF4aHA1bTlCZWl4MkstY05sNDN0cHo0WFBCazRuRUNscEhEVWREaXBiMFdFa3JxM2FCREtoV0kyaE4tcDBlaVJDVXM2a0tSd2RuUndDbERBZWtuS3UxRU1ReGh3VEUzUHFxeXVYeFhWMnVnd0hjOFd3aWpIM0tEZFNLeUpDbWpVQQ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-25T08:09:30+00:00"
-        },
-        {
-          "title": "Why we need more negative space in our lives - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXVBZ2xaQ29KRVEzZFFrWWxtT3BZTHpNWmVnM1V4aldURGtWOGdhVzdGVURsTlpDTnFDYzBHekd6VDBMTTNnU04wdTRIdEt5TUJXLUdCaUtWbUVOMjRrVWJHaUpNVHEyUDNzOHBlRWc2amFfOE9ETEtuUkQxM19wODFHcXJtNXpMNTBtTnpYWG5nSFNSd2J1eXdVR1dydw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-25T08:04:30+00:00"
-        },
-        {
-          "title": "Astronauts in spacewalk to repair critical ISS systems",
-          "url": "https://www.rte.ie/news/world/2026/1225/1604029-iss-spacewalk/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-25T07:59:48+00:00"
-        },
-        {
-          "title": "Pope hopes 'peace of Christmas' will spread around world",
-          "url": "https://www.rte.ie/news/world/2026/1225/1604027-pope-urbi-et-orbi/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-25T07:24:30+00:00"
         }
       ]
     },
@@ -385,7 +385,14 @@
         }
       ],
       "Northern Ireland": [],
-      "Republic of Ireland": []
+      "Republic of Ireland": [
+        {
+          "title": "Christmas travel chaos in US amid powerful winter storm",
+          "url": "https://www.rte.ie/news/us/2026/1225/1604035-us-weather/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-25T10:20:20+00:00"
+        }
+      ]
     },
     "sources": {
       "UK": [
@@ -10099,13 +10106,13 @@
   "security": {
     "threat": {
       "status": "unavailable",
-      "checked_at": "2026-12-25T08:51:17.783243+00:00",
+      "checked_at": "2026-12-25T10:42:46.874426+00:00",
       "verified_at": null,
       "levels": null
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-25T08:51:17.783243+00:00",
+      "checked_at": "2026-12-25T10:42:46.874426+00:00",
       "items": []
     }
   }
