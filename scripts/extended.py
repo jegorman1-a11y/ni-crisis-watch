@@ -150,18 +150,26 @@ def usable_price(item,fuel):
   return None
 
 def collect_prices():
+ checks={}
  def text_from(url):
   try:
    parser=TextParser()
    parser.feed(get(url).decode('utf-8','replace'))
+   checks[url]={'status':'fetched','checked_at':NOW.isoformat()}
    return parser.text()
   except Exception as exc:
+   checks[url]={'status':'unavailable','checked_at':NOW.isoformat(),'reason':f'{type(exc).__name__}: {exc}'[:150]}
    print(f'Fuel source {url}: {type(exc).__name__}: {exc}')
    return ''
  prices=extract_prices(
   text_from('https://www.consumercouncil.org.uk/home-heating/price-checker'),
   text_from('https://www.consumercouncil.org.uk/ni-fuel-checker')
  )
+ prices['source_checks']=checks
+ for url, keys in ((prices['oil_url'], ('oil',)), (prices['forecourt_url'], ('petrol','diesel'))):
+  if checks[url]['status']=='fetched':
+   count=sum(usable_price(prices[key],key) is not None for key in keys)
+   checks[url]['status']='ok' if count==len(keys) else ('partial' if count else 'parse_error')
  previous=read_saved_data(OUT,'fuel')
  seed=read_saved_data(ROOT/'data'/'fuel-baseline.json')
  for fuel in ('oil','petrol','diesel'):
@@ -182,7 +190,7 @@ def collect_prices():
   stale=age>(10 if fuel=='oil' else 3)
   saved=item is not prices[fuel] or stale
   prices[fuel]={**item,'saved':saved,'stale':stale,'age_days':age,'change':change}
- count=sum(prices[fuel] is not None for fuel in ('oil','petrol','diesel'))
+ count=sum(prices[fuel] is not None and not prices[fuel]['saved'] and not prices[fuel]['stale'] for fuel in ('oil','petrol','diesel'))
  prices['status']=['unavailable','partial','partial','ok'][count]
  return prices
 

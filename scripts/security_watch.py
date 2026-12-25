@@ -5,6 +5,7 @@ import re
 from urllib.parse import urljoin, urlsplit
 
 MI5 = 'https://www.mi5.gov.uk/threats-and-advice/terrorism-threat-levels'
+GOVUK = 'https://www.gov.uk/terrorism-national-emergency/terrorism-threat-levels'
 PSNI = 'https://www.psni.police.uk/latest-news'
 LEVEL = r'(LOW|MODERATE|SUBSTANTIAL|SEVERE|CRITICAL)'
 CURRENT = {
@@ -38,6 +39,22 @@ def parse_levels(text):
         if change and change[2].upper() == level:
             changed_on = dt.datetime.strptime(change[1], '%d %B %Y').date().isoformat()
         levels[region] = {'level': level, 'changed_on': changed_on}
+    return levels
+
+
+def parse_govuk_levels(text, previous):
+    patterns = {
+        'uk': r'National threat level\s+The threat to the UK\s*\(England, Wales, Scotland and Northern Ireland\)\s+from terrorism is\s+',
+        'ni': r'Northern Ireland-related threat level\s+The threat to Northern Ireland from Northern Ireland-related terrorism is\s+',
+    }
+    levels = {}
+    for region, pattern in patterns.items():
+        match = re.search(pattern + LEVEL + r'\b', text, re.I)
+        if not match:
+            raise ValueError(f'GOV.UK current level missing for {region}')
+        level = match[1].upper()
+        prior = (previous or {}).get(region) or {}
+        levels[region] = {'level': level, 'changed_on': prior.get('changed_on') if prior.get('level') == level else None}
     return levels
 
 
@@ -87,12 +104,21 @@ def collect_security(get, parser_type, previous, now):
         parser = parser_type()
         parser.feed(get(MI5).decode('utf-8'))
         threat = {'status': 'ok', 'checked_at': checked, 'verified_at': checked,
-                  'levels': parse_levels(parser.text())}
+                  'levels': parse_levels(parser.text()), 'source': 'MI5', 'source_url': MI5}
     except (OSError, ValueError) as exc:
         print(f'MI5 threat check: {type(exc).__name__}: {exc}')
         saved = previous.get('threat') or {}
-        threat = {'status': 'unavailable', 'checked_at': checked,
-                  'verified_at': saved.get('verified_at'), 'levels': saved.get('levels')}
+        try:
+            parser = parser_type()
+            parser.feed(get(GOVUK).decode('utf-8'))
+            threat = {'status': 'ok', 'checked_at': checked, 'verified_at': checked,
+                      'levels': parse_govuk_levels(parser.text(), saved.get('levels')),
+                      'source': 'GOV.UK', 'source_url': GOVUK}
+        except (OSError, ValueError) as fallback_exc:
+            print(f'GOV.UK threat check: {type(fallback_exc).__name__}: {fallback_exc}')
+            threat = {'status': 'unavailable', 'checked_at': checked,
+                      'verified_at': saved.get('verified_at'), 'levels': saved.get('levels'),
+                      'source': saved.get('source'), 'source_url': saved.get('source_url')}
     try:
         police = {'status': 'ok', 'checked_at': checked,
                   'items': parse_local_notices(get(PSNI).decode('utf-8'))}
