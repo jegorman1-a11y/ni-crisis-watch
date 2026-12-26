@@ -1,20 +1,12 @@
 {
-  "generated_at": "2026-12-25T22:38:21.788496+00:00",
+  "generated_at": "2026-12-26T00:54:13.552151+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-25",
-          "max_c": 12.9,
-          "min_c": 9.6,
-          "rain_pct": 78,
-          "wind_kmh": 18.4,
-          "weather_code": 53
-        },
-        {
           "date": "2026-12-26",
-          "max_c": 10.5,
+          "max_c": 10.6,
           "min_c": 4.2,
           "rain_pct": 100,
           "wind_kmh": 30.6,
@@ -24,7 +16,7 @@
           "date": "2026-12-27",
           "max_c": 11.4,
           "min_c": 3.9,
-          "rain_pct": 31,
+          "rain_pct": 38,
           "wind_kmh": 31.7,
           "weather_code": 55
         },
@@ -32,7 +24,7 @@
           "date": "2026-12-28",
           "max_c": 9.1,
           "min_c": 6.7,
-          "rain_pct": 18,
+          "rain_pct": 12,
           "wind_kmh": 27.3,
           "weather_code": 3
         },
@@ -40,7 +32,7 @@
           "date": "2026-12-29",
           "max_c": 8.7,
           "min_c": 4.6,
-          "rain_pct": 22,
+          "rain_pct": 25,
           "wind_kmh": 27.7,
           "weather_code": 3
         },
@@ -48,7 +40,7 @@
           "date": "2026-12-30",
           "max_c": 5.7,
           "min_c": 3.4,
-          "rain_pct": 24,
+          "rain_pct": 25,
           "wind_kmh": 36.7,
           "weather_code": 51
         },
@@ -56,7 +48,7 @@
           "date": "2026-12-31",
           "max_c": 5.7,
           "min_c": 4.1,
-          "rain_pct": 15,
+          "rain_pct": 18,
           "wind_kmh": 31.3,
           "weather_code": 3
         },
@@ -64,7 +56,7 @@
           "date": "2027-01-01",
           "max_c": 9.1,
           "min_c": 2.8,
-          "rain_pct": 37,
+          "rain_pct": 60,
           "wind_kmh": 39.7,
           "weather_code": 80
         },
@@ -72,7 +64,7 @@
           "date": "2027-01-02",
           "max_c": 9.5,
           "min_c": 4.8,
-          "rain_pct": 46,
+          "rain_pct": 61,
           "wind_kmh": 38.9,
           "weather_code": 80
         },
@@ -80,7 +72,7 @@
           "date": "2027-01-03",
           "max_c": 7.2,
           "min_c": 3.9,
-          "rain_pct": 25,
+          "rain_pct": 22,
           "wind_kmh": 56.8,
           "weather_code": 51
         },
@@ -88,7 +80,7 @@
           "date": "2027-01-04",
           "max_c": 5.3,
           "min_c": 2.4,
-          "rain_pct": 39,
+          "rain_pct": 43,
           "wind_kmh": 35.5,
           "weather_code": 51
         },
@@ -96,7 +88,7 @@
           "date": "2027-01-05",
           "max_c": 4.9,
           "min_c": 0.2,
-          "rain_pct": 33,
+          "rain_pct": 45,
           "wind_kmh": 31.9,
           "weather_code": 85
         },
@@ -104,7 +96,7 @@
           "date": "2027-01-06",
           "max_c": 6.1,
           "min_c": 2.1,
-          "rain_pct": 36,
+          "rain_pct": 35,
           "wind_kmh": 35.7,
           "weather_code": 85
         },
@@ -112,7 +104,7 @@
           "date": "2027-01-07",
           "max_c": 4.8,
           "min_c": 1.1,
-          "rain_pct": 39,
+          "rain_pct": 41,
           "wind_kmh": 23.2,
           "weather_code": 51
         },
@@ -120,7 +112,7 @@
           "date": "2027-01-08",
           "max_c": 5.1,
           "min_c": 1.0,
-          "rain_pct": 40,
+          "rain_pct": 41,
           "wind_kmh": 18.5,
           "weather_code": 51
         },
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2027-01-10",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T22:38:21.788496+00:00",
+      "checked_at": "2026-12-26T00:54:13.552151+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,18 +142,10 @@
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-25",
-          "max_c": 13.6,
-          "min_c": 12.4,
-          "rain_pct": 1,
-          "wind_kmh": 15.5,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-26",
           "max_c": 12.8,
           "min_c": 6.2,
-          "rain_pct": 98,
+          "rain_pct": 100,
           "wind_kmh": 26.6,
           "weather_code": 61
         },
@@ -161,7 +153,7 @@
           "date": "2026-12-27",
           "max_c": 11.2,
           "min_c": 5.3,
-          "rain_pct": 6,
+          "rain_pct": 4,
           "wind_kmh": 18.7,
           "weather_code": 3
         },
@@ -169,7 +161,7 @@
           "date": "2026-12-28",
           "max_c": 10.8,
           "min_c": 7.6,
-          "rain_pct": 2,
+          "rain_pct": 0,
           "wind_kmh": 18.0,
           "weather_code": 3
         },
@@ -177,7 +169,7 @@
           "date": "2026-12-29",
           "max_c": 11.0,
           "min_c": 7.4,
-          "rain_pct": 38,
+          "rain_pct": 48,
           "wind_kmh": 23.8,
           "weather_code": 51
         },
@@ -185,7 +177,7 @@
           "date": "2026-12-30",
           "max_c": 10.3,
           "min_c": 4.5,
-          "rain_pct": 37,
+          "rain_pct": 53,
           "wind_kmh": 23.4,
           "weather_code": 61
         },
@@ -193,7 +185,7 @@
           "date": "2026-12-31",
           "max_c": 7.1,
           "min_c": 3.9,
-          "rain_pct": 12,
+          "rain_pct": 6,
           "wind_kmh": 19.1,
           "weather_code": 3
         },
@@ -201,7 +193,7 @@
           "date": "2027-01-01",
           "max_c": 6.3,
           "min_c": 2.8,
-          "rain_pct": 31,
+          "rain_pct": 39,
           "wind_kmh": 16.2,
           "weather_code": 3
         },
@@ -209,7 +201,7 @@
           "date": "2027-01-02",
           "max_c": 11.1,
           "min_c": 5.1,
-          "rain_pct": 45,
+          "rain_pct": 62,
           "wind_kmh": 25.4,
           "weather_code": 53
         },
@@ -217,7 +209,7 @@
           "date": "2027-01-03",
           "max_c": 9.2,
           "min_c": 4.9,
-          "rain_pct": 22,
+          "rain_pct": 25,
           "wind_kmh": 23.4,
           "weather_code": 51
         },
@@ -225,7 +217,7 @@
           "date": "2027-01-04",
           "max_c": 6.0,
           "min_c": 2.5,
-          "rain_pct": 32,
+          "rain_pct": 37,
           "wind_kmh": 15.9,
           "weather_code": 3
         },
@@ -233,7 +225,7 @@
           "date": "2027-01-05",
           "max_c": 5.7,
           "min_c": 0.2,
-          "rain_pct": 30,
+          "rain_pct": 31,
           "wind_kmh": 25.2,
           "weather_code": 53
         },
@@ -241,7 +233,7 @@
           "date": "2027-01-06",
           "max_c": 5.5,
           "min_c": -0.2,
-          "rain_pct": 23,
+          "rain_pct": 29,
           "wind_kmh": 15.3,
           "weather_code": 51
         },
@@ -249,7 +241,7 @@
           "date": "2027-01-07",
           "max_c": 5.0,
           "min_c": 1.3,
-          "rain_pct": 31,
+          "rain_pct": 33,
           "wind_kmh": 15.5,
           "weather_code": 53
         },
@@ -257,7 +249,7 @@
           "date": "2027-01-08",
           "max_c": 5.0,
           "min_c": 4.0,
-          "rain_pct": 31,
+          "rain_pct": 33,
           "wind_kmh": 11.4,
           "weather_code": 61
         },
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2027-01-10",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-25T22:38:21.788496+00:00",
+      "checked_at": "2026-12-26T00:54:13.552151+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,34 +280,34 @@
     "stories": {
       "UK": [
         {
+          "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-26T00:07:34+00:00"
+        },
+        {
+          "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+          "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-26T00:00:55+00:00"
+        },
+        {
+          "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+          "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-26T00:00:32+00:00"
+        },
+        {
+          "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-25T23:50:51+00:00"
+        },
+        {
           "title": "UK sees one of its mildest Christmas Days on record",
           "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-25T19:24:16+00:00"
-        },
-        {
-          "title": "Strictly Come Dancing crowns its Christmas champions",
-          "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T18:38:38+00:00"
-        },
-        {
-          "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T15:33:54+00:00"
-        },
-        {
-          "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-          "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T15:19:36+00:00"
-        },
-        {
-          "title": "Watch: The King's Christmas message in full",
-          "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-25T15:10:04+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,6 +344,18 @@
       ],
       "Republic of Ireland": [
         {
+          "title": "Missiles strike Kyiv an hour after truce ends - mayor",
+          "url": "https://www.rte.ie/news/2026/1226/1604044-missiles-kyiv-truce/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-26T00:34:30+00:00"
+        },
+        {
+          "title": "Study: More people opting to resell unwanted gifts online",
+          "url": "https://www.rte.ie/news/ireland/2026/1226/1604043-research-gifts-online/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-26T00:05:01+00:00"
+        },
+        {
           "title": "The Irish Times view on politics in 2026: a coalition in need of a purpose - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVzBrUllQeWFhWGlCLTZuZ1ExN1BDNU1wNEFVR2FTdE53eDBTUkJsNkE5dnVNRG5pVFN1TnVKcFUwZ2FVbFJHUjNsN3ZwV0ZLaGF0OWxSelVLekZoTzF1MGNIZHpMM0w0NzhsMWhqQzdzcU5UcFNRQ1hwMkdHRGlzZTRacDRjbTlpSmllajJxRFVnMUZHc3JwYjZTSTJGc2NTMkxYTzJjbTZ0bWk3aWQ0Sk5QZi13NDhxYTdWS1E3SUVrR1F4WXFMSVVzZw?oc=5",
           "source": "Google News / Ireland",
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/news/2026/1225/1604042-belfast-volunteers-christmas/",
           "source": "RTÉ News",
           "published_at": "2026-12-25T17:31:13+00:00"
-        },
-        {
-          "title": "‘It just makes you feel alive’: Hundreds take a Christmas dip for Galway charity Cope - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ1ZFMVQ5TmZ6UWt1Wm5KOTVIYWZPTTNyVW9vMDlnbmpSNXIxZjJtUklMTi0zd0hZYV9aVm0wZW9JaTZwVDFTVzFfZEg4UmMyN3g0V1VJRXNLWU8wdkVKY2JfZjBpSjNBeEZqdWNYMkdFLXZsbC1NejI0RUNWMHkyY2VaV0tLY2FQM2tqazh6Q3FQYmZMdEdTUDFsYlNXSFU4VDFILTF6SkdnY0ExeEZZb3hGZFh6cHd0UV9OQmxKN1o0dw?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-25T17:16:23+00:00"
-        },
-        {
-          "title": "Unseasonably warm weather attracts big crowds for sea dip and Goal Mile in Dublin - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTFPcXQtOG9ncnhPZnlUb2xJMlpVX2VlS29LTHRUUGRrV1Z3QlRiaVkxRGc3bUxwUmpVN2x1ZUV4eS1wcThNVlhHSHYybXBHNnFaaTdRdDJFMElIZVZTSjl2SHVoakJraVZpR1FGcm9LZnFSdU5GU2tQZVd5aHZhWWJkZVc3RlpvZmFabHFXTmJWTDdiWjllUjMwbFVSUFBYMUZGTFBDSEE4X1NpV2pWX0JDcHRlb0Ryb2pHY3dCZkQySzZoWnlJ?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-25T17:10:41+00:00"
         }
       ]
     },
@@ -392,7 +392,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 24
+          "count": 25
         },
         {
           "source": "BBC Politics",
@@ -416,7 +416,7 @@
         {
           "source": "RTÉ News",
           "status": "ok",
-          "count": 60
+          "count": 58
         },
         {
           "source": "Google News / Ireland",
@@ -439,7 +439,7 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": false,
-      "age_days": 8,
+      "age_days": 9,
       "change": -55.33
     },
     "petrol": {
@@ -450,7 +450,7 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": false,
-      "age_days": 0,
+      "age_days": 1,
       "change": -7.2
     },
     "diesel": {
@@ -461,19 +461,19 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": false,
-      "age_days": 0,
+      "age_days": 1,
       "change": -10.7
     },
     "status": "unavailable",
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-25T22:38:21.788496+00:00",
+        "checked_at": "2026-12-26T00:54:13.552151+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-25T22:38:21.788496+00:00",
+        "checked_at": "2026-12-26T00:54:13.552151+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -4901,12 +4901,6 @@
           "id": "roadworks:07c0c8790f6f6f438193f4c4",
           "title": "U0422, WOODFIELD DRIVE, MONKSTOWN - Lane closure, U0422, WOODFIELD DRIVE, MONKSTOWN",
           "summary": "2 Woodfield Glen Roadworks will operate from 08:00 on Tue 5th Jan 2027 to 18:00 on Tue 5th Jan 2027. Reason: new gas connection",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:9faf9ae56551b92f9bd64746",
-          "title": "U6508, KILLYVILLY HEIGHTS, ENNISKILLEN - Lane closure, U6508, KILLYVILLY HEIGHTS, ENNISKILLEN",
-          "summary": "Roadworks will operate from Fri 18th Dec 2026 to Fri 25th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 16 killyvilly heights as per chapter 8",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -9530,12 +9524,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:10a0861ace24beaececa107a",
-          "title": "U7300, BEECHWOOD PARK, MOIRA - Lane closure, U7300, BEECHWOOD PARK, MOIRA",
-          "summary": "Roadworks will operate from Fri 18th Dec 2026 to Fri 25th Dec 2026. Continuously from first day / last day on following times:- 8am - 6pm Reason: installation of new gas service to 8 beechwood park as per chapter 8",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:523b6446e6b7ead56015006b",
           "title": "A0055, BALMORAL AVENUE, BELFAST - Lane closure, A0055, BALMORAL AVENUE, BELFAST",
           "summary": "Location of works Roadworks will operate from 09:30 on Tue 12th Jan 2027 to 16:30 on Tue 12th Jan 2027. Reason: Replace or Relevel S Cock Lid",
@@ -10111,8 +10099,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2026-12-25T22:38:21.788496+00:00",
-      "verified_at": "2026-12-25T22:38:21.788496+00:00",
+      "checked_at": "2026-12-26T00:54:13.552151+00:00",
+      "verified_at": "2026-12-26T00:54:13.552151+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10128,7 +10116,7 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-25T22:38:21.788496+00:00",
+      "checked_at": "2026-12-26T00:54:13.552151+00:00",
       "items": []
     }
   }
