@@ -1,38 +1,30 @@
 {
-  "generated_at": "2026-12-27T22:03:26.336576+00:00",
+  "generated_at": "2026-12-28T02:00:23.806342+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-27",
-          "max_c": 11.6,
-          "min_c": 4.3,
-          "rain_pct": 29,
-          "wind_kmh": 25.9,
-          "weather_code": 55
-        },
-        {
           "date": "2026-12-28",
           "max_c": 9.0,
-          "min_c": 6.1,
-          "rain_pct": 8,
+          "min_c": 5.8,
+          "rain_pct": 4,
           "wind_kmh": 20.5,
           "weather_code": 51
         },
         {
           "date": "2026-12-29",
           "max_c": 9.5,
-          "min_c": 6.2,
-          "rain_pct": 73,
-          "wind_kmh": 28.4,
+          "min_c": 5.8,
+          "rain_pct": 59,
+          "wind_kmh": 28.1,
           "weather_code": 53
         },
         {
           "date": "2026-12-30",
           "max_c": 6.2,
           "min_c": 3.3,
-          "rain_pct": 27,
+          "rain_pct": 25,
           "wind_kmh": 31.0,
           "weather_code": 3
         },
@@ -40,7 +32,7 @@
           "date": "2026-12-31",
           "max_c": 6.5,
           "min_c": 2.9,
-          "rain_pct": 20,
+          "rain_pct": 11,
           "wind_kmh": 28.8,
           "weather_code": 3
         },
@@ -48,7 +40,7 @@
           "date": "2027-01-01",
           "max_c": 7.1,
           "min_c": 2.1,
-          "rain_pct": 27,
+          "rain_pct": 35,
           "wind_kmh": 33.5,
           "weather_code": 53
         },
@@ -56,7 +48,7 @@
           "date": "2027-01-02",
           "max_c": 5.2,
           "min_c": 4.1,
-          "rain_pct": 29,
+          "rain_pct": 16,
           "wind_kmh": 35.6,
           "weather_code": 51
         },
@@ -64,7 +56,7 @@
           "date": "2027-01-03",
           "max_c": 4.6,
           "min_c": -0.1,
-          "rain_pct": 30,
+          "rain_pct": 36,
           "wind_kmh": 22.0,
           "weather_code": 51
         },
@@ -72,7 +64,7 @@
           "date": "2027-01-04",
           "max_c": 7.5,
           "min_c": 3.5,
-          "rain_pct": 41,
+          "rain_pct": 42,
           "wind_kmh": 24.7,
           "weather_code": 80
         },
@@ -80,7 +72,7 @@
           "date": "2027-01-05",
           "max_c": 9.9,
           "min_c": 3.1,
-          "rain_pct": 35,
+          "rain_pct": 38,
           "wind_kmh": 51.9,
           "weather_code": 80
         },
@@ -88,7 +80,7 @@
           "date": "2027-01-06",
           "max_c": 6.2,
           "min_c": 2.8,
-          "rain_pct": 49,
+          "rain_pct": 39,
           "wind_kmh": 29.9,
           "weather_code": 3
         },
@@ -96,7 +88,7 @@
           "date": "2027-01-07",
           "max_c": 11.1,
           "min_c": 2.9,
-          "rain_pct": 37,
+          "rain_pct": 35,
           "wind_kmh": 41.7,
           "weather_code": 55
         },
@@ -104,7 +96,7 @@
           "date": "2027-01-08",
           "max_c": 7.8,
           "min_c": 4.5,
-          "rain_pct": 33,
+          "rain_pct": 25,
           "wind_kmh": 41.5,
           "weather_code": 3
         },
@@ -112,7 +104,7 @@
           "date": "2027-01-09",
           "max_c": 6.4,
           "min_c": 2.8,
-          "rain_pct": 22,
+          "rain_pct": 32,
           "wind_kmh": 35.4,
           "weather_code": 3
         },
@@ -120,7 +112,7 @@
           "date": "2027-01-10",
           "max_c": 6.8,
           "min_c": 2.0,
-          "rain_pct": 24,
+          "rain_pct": 20,
           "wind_kmh": 27.3,
           "weather_code": 53
         },
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2027-01-12",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-27T22:03:26.336576+00:00",
+      "checked_at": "2026-12-28T02:00:23.806342+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,42 +142,34 @@
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-27",
-          "max_c": 11.6,
-          "min_c": 5.5,
-          "rain_pct": 6,
-          "wind_kmh": 19.1,
-          "weather_code": 3
-        },
-        {
           "date": "2026-12-28",
-          "max_c": 11.0,
+          "max_c": 10.9,
           "min_c": 6.4,
-          "rain_pct": 2,
-          "wind_kmh": 17.6,
+          "rain_pct": 0,
+          "wind_kmh": 19.4,
           "weather_code": 3
         },
         {
           "date": "2026-12-29",
           "max_c": 11.1,
           "min_c": 5.6,
-          "rain_pct": 72,
-          "wind_kmh": 24.1,
-          "weather_code": 53
+          "rain_pct": 57,
+          "wind_kmh": 23.2,
+          "weather_code": 51
         },
         {
           "date": "2026-12-30",
           "max_c": 10.6,
           "min_c": 5.6,
-          "rain_pct": 90,
-          "wind_kmh": 23.8,
-          "weather_code": 53
+          "rain_pct": 80,
+          "wind_kmh": 23.4,
+          "weather_code": 51
         },
         {
           "date": "2026-12-31",
           "max_c": 6.7,
           "min_c": 3.8,
-          "rain_pct": 14,
+          "rain_pct": 6,
           "wind_kmh": 15.5,
           "weather_code": 3
         },
@@ -185,7 +177,7 @@
           "date": "2027-01-01",
           "max_c": 11.5,
           "min_c": 3.3,
-          "rain_pct": 30,
+          "rain_pct": 33,
           "wind_kmh": 26.3,
           "weather_code": 61
         },
@@ -193,7 +185,7 @@
           "date": "2027-01-02",
           "max_c": 9.2,
           "min_c": 5.4,
-          "rain_pct": 34,
+          "rain_pct": 24,
           "wind_kmh": 25.9,
           "weather_code": 51
         },
@@ -201,7 +193,7 @@
           "date": "2027-01-03",
           "max_c": 5.4,
           "min_c": -1.4,
-          "rain_pct": 15,
+          "rain_pct": 9,
           "wind_kmh": 19.1,
           "weather_code": 3
         },
@@ -209,7 +201,7 @@
           "date": "2027-01-04",
           "max_c": 6.3,
           "min_c": -2.2,
-          "rain_pct": 28,
+          "rain_pct": 31,
           "wind_kmh": 15.9,
           "weather_code": 51
         },
@@ -217,7 +209,7 @@
           "date": "2027-01-05",
           "max_c": 10.8,
           "min_c": 5.6,
-          "rain_pct": 29,
+          "rain_pct": 34,
           "wind_kmh": 25.2,
           "weather_code": 51
         },
@@ -225,7 +217,7 @@
           "date": "2027-01-06",
           "max_c": 7.6,
           "min_c": 3.5,
-          "rain_pct": 39,
+          "rain_pct": 33,
           "wind_kmh": 17.0,
           "weather_code": 3
         },
@@ -233,7 +225,7 @@
           "date": "2027-01-07",
           "max_c": 12.4,
           "min_c": 3.4,
-          "rain_pct": 24,
+          "rain_pct": 27,
           "wind_kmh": 26.2,
           "weather_code": 55
         },
@@ -241,7 +233,7 @@
           "date": "2027-01-08",
           "max_c": 9.5,
           "min_c": 5.8,
-          "rain_pct": 26,
+          "rain_pct": 27,
           "wind_kmh": 26.1,
           "weather_code": 51
         },
@@ -249,7 +241,7 @@
           "date": "2027-01-09",
           "max_c": 8.0,
           "min_c": 3.0,
-          "rain_pct": 20,
+          "rain_pct": 28,
           "wind_kmh": 16.3,
           "weather_code": 0
         },
@@ -257,7 +249,7 @@
           "date": "2027-01-10",
           "max_c": 9.2,
           "min_c": 2.6,
-          "rain_pct": 22,
+          "rain_pct": 27,
           "wind_kmh": 21.1,
           "weather_code": 53
         },
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2027-01-12",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-27T22:03:26.336576+00:00",
+      "checked_at": "2026-12-28T02:00:23.806342+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -279,6 +279,18 @@
   "news": {
     "stories": {
       "UK": [
+        {
+          "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+          "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-28T00:53:17+00:00"
+        },
+        {
+          "title": "Greaves makes history with win to reach last 16",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2026-12-27T23:45:03+00:00"
+        },
         {
           "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
           "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
@@ -296,21 +308,21 @@
           "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2026-12-27T19:27:49+00:00"
-        },
-        {
-          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-27T19:16:26+00:00"
-        },
-        {
-          "title": "Man in his 30s dies after Christmas Eve house fire",
-          "url": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2026-12-27T18:52:15+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "DUP 'focused' on power sharing despite bank robbery - state papers",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6ll17g3nyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-28T00:02:43+00:00"
+        },
+        {
+          "title": "Man charged after fatal shooting in the Republic of Ireland",
+          "url": "https://www.bbc.co.uk/news/articles/cmn88y3e767yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-27T22:30:35+00:00"
+        },
         {
           "title": "Man in hospital after being shot in the back",
           "url": "https://www.bbc.co.uk/news/articles/crkggx3q4zy2o?at_medium=RSS&at_campaign=rss",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-27T18:52:15+00:00"
-        },
-        {
-          "title": "'No basis' for border poll, reiterate UK officials, as Harris says planning continues",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-27T18:22:24+00:00"
-        },
-        {
-          "title": "Why 2027 could be a bumpy year for NI's health service",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-27T09:28:35+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Man, 50s, charged following fatal shooting in Athy",
-          "url": "https://www.rte.ie/news/2026/1227/1604141-athy-shooting/",
+          "title": "US legislators warn against taking Cuba military action",
+          "url": "https://www.rte.ie/news/world/2026/1228/1604148-cuba-us-legislators/",
           "source": "RTÉ News",
-          "published_at": "2026-12-27T21:58:28+00:00"
+          "published_at": "2026-12-28T01:27:56+00:00"
         },
         {
-          "title": "Caribbean nations offer to mediate between US and Cuba",
-          "url": "https://www.rte.ie/news/2026/1227/1604139-us-cuba/",
+          "title": "Saicic wins Serbian presidential election in low turnout",
+          "url": "https://www.rte.ie/news/world/2026/1228/1604147-serbian-presidential-election/",
           "source": "RTÉ News",
-          "published_at": "2026-12-27T20:33:21+00:00"
+          "published_at": "2026-12-28T00:47:59+00:00"
         },
         {
-          "title": "The Irish Times view on the world in 2026: a year of global upheaval - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFFfdGQ2SU9mMmFqaDdRc2JlOWRPQ29RU2Q4VHNnQ0F0RG1NLXRLSVRCbXcxc3RvanBVMmJlR25YeHpaMjVDb2pXNkxSV3pCUFFwa2tRNmV4Vm1zMXYzV3pBN2JzV29qUVlGTXoyZ01TMktrVjdldkFIUXY0RHFyaHc5OUZTeWNkNGE5eXFwNExqTTN2amx6ckhwNko4SlBjVTlKZ0k4emRodmJUWlRZZTBUYlNvTjl5YzVabDRqcFNRbkU?oc=5",
-          "source": "Google News / Ireland",
-          "published_at": "2026-12-27T19:39:07+00:00"
+          "title": "Trump says he won't sign chip law but will allow it",
+          "url": "https://www.rte.ie/news/world/2026/1228/1604146-trump-chips-law/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-28T00:16:49+00:00"
         },
         {
-          "title": "Jack Kennedy fractures pelvis at Leopardstown in latest injury blow for champion jockey - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaDJlNm03d3JoVTFBZTY5WUtQUFFnTFNGV2RkM3ZlMnNVUFVoY09BNUNMdlB0VV9wUUhjanVmWk11MTM3SzJLYnVlS05ETmppSEFYNGg1aUduc2YyQmNPYTVpRER0RV9hbTZ3ZzFiTzVYOWdDamV3Y20xUkthTkI3TmdNOTg0NnU0VG0xVWdDMzg4TmtxVEY2TjVTTGgxaGJfX1AzU1NiejBHY2RQVDFDcFZNQWc2QTA1Z0RJQjgtSXNvMW85cV83NkdqZmdUZ0Fxa0hTeg?oc=5",
+          "title": "Re-emergence of Colombia Three 'very unhelpful' - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TMHJpZlAtb3VPXzMxU3VlNE9pbmxZT3dzX2NSSEZxNkxIXzRpRUxPWjRDNkV2cGl3aHJxaGtaOEFDN1NKNmxHYTk2R1BTVFFtNDQzYVhfZUcyaW9lOTlvRGhwMW5TWkRiek9samRqNlZybDFIWGp5Vy1B?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-27T18:33:52+00:00"
+          "published_at": "2026-12-28T00:02:38+00:00"
         },
         {
-          "title": "RTÉ Archives | Lifestyle | Jonathan Anderson - RTE.ie",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1FrNXV6Z1g3bWNpZVN3N0dVVnZraTdHd1ZGSC1jaFZHRmhPMUc4SE91c3BUSVUyM2RDLU1HdFhFYmxlaUlMNXZIeEFpWjJFVGIxN3ZOT2tXSkxiWDdLUVR2RktYcGxHbDZVSDVNbXk0cExON0Z4cGFZbzEwYnF0bjRNcDB2dVRfdUVhdzdvM05UNGpFWmh5eXJ6VQ?oc=5",
+          "title": "Conditional release of McCabe killers in NI negotiations - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yZlA1VFl0NDlDMklfTV9VVmhJNmZQX1RSbXRSX3QzSWdmbVM1WDgzOHl3Q3JZTjlDY29LU2IySEFqTEFiMEVDcUVhMWpQOGVQclZIS1RVbkR2MWdjajQ3bzlLazIxS1Nva2dxZWFhM3E?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-27T18:12:57+00:00"
+          "published_at": "2026-12-28T00:02:15+00:00"
         }
       ]
     },
@@ -386,6 +386,12 @@
       ],
       "Northern Ireland": [],
       "Republic of Ireland": [
+        {
+          "title": "MyHome.ie takes down property website after cyberattack - The Irish Times",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnFuVU4zaERnWmpfQk1jMTliQ1c3ZjdHbEphTEZ5R3ZRZzBDWTg1MzBnNzdVMGNsdkQ1MEpHOXA4TGxmaFUzaHNwVjZ3c0UtQ3BGendZZHNZd21qbXVZXzZLVG5kWGdnLVVHWlY3bkY4SlkyeTZFU3BkTm1mRWZqSkxBV2o2V0hFWkk0SExEQmpvN2NzTTFoYmRwV3F0OVN5QjJHZA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-27T22:18:58+00:00"
+        },
         {
           "title": "Ebola outbreak death toll tops 7,000 in Congo - The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVHgzcXhzV1k0WTg0STFrS2VtdE5RdWVxN3VzcURFeG1EbEFBOHlmdm9IRVVOdW03cUxyVXp0OVB5WTBoeEh2N09rWTcyczhtSl9jZ0o1M0RORnZqUUZjUEtobUtfVm5RT3R5Y0NmTlhuQmVWcW9oZHNpVUpVVm1sMFZCU2NDZ0w0eElYMmhRSV9kN3RmVnliS2I4c2E?oc=5",
@@ -405,7 +411,7 @@
         {
           "source": "BBC UK",
           "status": "ok",
-          "count": 21
+          "count": 22
         },
         {
           "source": "BBC Politics",
@@ -422,14 +428,14 @@
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 4
+          "count": 6
         }
       ],
       "Republic of Ireland": [
         {
           "source": "RTÉ News",
           "status": "ok",
-          "count": 59
+          "count": 60
         },
         {
           "source": "Google News / Ireland",
@@ -451,8 +457,8 @@
       "source_url": "https://www.consumercouncil.org.uk/home-heating/price-checker",
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
-      "stale": false,
-      "age_days": 10,
+      "stale": true,
+      "age_days": 11,
       "change": -55.33
     },
     "petrol": {
@@ -463,7 +469,7 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": false,
-      "age_days": 2,
+      "age_days": 3,
       "change": -7.2
     },
     "diesel": {
@@ -474,19 +480,19 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": false,
-      "age_days": 2,
+      "age_days": 3,
       "change": -10.7
     },
     "status": "unavailable",
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-27T22:03:26.336576+00:00",
+        "checked_at": "2026-12-28T02:00:23.806342+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-27T22:03:26.336576+00:00",
+        "checked_at": "2026-12-28T02:00:23.806342+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -5313,18 +5319,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:a735c0fdad4688f1cca7d38a",
-          "title": "U0839, SHELBOURNE ROAD, BELFAST - Road closure, U0839, SHELBOURNE ROAD, BELFAST",
-          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:c154dc8e18993f687786d070",
-          "title": "U0839, ARDENLEE PARADE, BELFAST - Road closure, U0839, ARDENLEE PARADE, BELFAST",
-          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:50088f45c26d66b08daa9ada",
           "title": "A0055, BALMORAL AVENUE, BELFAST - Lane closure, A0055, BALMORAL AVENUE, BELFAST",
           "summary": "location of works Roadworks will operate as follows:- 08:00 - 16:00 Reason: NIE works",
@@ -5424,42 +5418,6 @@
           "id": "roadworks:94467bc83e9795996ba76df1",
           "title": "U7160, EDENAVEYS ROAD, ARMAGH - Lane closure, U7160, EDENAVEYS ROAD, ARMAGH",
           "summary": "Roadworks will operate from 09:00 on Wed 20th Jan 2027 to 17:00 on Thu 21st Jan 2027. Reason: Install new water main to industrial estate on behalf of Northern Ireland Water",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:89f2a23bed743d794b893a3f",
-          "title": "U0839, HADDINGTON GARDENS, BELFAST - Road closure, U0839, HADDINGTON GARDENS, BELFAST",
-          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:29e586f4327f36e828ab83f0",
-          "title": "U0839, ONSLOW GARDENS, BELFAST - Road closure, U0839, ONSLOW GARDENS, BELFAST",
-          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick Off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:5e65e6ac15a96fcccb37ea4c",
-          "title": "U0817, ONSLOW PARADE, BELFAST - Road closure, U0817, ONSLOW PARADE, BELFAST",
-          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick Off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, U0839 ARDENLEE AVENUE, U0839 SHELBOURNE ROAD",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:50a257cae7fac9be09424c01",
-          "title": "U0501, HUGHES COURT, BELFAST - Road closure, U0501, HUGHES COURT, BELFAST",
-          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0701 MOUNT MERRION AVENUE",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:ae672883a3efc7fec1a71037",
-          "title": "U0501, MOUNT MERRION AVENUE, BELFAST - Road closure, U0501, MOUNT MERRION AVENUE, BELFAST",
-          "summary": "Roadworks will operate as follows:- 12:00-22;00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: U0501 NORTH BANK, U0501 BURREN WAY",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:9beba9b1258535e6a8dcd0e8",
-          "title": "C0701, MOUNT MERRION AVENUE, BELFAST - Road closure, C0701, MOUNT MERRION AVENUE, BELFAST",
-          "summary": "Roadworks will operate as follows:- 12:00-22:00 Reason: Ulster vs Connacht 17:30 Kick off Diversion in place. Alternative Route Via: Diversion 1: C0704 CREGAGH ROAD, A0055 UPPER KNOCKBREDA PARK, A0055 UPPER KNOCKBREDA ROAD, U0501 ROSETTA ROAD, C0701 KNOCKBREDA ROAD",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -10100,8 +10058,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2026-12-27T22:03:26.336576+00:00",
-      "verified_at": "2026-12-27T22:03:26.336576+00:00",
+      "checked_at": "2026-12-28T02:00:23.806342+00:00",
+      "verified_at": "2026-12-28T02:00:23.806342+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10117,7 +10075,7 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-27T22:03:26.336576+00:00",
+      "checked_at": "2026-12-28T02:00:23.806342+00:00",
       "items": []
     }
   }
