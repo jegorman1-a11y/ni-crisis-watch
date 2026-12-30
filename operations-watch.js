@@ -22,8 +22,8 @@
         const w=el('div','ops-warning');w.append(safeLink(s.url,s.name));
         if(s.status!=='ok'||outdated){w.append(document.createTextNode(s.status==='manual'?' · Check directly':' · Not current'));}
         else if(!s.items?.length){w.append(document.createTextNode(' · No active warnings returned'));}
-        else{for(const x of s.items){const line=el('div','',`${x.severity==='red'?'Red':x.severity==='amber'?'Amber / yellow':'Advisory'} · `);line.append(safeLink(x.url||s.url,x.title));w.append(line);}}
-        card.append(w);
+        else{for(const x of s.items){const line=el('div','',`${x.level?x.level[0].toUpperCase()+x.level.slice(1):x.severity==='red'?'Red':x.severity==='amber'?'Warning':'Advisory'} · `);line.append(safeLink(x.url||s.url,x.title));w.append(line);}}
+        if(s.scope)w.append(el('small','ops-warning-scope',s.scope));if(s.note)w.append(el('small','ops-warning-scope',s.note));if(s.checked_at&&s.status!=='manual')w.append(el('small','ops-warning-scope',`Checked ${fmt(s.checked_at)}`));card.append(w);
       }
       regBox.append(card);
       const panel=el('article','ops-service-region');panel.append(el('h4','',name));

@@ -4,3 +4,5 @@
 @media(prefers-reduced-motion:reduce){.ops-ticker-track{animation:none!important}.ops-ticker-viewport{overflow-x:auto}.ops-ticker #ops-ticker-pause{display:none}}
 @media(max-width:850px){.ops-services,.ops-regions{grid-template-columns:1fr}.ops-service-region{padding:12px 15px}.ops-region h3{display:inline-block;margin-right:10px}.ops-head,.ops-body{padding:13px}.ops-head{align-items:flex-start}.ops-trend-card{padding:9px}.ops-ticker{gap:7px;padding:8px 10px}.ops-ticker-label{font-size:9px}}
 @media(max-width:440px){.ops-head{flex-wrap:wrap}.ops-updated{text-align:left}.ops-trend-card b{font-size:21px}.ops-trend-card small{font-size:10px}.ops-ticker-label{white-space:normal;max-width:55px}.ops-trend-categories{grid-template-columns:1fr}.ops-chart-label{font-size:10px}}
+
+.ops-warning-scope{display:block;color:#9bb5c2;font-size:10px;line-height:1.4;margin:2px 0}
