@@ -1,0 +1,45 @@
+/* Regional incident watch — independent of the forecast and emergency feeds. */
+.incident-watch{--iw-red:#ff8279;--iw-amber:#ffc46b;--iw-blue:#8bcbef;--iw-mint:#80e2c8;position:relative;margin:16px 0 12px;color:#e9f6f8;background:linear-gradient(135deg,#10283a,#091723 56%,#10263b);border:1px solid #36566a;border-radius:18px;overflow:hidden;box-shadow:0 10px 40px #04101e60;scroll-margin-top:90px}
+.iw-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:16px 20px 14px;border-bottom:1px solid #2a465a}
+.iw-head h2{margin:3px 0;font-size:clamp(20px,3vw,29px);line-height:1.15;letter-spacing:-.035em}.iw-head p{margin:4px 0 0;font-size:12px;color:#a6c0cc}
+.iw-eyebrow{font-size:10px;font-weight:750;letter-spacing:.17em;text-transform:uppercase;color:var(--iw-mint)}
+.iw-status{font-size:11px;text-align:right;color:#7ee3c7;line-height:1.5;max-width:220px}
+.iw-status.warn{color:var(--iw-amber)}
+.iw-content{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(330px,.84fr);min-width:0}
+.iw-map-panel{position:relative;display:grid;place-items:center;min-width:0;background:radial-gradient(ellipse at 50% 50%,#1b354b55,transparent 64%);padding:8px 8px 8px 0;border-right:1px solid #2a465a}
+.iw-map-stage{position:relative;width:min(100%,455px);aspect-ratio:1}
+.iw-map-stage img{display:block;width:100%;height:100%;object-fit:contain;opacity:.96}
+.iw-map-region{position:absolute;transform:translate(-50%,-50%);border:0;background:transparent;color:#effcff;display:flex;align-items:center;gap:8px;padding:0;z-index:2;cursor:pointer;white-space:nowrap;font-size:12px;font-weight:720;text-align:left}
+.iw-map-region[data-region=ni]{top:48.2%;left:35.9%}.iw-map-region[data-region=roi]{top:63%;left:23.9%}.iw-map-region[data-region=london]{top:81.2%;left:75.4%}
+.iw-map-region[data-region=ni] .iw-map-name{position:absolute;left:37px;bottom:17px}.iw-map-region[data-region=roi] .iw-map-name{position:absolute;right:37px;text-align:right;top:10px}.iw-map-region[data-region=london] .iw-map-name{position:absolute;right:37px;text-align:right;top:10px}
+.iw-map-name{text-shadow:0 2px 4px #03101b,0 0 5px #03101b;font-size:11px;line-height:1.1}
+.iw-pin{display:grid;place-items:center;position:relative;flex:0 0 34px;width:34px;height:34px;border:1px solid #7296a5;border-radius:100%;background:#112937;color:#bfd5dc;box-shadow:0 0 0 4px #85a8b423;isolation:isolate;font-size:13px;font-weight:800}
+.iw-map-region[data-tone=fatal] .iw-pin{border-color:#ff8c82;color:#ffd9d3;background:#602f34;box-shadow:0 0 0 5px #f773652d,0 0 24px #ff706777}
+.iw-map-region[data-tone=serious] .iw-pin{border-color:#ffcb75;color:#ffe7b9;background:#654b23;box-shadow:0 0 0 5px #ffce7320,0 0 24px #ffc46b66}
+.iw-map-region[data-tone=emergency] .iw-pin{border-color:#8bcbef;color:#d7efff;background:#1c5572;box-shadow:0 0 0 5px #75cbf42c,0 0 24px #75cbf477}
+.iw-map-region[data-tone=fatal] .iw-pin:after,.iw-map-region[data-tone=serious] .iw-pin:after,.iw-map-region[data-tone=emergency] .iw-pin:after{content:"";position:absolute;inset:-3px;border:1px solid currentColor;border-radius:50%;z-index:-1;animation:iw-pulse 3s infinite ease-out}
+.iw-map-region[aria-pressed=true] .iw-pin{outline:2px solid #fff;outline-offset:4px}
+.iw-map-region:focus-visible,.iw-filter:focus-visible,.iw-entry a:focus-visible,.iw-refresh:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@keyframes iw-pulse{0%{transform:scale(1);opacity:.9}75%,100%{transform:scale(1.9);opacity:0}}
+@media(prefers-reduced-motion:reduce){.iw-pin:after{animation:none!important;display:none}}
+.iw-map-credit{position:absolute;bottom:7px;left:12px;color:#9bb6c2;font-size:9px;line-height:1.3;background:#081722c9;border-radius:6px;padding:5px;max-width:70%}
+.iw-map-credit a{color:#9bb6c2}
+.iw-side{display:flex;flex-direction:column;min-width:0;padding:15px 17px}
+.iw-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:13px}
+.iw-metric{border:1px solid #35576b;background:#142b3a;border-radius:10px;padding:9px;text-align:left;min-width:0}
+.iw-metric b{display:block;font-size:24px;font-variant-numeric:tabular-nums;line-height:1.05}.iw-metric small{display:block;line-height:1.3;color:#a7c0cb;font-size:10px;margin-top:4px}
+.iw-metric[data-region=ni] b{color:var(--iw-mint)}.iw-metric[data-region=roi] b{color:var(--iw-blue)}.iw-metric[data-region=london] b{color:var(--iw-amber)}
+.iw-controls{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-bottom:10px}
+.iw-filter,.iw-refresh{border:1px solid #3a5f70;border-radius:7px;background:#0d2332;color:#bdd6df;padding:5px 8px;font-size:11px}
+.iw-filter[aria-pressed=true]{background:#22534f;border-color:#80e2c8;color:#dbfff4}.iw-refresh{margin-left:auto}
+.iw-side h3{font-size:13px;letter-spacing:.07em;text-transform:uppercase;margin:0 0 4px;color:#e0f1f4}.iw-feed{display:grid;gap:5px;max-height:260px;overflow:auto;padding-right:3px;align-content:start;min-height:72px}
+.iw-entry{display:grid;grid-template-columns:8px 1fr;gap:8px;padding:8px 9px;border:1px solid #27485b;background:#0b1e2bc9;border-radius:8px}
+.iw-entry .iw-dot{margin-top:6px;width:7px;height:7px;border-radius:100%;background:var(--iw-blue)}.iw-entry.fatal .iw-dot{background:var(--iw-red)}.iw-entry.serious .iw-dot{background:var(--iw-amber)}
+.iw-entry a{display:block;line-height:1.25;font-size:12px;color:#e7f6fa;text-decoration:none;font-weight:650}.iw-entry a:hover{text-decoration:underline}.iw-entry small{display:block;font-size:10px;color:#9db9c6;line-height:1.35;margin-top:4px}
+.iw-source-note{font-size:10px;color:#9db9c6;margin:10px 0 0;line-height:1.45}
+.iw-foot{padding:9px 18px;border-top:1px solid #2a465a;font-size:11px;color:#a8c0cb;display:flex;gap:10px;justify-content:space-between;align-items:center}
+.iw-legend{display:flex;gap:9px;white-space:nowrap}.iw-legend span:before{content:"●";margin-right:4px;color:var(--iw-blue)}.iw-legend span:first-child:before{color:var(--iw-red)}.iw-legend span:nth-child(2):before{color:var(--iw-amber)}
+.iw-empty{font-size:12px;color:#b4cbd2;padding:14px 7px}
+@media(max-width:820px){.iw-content{grid-template-columns:1fr}.iw-map-panel{border-right:0;border-bottom:1px solid #2a465a}.iw-map-stage{width:min(100%,390px)}.iw-side{padding:13px}.iw-feed{max-height:260px}.iw-foot{display:block}.iw-legend{margin-bottom:6px}}
+@media(max-width:480px){.iw-head{padding:13px;display:block}.iw-status{text-align:left;margin-top:8px;max-width:none}.iw-map-name{font-size:10px}.iw-pin{flex-basis:28px;width:28px;height:28px}.iw-map-region[data-region=roi] .iw-map-name{right:33px;white-space:normal;width:72px}.iw-map-region[data-region=ni] .iw-map-name{left:31px}.iw-map-region[data-region=london] .iw-map-name{right:33px}.iw-map-credit{font-size:8px}.iw-metric small{font-size:9px}}
+@media(max-width:480px){.iw-map-region[data-region=roi] .iw-map-name{right:auto;left:-23px;top:34px;text-align:left;white-space:normal;width:92px}}

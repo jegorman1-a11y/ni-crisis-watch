@@ -62,10 +62,29 @@ body:not(.detail-view) main>.section, body:not(.detail-view) main>.alert {displa
 .security-panel details{margin-top:7px}
 </style>
 <link rel="stylesheet" href="overview.css">
+<link rel="stylesheet" href="incident-watch.css">
 </head>
 <body>
 <header class="top"><div class="wrap nav"><div class="brand"><span class="logo">⌁</span><div>NI CRISIS WATCH<small>UK & Northern Ireland</small></div></div><nav class="menu"><a href="#overview">Overview</a><a href="#forecast">Forecast</a><a href="#analysis">Analysis</a><a href="#archive">Archive</a><a href="#risks">Risk register</a><a href="#preparedness">Preparedness</a><a href="#evidence">Sources</a></nav><span class="stamp">● SOURCE FEEDS + DATED FORECAST</span></div></header>
 <main class="wrap">
+<section id="incident-watch" class="incident-watch" aria-labelledby="iw-title">
+  <header class="iw-head"><div><div class="iw-eyebrow">Regional news monitoring · Last 72 hours</div><h2 id="iw-title">Serious incident watch</h2><p>Northern Ireland · Republic of Ireland · London</p></div><span id="iw-status" class="iw-status" role="status">Loading public news reports…</span></header>
+  <div class="iw-content">
+    <div class="iw-map-panel"><div class="iw-map-stage"><img src="incident-map.svg" alt="Dotted geographic map of Ireland and Great Britain">
+      <button class="iw-map-region" data-region="ni" aria-pressed="false"><span class="iw-pin">—</span><span class="iw-map-name">Northern Ireland</span></button>
+      <button class="iw-map-region" data-region="roi" aria-pressed="false"><span class="iw-pin">—</span><span class="iw-map-name">Republic of Ireland</span></button>
+      <button class="iw-map-region" data-region="london" aria-pressed="false"><span class="iw-pin">—</span><span class="iw-map-name">London</span></button>
+    </div><div class="iw-map-credit">Regional markers, not incident locations · <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a></div></div>
+    <div class="iw-side">
+      <div class="iw-metrics"><div class="iw-metric" data-region="ni"><b>—</b><small>Northern Ireland<br><span class="iw-metric-status">reports</span></small></div><div class="iw-metric" data-region="roi"><b>—</b><small>Republic of Ireland<br><span class="iw-metric-status">reports</span></small></div><div class="iw-metric" data-region="london"><b>—</b><small>London<br><span class="iw-metric-status">reports</span></small></div></div>
+      <div class="iw-controls" aria-label="Filter incident reports"><button class="iw-filter" data-filter="all" aria-pressed="true">All regions</button><button class="iw-filter" data-filter="ni" aria-pressed="false">NI</button><button class="iw-filter" data-filter="roi" aria-pressed="false">ROI</button><button class="iw-filter" data-filter="london" aria-pressed="false">London</button><button class="iw-refresh" type="button">Check updates ↻</button></div>
+      <h3>Latest reports</h3><div class="iw-feed" id="iw-feed" aria-live="polite"><p class="iw-empty">Loading selected public news reports…</p></div>
+      <p class="iw-source-note" id="iw-source-note">BBC News NI · RTÉ Ireland · BBC News London</p>
+    </div>
+  </div>
+  <footer class="iw-foot"><div class="iw-legend"><span>Fatal reports</span><span>Serious incidents</span><span>Major emergencies</span></div><span>Counts are news reports, not casualties or unique incidents. Automated selection, not verified emergency alerts; no reports does not mean no danger. Sources collected about every two hours.</span></footer>
+</section>
+
 <section class="hero"><div><div class="eyebrow">Five-year resilience intelligence • County Down focus</div><h1>Know the risk.<br/><span>Not the rumour.</span></h1><p class="lead">A clear, evidence-led view of public-health threats, infrastructure resilience, geopolitical tensions and preparedness measures affecting Northern Ireland.</p></div><aside class="hero-aside"><div class="label">Overall UK / NI lockdown outlook</div><div class="risk-heading">Low assessed likelihood</div><span class="pill">No confirmed activation</span><p>Forecasts remain a dated editorial snapshot. Last editorial assessment: <strong id="updated">25 November 2026</strong>.</p><div class="note">Always check linked official agencies for immediate warnings.</div></aside></section>
 <section id="overview" aria-label="Situation overview" class="command-screen">
   <div class="command-title"><div><span class="eyebrow">OPERATIONS OVERVIEW · UNITED KINGDOM / NORTHERN IRELAND</span><h2>Situation at a glance</h2></div><div class="command-actions"><span id="overviewFresh" class="tag">Checking feeds…</span><button class="btn" id="toggleDetail" type="button" aria-expanded="false">Full intelligence ↓</button></div></div>
@@ -219,6 +238,7 @@ body:not(.detail-view) main>.section, body:not(.detail-view) main>.alert {displa
   ]
 }
 </script>
+<script src="incident-watch.js"></script>
 <script src="local-watch.js"></script>
 <script src="security-watch.js"></script>
 <script src="public-health.js"></script>

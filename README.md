@@ -123,3 +123,9 @@ If a check fails, the panel labels the last verified levels as saved.
 PSNI matches use place names and notice terms in published titles and do not
 classify an incident as terrorism. The Garda 2025 assessment and MI5 and MI6
 briefings are dated references with links to current official releases.
+
+### Regional serious incident watch
+
+The top-of-page map uses BBC News Northern Ireland, RTÉ Ireland and BBC News London RSS feeds. `scripts/incidents.py` collects up to 72 hours of recent, dated reporting through the existing two-hour GitHub Actions refresh (via the `incidents` field in `data/extended.json`; `data/incidents.json` is an initial collected snapshot). It uses explicit regional place evidence and conservative incident filters, excludes many retrospective and non-incident stories, and publishes neutral report labels with the original source link. It may miss real events or include follow-up reports of the same event: markers and counts represent **news reports by region**, not precise incident locations, unique events, casualty totals or verified emergency dispatches. No qualifying reports is not an all-clear. A source failure keeps still-recent saved reports clearly marked and does not turn an unavailable count into zero. The webpage checks for newly published data every five minutes and on request.
+
+The dotted base map is derived from public-domain [Natural Earth 1:50m admin-0 boundaries](https://www.naturalearthdata.com/). No third-party map requests, API keys or live user coordinates are needed.
