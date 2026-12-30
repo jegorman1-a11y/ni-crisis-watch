@@ -197,11 +197,13 @@ def collect_prices():
 def main():
  from disruptions import collect_traffic
  from security_watch import collect_security
+ from incidents import collect as collect_incidents
  def clean_notice(value):
   parser=TextParser()
   parser.feed(value)
   return parser.text()[:400]
  out={'generated_at':NOW.isoformat(),'weather':collect_weather(),'news':collect_news(),'fuel':collect_prices(),'traffic':collect_traffic(get,clean_notice),'security':collect_security(get,TextParser,read_saved_data(OUT,'security'),NOW)}
+ out['incidents']=collect_incidents(read_saved_data(OUT,'incidents') or read_saved_data(ROOT/'data'/'incidents.json'), now=NOW)
  OUT.parent.mkdir(exist_ok=True,parents=True)
  OUT.write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print('Extended source statuses:',[(k,v['status']) for k,v in out['weather'].items()],out['fuel']['status'])
