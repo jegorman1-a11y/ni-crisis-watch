@@ -7,12 +7,21 @@
   const rowBox=root.querySelector('#iw-feed'), status=root.querySelector('#iw-status'), sourceNote=root.querySelector('#iw-source-note');
   const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
   const validLink=s=>{try{let u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password&&['bbc.co.uk','bbc.com','rte.ie'].some(h=>u.hostname===h||u.hostname.endsWith('.'+h));}catch{return false;}};
-  let data=null,filter='all',failed=false,busy=false;
+  let data=null,filter='all',failed=false,busy=false,extendedData=null,tickerKey='';
+  const ticker=document.getElementById('ops-ticker-track'),viewport=document.getElementById('ops-ticker-viewport'),pause=document.getElementById('ops-ticker-pause');
+  function sizeTicker(){if(!ticker||!viewport)return;const distance=Math.max(0,ticker.scrollWidth-viewport.clientWidth);ticker.style.setProperty('--ticker-distance',`-${distance}px`);ticker.style.setProperty('--ticker-duration',`${Math.max(12,distance/40+8)}s`);ticker.dataset.static=String(distance===0);}
+  function renderTicker(rows,warn){if(!ticker)return;const key=JSON.stringify([warn,rows.map(r=>r.url)]);if(key===tickerKey)return;tickerKey=key;ticker.replaceChildren();if(warn)ticker.append(el('span','', 'Feed partially unavailable or stale · check source links'));
+    for(const r of rows){const a=el('a',r.category,`${regions[r.region]} · ${r.title} · ${fmt(r.published_at)}${r.cached?' · Saved':''}`);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';ticker.append(a);}
+    if(!rows.length&&!warn)ticker.append(el('span','','No matching reports in the rolling 72-hour feed; not an all-clear.'));sizeTicker();
+  }
+  pause?.addEventListener('click',()=>{const paused=pause.getAttribute('aria-pressed')!=='true';pause.setAttribute('aria-pressed',String(paused));pause.textContent=paused?'Resume':'Pause';ticker.closest('.ops-ticker').dataset.paused=String(paused);});
+  window.addEventListener('resize',sizeTicker);
   function render(){
     const now=Date.now(),when=Date.parse(data?.generated_at),stale=!Number.isFinite(when)||now-when>6*3600000||when>now+600000;
     const sources=Array.isArray(data?.sources)?data.sources:[];
     const rows=(Array.isArray(data?.reports)?data.reports:[]).filter(r=>Object.hasOwn(regions,r.region)&&['fatal','serious','emergency'].includes(r.category)&&validLink(r.url)&&Date.parse(r.published_at)<=now&&Date.parse(r.published_at)>=now-72*3600000).sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at));
     const unavailable=Object.keys(regions).filter(k=>sources.find(s=>s.region===k)?.status!=='ok');
+    renderTicker(rows,failed||stale||unavailable.length>0);
     for(const [k,name] of Object.entries(regions)){
       const list=rows.filter(r=>r.region===k),missing=unavailable.includes(k),warn=failed||stale||missing;
       const pin=root.querySelector('.iw-map-region[data-region="'+k+'"]');
@@ -62,8 +71,8 @@
       if(!result&&!data){const seed=await fetch('data/incidents.json',{cache:'no-store'});if(!seed.ok)throw Error('Initial feed unavailable');result=await seed.json();}
       else if(!result&&data){result=data;}
       if(result.schema!==1||!Array.isArray(result.sources)||!Array.isArray(result.reports))throw Error('Unexpected feed');
-      data=result;failed=false;
-    }catch{failed=true;}finally{busy=false;render();}
+      data=result;extendedData=extended;failed=false;
+    }catch{failed=true;}finally{busy=false;render();window.dispatchEvent(new CustomEvent('crisis:extended',{detail:{data:extendedData,failed}}));}
   }
   root.querySelectorAll('.iw-filter,.iw-map-region').forEach(b=>b.addEventListener('click',()=>{
     filter=b.dataset.filter||b.dataset.region;render();

@@ -63,12 +63,13 @@ body:not(.detail-view) main>.section, body:not(.detail-view) main>.alert {displa
 </style>
 <link rel="stylesheet" href="overview.css">
 <link rel="stylesheet" href="incident-watch.css">
+<link rel="stylesheet" href="operations-watch.css">
 </head>
 <body>
 <header class="top"><div class="wrap nav"><div class="brand"><span class="logo">⌁</span><div>NI CRISIS WATCH<small>UK & Northern Ireland</small></div></div><nav class="menu"><a href="#overview">Overview</a><a href="#forecast">Forecast</a><a href="#analysis">Analysis</a><a href="#archive">Archive</a><a href="#risks">Risk register</a><a href="#preparedness">Preparedness</a><a href="#evidence">Sources</a></nav><span class="stamp">● SOURCE FEEDS + DATED FORECAST</span></div></header>
 <main class="wrap">
 <section id="incident-watch" class="incident-watch" aria-labelledby="iw-title">
-  <header class="iw-head"><div><div class="iw-eyebrow">Regional news monitoring · Last 72 hours</div><h2 id="iw-title">Serious incident watch</h2><p>Northern Ireland · Republic of Ireland · London</p></div><span id="iw-status" class="iw-status" role="status">Loading public news reports…</span></header>
+  <header class="iw-head"><div><div class="iw-eyebrow">Regional news monitoring · Last 72 hours</div><h2 id="iw-title">Serious incident watch</h2><p>Northern Ireland · Republic of Ireland · London · <a href="#operations-watch">Operations</a> · <a href="#incident-trends">Trends</a></p></div><span id="iw-status" class="iw-status" role="status">Loading public news reports…</span></header>
   <div class="iw-content">
     <div class="iw-map-panel"><div class="iw-map-stage"><img src="incident-map.svg" alt="Dotted geographic map of Ireland and Great Britain">
       <button class="iw-map-region" data-region="ni" aria-pressed="false"><span class="iw-pin">—</span><span class="iw-map-name">Northern Ireland</span></button>
@@ -82,7 +83,29 @@ body:not(.detail-view) main>.section, body:not(.detail-view) main>.alert {displa
       <p class="iw-source-note" id="iw-source-note">BBC News NI · RTÉ Ireland · BBC News London</p>
     </div>
   </div>
+  <div class="ops-ticker" aria-label="Latest serious news ticker"><span class="ops-ticker-label">LATEST REPORTS</span><div class="ops-ticker-viewport" id="ops-ticker-viewport"><div class="ops-ticker-track" id="ops-ticker-track">Waiting for published reports…</div></div><button type="button" id="ops-ticker-pause" class="ops-button" aria-pressed="false">Pause</button></div>
   <footer class="iw-foot"><div class="iw-legend"><span>Fatal reports</span><span>Serious incidents</span><span>Major emergencies</span></div><span>Counts are news reports, not casualties or unique incidents. Automated selection, not verified emergency alerts; no reports does not mean no danger. Sources collected about every two hours.</span></footer>
+</section>
+
+<section id="operations-watch" class="operations-watch" aria-labelledby="ops-title">
+  <header class="ops-head"><div><div class="iw-eyebrow">OFFICIAL SOURCE MONITORING</div><h2 id="ops-title">Regional operations centre</h2><p>Warnings and essential services · Northern Ireland, Republic of Ireland and London</p></div><span class="ops-updated" id="ops-updated" role="status">Checking official sources…</span></header>
+  <div class="ops-body">
+    <div id="ops-regions" class="ops-regions"><p class="ops-muted">Waiting for the published operations feed.</p></div>
+    <div class="ops-section-head"><div><h3>Critical infrastructure</h3><p>Live source results and official service links. Manual checks and unavailable sources are explicitly marked.</p></div></div>
+    <div id="ops-services" class="ops-services"><p class="ops-muted">Waiting for service information…</p></div>
+    <div class="ops-note">Status colours describe the available official feed(s), not a comprehensive regional risk assessment. Check official sources directly for immediate travel or safety decisions.</div>
+  </div>
+</section>
+<section id="incident-trends" class="operations-watch" aria-labelledby="trends-title">
+  <header class="ops-head"><div><div class="iw-eyebrow">OBSERVED NEWS VOLUME</div><h2 id="trends-title">Serious news trends</h2><p>Distinct linked reports, not total incidents or casualties.</p></div><div class="ops-segment" role="group" aria-label="Trend period"><button class="ops-button" data-trend-days="7" aria-pressed="true">7 days</button><button class="ops-button" data-trend-days="30" aria-pressed="false">30 days</button></div></header>
+  <div class="ops-body">
+    <div id="ops-trend-totals" class="ops-trend-totals"></div>
+    <div class="ops-section-head"><div><h3>Daily reports by region</h3><p id="ops-trend-coverage">Monitoring history is building.</p></div></div>
+    <div id="ops-trend-regions" class="ops-chart" aria-label="Daily news reports by region"></div>
+    <div class="ops-section-head"><div><h3>Reports by category</h3><p>Selected publication dates in the chosen period.</p></div></div>
+    <div id="ops-trend-categories" class="ops-trend-categories"></div>
+    <div class="ops-note">Dashed bars indicate partial observations; a grey hatch indicates no collection evidence. A reported zero is not evidence that nothing happened. History starts with available monitored reports, and builds with each collection.</div>
+  </div>
 </section>
 
 <section class="hero"><div><div class="eyebrow">Five-year resilience intelligence • County Down focus</div><h1>Know the risk.<br/><span>Not the rumour.</span></h1><p class="lead">A clear, evidence-led view of public-health threats, infrastructure resilience, geopolitical tensions and preparedness measures affecting Northern Ireland.</p></div><aside class="hero-aside"><div class="label">Overall UK / NI lockdown outlook</div><div class="risk-heading">Low assessed likelihood</div><span class="pill">No confirmed activation</span><p>Forecasts remain a dated editorial snapshot. Last editorial assessment: <strong id="updated">25 November 2026</strong>.</p><div class="note">Always check linked official agencies for immediate warnings.</div></aside></section>
@@ -238,6 +261,7 @@ body:not(.detail-view) main>.section, body:not(.detail-view) main>.alert {displa
   ]
 }
 </script>
+<script src="operations-watch.js"></script>
 <script src="incident-watch.js"></script>
 <script src="local-watch.js"></script>
 <script src="security-watch.js"></script>
