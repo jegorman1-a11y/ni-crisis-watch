@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:03:21.261047+00:00",
+  "generated_at": "2026-12-30T19:22:07.215041+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-30T19:03:21.261047+00:00",
+      "checked_at": "2026-12-30T19:22:07.215041+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-30T19:03:21.261047+00:00",
+      "checked_at": "2026-12-30T19:22:07.215041+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -475,12 +475,12 @@
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-30T19:03:21.261047+00:00",
+        "checked_at": "2026-12-30T19:22:07.215041+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-30T19:03:21.261047+00:00",
+        "checked_at": "2026-12-30T19:22:07.215041+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -10124,8 +10124,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2026-12-30T19:03:21.261047+00:00",
-      "verified_at": "2026-12-30T19:03:21.261047+00:00",
+      "checked_at": "2026-12-30T19:22:07.215041+00:00",
+      "verified_at": "2026-12-30T19:22:07.215041+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10141,13 +10141,13 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-30T19:03:21.261047+00:00",
+      "checked_at": "2026-12-30T19:22:07.215041+00:00",
       "items": []
     }
   },
   "incidents": {
     "schema": 1,
-    "generated_at": "2026-12-30T19:03:21.261047+00:00",
+    "generated_at": "2026-12-30T19:22:07.215041+00:00",
     "window_hours": 72,
     "sources": [
       {
@@ -10156,7 +10156,7 @@
         "source": "BBC News NI",
         "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
         "status": "ok",
-        "last_success": "2026-12-30T19:03:21.261047+00:00",
+        "last_success": "2026-12-30T19:22:07.215041+00:00",
         "report_count": 1
       },
       {
@@ -10165,7 +10165,7 @@
         "source": "RTÉ Ireland",
         "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
         "status": "ok",
-        "last_success": "2026-12-30T19:03:21.261047+00:00",
+        "last_success": "2026-12-30T19:22:07.215041+00:00",
         "report_count": 3
       },
       {
@@ -10174,7 +10174,7 @@
         "source": "BBC News London",
         "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
         "status": "ok",
-        "last_success": "2026-12-30T19:03:21.261047+00:00",
+        "last_success": "2026-12-30T19:22:07.215041+00:00",
         "report_count": 2
       }
     ],
