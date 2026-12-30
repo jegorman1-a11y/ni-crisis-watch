@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:22:07.215041+00:00",
+  "generated_at": "2026-12-30T19:32:40.980607+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-30T19:22:07.215041+00:00",
+      "checked_at": "2026-12-30T19:32:40.980607+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2026-12-30T19:22:07.215041+00:00",
+      "checked_at": "2026-12-30T19:32:40.980607+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -475,12 +475,12 @@
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-30T19:22:07.215041+00:00",
+        "checked_at": "2026-12-30T19:32:40.980607+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-30T19:22:07.215041+00:00",
+        "checked_at": "2026-12-30T19:32:40.980607+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -10124,8 +10124,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2026-12-30T19:22:07.215041+00:00",
-      "verified_at": "2026-12-30T19:22:07.215041+00:00",
+      "checked_at": "2026-12-30T19:32:40.980607+00:00",
+      "verified_at": "2026-12-30T19:32:40.980607+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10141,13 +10141,13 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-30T19:22:07.215041+00:00",
+      "checked_at": "2026-12-30T19:32:40.980607+00:00",
       "items": []
     }
   },
   "incidents": {
     "schema": 1,
-    "generated_at": "2026-12-30T19:22:07.215041+00:00",
+    "generated_at": "2026-12-30T19:32:40.980607+00:00",
     "window_hours": 72,
     "sources": [
       {
@@ -10156,7 +10156,7 @@
         "source": "BBC News NI",
         "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
         "status": "ok",
-        "last_success": "2026-12-30T19:22:07.215041+00:00",
+        "last_success": "2026-12-30T19:32:40.980607+00:00",
         "report_count": 1
       },
       {
@@ -10165,7 +10165,7 @@
         "source": "RTÉ Ireland",
         "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
         "status": "ok",
-        "last_success": "2026-12-30T19:22:07.215041+00:00",
+        "last_success": "2026-12-30T19:32:40.980607+00:00",
         "report_count": 3
       },
       {
@@ -10174,7 +10174,7 @@
         "source": "BBC News London",
         "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
         "status": "ok",
-        "last_success": "2026-12-30T19:22:07.215041+00:00",
+        "last_success": "2026-12-30T19:32:40.980607+00:00",
         "report_count": 2
       }
     ],
@@ -10235,5 +10235,1174 @@
       }
     ],
     "note": "Selected serious news reports, not verified incidents or official emergency dispatch. Publication time only. Markers represent regions, not incident locations. A report count is not a casualty or unique incident count."
+  },
+  "incident_trends": {
+    "schema": 1,
+    "generated_at": "2026-12-30T19:32:40.980607+00:00",
+    "days": [
+      {
+        "date": "2026-12-01",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-02",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-03",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-04",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-05",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-06",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-07",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-08",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-09",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-12",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-13",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-20",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-21",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-22",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-25",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-26",
+        "total": null,
+        "by_category": null,
+        "coverage": "uncollected",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-27",
+        "total": 1,
+        "by_category": {
+          "fatal": 1,
+          "serious": 0,
+          "emergency": 0
+        },
+        "coverage": "partial",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": 1,
+            "by_category": {
+              "fatal": 1,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "total": 1,
+        "by_category": {
+          "fatal": 1,
+          "serious": 0,
+          "emergency": 0
+        },
+        "coverage": "partial",
+        "regions": {
+          "ni": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": 1,
+            "by_category": {
+              "fatal": 1,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "total": 2,
+        "by_category": {
+          "fatal": 2,
+          "serious": 0,
+          "emergency": 0
+        },
+        "coverage": "partial",
+        "regions": {
+          "ni": {
+            "count": 1,
+            "by_category": {
+              "fatal": 1,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 0
+          },
+          "roi": {
+            "count": 1,
+            "by_category": {
+              "fatal": 1,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 0
+          },
+          "london": {
+            "count": null,
+            "by_category": null,
+            "coverage": "uncollected",
+            "successful_slots": 0
+          }
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "total": 2,
+        "by_category": {
+          "fatal": 2,
+          "serious": 0,
+          "emergency": 0
+        },
+        "coverage": "partial",
+        "regions": {
+          "ni": {
+            "count": 0,
+            "by_category": {
+              "fatal": 0,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          },
+          "roi": {
+            "count": 0,
+            "by_category": {
+              "fatal": 0,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          },
+          "london": {
+            "count": 2,
+            "by_category": {
+              "fatal": 2,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          }
+        }
+      }
+    ],
+    "records": [
+      {
+        "id": "b5f35a96b49a31350c016f788108af5bc574785dff73893fa6cca64361d58a29",
+        "date": "2026-12-27",
+        "region": "roi",
+        "category": "fatal"
+      },
+      {
+        "id": "31df284e7d080b8732cc463ea05f4a21a6704854d9db77b1a07b95eff66a1a2a",
+        "date": "2026-12-28",
+        "region": "roi",
+        "category": "fatal"
+      },
+      {
+        "id": "3bca572bab13446aa56710c523d64d39758b98d422a25acb13c7486cb4547138",
+        "date": "2026-12-29",
+        "region": "ni",
+        "category": "fatal"
+      },
+      {
+        "id": "e749c83369f1e2f1814984f6a3ee621afeff85e1844c9a24ac493bcb0410f247",
+        "date": "2026-12-29",
+        "region": "roi",
+        "category": "fatal"
+      },
+      {
+        "id": "668e18dd3965dc8d6a6ef11cfaf7b5d6e476a741c5666de083d454de57c1d51c",
+        "date": "2026-12-30",
+        "region": "london",
+        "category": "fatal"
+      },
+      {
+        "id": "827a636abe62ad9e1c4f6217e4b717c82f96772dc6ff4df8d6cb10e30b20fa72",
+        "date": "2026-12-30",
+        "region": "london",
+        "category": "fatal"
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-12-30",
+        "region": "london",
+        "slots": [
+          9
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "region": "ni",
+        "slots": [
+          9
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "region": "roi",
+        "slots": [
+          9
+        ]
+      }
+    ],
+    "note": "Observed selected news report volumes, not unique incidents, deaths or casualties. Publication dates in UTC; follow-up articles may count separately. Covered means at least one successful regional feed check in each of the 12 scheduled two-hour windows; it does not mean exhaustive reporting. Partial days may undercount; uncollected days are missing, not zero. The current day is always partial when collecting."
+  },
+  "operations": {
+    "generated_at": "2026-12-30T19:32:40.980607+00:00",
+    "regions": {
+      "ni": {
+        "name": "Northern Ireland",
+        "status": "amber",
+        "summary": "Official warning or disruption notice returned. 2 automated source(s) checked; 0 unavailable/saved and 4 check-direct. Not an all-clear.",
+        "sources": [
+          {
+            "id": "mo-ni",
+            "category": "weather",
+            "name": "Met Office",
+            "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
+            "scope": "Northern Ireland",
+            "status": "ok",
+            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "items": [],
+            "note": "Issued weather warnings, including those for upcoming days."
+          },
+          {
+            "id": "niwater",
+            "category": "water",
+            "name": "NI Water",
+            "url": "https://www.niwater.com/whats-happening-in-your-area/current-service-updates/",
+            "scope": "First public service updates results page",
+            "status": "ok",
+            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "items": [
+              {
+                "title": "2 active water service notice(s) on results page",
+                "severity": "amber",
+                "url": "https://www.niwater.com/whats-happening-in-your-area/current-service-updates/"
+              },
+              {
+                "title": "3 planned maintenance notice(s) on results page",
+                "severity": "advisory",
+                "url": "https://www.niwater.com/whats-happening-in-your-area/current-service-updates/"
+              }
+            ],
+            "note": "Provider-labelled active notices and planned works on results page; not a comprehensive outage census."
+          },
+          {
+            "id": "nie",
+            "category": "power",
+            "name": "NIE Networks",
+            "url": "https://powercheck.nienetworks.co.uk/",
+            "scope": "Northern Ireland",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Live outage map; open dataset requires registration. Open provider to check; not checked automatically."
+          },
+          {
+            "id": "trafficwatch",
+            "category": "roads",
+            "name": "TrafficWatchNI",
+            "url": "https://www.trafficwatchni.com/twni/traffic-news",
+            "scope": "Northern Ireland",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Current official road reports. RSS notice dates were outdated; check provider directly. Open provider to check; not checked automatically."
+          },
+          {
+            "id": "translink",
+            "category": "rail",
+            "name": "Translink",
+            "url": "https://www.translink.co.uk/service-incidents",
+            "scope": "Northern Ireland",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Bus and rail operator updates. Open provider to check; not checked automatically."
+          },
+          {
+            "id": "stena-ni",
+            "category": "ferry",
+            "name": "Stena Line",
+            "url": "https://www.stenaline.co.uk/customer-service/latest-sailing-updates/belfast-cairnryan",
+            "scope": "Belfast–Cairnryan",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Check latest sailings before travel. Open provider to check; not checked automatically."
+          }
+        ]
+      },
+      "roi": {
+        "name": "Republic of Ireland",
+        "status": "green",
+        "summary": "No warning or significant disruption returned by checked feeds only. 1 automated source(s) checked; 0 unavailable/saved and 5 check-direct. Not an all-clear.",
+        "sources": [
+          {
+            "id": "met-ie",
+            "category": "weather",
+            "name": "Met Éireann",
+            "url": "https://www.met.ie/warnings-today.html",
+            "scope": "Republic of Ireland",
+            "status": "ok",
+            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "items": [],
+            "note": "Issued land weather warnings, including upcoming days. Marine warnings at provider. Met Éireann open data."
+          },
+          {
+            "id": "esb",
+            "category": "power",
+            "name": "ESB Networks",
+            "url": "https://powercheck.esbnetworks.ie/",
+            "scope": "Republic of Ireland",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "PowerCheck outage map; small outages may not be listed. Open provider to check; not checked automatically."
+          },
+          {
+            "id": "uisce",
+            "category": "water",
+            "name": "Uisce Éireann",
+            "url": "https://www.water.ie/in-your-area?map=supply-and-service-updates",
+            "scope": "Republic of Ireland",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Local supply issues and notices. Open provider to check; not checked automatically."
+          },
+          {
+            "id": "tii",
+            "category": "roads",
+            "name": "Transport Infrastructure Ireland",
+            "url": "https://traffic.tii.ie/",
+            "scope": "National road network",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Traffic conditions and disruptions. Open provider to check; not checked automatically."
+          },
+          {
+            "id": "tfi",
+            "category": "rail",
+            "name": "Transport for Ireland",
+            "url": "https://www.transportforireland.ie/plan-a-journey/service-updates/",
+            "scope": "Republic of Ireland",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Rail, bus and other operator updates. Open provider to check; not checked automatically."
+          },
+          {
+            "id": "irish-ferries",
+            "category": "ferry",
+            "name": "Irish Ferries",
+            "url": "https://www.irishferries.com/uk-en/sailing-updates/dublin-holyhead/",
+            "scope": "Dublin–Holyhead",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Check specific sailings before travel. Open provider to check; not checked automatically."
+          }
+        ]
+      },
+      "london": {
+        "name": "London",
+        "status": "amber",
+        "summary": "Official warning or disruption notice returned. 5 automated source(s) checked; 0 unavailable/saved and 2 check-direct. Not an all-clear.",
+        "sources": [
+          {
+            "id": "mo-london",
+            "category": "weather",
+            "name": "Met Office",
+            "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
+            "scope": "London & South East England",
+            "status": "ok",
+            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "items": [
+              {
+                "title": "Yellow warning of snow affecting London & South East England",
+                "severity": "amber",
+                "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2027-01-01&id=8f832427-d54c-4678-ac42-d46468e98122&referrer=rss",
+                "detail": "Yellow warning of snow affecting London & South East England: Bracknell Forest, Buckinghamshire, Greater London, Hampshire, Milton Keynes, Oxfordshire, Reading, Surrey, West Berkshire, Windsor and Maidenhead, Wokingham valid from 0300 Fri 01 Jan to 1500 Fri 01 Jan",
+                "level": "yellow"
+              }
+            ],
+            "note": "Issued warnings mentioning London; source region also includes South East England."
+          },
+          {
+            "id": "ea-flood",
+            "category": "flood",
+            "name": "Environment Agency",
+            "url": "https://check-for-flooding.service.gov.uk/",
+            "scope": "Areas with London in county field",
+            "status": "ok",
+            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "items": [],
+            "note": "This uses Environment Agency flood and river level data from the real-time data API (Beta)."
+          },
+          {
+            "id": "tfl-rail",
+            "category": "rail",
+            "name": "Transport for London",
+            "url": "https://tfl.gov.uk/tube-dlr-overground/status/",
+            "scope": "Tube, DLR, Overground and Elizabeth line",
+            "status": "ok",
+            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "items": [
+              {
+                "title": "Elizabeth line: Part Closure",
+                "severity": "amber",
+                "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
+              },
+              {
+                "title": "Piccadilly: Part Closure",
+                "severity": "amber",
+                "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
+              }
+            ],
+            "note": "TfL open data; service status, not an emergency warning."
+          },
+          {
+            "id": "tfl-roads",
+            "category": "roads",
+            "name": "Transport for London",
+            "url": "https://tfl.gov.uk/traffic/status/",
+            "scope": "TfL road network",
+            "status": "ok",
+            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "items": [
+              {
+                "title": "1 serious road disruption notice(s)",
+                "severity": "amber",
+                "url": "https://tfl.gov.uk/traffic/status/"
+              }
+            ],
+            "note": "TfL open data; active serious and closure notices on the network, not all local roads."
+          },
+          {
+            "id": "ukpn",
+            "category": "power",
+            "name": "UK Power Networks",
+            "url": "https://www.ukpowernetworks.co.uk/power-cut",
+            "scope": "London postal districts (partial Greater London coverage)",
+            "status": "ok",
+            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "items": [
+              {
+                "title": "2 unplanned power cut notice(s)",
+                "severity": "amber",
+                "url": "https://www.ukpowernetworks.co.uk/power-cut"
+              }
+            ],
+            "note": "UK Power Networks live faults, CC BY 4.0. Unplanned outage reports only; small outages may be omitted."
+          },
+          {
+            "id": "thames",
+            "category": "water",
+            "name": "Thames Water",
+            "url": "https://www.thameswater.co.uk/network-latest",
+            "scope": "Thames Water supply area",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Provider incident updates; wider than London. Open provider to check; not checked automatically."
+          },
+          {
+            "id": "national-rail",
+            "category": "rail",
+            "name": "National Rail",
+            "url": "https://www.nationalrail.co.uk/disruptions/",
+            "scope": "National Rail incl. London",
+            "status": "manual",
+            "checked_at": null,
+            "items": [],
+            "note": "Check individual routes and services. Open provider to check; not checked automatically."
+          }
+        ]
+      }
+    }
   }
 }
