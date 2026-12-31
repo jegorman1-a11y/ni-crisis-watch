@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T09:13:11.443747Z",
+  "generated_at": "2026-12-31T17:47:46.245586Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,19 +8,19 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-31T09:13:11.443747Z",
+      "checked_at": "2026-12-31T17:47:46.245586Z",
       "status": "ok",
-      "last_success": "2026-12-31T09:13:11.443747Z",
-      "item_count": 0
+      "last_success": "2026-12-31T17:47:46.245586Z",
+      "item_count": 1
     },
     {
       "id": "ukhsa",
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-31T09:13:11.443747Z",
+      "checked_at": "2026-12-31T17:47:46.245586Z",
       "status": "ok",
-      "last_success": "2026-12-31T09:13:11.443747Z",
+      "last_success": "2026-12-31T17:47:46.245586Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-31T09:13:11.443747Z",
+      "checked_at": "2026-12-31T17:47:46.245586Z",
       "status": "ok",
-      "last_success": "2026-12-31T09:13:11.443747Z",
+      "last_success": "2026-12-31T17:47:46.245586Z",
       "item_count": 30
     },
     {
@@ -38,18 +38,117 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-31T09:13:11.443747Z",
+      "checked_at": "2026-12-31T17:47:46.245586Z",
       "status": "ok",
-      "last_success": "2026-12-31T09:13:11.443747Z",
+      "last_success": "2026-12-31T17:47:46.245586Z",
       "item_count": 30
     }
   ],
   "items": [
     {
+      "title": "Research: Environmental monitoring following the Grenfell Tower fire",
+      "summary": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
+      "published": "2026-12-31T15:58:33Z",
+      "url": "https://www.gov.uk/government/publications/environmental-monitoring-following-the-grenfell-tower-fire",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: GP out-of-hours syndromic surveillance: weekly bulletins for 2026",
+      "summary": "The number of people contacting their GPs outside of surgery hours under the syndromic surveillance system.",
+      "published": "2026-12-31T14:00:00Z",
+      "url": "https://www.gov.uk/government/publications/gp-out-of-hours-syndromic-surveillance-weekly-bulletins-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Syndromic surveillance: weekly summaries for 2026",
+      "summary": "This weekly summary highlights changes in the number of people visiting GPs, going to emergency departments and calling NHS 111.",
+      "published": "2026-12-31T14:00:00Z",
+      "url": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: National ambulance syndromic surveillance: weekly bulletins 2026",
+      "summary": "The number of people calling ambulances each day, with results published every week under the syndromic surveillance system.",
+      "published": "2026-12-31T14:00:00Z",
+      "url": "https://www.gov.uk/government/publications/national-ambulance-syndromic-surveillance-weekly-bulletins-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Remote health advice: weekly bulletins for 2026",
+      "summary": "Summary of the number of people calling NHS 111 for health advice within England on a weekly basis under the syndromic surveillance system.",
+      "published": "2026-12-31T14:00:00Z",
+      "url": "https://www.gov.uk/government/publications/remote-health-advice-weekly-bulletins-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: GP in-hours: weekly bulletins for 2026",
+      "summary": "Monitors the number of people who visit their GP during surgery hours under the syndromic surveillance system.",
+      "published": "2026-12-31T14:00:00Z",
+      "url": "https://www.gov.uk/government/publications/gp-in-hours-weekly-bulletins-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Emergency department: weekly bulletins for 2026",
+      "summary": "The number of people going to emergency departments each day, with results published every week under the syndromic surveillance system.",
+      "published": "2026-12-31T14:00:00Z",
+      "url": "https://www.gov.uk/government/publications/emergency-department-weekly-bulletins-for-2026",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
       "title": "UKHSA cold-health alerts winter 2026/27",
       "summary": "Updates on latest cold health alerts.",
-      "published": "2026-12-30T12:30:50Z",
+      "published": "2026-12-31T12:21:21Z",
       "url": "https://www.gov.uk/government/news/ukhsa-issues-first-cold-health-alert-of-winter-202627",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Local authorities in England by levels of West Nile virus plan",
+      "summary": "A map and a table showing local authorities with one or more sites at level 1 of the West Nile virus plan.",
+      "published": "2026-12-31T10:43:40Z",
+      "url": "https://www.gov.uk/guidance/local-authorities-in-england-by-levels-of-west-nile-virus-plan",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
+      "summary": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
+      "published": "2026-12-31T09:30:03Z",
+      "url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "High consequence infectious disease: country specific risk",
+      "summary": "Listing of countries with a known occurrence of high consequence infectious disease (HCID).",
+      "published": "2026-12-31T09:30:03Z",
+      "url": "https://www.gov.uk/guidance/high-consequence-infectious-disease-country-specific-risk",
+      "source_id": "ukhsa",
+      "source": "UK Health Security Agency announcements",
+      "category": "news"
+    },
+    {
+      "title": "Research: Outbreaks under monitoring in 2026",
+      "summary": "Latest information on global disease events under monitoring.",
+      "published": "2026-12-31T09:30:03Z",
+      "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
@@ -100,64 +199,10 @@
       "category": "news"
     },
     {
-      "title": "Research: Syndromic surveillance: weekly summaries for 2026",
-      "summary": "This weekly summary highlights changes in the number of people visiting GPs, going to emergency departments and calling NHS 111.",
-      "published": "2026-12-24T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/syndromic-surveillance-weekly-summaries-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: National ambulance syndromic surveillance: weekly bulletins 2026",
-      "summary": "The number of people calling ambulances each day, with results published every week under the syndromic surveillance system.",
-      "published": "2026-12-24T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/national-ambulance-syndromic-surveillance-weekly-bulletins-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
       "title": "Official Statistics: Weekly all-cause mortality surveillance: 2026 to 2027",
       "summary": "How the actual number of deaths in England compare with the expected numbers of deaths for each week.",
       "published": "2026-12-24T14:00:03Z",
       "url": "https://www.gov.uk/government/statistics/weekly-all-cause-mortality-surveillance-2026-to-2027",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Remote health advice: weekly bulletins for 2026",
-      "summary": "Summary of the number of people calling NHS 111 for health advice within England on a weekly basis under the syndromic surveillance system.",
-      "published": "2026-12-24T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/remote-health-advice-weekly-bulletins-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: GP in-hours: weekly bulletins for 2026",
-      "summary": "Monitors the number of people who visit their GP during surgery hours under the syndromic surveillance system.",
-      "published": "2026-12-24T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/gp-in-hours-weekly-bulletins-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Environmental monitoring following the Grenfell Tower fire",
-      "summary": "Air quality reports for the survivors and residents of the area surrounding Grenfell Tower.",
-      "published": "2026-12-24T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/environmental-monitoring-following-the-grenfell-tower-fire",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Emergency department: weekly bulletins for 2026",
-      "summary": "The number of people going to emergency departments each day, with results published every week under the syndromic surveillance system.",
-      "published": "2026-12-24T14:00:03Z",
-      "url": "https://www.gov.uk/government/publications/emergency-department-weekly-bulletins-for-2026",
       "source_id": "ukhsa",
       "source": "UK Health Security Agency announcements",
       "category": "news"
@@ -172,42 +217,6 @@
       "category": "news"
     },
     {
-      "title": "Research: GP out-of-hours syndromic surveillance: weekly bulletins for 2026",
-      "summary": "The number of people contacting their GPs outside of surgery hours under the syndromic surveillance system.",
-      "published": "2026-12-24T14:00:02Z",
-      "url": "https://www.gov.uk/government/publications/gp-out-of-hours-syndromic-surveillance-weekly-bulletins-for-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
-      "summary": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
-      "published": "2026-12-24T09:30:00Z",
-      "url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "High consequence infectious disease: country specific risk",
-      "summary": "Listing of countries with a known occurrence of high consequence infectious disease (HCID).",
-      "published": "2026-12-24T09:30:00Z",
-      "url": "https://www.gov.uk/guidance/high-consequence-infectious-disease-country-specific-risk",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
-      "title": "Research: Outbreaks under monitoring in 2026",
-      "summary": "Latest information on global disease events under monitoring.",
-      "published": "2026-12-24T09:30:00Z",
-      "url": "https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
-    },
-    {
       "title": "Promotional material: Vaccine update: issue 380, December 2026",
       "summary": "Latest developments in vaccines, vaccination policies and procedures for immunisation practitioners.",
       "published": "2026-12-23T15:49:08Z",
@@ -217,13 +226,13 @@
       "category": "news"
     },
     {
-      "title": "Official Statistics: Seasonal influenza vaccine uptake in frontline healthcare workers: monthly data 2026 to 2027",
-      "summary": "Report on the uptake of influenza vaccine in frontline healthcare workers during the 2026 to 2027 influenza vaccination programme in England.",
-      "published": "2026-12-23T14:00:01Z",
-      "url": "https://www.gov.uk/government/statistics/seasonal-influenza-vaccine-uptake-in-frontline-healthcare-workers-monthly-data-2026-to-2027",
-      "source_id": "ukhsa",
-      "source": "UK Health Security Agency announcements",
-      "category": "news"
+      "title": "Yellow warning of ice affecting Northern Ireland",
+      "summary": "Yellow warning of ice affecting Northern Ireland: County Antrim, County Armagh, County Down, County Fermanagh, County Londonderry, County Tyrone valid from 1800 Thu 31 Dec to 1100 Fri 01 Jan",
+      "published": null,
+      "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings#?date=2026-12-31&id=f5856e4f-b73e-42f4-b1c4-7e5c7a5db75b&referrer=rss",
+      "source_id": "met-ni",
+      "source": "Met Office · Northern Ireland warnings",
+      "category": "warnings"
     },
     {
       "title": "Minister Butler congratulates Chief Pharmaceutical Officer on the award of OBE",
@@ -347,15 +356,6 @@
       "summary": "Health Minister Robbie Butler is encouraging everyone who is eligible to get their flu and RSV vaccine and help protect themselves and others this winter.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/flu-cases-rise-almost-35-get-vaccinated-and-use-right-service-winter",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Health Minister announces major recurrent funding increase for Children’s Hospice",
-      "summary": "Health Minister Robbie Butler has announced an additional £603,000 in recurrent annual funding for the Northern Ireland Children’s Hospice.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/health-minister-announces-major-recurrent-funding-increase-childrens-hospice",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"
