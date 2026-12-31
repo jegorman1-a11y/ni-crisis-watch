@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T19:32:33.819936Z",
+  "generated_at": "2026-12-31T00:57:59.182751Z",
   "mode": "automatic source headlines, not independently verified emergency alerts",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "name": "Met Office · Northern Ireland warnings",
       "site": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
       "kind": "warnings",
-      "checked_at": "2026-12-30T19:32:33.819936Z",
+      "checked_at": "2026-12-31T00:57:59.182751Z",
       "status": "ok",
-      "last_success": "2026-12-30T19:32:33.819936Z",
+      "last_success": "2026-12-31T00:57:59.182751Z",
       "item_count": 0
     },
     {
@@ -18,9 +18,9 @@
       "name": "UK Health Security Agency announcements",
       "site": "https://www.gov.uk/government/organisations/uk-health-security-agency",
       "kind": "news",
-      "checked_at": "2026-12-30T19:32:33.819936Z",
+      "checked_at": "2026-12-31T00:57:59.182751Z",
       "status": "ok",
-      "last_success": "2026-12-30T19:32:33.819936Z",
+      "last_success": "2026-12-31T00:57:59.182751Z",
       "item_count": 20
     },
     {
@@ -28,9 +28,9 @@
       "name": "NI Department of Health announcements",
       "site": "https://www.health-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-30T19:32:33.819936Z",
+      "checked_at": "2026-12-31T00:57:59.182751Z",
       "status": "ok",
-      "last_success": "2026-12-30T19:32:33.819936Z",
+      "last_success": "2026-12-31T00:57:59.182751Z",
       "item_count": 30
     },
     {
@@ -38,9 +38,9 @@
       "name": "NI Department of Education announcements",
       "site": "https://www.education-ni.gov.uk/news",
       "kind": "news",
-      "checked_at": "2026-12-30T19:32:33.819936Z",
+      "checked_at": "2026-12-31T00:57:59.182751Z",
       "status": "ok",
-      "last_success": "2026-12-30T19:32:33.819936Z",
+      "last_success": "2026-12-31T00:57:59.182751Z",
       "item_count": 30
     }
   ],
@@ -226,6 +226,15 @@
       "category": "news"
     },
     {
+      "title": "Minister Butler congratulates Chief Pharmaceutical Officer on the award of OBE",
+      "summary": "Health Minister Robbie Butler has congratulated Chief Pharmaceutical Officer, Professor Cathy Harrison, on being awarded an OBE in the 2027 New Year Honours.",
+      "published": null,
+      "url": "https://www.health-ni.gov.uk/news/minister-butler-congratulates-chief-pharmaceutical-officer-award-obe",
+      "source_id": "ni-health",
+      "source": "NI Department of Health announcements",
+      "category": "news"
+    },
+    {
       "title": "Young people protected from tobacco as smoke-free generation law begins this week",
       "summary": "From Friday, 1st January 2027, young people are being protected from the harms of tobacco addiction as the landmark ‘smoke-free generation’ legislation comes into force.",
       "published": null,
@@ -347,15 +356,6 @@
       "summary": "Health Minister Robbie Butler has announced an additional £603,000 in recurrent annual funding for the Northern Ireland Children’s Hospice.",
       "published": null,
       "url": "https://www.health-ni.gov.uk/news/health-minister-announces-major-recurrent-funding-increase-childrens-hospice",
-      "source_id": "ni-health",
-      "source": "NI Department of Health announcements",
-      "category": "news"
-    },
-    {
-      "title": "Northern Ireland Health and Social Care Active Recruitment Statistics & Northern Ireland Health and Social Care Quarterly Workforce Statistics 30 September 2026",
-      "summary": "The Department of Health today released details of Northern Ireland Health and Social Care (HSC) vacancies actively being recruited and HSC staff in post as at 30 September 2026.",
-      "published": null,
-      "url": "https://www.health-ni.gov.uk/news/northern-ireland-health-and-social-care-active-recruitment-statistics-northern-ireland-health-and-social-care-quarterly-workforce-statistics-30-september-2026",
       "source_id": "ni-health",
       "source": "NI Department of Health announcements",
       "category": "news"

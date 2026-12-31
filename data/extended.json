@@ -1,78 +1,70 @@
 {
-  "generated_at": "2026-12-30T19:32:40.980607+00:00",
+  "generated_at": "2026-12-31T00:58:01.088934+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-30",
-          "max_c": 5.8,
-          "min_c": 2.9,
-          "rain_pct": 37,
-          "wind_kmh": 29.5,
-          "weather_code": 61
-        },
-        {
           "date": "2026-12-31",
-          "max_c": 5.1,
-          "min_c": 1.5,
-          "rain_pct": 63,
-          "wind_kmh": 29.9,
-          "weather_code": 61
+          "max_c": 5.2,
+          "min_c": 1.4,
+          "rain_pct": 82,
+          "wind_kmh": 33.8,
+          "weather_code": 55
         },
         {
           "date": "2027-01-01",
-          "max_c": 4.3,
-          "min_c": 0.1,
-          "rain_pct": 8,
-          "wind_kmh": 20.2,
+          "max_c": 4.1,
+          "min_c": -0.6,
+          "rain_pct": 6,
+          "wind_kmh": 22.1,
           "weather_code": 51
         },
         {
           "date": "2027-01-02",
-          "max_c": 6.3,
-          "min_c": 1.2,
-          "rain_pct": 12,
-          "wind_kmh": 22.7,
+          "max_c": 4.3,
+          "min_c": 0.4,
+          "rain_pct": 21,
+          "wind_kmh": 31.7,
           "weather_code": 51
         },
         {
           "date": "2027-01-03",
-          "max_c": 4.2,
-          "min_c": 0.6,
-          "rain_pct": 13,
-          "wind_kmh": 20.2,
+          "max_c": 4.7,
+          "min_c": 0.4,
+          "rain_pct": 24,
+          "wind_kmh": 20.5,
           "weather_code": 3
         },
         {
           "date": "2027-01-04",
-          "max_c": 6.3,
-          "min_c": -6.4,
-          "rain_pct": 55,
-          "wind_kmh": 23.0,
-          "weather_code": 61
+          "max_c": 7.8,
+          "min_c": -0.6,
+          "rain_pct": 57,
+          "wind_kmh": 40.7,
+          "weather_code": 63
         },
         {
           "date": "2027-01-05",
-          "max_c": 6.0,
-          "min_c": 4.7,
-          "rain_pct": 39,
-          "wind_kmh": 20.3,
-          "weather_code": 61
+          "max_c": 6.7,
+          "min_c": 3.8,
+          "rain_pct": 53,
+          "wind_kmh": 16.6,
+          "weather_code": 51
         },
         {
           "date": "2027-01-06",
-          "max_c": 6.6,
+          "max_c": 7.7,
           "min_c": 2.5,
-          "rain_pct": 32,
-          "wind_kmh": 25.0,
-          "weather_code": 3
+          "rain_pct": 28,
+          "wind_kmh": 16.5,
+          "weather_code": 53
         },
         {
           "date": "2027-01-07",
           "max_c": 8.1,
           "min_c": 0.8,
-          "rain_pct": 33,
+          "rain_pct": 34,
           "wind_kmh": 29.8,
           "weather_code": 53
         },
@@ -80,7 +72,7 @@
           "date": "2027-01-08",
           "max_c": 12.7,
           "min_c": 8.1,
-          "rain_pct": 41,
+          "rain_pct": 36,
           "wind_kmh": 29.8,
           "weather_code": 53
         },
@@ -88,7 +80,7 @@
           "date": "2027-01-09",
           "max_c": 13.5,
           "min_c": 6.8,
-          "rain_pct": 25,
+          "rain_pct": 31,
           "wind_kmh": 33.0,
           "weather_code": 51
         },
@@ -96,7 +88,7 @@
           "date": "2027-01-10",
           "max_c": 6.8,
           "min_c": 2.6,
-          "rain_pct": 31,
+          "rain_pct": 35,
           "wind_kmh": 25.8,
           "weather_code": 51
         },
@@ -104,7 +96,7 @@
           "date": "2027-01-11",
           "max_c": 6.0,
           "min_c": 1.4,
-          "rain_pct": 31,
+          "rain_pct": 37,
           "wind_kmh": 22.9,
           "weather_code": 2
         },
@@ -112,7 +104,7 @@
           "date": "2027-01-12",
           "max_c": 5.9,
           "min_c": 3.1,
-          "rain_pct": 41,
+          "rain_pct": 35,
           "wind_kmh": 25.6,
           "weather_code": 3
         },
@@ -120,7 +112,7 @@
           "date": "2027-01-13",
           "max_c": 7.0,
           "min_c": 2.1,
-          "rain_pct": 37,
+          "rain_pct": 27,
           "wind_kmh": 26.5,
           "weather_code": 55
         },
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2027-01-15",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-30T19:32:40.980607+00:00",
+      "checked_at": "2026-12-31T00:58:01.088934+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,74 +142,66 @@
       "status": "ok",
       "days": [
         {
-          "date": "2026-12-30",
-          "max_c": 11.3,
-          "min_c": 6.2,
-          "rain_pct": 96,
-          "wind_kmh": 20.9,
-          "weather_code": 61
-        },
-        {
           "date": "2026-12-31",
-          "max_c": 6.9,
-          "min_c": 4.1,
-          "rain_pct": 25,
-          "wind_kmh": 23.0,
+          "max_c": 7.2,
+          "min_c": 4.3,
+          "rain_pct": 29,
+          "wind_kmh": 24.5,
           "weather_code": 51
         },
         {
           "date": "2027-01-01",
-          "max_c": 7.2,
-          "min_c": 2.7,
-          "rain_pct": 85,
-          "wind_kmh": 27.7,
-          "weather_code": 63
+          "max_c": 5.1,
+          "min_c": 1.8,
+          "rain_pct": 96,
+          "wind_kmh": 30.2,
+          "weather_code": 71
         },
         {
           "date": "2027-01-02",
-          "max_c": 5.9,
-          "min_c": 2.7,
+          "max_c": 4.3,
+          "min_c": 1.2,
           "rain_pct": 2,
-          "wind_kmh": 16.2,
+          "wind_kmh": 15.5,
           "weather_code": 3
         },
         {
           "date": "2027-01-03",
-          "max_c": 4.5,
-          "min_c": 0.3,
-          "rain_pct": 8,
-          "wind_kmh": 16.9,
-          "weather_code": 3
+          "max_c": 4.8,
+          "min_c": -0.1,
+          "rain_pct": 10,
+          "wind_kmh": 11.5,
+          "weather_code": 51
         },
         {
           "date": "2027-01-04",
-          "max_c": 5.8,
-          "min_c": 2.1,
-          "rain_pct": 33,
-          "wind_kmh": 15.5,
+          "max_c": 6.9,
+          "min_c": 0.7,
+          "rain_pct": 37,
+          "wind_kmh": 24.1,
           "weather_code": 55
         },
         {
           "date": "2027-01-05",
-          "max_c": 7.1,
-          "min_c": 2.8,
-          "rain_pct": 37,
-          "wind_kmh": 15.1,
-          "weather_code": 51
+          "max_c": 7.4,
+          "min_c": 6.1,
+          "rain_pct": 39,
+          "wind_kmh": 22.0,
+          "weather_code": 55
         },
         {
           "date": "2027-01-06",
-          "max_c": 6.2,
+          "max_c": 6.1,
           "min_c": 3.5,
-          "rain_pct": 34,
-          "wind_kmh": 15.9,
+          "rain_pct": 33,
+          "wind_kmh": 10.1,
           "weather_code": 55
         },
         {
           "date": "2027-01-07",
           "max_c": 4.9,
           "min_c": 0.8,
-          "rain_pct": 31,
+          "rain_pct": 27,
           "wind_kmh": 8.5,
           "weather_code": 3
         },
@@ -217,7 +209,7 @@
           "date": "2027-01-08",
           "max_c": 11.2,
           "min_c": 1.6,
-          "rain_pct": 27,
+          "rain_pct": 23,
           "wind_kmh": 13.4,
           "weather_code": 51
         },
@@ -233,7 +225,7 @@
           "date": "2027-01-10",
           "max_c": 11.6,
           "min_c": 5.9,
-          "rain_pct": 16,
+          "rain_pct": 18,
           "wind_kmh": 17.4,
           "weather_code": 51
         },
@@ -241,7 +233,7 @@
           "date": "2027-01-11",
           "max_c": 6.2,
           "min_c": 0.4,
-          "rain_pct": 29,
+          "rain_pct": 23,
           "wind_kmh": 8.5,
           "weather_code": 3
         },
@@ -249,7 +241,7 @@
           "date": "2027-01-12",
           "max_c": 3.0,
           "min_c": -1.3,
-          "rain_pct": 24,
+          "rain_pct": 22,
           "wind_kmh": 5.6,
           "weather_code": 45
         },
@@ -257,7 +249,7 @@
           "date": "2027-01-13",
           "max_c": 9.2,
           "min_c": 0.9,
-          "rain_pct": 31,
+          "rain_pct": 25,
           "wind_kmh": 16.8,
           "weather_code": 80
         },
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2027-01-15",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2026-12-30T19:32:40.980607+00:00",
+      "checked_at": "2026-12-31T00:58:01.088934+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,37 +280,49 @@
     "stories": {
       "UK": [
         {
-          "title": "Fifteen taken to hospital after tower block fire",
-          "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss",
+          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-30T18:40:02+00:00"
+          "published_at": "2026-12-31T00:10:50+00:00"
         },
         {
-          "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
-          "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
+          "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-30T18:35:33+00:00"
+          "published_at": "2026-12-31T00:07:05+00:00"
         },
         {
-          "title": "Former deputy head charged with drug trafficking",
-          "url": "https://www.bbc.co.uk/news/articles/cwjddx581707o?at_medium=RSS&at_campaign=rss",
+          "title": "The dogs that survived a house of 'horror' and found loving homes",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-30T17:16:24+00:00"
+          "published_at": "2026-12-31T00:03:27+00:00"
         },
         {
-          "title": "Family sentenced for keeping 84 dogs in squalor",
-          "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
+          "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+          "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-30T16:55:03+00:00"
+          "published_at": "2026-12-30T20:19:05+00:00"
         },
         {
           "title": "'Giant of Northern Soul' Russ Winstanley dies",
           "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-30T16:27:22+00:00"
+          "published_at": "2026-12-30T19:39:41+00:00"
         }
       ],
       "Northern Ireland": [
+        {
+          "title": "From Airpods to zombies: The political A to Z of Northern Ireland in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cqpvv20xl97no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-30T23:58:21+00:00"
+        },
+        {
+          "title": "New Year Honours: MBEs for couple who fostered more than 80 children",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvywwrrvlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2026-12-30T22:29:20+00:00"
+        },
         {
           "title": "Eggs thrown at 'vulnerable people' queuing for food, homeless charity says",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg7l8qnl0o?at_medium=RSS&at_campaign=rss",
@@ -328,50 +340,38 @@
           "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2026-12-30T10:31:39+00:00"
-        },
-        {
-          "title": "Blue Lights shift is over, now it's D-Notice for NI screenwriter",
-          "url": "https://www.bbc.co.uk/news/articles/cw24430dvynqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-30T06:42:51+00:00"
-        },
-        {
-          "title": "Living in my car meant I had to turn down bowel surgery",
-          "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2026-12-30T06:38:54+00:00"
         }
       ],
       "Republic of Ireland": [
         {
-          "title": "Gardaí commence high-visibility operation in Kilkenny",
-          "url": "https://www.rte.ie/news/2026/1230/1604361-garda-high-visibility-city-centre-kilkenny/",
+          "title": "Brazil court rejects Bolsonaro sentence reduction",
+          "url": "https://www.rte.ie/news/2026/1231/1604375-bolsonaro-sentence/",
           "source": "RTÉ News",
-          "published_at": "2026-12-30T18:09:06+00:00"
+          "published_at": "2026-12-31T00:49:23+00:00"
         },
         {
-          "title": "Snapchat agrees app overhaul as part of $500m settlement",
-          "url": "https://www.rte.ie/news/world/2026/1230/1604360-snapchat-settlement/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-30T17:48:08+00:00"
-        },
-        {
-          "title": "Our top ten Irish and international albums of 2026",
-          "url": "https://www.rte.ie/entertainment/2026/1230/1603174-our-top-ten-irish-and-internatonal-albums-of-2026/",
-          "source": "RTÉ News",
-          "published_at": "2026-12-30T17:14:36+00:00"
-        },
-        {
-          "title": "My sports moment of 2026: A fever dream of a night as Ireland reach another World Cup - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdjhOcVJwMFJFM1I2NDRlSHNUU2Zqd3NXXzlScDdJUWN1dHVEYkRRcnVKaWpxVFQ4a3YtTnhFQXdIQm0wRV9hLUVUN1BrUUJZc29tSFJCSnJZcFl5UDdMOUVEZ1BkY1dNNi1qdV9TSi1lTlgyZGU0RF9SMy1NNGdpR1cxelhrdUdCUTBXQU9wNEF5LThJd3lGUlExLUUyZmpudDhqaW9uRWlZdC1YT2RKTg?oc=5",
+          "title": "Donald Trump visit to Budget Day - standout political moments of 2026 - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUlNU3JuNk1aTXkyMzI3Q184bDRHaXUybW5CLVNHR0VVZ254UGl1SklKbGV5cmw3dXVGOE1OTnp4RzRwejR3eFRmVno3SUNORUxQdjlsSC0yOVM4QkdkNDhoZTlxaFZoREtoZ0VWV0NKMTJoX3B5bXBGay0xaDRQZ083bnZ5ZndHUW1USElUanVDNnBNTTlvbnpuRQ?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-30T17:01:17+00:00"
+          "published_at": "2026-12-31T00:10:57+00:00"
         },
         {
-          "title": "Fine Gael and Fianna Fáil: is there any difference? - The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmJaUS1LXzAtR0VBc0xhZm5OckJfWmZrVXkzRTMyWkhRVmNPMHMzZlRmTzhvelRXYkhxVXY1cmU0VzhRTlF3WVBwYmtpUGV1RU13SktwVlYwcGJWZkk0UFhUY0kydW05WU9fMWZ3b3c2Z3RldG9VZ3prbGVkT21iUHF1dVJ0MjlTM2FndTI2MlIyMmhFeEFKek9FNnZqVVVFeVE?oc=5",
+          "title": "National minimum wage increase 'bittersweet', says ICTU",
+          "url": "https://www.rte.ie/news/2026/1231/1604373-minimum-wage/",
+          "source": "RTÉ News",
+          "published_at": "2026-12-31T00:07:27+00:00"
+        },
+        {
+          "title": "Peter Robinson compared Sinn Féin to Al-Qaeda in 2006 meeting - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40MjVFM0RMTE0wZVBEWGdlcE9ZOWYyZGZmVnBhMjljNHRwczdqM0tmZnA0dl8zRmFnVFB5U0hIYlZjcUNWWVRTZFIzNHdyWUpnZ1BsbERoZHd5LTd6VW40Q3JnVV9rWXNpRUFJTTVQN0lPNUk?oc=5",
           "source": "Google News / Ireland",
-          "published_at": "2026-12-30T14:48:14+00:00"
+          "published_at": "2026-12-31T00:02:24+00:00"
+        },
+        {
+          "title": "Reynolds urged to contact U2 over Bono's flag protest - RTE.ie",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XX0tjeFN6MVV4enRnTFRsZDduQTBPVzdMa2lPT0NjeUV0RFJ2c3MxMUdFUlpKeThnTjk2YjRYTnFkRVJsbTVlVmZPb2I5Q1pkVU1kQWRWNGVid2k5MDA1S2ItVnA?oc=5",
+          "source": "Google News / Ireland",
+          "published_at": "2026-12-31T00:02:24+00:00"
         }
       ]
     },
@@ -381,7 +381,7 @@
           "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
           "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2026-12-30T13:29:04+00:00"
+          "published_at": "2026-12-30T20:19:05+00:00"
         }
       ],
       "Northern Ireland": [],
@@ -404,19 +404,19 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 34
+          "count": 33
         }
       ],
       "Northern Ireland": [
         {
           "source": "BBC Northern Ireland",
           "status": "ok",
-          "count": 25
+          "count": 26
         },
         {
           "source": "BBC NI Politics",
           "status": "ok",
-          "count": 4
+          "count": 3
         }
       ],
       "Republic of Ireland": [
@@ -446,7 +446,7 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": true,
-      "age_days": 13,
+      "age_days": 14,
       "change": -55.33
     },
     "petrol": {
@@ -457,7 +457,7 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": true,
-      "age_days": 5,
+      "age_days": 6,
       "change": -7.2
     },
     "diesel": {
@@ -468,19 +468,19 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": true,
-      "age_days": 5,
+      "age_days": 6,
       "change": -10.7
     },
     "status": "unavailable",
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-30T19:32:40.980607+00:00",
+        "checked_at": "2026-12-31T00:58:01.088934+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2026-12-30T19:32:40.980607+00:00",
+        "checked_at": "2026-12-31T00:58:01.088934+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -10124,8 +10124,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2026-12-30T19:32:40.980607+00:00",
-      "verified_at": "2026-12-30T19:32:40.980607+00:00",
+      "checked_at": "2026-12-31T00:58:01.088934+00:00",
+      "verified_at": "2026-12-31T00:58:01.088934+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10141,13 +10141,13 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2026-12-30T19:32:40.980607+00:00",
+      "checked_at": "2026-12-31T00:58:01.088934+00:00",
       "items": []
     }
   },
   "incidents": {
     "schema": 1,
-    "generated_at": "2026-12-30T19:32:40.980607+00:00",
+    "generated_at": "2026-12-31T00:58:01.088934+00:00",
     "window_hours": 72,
     "sources": [
       {
@@ -10156,8 +10156,8 @@
         "source": "BBC News NI",
         "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
         "status": "ok",
-        "last_success": "2026-12-30T19:32:40.980607+00:00",
-        "report_count": 1
+        "last_success": "2026-12-31T00:58:01.088934+00:00",
+        "report_count": 0
       },
       {
         "region": "roi",
@@ -10165,7 +10165,7 @@
         "source": "RTÉ Ireland",
         "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
         "status": "ok",
-        "last_success": "2026-12-30T19:32:40.980607+00:00",
+        "last_success": "2026-12-31T00:58:01.088934+00:00",
         "report_count": 3
       },
       {
@@ -10174,7 +10174,7 @@
         "source": "BBC News London",
         "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
         "status": "ok",
-        "last_success": "2026-12-30T19:32:40.980607+00:00",
+        "last_success": "2026-12-31T00:58:01.088934+00:00",
         "report_count": 2
       }
     ],
@@ -10189,21 +10189,21 @@
         "cached": false
       },
       {
+        "region": "roi",
+        "category": "fatal",
+        "title": "Fatal water incident reported · Mayo",
+        "source": "RTÉ Ireland",
+        "url": "https://www.rte.ie/news/2026/1230/1604330-mayo-drowning-death-identified/",
+        "published_at": "2026-12-30T12:23:16+00:00",
+        "cached": false
+      },
+      {
         "region": "london",
         "category": "fatal",
         "title": "Fatal incident / police investigation",
         "source": "BBC News London",
         "url": "https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o",
         "published_at": "2026-12-30T10:02:41+00:00",
-        "cached": false
-      },
-      {
-        "region": "ni",
-        "category": "fatal",
-        "title": "Fatal fire reported · Belfast",
-        "source": "BBC News NI",
-        "url": "https://www.bbc.co.uk/news/articles/c6j44nxg4gd8o",
-        "published_at": "2026-12-29T18:49:51+00:00",
         "cached": false
       },
       {
@@ -10223,49 +10223,14 @@
         "url": "https://www.rte.ie/news/ireland/2026/1228/1604152-athy-shooting/",
         "published_at": "2026-12-28T06:41:21+00:00",
         "cached": false
-      },
-      {
-        "region": "roi",
-        "category": "fatal",
-        "title": "Fatal incident / police investigation",
-        "source": "RTÉ Ireland",
-        "url": "https://www.rte.ie/news/2026/1227/1604141-athy-shooting/",
-        "published_at": "2026-12-27T21:58:28+00:00",
-        "cached": false
       }
     ],
     "note": "Selected serious news reports, not verified incidents or official emergency dispatch. Publication time only. Markers represent regions, not incident locations. A report count is not a casualty or unique incident count."
   },
   "incident_trends": {
     "schema": 1,
-    "generated_at": "2026-12-30T19:32:40.980607+00:00",
+    "generated_at": "2026-12-31T00:58:01.088934+00:00",
     "days": [
-      {
-        "date": "2026-12-01",
-        "total": null,
-        "by_category": null,
-        "coverage": "uncollected",
-        "regions": {
-          "ni": {
-            "count": null,
-            "by_category": null,
-            "coverage": "uncollected",
-            "successful_slots": 0
-          },
-          "roi": {
-            "count": null,
-            "by_category": null,
-            "coverage": "uncollected",
-            "successful_slots": 0
-          },
-          "london": {
-            "count": null,
-            "by_category": null,
-            "coverage": "uncollected",
-            "successful_slots": 0
-          }
-        }
-      },
       {
         "date": "2026-12-02",
         "total": null,
@@ -11024,9 +10989,51 @@
       },
       {
         "date": "2026-12-30",
-        "total": 2,
+        "total": 3,
         "by_category": {
-          "fatal": 2,
+          "fatal": 3,
+          "serious": 0,
+          "emergency": 0
+        },
+        "coverage": "partial",
+        "regions": {
+          "ni": {
+            "count": 0,
+            "by_category": {
+              "fatal": 0,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          },
+          "roi": {
+            "count": 1,
+            "by_category": {
+              "fatal": 1,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          },
+          "london": {
+            "count": 2,
+            "by_category": {
+              "fatal": 2,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          }
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "total": 0,
+        "by_category": {
+          "fatal": 0,
           "serious": 0,
           "emergency": 0
         },
@@ -11053,9 +11060,9 @@
             "successful_slots": 1
           },
           "london": {
-            "count": 2,
+            "count": 0,
             "by_category": {
-              "fatal": 2,
+              "fatal": 0,
               "serious": 0,
               "emergency": 0
             },
@@ -11101,6 +11108,12 @@
         "date": "2026-12-30",
         "region": "london",
         "category": "fatal"
+      },
+      {
+        "id": "76d79c94b2e80151d13c195d1417871e74a9883b73247c8a91cba912fd385ec7",
+        "date": "2026-12-30",
+        "region": "roi",
+        "category": "fatal"
       }
     ],
     "checks": [
@@ -11124,17 +11137,38 @@
         "slots": [
           9
         ]
+      },
+      {
+        "date": "2026-12-31",
+        "region": "london",
+        "slots": [
+          0
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "region": "ni",
+        "slots": [
+          0
+        ]
+      },
+      {
+        "date": "2026-12-31",
+        "region": "roi",
+        "slots": [
+          0
+        ]
       }
     ],
     "note": "Observed selected news report volumes, not unique incidents, deaths or casualties. Publication dates in UTC; follow-up articles may count separately. Covered means at least one successful regional feed check in each of the 12 scheduled two-hour windows; it does not mean exhaustive reporting. Partial days may undercount; uncollected days are missing, not zero. The current day is always partial when collecting."
   },
   "operations": {
-    "generated_at": "2026-12-30T19:32:40.980607+00:00",
+    "generated_at": "2026-12-31T00:58:01.088934+00:00",
     "regions": {
       "ni": {
         "name": "Northern Ireland",
-        "status": "amber",
-        "summary": "Official warning or disruption notice returned. 2 automated source(s) checked; 0 unavailable/saved and 4 check-direct. Not an all-clear.",
+        "status": "green",
+        "summary": "No warning or significant disruption returned by checked feeds only. 2 automated source(s) checked; 0 unavailable/saved and 4 check-direct. Not an all-clear.",
         "sources": [
           {
             "id": "mo-ni",
@@ -11143,7 +11177,7 @@
             "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
             "scope": "Northern Ireland",
             "status": "ok",
-            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "checked_at": "2026-12-31T00:58:01.088934+00:00",
             "items": [],
             "note": "Issued weather warnings, including those for upcoming days."
           },
@@ -11154,13 +11188,8 @@
             "url": "https://www.niwater.com/whats-happening-in-your-area/current-service-updates/",
             "scope": "First public service updates results page",
             "status": "ok",
-            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "checked_at": "2026-12-31T00:58:01.088934+00:00",
             "items": [
-              {
-                "title": "2 active water service notice(s) on results page",
-                "severity": "amber",
-                "url": "https://www.niwater.com/whats-happening-in-your-area/current-service-updates/"
-              },
               {
                 "title": "3 planned maintenance notice(s) on results page",
                 "severity": "advisory",
@@ -11227,7 +11256,7 @@
             "url": "https://www.met.ie/warnings-today.html",
             "scope": "Republic of Ireland",
             "status": "ok",
-            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "checked_at": "2026-12-31T00:58:01.088934+00:00",
             "items": [],
             "note": "Issued land weather warnings, including upcoming days. Marine warnings at provider. Met Éireann open data."
           },
@@ -11291,7 +11320,7 @@
       "london": {
         "name": "London",
         "status": "amber",
-        "summary": "Official warning or disruption notice returned. 5 automated source(s) checked; 0 unavailable/saved and 2 check-direct. Not an all-clear.",
+        "summary": "Official warning or disruption notice returned. 4 automated source(s) checked; 1 unavailable/saved and 2 check-direct. Not an all-clear.",
         "sources": [
           {
             "id": "mo-london",
@@ -11300,7 +11329,7 @@
             "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
             "scope": "London & South East England",
             "status": "ok",
-            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "checked_at": "2026-12-31T00:58:01.088934+00:00",
             "items": [
               {
                 "title": "Yellow warning of snow affecting London & South East England",
@@ -11318,10 +11347,10 @@
             "name": "Environment Agency",
             "url": "https://check-for-flooding.service.gov.uk/",
             "scope": "Areas with London in county field",
-            "status": "ok",
+            "status": "stale",
             "checked_at": "2026-12-30T19:32:40.980607+00:00",
             "items": [],
-            "note": "This uses Environment Agency flood and river level data from the real-time data API (Beta)."
+            "note": "This uses Environment Agency flood and river level data from the real-time data API (Beta). Latest fetch failed; saved snapshot only."
           },
           {
             "id": "tfl-rail",
@@ -11330,7 +11359,7 @@
             "url": "https://tfl.gov.uk/tube-dlr-overground/status/",
             "scope": "Tube, DLR, Overground and Elizabeth line",
             "status": "ok",
-            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "checked_at": "2026-12-31T00:58:01.088934+00:00",
             "items": [
               {
                 "title": "Elizabeth line: Part Closure",
@@ -11352,14 +11381,8 @@
             "url": "https://tfl.gov.uk/traffic/status/",
             "scope": "TfL road network",
             "status": "ok",
-            "checked_at": "2026-12-30T19:32:40.980607+00:00",
-            "items": [
-              {
-                "title": "1 serious road disruption notice(s)",
-                "severity": "amber",
-                "url": "https://tfl.gov.uk/traffic/status/"
-              }
-            ],
+            "checked_at": "2026-12-31T00:58:01.088934+00:00",
+            "items": [],
             "note": "TfL open data; active serious and closure notices on the network, not all local roads."
           },
           {
@@ -11369,7 +11392,7 @@
             "url": "https://www.ukpowernetworks.co.uk/power-cut",
             "scope": "London postal districts (partial Greater London coverage)",
             "status": "ok",
-            "checked_at": "2026-12-30T19:32:40.980607+00:00",
+            "checked_at": "2026-12-31T00:58:01.088934+00:00",
             "items": [
               {
                 "title": "2 unplanned power cut notice(s)",
