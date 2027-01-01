@@ -1,8 +1,12 @@
 name: Refresh public-source dashboard
 on:
   schedule:
-    - cron: '7 */2 * * *'
+    # Stagger refreshes away from the top of the hour to reduce skipped schedules.
+    - cron: '17,47 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/refresh.yml']
 permissions:
   contents: write
 concurrency:
