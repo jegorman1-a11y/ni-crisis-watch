@@ -35,6 +35,17 @@ class IncidentTests(unittest.TestCase):
         self.assertEqual(incidents.classify('Second teen arrested over London boy’s death','Police found stab wounds','london'),('fatal','Fatal incident / police investigation'))
         self.assertEqual(incidents.classify('Investigation after London stabbing','Police are investigating','london'),('serious','Serious police investigation'))
 
+    def test_brief_headlines_keep_violent_details_out(self):
+        self.assertEqual(incidents.brief_headline('Second teen arrested over London boy’s death','Police found stab wounds','fatal','Fatal incident / police investigation'), 'Arrest reported in death investigation')
+        self.assertEqual(incidents.brief_headline('No arrests after death in London','Police are investigating','fatal','Fatal incident / police investigation'), 'Police investigating reported death')
+        self.assertEqual(incidents.brief_headline('Person identified after Mayo drowning','Rescue services attended','fatal','Fatal water incident reported'), 'Person identified after fatal water incident')
+        self.assertEqual(incidents.brief_headline('Man dies in Belfast house fire','Emergency services responded','fatal','Fatal fire reported'), 'Fatal fire reported')
+        data=rss(('Second teen arrested over London boy’s death','Police found stab wounds','https://www.bbc.co.uk/news/article/1','Wed, 30 Dec 2026 17:00:00 GMT'))
+        reports=incidents.parse_feed(data,incidents.FEEDS[2],NOW)
+        self.assertEqual(reports[0]['title'],'Arrest reported in death investigation')
+        self.assertNotIn('stab',reports[0]['title'].lower())
+        self.assertNotIn('London',reports[0]['title'])
+
     def test_filter_age_links_and_duplicates(self):
         required=('Man dies in Belfast fire','Emergency services','https://www.bbc.co.uk/news/article/1','Wed, 30 Dec 2026 17:00:00 GMT')
         items=rss(required,required,(*required[:2],'https://notbbc.co.uk/x',required[3]),(*required[:2],'https://www.bbc.co.uk/news/article/2','Wed, 30 Dec 2026 19:00:00 GMT'),(*required[:2],'https://www.bbc.co.uk/news/article/3','Fri, 25 Dec 2026 16:00:00 GMT'),(*required[:2],'https://www.bbc.co.uk/news/article/4',''))
