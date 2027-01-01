@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/refresh.yml']
+    paths: ['.github/workflows/refresh.yml', 'render_tv.py']
 permissions:
   contents: write
 concurrency:
@@ -31,12 +31,13 @@ jobs:
           python scripts/analyse.py
           python scripts/mortality.py
           python scripts/respiratory_admissions.py
+          python render_tv.py
           python -m unittest discover -s tests -v
       - name: Commit feed, evidence assessments and archive
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/respiratory-admissions.json data/mortality.json data/extended.json data/live.json data/gatwick.json data/assessment.json data/reports.json data/archive/
+          git add tv.html data/respiratory-admissions.json data/mortality.json data/extended.json data/live.json data/gatwick.json data/assessment.json data/reports.json data/archive/
           if ! git diff --cached --quiet; then
             git commit -m "Publish crisis watch feed and assessment"
             git push
