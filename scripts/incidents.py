@@ -90,6 +90,35 @@ def classify(title, desc, region):
         return 'emergency','Major emergency / disruption reported'
     return None
 
+def brief_headline(title, desc, category, label):
+    """Add confirmed headline context without reproducing sensitive incident detail."""
+    full = title + ' ' + desc
+    # For violent reports, only describe public investigative developments.
+    # Never include names, methods, event times, exact locations or counts.
+    if 'police investigation' in label or VIOLENCE.search(full):
+        if 'police investigation' not in label:
+            return label
+        if re.search(r'\b(?:no|not|without)\b.{0,30}\b(?:arrest\w*|charg\w*)\b', title, re.I):
+            return 'Police investigating reported death' if category == 'fatal' else 'Police investigating serious incident'
+        if re.search(r'\b(?:charged|charges brought)\b', title, re.I):
+            return 'Charge reported in death investigation' if category == 'fatal' else 'Charge reported in serious incident investigation'
+        if re.search(r'\barrest(?:ed|s?)\b', title, re.I):
+            return 'Arrest reported in death investigation' if category == 'fatal' else 'Arrest reported in serious incident investigation'
+        if re.search(r'\bappeal(?:s|ed|ing)?\b', title, re.I):
+            return 'Police appeal over reported death' if category == 'fatal' else 'Police appeal over serious incident'
+        return 'Police investigating reported death' if category == 'fatal' else 'Police investigating serious incident'
+    if category == 'fatal' and WATER.search(full) and re.search(r'\b(?:body|person|man|woman)\b.{0,45}\bidentified\b', title, re.I):
+        return 'Person identified after fatal water incident'
+    if category == 'fatal' and ROAD.search(full):
+        return 'Fatal road collision reported'
+    if category == 'serious' and ROAD.search(full):
+        return 'Serious road collision reported'
+    if category == 'emergency' and re.search(r'\bbuilding collapse\b', full, re.I):
+        return 'Major emergency: building collapse reported'
+    if category == 'emergency' and re.search(r'\b(?:severe flood\w*|major power outage)\b', full, re.I):
+        return 'Major flooding reported' if re.search(r'\bsevere flood\w*\b', full, re.I) else 'Major power outage reported'
+    return label
+
 def parse_feed(data, feed, now=NOW):
     key, region, source, _, hosts = feed
     root=ET.fromstring(data)
@@ -105,8 +134,10 @@ def parse_feed(data, feed, now=NOW):
         classification=classify(title,desc,key)
         if not classification: continue
         category,label=classification
+        sensitive_police = 'police investigation' in label
+        label=brief_headline(title,desc,category,label)
         # City/county context for accidents only; the map itself remains regional.
-        if 'police investigation' not in label and not VIOLENCE.search(title+' '+desc):
+        if not sensitive_police and not VIOLENCE.search(title+' '+desc):
             place=PLACE[key].search(title) or PLACE[key].search(desc)
             if place:
                 name=place.group(0)
