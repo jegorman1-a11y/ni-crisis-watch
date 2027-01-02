@@ -1,22 +1,14 @@
 {
-  "generated_at": "2027-01-01T23:02:58.190988+00:00",
+  "generated_at": "2027-01-02T00:01:07.077624+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
-          "date": "2027-01-01",
-          "max_c": 3.6,
-          "min_c": -2.3,
-          "rain_pct": 25,
-          "wind_kmh": 21.2,
-          "weather_code": 53
-        },
-        {
           "date": "2027-01-02",
           "max_c": 4.9,
           "min_c": -0.2,
-          "rain_pct": 38,
+          "rain_pct": 36,
           "wind_kmh": 21.2,
           "weather_code": 51
         },
@@ -30,41 +22,41 @@
         },
         {
           "date": "2027-01-04",
-          "max_c": 7.4,
-          "min_c": -2.8,
-          "rain_pct": 78,
+          "max_c": 7.3,
+          "min_c": 0.7,
+          "rain_pct": 84,
           "wind_kmh": 33.8,
-          "weather_code": 53
+          "weather_code": 55
         },
         {
           "date": "2027-01-05",
-          "max_c": 7.0,
-          "min_c": 5.7,
-          "rain_pct": 51,
+          "max_c": 10.9,
+          "min_c": 5.1,
+          "rain_pct": 37,
           "wind_kmh": 23.0,
-          "weather_code": 53
+          "weather_code": 61
         },
         {
           "date": "2027-01-06",
-          "max_c": 8.1,
-          "min_c": 5.5,
-          "rain_pct": 22,
+          "max_c": 10.9,
+          "min_c": 5.2,
+          "rain_pct": 18,
           "wind_kmh": 39.6,
-          "weather_code": 3
+          "weather_code": 51
         },
         {
           "date": "2027-01-07",
-          "max_c": 6.5,
-          "min_c": 2.9,
-          "rain_pct": 26,
+          "max_c": 7.1,
+          "min_c": 4.0,
+          "rain_pct": 24,
           "wind_kmh": 33.1,
           "weather_code": 3
         },
         {
           "date": "2027-01-08",
-          "max_c": 3.5,
-          "min_c": 0.5,
-          "rain_pct": 25,
+          "max_c": 4.0,
+          "min_c": 0.6,
+          "rain_pct": 18,
           "wind_kmh": 26.3,
           "weather_code": 2
         },
@@ -72,7 +64,7 @@
           "date": "2027-01-09",
           "max_c": 5.6,
           "min_c": 0.6,
-          "rain_pct": 21,
+          "rain_pct": 24,
           "wind_kmh": 25.6,
           "weather_code": 3
         },
@@ -80,7 +72,7 @@
           "date": "2027-01-10",
           "max_c": 8.7,
           "min_c": 1.4,
-          "rain_pct": 39,
+          "rain_pct": 42,
           "wind_kmh": 24.4,
           "weather_code": 55
         },
@@ -88,7 +80,7 @@
           "date": "2027-01-11",
           "max_c": 9.2,
           "min_c": 5.4,
-          "rain_pct": 35,
+          "rain_pct": 27,
           "wind_kmh": 12.3,
           "weather_code": 80
         },
@@ -96,7 +88,7 @@
           "date": "2027-01-12",
           "max_c": 7.6,
           "min_c": 5.0,
-          "rain_pct": 23,
+          "rain_pct": 24,
           "wind_kmh": 19.4,
           "weather_code": 53
         },
@@ -104,7 +96,7 @@
           "date": "2027-01-13",
           "max_c": 8.3,
           "min_c": 4.2,
-          "rain_pct": 25,
+          "rain_pct": 33,
           "wind_kmh": 22.9,
           "weather_code": 80
         },
@@ -112,7 +104,7 @@
           "date": "2027-01-14",
           "max_c": 5.3,
           "min_c": 1.0,
-          "rain_pct": 44,
+          "rain_pct": 23,
           "wind_kmh": 21.7,
           "weather_code": 3
         },
@@ -120,7 +112,7 @@
           "date": "2027-01-15",
           "max_c": 8.0,
           "min_c": 2.2,
-          "rain_pct": 37,
+          "rain_pct": 31,
           "wind_kmh": 23.2,
           "weather_code": 55
         },
@@ -131,9 +123,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2027-01-17",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2027-01-01T23:02:58.190988+00:00",
+      "checked_at": "2027-01-02T00:01:07.077624+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -142,18 +142,10 @@
       "status": "ok",
       "days": [
         {
-          "date": "2027-01-01",
-          "max_c": 4.7,
-          "min_c": 2.4,
-          "rain_pct": 100,
-          "wind_kmh": 24.5,
-          "weather_code": 63
-        },
-        {
           "date": "2027-01-02",
           "max_c": 5.0,
           "min_c": 1.5,
-          "rain_pct": 0,
+          "rain_pct": 6,
           "wind_kmh": 11.9,
           "weather_code": 3
         },
@@ -161,47 +153,47 @@
           "date": "2027-01-03",
           "max_c": 3.4,
           "min_c": -0.5,
-          "rain_pct": 47,
+          "rain_pct": 65,
           "wind_kmh": 14.4,
           "weather_code": 71
         },
         {
           "date": "2027-01-04",
-          "max_c": 5.8,
-          "min_c": 1.9,
-          "rain_pct": 17,
+          "max_c": 5.0,
+          "min_c": 2.8,
+          "rain_pct": 13,
           "wind_kmh": 14.4,
           "weather_code": 3
         },
         {
           "date": "2027-01-05",
-          "max_c": 10.8,
-          "min_c": 2.8,
-          "rain_pct": 39,
+          "max_c": 8.9,
+          "min_c": 3.8,
+          "rain_pct": 41,
           "wind_kmh": 16.6,
-          "weather_code": 55
+          "weather_code": 53
         },
         {
           "date": "2027-01-06",
-          "max_c": 11.4,
-          "min_c": 6.9,
-          "rain_pct": 45,
+          "max_c": 12.0,
+          "min_c": 7.5,
+          "rain_pct": 43,
           "wind_kmh": 20.2,
-          "weather_code": 51
+          "weather_code": 53
         },
         {
           "date": "2027-01-07",
-          "max_c": 6.9,
-          "min_c": 3.7,
-          "rain_pct": 38,
+          "max_c": 8.2,
+          "min_c": 4.8,
+          "rain_pct": 33,
           "wind_kmh": 19.8,
-          "weather_code": 51
+          "weather_code": 3
         },
         {
           "date": "2027-01-08",
           "max_c": 4.8,
           "min_c": 0.9,
-          "rain_pct": 16,
+          "rain_pct": 18,
           "wind_kmh": 15.1,
           "weather_code": 85
         },
@@ -209,7 +201,7 @@
           "date": "2027-01-09",
           "max_c": 5.8,
           "min_c": 0.1,
-          "rain_pct": 22,
+          "rain_pct": 25,
           "wind_kmh": 12.2,
           "weather_code": 85
         },
@@ -217,7 +209,7 @@
           "date": "2027-01-10",
           "max_c": 7.1,
           "min_c": -0.8,
-          "rain_pct": 28,
+          "rain_pct": 24,
           "wind_kmh": 13.3,
           "weather_code": 53
         },
@@ -225,7 +217,7 @@
           "date": "2027-01-11",
           "max_c": 10.7,
           "min_c": 6.6,
-          "rain_pct": 32,
+          "rain_pct": 25,
           "wind_kmh": 19.3,
           "weather_code": 53
         },
@@ -233,7 +225,7 @@
           "date": "2027-01-12",
           "max_c": 7.5,
           "min_c": 3.9,
-          "rain_pct": 31,
+          "rain_pct": 24,
           "wind_kmh": 12.1,
           "weather_code": 3
         },
@@ -241,7 +233,7 @@
           "date": "2027-01-13",
           "max_c": 7.7,
           "min_c": 3.9,
-          "rain_pct": 20,
+          "rain_pct": 22,
           "wind_kmh": 18.8,
           "weather_code": 55
         },
@@ -249,7 +241,7 @@
           "date": "2027-01-14",
           "max_c": 7.8,
           "min_c": 1.1,
-          "rain_pct": 18,
+          "rain_pct": 27,
           "wind_kmh": 13.0,
           "weather_code": 55
         },
@@ -257,7 +249,7 @@
           "date": "2027-01-15",
           "max_c": 10.1,
           "min_c": 1.0,
-          "rain_pct": 26,
+          "rain_pct": 18,
           "wind_kmh": 25.7,
           "weather_code": 53
         },
@@ -268,9 +260,17 @@
           "rain_pct": null,
           "wind_kmh": null,
           "weather_code": null
+        },
+        {
+          "date": "2027-01-17",
+          "max_c": null,
+          "min_c": null,
+          "rain_pct": null,
+          "wind_kmh": null,
+          "weather_code": null
         }
       ],
-      "checked_at": "2027-01-01T23:02:58.190988+00:00",
+      "checked_at": "2027-01-02T00:01:07.077624+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,16 +280,22 @@
     "stories": {
       "UK": [
         {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2027-01-01T23:42:46+00:00"
+        },
+        {
+          "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+          "url": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC UK",
+          "published_at": "2027-01-01T23:21:41+00:00"
+        },
+        {
           "title": "Five-year-old boy dies in parents' arms after developing sepsis",
           "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2027-01-01T21:48:58+00:00"
-        },
-        {
-          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2027-01-01T20:52:08+00:00"
         },
         {
           "title": "Nigel Farage marries long-term partner Laure Ferrari",
@@ -302,12 +308,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
           "published_at": "2027-01-01T19:31:21+00:00"
-        },
-        {
-          "title": "Second teen charged with 17-year-old's murder",
-          "url": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC UK",
-          "published_at": "2027-01-01T16:35:37+00:00"
         }
       ],
       "Northern Ireland": [
@@ -344,7 +344,7 @@
       ],
       "Republic of Ireland": [
         {
-          "title": "Explosions reported in Iranian cities Tehran and Mashhad",
+          "title": "Explosions reported in Tehran, other Iranian cities",
           "url": "https://www.rte.ie/news/world/2027/0101/1604484-iran-tehran-mashhad/",
           "source": "RTÉ News",
           "published_at": "2027-01-01T22:52:34+00:00"
@@ -397,7 +397,7 @@
         {
           "source": "BBC Politics",
           "status": "ok",
-          "count": 20
+          "count": 22
         }
       ],
       "Northern Ireland": [
@@ -439,7 +439,7 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": true,
-      "age_days": 15,
+      "age_days": 16,
       "change": -55.33
     },
     "petrol": {
@@ -450,7 +450,7 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": true,
-      "age_days": 7,
+      "age_days": 8,
       "change": -7.2
     },
     "diesel": {
@@ -461,19 +461,19 @@
       "manual_verified_at": "2026-12-25T18:35:00+00:00",
       "saved": true,
       "stale": true,
-      "age_days": 7,
+      "age_days": 8,
       "change": -10.7
     },
     "status": "unavailable",
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2027-01-01T23:02:58.190988+00:00",
+        "checked_at": "2027-01-02T00:01:07.077624+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2027-01-01T23:02:58.190988+00:00",
+        "checked_at": "2027-01-02T00:01:07.077624+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -9458,12 +9458,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:c611777ac2bc1b9de3bfe2dc",
-          "title": "U1369, PRINCESS WAY, PORTADOWN - Lane closure, U1369, PRINCESS WAY, PORTADOWN",
-          "summary": "Roadworks will operate as follows:- 09:15 - 17:00 Reason: Surfacing prep works - Civils TTM - Temporary traffic signals & pedestrian management",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:52ba75469347578968de1a59",
           "title": "U9021, CASTLEBAWN DRIVE, NEWTOWNARDS - Road closure, U9021, CASTLEBAWN DRIVE, NEWTOWNARDS",
           "summary": "Castlebawn Drive,Newtownards,BT23 4XE Roadworks will operate from Tue 9th Feb 2027 to Thu 11th Feb 2027. Continuously from first day / last day on following times:- 09/02/2027 - 11/02/2027 08.00 - 17.00 24/7 Reason: Need to undertake a utility survey Diversion in place. Alternative Route Via: Diversion 1: U9021 CASTLEBAWN DRIVE, A0020 CASTLEBAWN ROAD",
@@ -9473,12 +9467,6 @@
           "id": "roadworks:b8fcb227d0ba7e50e7ae0190",
           "title": "U0024, ESTATE ROAD, NEWTOWNARDS - Lane closure, U0024, ESTATE ROAD, NEWTOWNARDS",
           "summary": "Location of works Roadworks will operate from 09:30 on Mon 11th Jan 2027 to 16:30 on Mon 11th Jan 2027. Reason: Meter Works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:0c4ed1891eb31989fa394257",
-          "title": "U1369, PRINCESS WAY, PORTADOWN - Lane closure, U1369, PRINCESS WAY, PORTADOWN",
-          "summary": "Roadworks will operate as follows:- 09:15 - 17:30 as agreed Returned for correction - Please change times to off-peak. Thanks. CD 20/11/2026 Reason: Surfacing prep works - Civils TTM - Temporary traffic signals & pedestrian management NEW PERMIT - with amended working times",
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
@@ -9824,12 +9812,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:8a692aa9da69d8a8d7bfdb93",
-          "title": "U1369, PRINCESS WAY, PORTADOWN - Lane closure, U1369, PRINCESS WAY, PORTADOWN",
-          "summary": "Roadworks will operate as follows:- 08:00 - 17:30 Reason: Surfacing prep Works - Civils TTM - Temporary Traffic Signals",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:80d984ff732dec0931bebdbe",
           "title": "C0703, DONEGALL ROAD, BELFAST - Lane closure, C0703, DONEGALL ROAD, BELFAST",
           "summary": "Roadworks will operate from 08:00 on Sat 30th Jan 2027 to 18:00 on Sat 30th Jan 2027. Reason: Telecoms Works",
@@ -9974,30 +9956,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:c5e2c7063a2fe084137f1c63",
-          "title": "A0025, IRISH STREET, DOWNPATRICK - Lane closure, A0025, IRISH STREET, DOWNPATRICK",
-          "summary": "Roadworks will operate from Mon 7th Sep 2026 to Fri 1st Jan 2027. Continuously from first day / last day on following times:- Permit Extension Reason: Downpatrick Footpath Upgrade works",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:57d9d7291350bac6be947c66",
-          "title": "C0625, OLD MOUNTFIELD ROAD, OMAGH - Lane closure, C0625, OLD MOUNTFIELD ROAD, OMAGH",
-          "summary": "Roadworks will operate from Mon 31st Aug 2026 to Fri 1st Jan 2027. Continuously from first day / last day on following times:- Discussion with Traffic Team required prior to any lane closures as there are other road works approved in the area Reason: DFI Gortin Road Scheme",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:7d0d5b957a5618ac7a059e68",
-          "title": "U1528, STRATHROY ROAD, OMAGH - Lane closure, U1528, STRATHROY ROAD, OMAGH",
-          "summary": "Roadworks will operate from Mon 31st Aug 2026 to Fri 1st Jan 2027. Continuously from first day / last day on following times:- Discussion with Traffic Team required prior to any lane closures as there are other road works approved in the area Reason: DFI Gortin Road Scheme",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:a34e2ee5c5fd952383668e3d",
-          "title": "B0048, GORTIN ROAD, OMAGH - Lane closure, B0048, MOUNTJOY ROAD, OMAGH",
-          "summary": "Roadworks will operate from Mon 31st Aug 2026 to Fri 1st Jan 2027. Continuously from first day / last day on following times:- Discussion with Traffic Team required prior to any lane closures as there are other road works approved in the area Reason: DFI Gortin Road Scheme",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:33729c634aef9287fd13872d",
           "title": "U9278, CAMPLAGH ROAD, KESH - Road closure, U9278, CAMPLAGH ROAD, KESH",
           "summary": "Roadworks will operate from 08:00 on Wed 30th Sep 2026 to 18:00 on Sat 30th Sep 2062. Reason: BT poling works Diversion in place. Alternative Route Via: Diversion 1: U9312 DRUMSKINNEY ROAD, C0451 MONTIAGHROE ROAD, C0403 DRUMNAGALLIAGH ROAD, U9278 CAMPLAGH ROAD",
@@ -10052,18 +10010,6 @@
           "url": "https://www.trafficwatchni.com/twni/"
         },
         {
-          "id": "roadworks:7fc2c65d963a69e7ac72dbb3",
-          "title": "B0048, Gortin Road, Omagh, - Lane Closure, B0048, Gortin Road, Omagh",
-          "summary": "Lane Closure required to facilitate work by John McQuillan Contracts Reason for closure: DFI Gortin Road Scheme Closure to operate: This will be operational Continuous other from Mon 31 Aug 2026 to: Fri 01 Jan 2027. Traffic control to operate, delays expected. The anticipated delay will be over 15 minutes",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
-          "id": "roadworks:c48523d08b30bbaa94508be7",
-          "title": "U1528, Strathroy Road, Omagh, - Lane Closure, U1528, Strathroy Road, Omagh",
-          "summary": "Lane Closure required to facilitate work by John McQuillan Contracts Reason for closure: DFI Gortin Road Scheme Closure to operate: This will be operational Continuous other from Mon 31 Aug 2026 to: Fri 01 Jan 2027. Traffic control to operate, delays expected. The anticipated delay will be 5-10 minutes",
-          "url": "https://www.trafficwatchni.com/twni/"
-        },
-        {
           "id": "roadworks:25bbbba6b1b9f3ec756c9cdd",
           "title": "U4085, Riverdale, Larne, - Road Closure, U4085, Riverdale, Larne",
           "summary": "Road closure required for demolition of a tower block. Closure to operate: Continuously Diversion to operate, delays expected. Alternative Route Via : U4085 RIVERDALE, U4085 HIGH STREET, U4105 POUND STREET.",
@@ -10105,8 +10051,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2027-01-01T23:02:58.190988+00:00",
-      "verified_at": "2027-01-01T23:02:58.190988+00:00",
+      "checked_at": "2027-01-02T00:01:07.077624+00:00",
+      "verified_at": "2027-01-02T00:01:07.077624+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10122,13 +10068,13 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2027-01-01T23:02:58.190988+00:00",
+      "checked_at": "2027-01-02T00:01:07.077624+00:00",
       "items": []
     }
   },
   "incidents": {
     "schema": 1,
-    "generated_at": "2027-01-01T23:02:58.190988+00:00",
+    "generated_at": "2027-01-02T00:01:07.077624+00:00",
     "window_hours": 72,
     "sources": [
       {
@@ -10137,7 +10083,7 @@
         "source": "BBC News NI",
         "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
         "status": "ok",
-        "last_success": "2027-01-01T23:02:58.190988+00:00",
+        "last_success": "2027-01-02T00:01:07.077624+00:00",
         "report_count": 2
       },
       {
@@ -10146,7 +10092,7 @@
         "source": "RTÉ Ireland",
         "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
         "status": "ok",
-        "last_success": "2027-01-01T23:02:58.190988+00:00",
+        "last_success": "2027-01-02T00:01:07.077624+00:00",
         "report_count": 1
       },
       {
@@ -10155,7 +10101,7 @@
         "source": "BBC News London",
         "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
         "status": "ok",
-        "last_success": "2027-01-01T23:02:58.190988+00:00",
+        "last_success": "2027-01-02T00:01:07.077624+00:00",
         "report_count": 2
       }
     ],
@@ -10210,34 +10156,8 @@
   },
   "incident_trends": {
     "schema": 1,
-    "generated_at": "2027-01-01T23:02:58.190988+00:00",
+    "generated_at": "2027-01-02T00:01:07.077624+00:00",
     "days": [
-      {
-        "date": "2026-12-03",
-        "total": null,
-        "by_category": null,
-        "coverage": "uncollected",
-        "regions": {
-          "ni": {
-            "count": null,
-            "by_category": null,
-            "coverage": "uncollected",
-            "successful_slots": 0
-          },
-          "roi": {
-            "count": null,
-            "by_category": null,
-            "coverage": "uncollected",
-            "successful_slots": 0
-          },
-          "london": {
-            "count": null,
-            "by_category": null,
-            "coverage": "uncollected",
-            "successful_slots": 0
-          }
-        }
-      },
       {
         "date": "2026-12-04",
         "total": null,
@@ -11067,6 +10987,48 @@
             "successful_slots": 4
           }
         }
+      },
+      {
+        "date": "2027-01-02",
+        "total": 0,
+        "by_category": {
+          "fatal": 0,
+          "serious": 0,
+          "emergency": 0
+        },
+        "coverage": "partial",
+        "regions": {
+          "ni": {
+            "count": 0,
+            "by_category": {
+              "fatal": 0,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          },
+          "roi": {
+            "count": 0,
+            "by_category": {
+              "fatal": 0,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          },
+          "london": {
+            "count": 0,
+            "by_category": {
+              "fatal": 0,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 1
+          }
+        }
       }
     ],
     "records": [
@@ -11218,12 +11180,33 @@
           9,
           11
         ]
+      },
+      {
+        "date": "2027-01-02",
+        "region": "london",
+        "slots": [
+          0
+        ]
+      },
+      {
+        "date": "2027-01-02",
+        "region": "ni",
+        "slots": [
+          0
+        ]
+      },
+      {
+        "date": "2027-01-02",
+        "region": "roi",
+        "slots": [
+          0
+        ]
       }
     ],
     "note": "Observed selected news report volumes, not unique incidents, deaths or casualties. Publication dates in UTC; follow-up articles may count separately. Covered means at least one successful regional feed check in each of the 12 scheduled two-hour windows; it does not mean exhaustive reporting. Partial days may undercount; uncollected days are missing, not zero. The current day is always partial when collecting."
   },
   "operations": {
-    "generated_at": "2027-01-01T23:02:58.190988+00:00",
+    "generated_at": "2027-01-02T00:01:07.077624+00:00",
     "regions": {
       "ni": {
         "name": "Northern Ireland",
@@ -11237,7 +11220,7 @@
             "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
             "scope": "Northern Ireland",
             "status": "ok",
-            "checked_at": "2027-01-01T23:02:58.190988+00:00",
+            "checked_at": "2027-01-02T00:01:07.077624+00:00",
             "items": [
               {
                 "title": "Yellow warning of ice affecting Northern Ireland",
@@ -11256,13 +11239,8 @@
             "url": "https://www.niwater.com/whats-happening-in-your-area/current-service-updates/",
             "scope": "First public service updates results page",
             "status": "ok",
-            "checked_at": "2027-01-01T23:02:58.190988+00:00",
+            "checked_at": "2027-01-02T00:01:07.077624+00:00",
             "items": [
-              {
-                "title": "1 active water service notice(s) on results page",
-                "severity": "amber",
-                "url": "https://www.niwater.com/whats-happening-in-your-area/current-service-updates/"
-              },
               {
                 "title": "3 planned maintenance notice(s) on results page",
                 "severity": "advisory",
@@ -11329,7 +11307,7 @@
             "url": "https://www.met.ie/warnings-today.html",
             "scope": "Republic of Ireland",
             "status": "ok",
-            "checked_at": "2027-01-01T23:02:58.190988+00:00",
+            "checked_at": "2027-01-02T00:01:07.077624+00:00",
             "items": [],
             "note": "Issued land weather warnings, including upcoming days. Marine warnings at provider. Met Éireann open data."
           },
@@ -11393,7 +11371,7 @@
       "london": {
         "name": "London",
         "status": "amber",
-        "summary": "Official warning or disruption notice returned. 4 automated source(s) checked; 1 unavailable/saved and 2 check-direct. Not an all-clear.",
+        "summary": "Official warning or disruption notice returned. 3 automated source(s) checked; 2 unavailable/saved and 2 check-direct. Not an all-clear.",
         "sources": [
           {
             "id": "mo-london",
@@ -11402,7 +11380,7 @@
             "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
             "scope": "London & South East England",
             "status": "ok",
-            "checked_at": "2027-01-01T23:02:58.190988+00:00",
+            "checked_at": "2027-01-02T00:01:07.077624+00:00",
             "items": [],
             "note": "Issued warnings mentioning London; source region also includes South East England."
           },
@@ -11412,7 +11390,7 @@
             "name": "Environment Agency",
             "url": "https://check-for-flooding.service.gov.uk/",
             "scope": "Areas with London in county field",
-            "status": "ok",
+            "status": "stale",
             "checked_at": "2027-01-01T23:02:58.190988+00:00",
             "items": [
               {
@@ -11421,7 +11399,7 @@
                 "url": "https://check-for-flooding.service.gov.uk/"
               }
             ],
-            "note": "This uses Environment Agency flood and river level data from the real-time data API (Beta)."
+            "note": "This uses Environment Agency flood and river level data from the real-time data API (Beta). Latest fetch failed; saved snapshot only."
           },
           {
             "id": "tfl-rail",
@@ -11430,7 +11408,7 @@
             "url": "https://tfl.gov.uk/tube-dlr-overground/status/",
             "scope": "Tube, DLR, Overground and Elizabeth line",
             "status": "ok",
-            "checked_at": "2027-01-01T23:02:58.190988+00:00",
+            "checked_at": "2027-01-02T00:01:07.077624+00:00",
             "items": [
               {
                 "title": "Bakerloo: Severe Delays",
@@ -11443,17 +11421,17 @@
                 "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
               },
               {
-                "title": "Mildmay: Minor Delays",
+                "title": "Metropolitan: Minor Delays",
+                "severity": "amber",
+                "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
+              },
+              {
+                "title": "Mildmay: Part Suspended",
                 "severity": "amber",
                 "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
               },
               {
                 "title": "Piccadilly: Part Closure",
-                "severity": "amber",
-                "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
-              },
-              {
-                "title": "Piccadilly: Minor Delays",
                 "severity": "amber",
                 "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
               },
@@ -11472,7 +11450,7 @@
             "url": "https://tfl.gov.uk/traffic/status/",
             "scope": "TfL road network",
             "status": "ok",
-            "checked_at": "2027-01-01T23:02:58.190988+00:00",
+            "checked_at": "2027-01-02T00:01:07.077624+00:00",
             "items": [],
             "note": "TfL open data; active serious and closure notices on the network, not all local roads."
           },
