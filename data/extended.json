@@ -1,31 +1,31 @@
 {
-  "generated_at": "2027-01-02T15:46:05.787999+00:00",
+  "generated_at": "2027-01-02T16:46:13.318779+00:00",
   "weather": {
     "County Down": {
       "status": "ok",
       "days": [
         {
           "date": "2027-01-02",
-          "max_c": 4.8,
-          "min_c": 0.2,
+          "max_c": 5.2,
+          "min_c": -0.6,
           "rain_pct": 42,
-          "wind_kmh": 16.6,
+          "wind_kmh": 18.0,
           "weather_code": 53
         },
         {
           "date": "2027-01-03",
-          "max_c": 3.0,
-          "min_c": 1.0,
+          "max_c": 3.3,
+          "min_c": 1.2,
           "rain_pct": 76,
-          "wind_kmh": 23.4,
-          "weather_code": 71
+          "wind_kmh": 26.3,
+          "weather_code": 61
         },
         {
           "date": "2027-01-04",
           "max_c": 7.9,
-          "min_c": 0.5,
+          "min_c": 0.9,
           "rain_pct": 100,
-          "wind_kmh": 35.3,
+          "wind_kmh": 38.3,
           "weather_code": 55
         },
         {
@@ -133,7 +133,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2027-01-02T15:46:05.787999+00:00",
+      "checked_at": "2027-01-02T16:46:13.318779+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -143,26 +143,26 @@
       "days": [
         {
           "date": "2027-01-02",
-          "max_c": 4.7,
+          "max_c": 4.8,
           "min_c": 1.1,
           "rain_pct": 4,
-          "wind_kmh": 12.6,
-          "weather_code": 2
+          "wind_kmh": 13.3,
+          "weather_code": 3
         },
         {
           "date": "2027-01-03",
           "max_c": 4.0,
-          "min_c": -0.9,
+          "min_c": -0.7,
           "rain_pct": 94,
-          "wind_kmh": 19.1,
-          "weather_code": 53
+          "wind_kmh": 20.2,
+          "weather_code": 61
         },
         {
           "date": "2027-01-04",
-          "max_c": 4.2,
+          "max_c": 4.4,
           "min_c": 1.0,
           "rain_pct": 24,
-          "wind_kmh": 13.0,
+          "wind_kmh": 14.4,
           "weather_code": 3
         },
         {
@@ -270,7 +270,7 @@
           "weather_code": null
         }
       ],
-      "checked_at": "2027-01-02T15:46:05.787999+00:00",
+      "checked_at": "2027-01-02T16:46:13.318779+00:00",
       "source": "Open-Meteo composite forecast",
       "source_url": "https://open-meteo.com/",
       "note": "Model-based 16-day outlook; especially uncertain beyond day 7. Not an official Met Office warning."
@@ -280,10 +280,10 @@
     "stories": {
       "UK": [
         {
-          "title": "Burnham says UK does not support US-Israel strikes on Iran",
+          "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
           "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
           "source": "BBC UK",
-          "published_at": "2027-01-02T15:11:15+00:00"
+          "published_at": "2027-01-02T16:03:14+00:00"
         },
         {
           "title": "UK flights to Middle East disrupted as travel warnings issued",
@@ -312,6 +312,12 @@
       ],
       "Northern Ireland": [
         {
+          "title": "Man charged with GBH with intent after Belfast assault",
+          "url": "https://www.bbc.co.uk/news/articles/cv0llney5jx8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Northern Ireland",
+          "published_at": "2027-01-02T16:34:53+00:00"
+        },
+        {
           "title": "Surge in heating oil prices after strikes on Iran",
           "url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
@@ -322,12 +328,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cwn88z7n2nxlo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Northern Ireland",
           "published_at": "2027-01-02T12:02:23+00:00"
-        },
-        {
-          "title": "Second man arrested over Belfast 'stabbing incident'",
-          "url": "https://www.bbc.co.uk/news/articles/cv0llney5jx8o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Northern Ireland",
-          "published_at": "2027-01-02T10:35:33+00:00"
         },
         {
           "title": "Woman in critical condition after road crash",
@@ -343,6 +343,18 @@
         }
       ],
       "Republic of Ireland": [
+        {
+          "title": "Shooting of man on Christmas Day being treated as murder",
+          "url": "https://www.rte.ie/news/ireland/2027/0102/1604530-finglas-murder-investigation/",
+          "source": "RTÉ News",
+          "published_at": "2027-01-02T16:04:47+00:00"
+        },
+        {
+          "title": "Gracie Abrams announces engagement to Paul Mescal",
+          "url": "https://www.rte.ie/entertainment/2027/0102/1604529-gracie-abrams-announces-engagement-to-paul-mescal/",
+          "source": "RTÉ News",
+          "published_at": "2027-01-02T15:52:30+00:00"
+        },
         {
           "title": "Irish flights distrupted after US and Israel hit Iran",
           "url": "https://www.rte.ie/news/2027/0102/1604527-irish-flight-disruption/",
@@ -360,18 +372,6 @@
           "url": "https://www.rte.ie/news/ireland/2027/0102/1604520-prisoner-mater/",
           "source": "RTÉ News",
           "published_at": "2027-01-02T13:36:06+00:00"
-        },
-        {
-          "title": "Man charged with murder of woman, 85, in Down last year",
-          "url": "https://www.rte.ie/news/courts/2027/0102/1604515-stephen-bernard-court/",
-          "source": "RTÉ News",
-          "published_at": "2027-01-02T11:58:16+00:00"
-        },
-        {
-          "title": "With recent strikes, Trump looks past risk to legacy",
-          "url": "https://www.rte.ie/news/2027/0102/1604510-donald-trump-legacy/",
-          "source": "RTÉ News",
-          "published_at": "2027-01-02T11:09:50+00:00"
         }
       ]
     },
@@ -468,12 +468,12 @@
     "source_checks": {
       "https://www.consumercouncil.org.uk/home-heating/price-checker": {
         "status": "unavailable",
-        "checked_at": "2027-01-02T15:46:05.787999+00:00",
+        "checked_at": "2027-01-02T16:46:13.318779+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       },
       "https://www.consumercouncil.org.uk/ni-fuel-checker": {
         "status": "unavailable",
-        "checked_at": "2027-01-02T15:46:05.787999+00:00",
+        "checked_at": "2027-01-02T16:46:13.318779+00:00",
         "reason": "HTTPError: HTTP Error 403: Forbidden"
       }
     }
@@ -10051,8 +10051,8 @@
   "security": {
     "threat": {
       "status": "ok",
-      "checked_at": "2027-01-02T15:46:05.787999+00:00",
-      "verified_at": "2027-01-02T15:46:05.787999+00:00",
+      "checked_at": "2027-01-02T16:46:13.318779+00:00",
+      "verified_at": "2027-01-02T16:46:13.318779+00:00",
       "levels": {
         "uk": {
           "level": "SEVERE",
@@ -10068,13 +10068,13 @@
     },
     "police": {
       "status": "ok",
-      "checked_at": "2027-01-02T15:46:05.787999+00:00",
+      "checked_at": "2027-01-02T16:46:13.318779+00:00",
       "items": []
     }
   },
   "incidents": {
     "schema": 1,
-    "generated_at": "2027-01-02T15:46:05.787999+00:00",
+    "generated_at": "2027-01-02T16:46:13.318779+00:00",
     "window_hours": 72,
     "sources": [
       {
@@ -10083,7 +10083,7 @@
         "source": "BBC News NI",
         "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
         "status": "ok",
-        "last_success": "2027-01-02T15:46:05.787999+00:00",
+        "last_success": "2027-01-02T16:46:13.318779+00:00",
         "report_count": 1
       },
       {
@@ -10092,8 +10092,8 @@
         "source": "RTÉ Ireland",
         "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
         "status": "ok",
-        "last_success": "2027-01-02T15:46:05.787999+00:00",
-        "report_count": 0
+        "last_success": "2027-01-02T16:46:13.318779+00:00",
+        "report_count": 1
       },
       {
         "region": "london",
@@ -10101,7 +10101,7 @@
         "source": "BBC News London",
         "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
         "status": "ok",
-        "last_success": "2027-01-02T15:46:05.787999+00:00",
+        "last_success": "2027-01-02T16:46:13.318779+00:00",
         "report_count": 2
       }
     ],
@@ -10109,10 +10109,28 @@
       {
         "region": "ni",
         "category": "serious",
-        "title": "Arrest reported in serious incident investigation",
+        "title": "Charge reported in serious incident investigation",
         "source": "BBC News NI",
         "url": "https://www.bbc.co.uk/news/articles/cv0llney5jx8o",
-        "published_at": "2027-01-02T10:35:33+00:00",
+        "published_at": "2027-01-02T16:34:53+00:00",
+        "cached": false
+      },
+      {
+        "region": "roi",
+        "category": "fatal",
+        "title": "Police investigating reported death",
+        "source": "RTÉ Ireland",
+        "url": "https://www.rte.ie/news/ireland/2027/0102/1604530-finglas-murder-investigation/",
+        "published_at": "2027-01-02T16:04:47+00:00",
+        "cached": false
+      },
+      {
+        "region": "london",
+        "category": "fatal",
+        "title": "Police investigating reported death",
+        "source": "BBC News London",
+        "url": "https://www.bbc.co.uk/news/articles/cmjrrnvypp21o",
+        "published_at": "2027-01-02T16:00:25+00:00",
         "cached": false
       },
       {
@@ -10123,22 +10141,13 @@
         "url": "https://www.bbc.co.uk/news/articles/cmn99jqdp9y0o",
         "published_at": "2027-01-02T09:34:45+00:00",
         "cached": false
-      },
-      {
-        "region": "london",
-        "category": "fatal",
-        "title": "Charge reported in death investigation",
-        "source": "BBC News London",
-        "url": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o",
-        "published_at": "2027-01-01T16:35:37+00:00",
-        "cached": false
       }
     ],
     "note": "Selected serious news reports, not verified incidents or official emergency dispatch. Publication time only. Markers represent regions, not incident locations. A report count is not a casualty or unique incident count."
   },
   "incident_trends": {
     "schema": 1,
-    "generated_at": "2027-01-02T15:46:05.787999+00:00",
+    "generated_at": "2027-01-02T16:46:13.318779+00:00",
     "days": [
       {
         "date": "2026-12-04",
@@ -10972,9 +10981,9 @@
       },
       {
         "date": "2027-01-02",
-        "total": 2,
+        "total": 4,
         "by_category": {
-          "fatal": 1,
+          "fatal": 3,
           "serious": 1,
           "emergency": 0
         },
@@ -10988,19 +10997,9 @@
               "emergency": 0
             },
             "coverage": "partial",
-            "successful_slots": 8
+            "successful_slots": 9
           },
           "roi": {
-            "count": 0,
-            "by_category": {
-              "fatal": 0,
-              "serious": 0,
-              "emergency": 0
-            },
-            "coverage": "partial",
-            "successful_slots": 8
-          },
-          "london": {
             "count": 1,
             "by_category": {
               "fatal": 1,
@@ -11008,7 +11007,17 @@
               "emergency": 0
             },
             "coverage": "partial",
-            "successful_slots": 8
+            "successful_slots": 9
+          },
+          "london": {
+            "count": 2,
+            "by_category": {
+              "fatal": 2,
+              "serious": 0,
+              "emergency": 0
+            },
+            "coverage": "partial",
+            "successful_slots": 9
           }
         }
       }
@@ -11081,6 +11090,12 @@
         "category": "serious"
       },
       {
+        "id": "963a907dd2714f40255e47cf2271322ed638ec2f64878224b6729b6dbef52413",
+        "date": "2027-01-02",
+        "region": "london",
+        "category": "fatal"
+      },
+      {
         "id": "f8d547d533edac04058f509e2888ffa022cce2385b03268cd011d16b38bc3c90",
         "date": "2027-01-02",
         "region": "london",
@@ -11091,6 +11106,12 @@
         "date": "2027-01-02",
         "region": "ni",
         "category": "serious"
+      },
+      {
+        "id": "b639262bced7d40ea9e32e6689a797a11095a93272c5e18f2c86cbe6c3380358",
+        "date": "2027-01-02",
+        "region": "roi",
+        "category": "fatal"
       }
     ],
     "checks": [
@@ -11186,7 +11207,8 @@
           4,
           5,
           6,
-          7
+          7,
+          8
         ]
       },
       {
@@ -11200,7 +11222,8 @@
           4,
           5,
           6,
-          7
+          7,
+          8
         ]
       },
       {
@@ -11214,14 +11237,15 @@
           4,
           5,
           6,
-          7
+          7,
+          8
         ]
       }
     ],
     "note": "Observed selected news report volumes, not unique incidents, deaths or casualties. Publication dates in UTC; follow-up articles may count separately. Covered means at least one successful regional feed check in each of the 12 scheduled two-hour windows; it does not mean exhaustive reporting. Partial days may undercount; uncollected days are missing, not zero. The current day is always partial when collecting."
   },
   "operations": {
-    "generated_at": "2027-01-02T15:46:05.787999+00:00",
+    "generated_at": "2027-01-02T16:46:13.318779+00:00",
     "regions": {
       "ni": {
         "name": "Northern Ireland",
@@ -11235,7 +11259,7 @@
             "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
             "scope": "Northern Ireland",
             "status": "ok",
-            "checked_at": "2027-01-02T15:46:05.787999+00:00",
+            "checked_at": "2027-01-02T16:46:13.318779+00:00",
             "items": [
               {
                 "title": "Yellow warning of ice affecting Northern Ireland",
@@ -11254,7 +11278,7 @@
             "url": "https://www.niwater.com/whats-happening-in-your-area/current-service-updates/",
             "scope": "First public service updates results page",
             "status": "ok",
-            "checked_at": "2027-01-02T15:46:05.787999+00:00",
+            "checked_at": "2027-01-02T16:46:13.318779+00:00",
             "items": [
               {
                 "title": "1 active water service notice(s) on results page",
@@ -11327,7 +11351,7 @@
             "url": "https://www.met.ie/warnings-today.html",
             "scope": "Republic of Ireland",
             "status": "ok",
-            "checked_at": "2027-01-02T15:46:05.787999+00:00",
+            "checked_at": "2027-01-02T16:46:13.318779+00:00",
             "items": [],
             "note": "Issued land weather warnings, including upcoming days. Marine warnings at provider. Met Éireann open data."
           },
@@ -11391,7 +11415,7 @@
       "london": {
         "name": "London",
         "status": "amber",
-        "summary": "Official warning or disruption notice returned. 4 automated source(s) checked; 1 unavailable/saved and 2 check-direct. Not an all-clear.",
+        "summary": "Official warning or disruption notice returned. 5 automated source(s) checked; 0 unavailable/saved and 2 check-direct. Not an all-clear.",
         "sources": [
           {
             "id": "mo-london",
@@ -11400,7 +11424,7 @@
             "url": "https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings",
             "scope": "London & South East England",
             "status": "ok",
-            "checked_at": "2027-01-02T15:46:05.787999+00:00",
+            "checked_at": "2027-01-02T16:46:13.318779+00:00",
             "items": [],
             "note": "Issued warnings mentioning London; source region also includes South East England."
           },
@@ -11410,10 +11434,10 @@
             "name": "Environment Agency",
             "url": "https://check-for-flooding.service.gov.uk/",
             "scope": "Areas with London in county field",
-            "status": "stale",
-            "checked_at": "2027-01-02T14:52:28.399111+00:00",
+            "status": "ok",
+            "checked_at": "2027-01-02T16:46:13.318779+00:00",
             "items": [],
-            "note": "This uses Environment Agency flood and river level data from the real-time data API (Beta). Latest fetch failed; saved snapshot only."
+            "note": "This uses Environment Agency flood and river level data from the real-time data API (Beta)."
           },
           {
             "id": "tfl-rail",
@@ -11422,8 +11446,13 @@
             "url": "https://tfl.gov.uk/tube-dlr-overground/status/",
             "scope": "Tube, DLR, Overground and Elizabeth line",
             "status": "ok",
-            "checked_at": "2027-01-02T15:46:05.787999+00:00",
+            "checked_at": "2027-01-02T16:46:13.318779+00:00",
             "items": [
+              {
+                "title": "District: Minor Delays",
+                "severity": "amber",
+                "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
+              },
               {
                 "title": "Elizabeth line: Part Closure",
                 "severity": "amber",
@@ -11435,12 +11464,12 @@
                 "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
               },
               {
-                "title": "Victoria: Severe Delays",
+                "title": "Victoria: Minor Delays",
                 "severity": "amber",
                 "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
               },
               {
-                "title": "Victoria: Minor Delays",
+                "title": "Victoria: Part Suspended",
                 "severity": "amber",
                 "url": "https://tfl.gov.uk/tube-dlr-overground/status/"
               },
@@ -11459,10 +11488,10 @@
             "url": "https://tfl.gov.uk/traffic/status/",
             "scope": "TfL road network",
             "status": "ok",
-            "checked_at": "2027-01-02T15:46:05.787999+00:00",
+            "checked_at": "2027-01-02T16:46:13.318779+00:00",
             "items": [
               {
-                "title": "1 serious road disruption notice(s)",
+                "title": "2 serious road disruption notice(s)",
                 "severity": "amber",
                 "url": "https://tfl.gov.uk/traffic/status/"
               }
@@ -11476,7 +11505,7 @@
             "url": "https://www.ukpowernetworks.co.uk/power-cut",
             "scope": "London postal districts (partial Greater London coverage)",
             "status": "ok",
-            "checked_at": "2027-01-02T15:46:05.787999+00:00",
+            "checked_at": "2027-01-02T16:46:13.318779+00:00",
             "items": [
               {
                 "title": "5 unplanned power cut notice(s)",
